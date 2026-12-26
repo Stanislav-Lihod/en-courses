@@ -1,0 +1,257 @@
+{
+  "id": "a2-u4-l15",
+  "level": "A2",
+  "unitId": "a2-u4",
+  "order": 3,
+  "title": "Лексика A2: профессии, чувства и решения",
+  "subtitle": "Make, do, take, get и прилагательные с предлогами",
+  "description": "Пополняем словарь уровня A2: устойчивые сочетания с make, do, take и get, прилагательные с предлогами, слова о работе и чувствах, а также простые способы образовывать новые слова.",
+  "minutes": 14,
+  "goals": [
+    "Использовать устойчивые сочетания с make, do, take и get",
+    "Правильно употреблять прилагательные с предлогами: nervous about, excited about, proud of, worried about",
+    "Говорить о работе, чувствах и решениях",
+    "Образовывать простые слова: work → worker, decide → decision, happy → unhappy / happiness"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "В этом уроке собраны слова и устойчивые сочетания уровня A2 по темам «работа и профессии», «чувства» и «решения». Главное правило: многие глаголы (make, do, take, get) и прилагательные (nervous, excited, proud, worried) сочетаются только с определёнными словами или предлогами, поэтому учите их сразу целыми фразами, а не по отдельности."
+    },
+    {
+      "type": "table",
+      "title": "Глаголы make, do, take и get в устойчивых сочетаниях",
+      "columns": ["Глагол", "Сочетания", "Пример"],
+      "rows": [
+        ["make", "make a decision, make a mistake", "It is hard to make a decision. — Трудно принять решение."],
+        ["do", "do homework, do a favour, do housework", "Can you do me a favour? — Можешь оказать мне услугу?"],
+        ["take", "take a photo, take a break", "Let's take a break! — Давай сделаем перерыв!"],
+        ["get", "get married, get tired, get a job, get ready", "My cousin got married last summer. — Мой двоюродный брат женился прошлым летом."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Прилагательные с предлогами",
+      "columns": ["Сочетание", "Пример", "Перевод"],
+      "rows": [
+        ["nervous about", "I was nervous about my first interview.", "Я волновался из-за первого собеседования."],
+        ["excited about", "We are excited about the trip.", "Мы с нетерпением ждём поездку."],
+        ["worried about", "She is worried about her exam.", "Она беспокоится из-за экзамена."],
+        ["proud of", "He is proud of his team.", "Он гордится своей командой."],
+        ["good at / interested in", "She is good at maths and interested in art.", "Она хорошо разбирается в математике и интересуется искусством."],
+        ["afraid of", "My sister is afraid of big dogs.", "Моя сестра боится больших собак."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Немного о словообразовании. Суффикс -er часто превращает глагол в название профессии или человека: work (работать) → worker (работник), teach → teacher, drive → driver. Суффикс -ion превращает глагол в существительное: decide (решать) → decision (решение). Приставка un- даёт противоположное значение: happy (счастливый) → unhappy (несчастный), а суффикс -ness превращает прилагательное в существительное: happy → happiness (счастье). Запомните также: make a decision (принять решение), get a job (получить работу), get married (жениться / выйти замуж), get tired (уставать)."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Не говорите do a decision или do a mistake — правильно make a decision, make a mistake. 2) Не говорите make homework — домашнее задание «делают»: do homework. 3) Фотографию «делают» глаголом take: take a photo (не make a photo). 4) В сочетаниях с get не нужен глагол be: I get tired after work (не I am get tired); She got married last year. 5) После прилагательных используйте правильные предлоги: nervous about, excited about, worried about, proud of (не nervous with, не proud on). 6) Не путайте decide (глагол) и decision (существительное): We need to decide. / We need to make a decision."
+    }
+  ],
+  "examples": [
+    { "en": "I need to make a decision about my job.", "ru": "Мне нужно принять решение о работе.", "audio": "a2-u4-l15-ex1" },
+    { "en": "Don't worry, everyone can make a mistake.", "ru": "Не волнуйся, каждый может совершить ошибку.", "audio": "a2-u4-l15-ex2" },
+    { "en": "After school, we usually do our homework.", "ru": "После школы мы обычно делаем домашнее задание.", "audio": "a2-u4-l15-ex3" },
+    { "en": "Can you do me a favour?", "ru": "Можешь оказать мне услугу?", "audio": "a2-u4-l15-ex4" },
+    { "en": "Let's take a break!", "ru": "Давай сделаем перерыв!", "audio": "a2-u4-l15-ex5" },
+    { "en": "She wants to take a photo of the city.", "ru": "Она хочет сфотографировать город.", "audio": "a2-u4-l15-ex6" },
+    { "en": "My cousin got married last summer.", "ru": "Мой двоюродный брат женился прошлым летом.", "audio": "a2-u4-l15-ex7" },
+    { "en": "I am really proud of my team.", "ru": "Я действительно горжусь своей командой.", "audio": "a2-u4-l15-ex8" }
+  ],
+  "vocab": [
+    { "id": "make_a_decision", "en": "make a decision", "ru": "принять решение", "audio": "vocab-a2-u4-l15-make_a_decision" },
+    { "id": "make_a_mistake", "en": "make a mistake", "ru": "совершить ошибку", "audio": "vocab-a2-u4-l15-make_a_mistake" },
+    { "id": "do_homework", "en": "do homework", "ru": "делать домашнее задание", "audio": "vocab-a2-u4-l15-do_homework" },
+    { "id": "do_a_favour", "en": "do a favour", "ru": "оказать услугу, сделать одолжение", "audio": "vocab-a2-u4-l15-do_a_favour" },
+    { "id": "take_a_photo", "en": "take a photo", "ru": "сфотографировать, сделать фото", "audio": "vocab-a2-u4-l15-take_a_photo" },
+    { "id": "take_a_break", "en": "take a break", "ru": "сделать перерыв", "audio": "vocab-a2-u4-l15-take_a_break" },
+    { "id": "get_married", "en": "get married", "ru": "жениться / выйти замуж", "audio": "vocab-a2-u4-l15-get_married" },
+    { "id": "get_tired", "en": "get tired", "ru": "уставать", "audio": "vocab-a2-u4-l15-get_tired" },
+    { "id": "get_a_job", "en": "get a job", "ru": "получить работу", "audio": "vocab-a2-u4-l15-get_a_job" },
+    { "id": "nervous_about", "en": "nervous about", "ru": "волноваться из-за чего-то", "audio": "vocab-a2-u4-l15-nervous_about" },
+    { "id": "excited_about", "en": "excited about", "ru": "с нетерпением ждать чего-то, быть в восторге", "audio": "vocab-a2-u4-l15-excited_about" },
+    { "id": "proud_of", "en": "proud of", "ru": "гордиться кем-то или чем-то", "audio": "vocab-a2-u4-l15-proud_of" },
+    { "id": "worried_about", "en": "worried about", "ru": "беспокоиться, волноваться о чём-то", "audio": "vocab-a2-u4-l15-worried_about" },
+    { "id": "decision", "en": "decision", "ru": "решение", "audio": "vocab-a2-u4-l15-decision" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "vocabulary",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "We must make a ___ (decide) about the holiday.",
+      "options": ["decide", "decision", "deciding"],
+      "answer": 1,
+      "explanation": "После make a нужно существительное: decision. Make a decision — принять решение, а decide — это глагол («решать»): We must make a decision about the holiday."
+    },
+    {
+      "kind": "choice",
+      "id": "ex2",
+      "topic": "vocabulary",
+      "instruction": "Выбери правильный глагол.",
+      "prompt": "Don't worry if you ___ a mistake.",
+      "options": ["do", "take", "make"],
+      "answer": 2,
+      "explanation": "Ошибку «совершают» глаголом make: make a mistake. Don't worry if you make a mistake. — Не волнуйся, если совершишь ошибку."
+    },
+    {
+      "kind": "gap",
+      "id": "ex3",
+      "topic": "vocabulary",
+      "instruction": "Вставь пропущенный глагол (make, do, take или get).",
+      "prompt": "After dinner I usually ___ my homework.",
+      "answers": ["do"],
+      "explanation": "Домашнее задание «делают» глаголом do: do homework. After dinner I usually do my homework. — После ужина я обычно делаю домашнее задание."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "vocabulary",
+      "instruction": "Вставь пропущенный глагол (make, do, take или get).",
+      "prompt": "Let's ___ a break for ten minutes.",
+      "answers": ["take"],
+      "explanation": "Перерыв «делают» глаголом take: take a break. Let's take a break for ten minutes. — Давай сделаем перерыв на десять минут. После Let's глагол стоит в начальной форме."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "vocabulary",
+      "instruction": "Вставь пропущенный глагол (make, do, take или get).",
+      "prompt": "My parents ___ married twenty years ago.",
+      "answers": ["got"],
+      "explanation": "Get married — жениться или выйти замуж. Действие произошло двадцать лет назад, поэтому используем Past Simple: got married. My parents got married twenty years ago."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "vocabulary",
+      "instruction": "Выбери правильный глагол.",
+      "prompt": "I always ___ tired after a long day at work.",
+      "options": ["get", "make", "do"],
+      "answer": 0,
+      "explanation": "«Уставать» — get tired: I always get tired after a long day at work. Глагол be в этом сочетании не нужен."
+    },
+    {
+      "kind": "gap",
+      "id": "ex7",
+      "topic": "prepositions",
+      "instruction": "Вставь пропущенный предлог.",
+      "prompt": "Her parents were very proud ___ her.",
+      "answers": ["of"],
+      "explanation": "Гордиться кем-то — be proud of somebody: Her parents were very proud of her. — Её родители очень ею гордились."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "prepositions",
+      "instruction": "Выбери правильный предлог.",
+      "prompt": "My sister is worried ___ her new job.",
+      "options": ["of", "on", "about"],
+      "answer": 2,
+      "explanation": "Волноваться из-за чего-то — be worried about something: My sister is worried about her new job. С прилагательным nervous тоже используется about: nervous about an interview."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["wants", "photo", "She", "take", "to", "a", "of", "the", "city"],
+      "answers": ["She wants to take a photo of the city"],
+      "explanation": "Порядок слов: подлежащее → wants → to → глагол… She wants to take a photo of the city. — Она хочет сфотографировать город. После want используется to + инфинитив, а «фотографировать» — take a photo."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["got", "My", "a", "brother", "job", "new", "in", "London"],
+      "answers": ["My brother got a new job in London"],
+      "explanation": "My brother got a new job in London. — Мой брат получил новую работу в Лондоне. Получить работу — get a job, в Past Simple — got."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Можешь оказать мне услугу?",
+      "answers": [
+        "Can you do me a favour",
+        "Could you do me a favour",
+        "Can you do me a favor",
+        "Could you do me a favor",
+        "Can you do a favour for me",
+        "Could you do a favour for me",
+        "Can you do a favor for me",
+        "Could you do a favor for me"
+      ],
+      "explanation": "Оказать услугу — do somebody a favour: Can you do me a favour? Вежливое Could you…? тоже подходит, а глагол make здесь не используется."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она очень гордится своей дочерью.",
+      "answers": ["She is very proud of her daughter", "She's very proud of her daughter"],
+      "explanation": "Гордиться — be proud of: She is very proud of her daughter."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a2-u4-l15-listen1",
+      "audioText": "I am really excited about the trip.",
+      "options": ["I am really excited about the trip.", "I am really worried about the trip.", "I am really excited about the job."],
+      "answer": 0,
+      "explanation": "I am really excited about the trip. — Я действительно с нетерпением жду поездку. Excited about — радостное волнение, worried about — беспокойство, а слово trip значит «поездка»."
+    }
+  ],
+  "reading": {
+    "title": "A new job",
+    "audio": "a2-u4-l15-reading",
+    "paragraphs": [
+      "Kate worked as a teacher for five years, but she wanted a change. Last month she decided to look for a new job. She was nervous about her first interview, but she prepared a lot.",
+      "On Monday she got a job at a small company. She was very excited about it. After work she always takes a break and walks in the park. She sometimes meets her friends there.",
+      "Now Kate is happy. Her parents are very proud of her. She is going to make a decision about her future too: she wants to study and become a manager."
+    ],
+    "glossary": [
+      { "en": "look for", "ru": "искать" },
+      { "en": "interview", "ru": "собеседование" },
+      { "en": "prepare", "ru": "готовиться" },
+      { "en": "manager", "ru": "менеджер" },
+      { "en": "proud of", "ru": "гордиться" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What did Kate do before she got a new job?",
+        "options": ["She worked as a teacher", "She worked as a manager", "She worked in a park"],
+        "answer": 0,
+        "explanation": "В тексте: Kate worked as a teacher for five years."
+      },
+      {
+        "id": "rq2",
+        "prompt": "How did Kate feel before her first interview?",
+        "options": ["She was excited about it", "She was nervous about it", "She was tired"],
+        "answer": 1,
+        "explanation": "В тексте: She was nervous about her first interview, but she prepared a lot."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Why does Kate want to study?",
+        "options": ["To get a new friend", "To work in a park", "To become a manager"],
+        "answer": 2,
+        "explanation": "В тексте: …she wants to study and become a manager."
+      }
+    ]
+  }
+}

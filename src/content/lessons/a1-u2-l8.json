@@ -1,0 +1,235 @@
+{
+  "id": "a1-u2-l8",
+  "level": "A1",
+  "unitId": "a1-u2",
+  "order": 4,
+  "title": "Can / can't: умения, просьбы и разрешения",
+  "subtitle": "Говорим, что умеем: I can swim. Can you help me?",
+  "description": "В этом уроке разбираем глагол can: говорим о своих умениях, просим о помощи и спрашиваем разрешения, а также учимся задавать вопросы Can you...? и Can I...? и отвечать на них.",
+  "minutes": 11,
+  "goals": [
+    "Говорить, что умеешь и не умеешь: can / can't + глагол без to",
+    "Задавать вопросы Can you...? и Can I...? и давать краткие ответы",
+    "Просить о помощи и спрашивать разрешения",
+    "Рассказывать о своих умениях и свободном времени"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Глагол can означает «уметь, мочь». Он одинаков для всех местоимений — I can, he can, she can, we can, they can — и после него смысловой глагол ставится без to и без -s: I can swim. She can play the piano. Отрицательная форма — can't (= cannot): I can't drive. He can't cook."
+    },
+    {
+      "type": "table",
+      "title": "can: утверждение, отрицание, вопрос",
+      "columns": ["Тип предложения", "Форма", "Пример"],
+      "rows": [
+        ["Утверждение", "can + глагол без to", "I can swim. — Я умею плавать."],
+        ["Отрицание", "can't (= cannot) + глагол без to", "He can't cook. — Он не умеет готовить."],
+        ["Вопрос", "Can + подлежащее + глагол без to?", "Can you sing? — Ты умеешь петь?"],
+        ["Краткий ответ", "Yes, ... can. / No, ... can't.", "Yes, I can. / No, she can't."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "С помощью can мы не только говорим об умениях, но и просим о помощи и спрашиваем разрешения. Просьба: Can you help me? — Ты можешь мне помочь? Can you open the window, please? — Открой окно, пожалуйста. Разрешение: Can I open the window? — Можно мне открыть окно? Can I come in? — Можно войти? В вопросах can ставится перед подлежащим: Can + you / I / he / she... + глагол без to. В коротком ответе используем то же can: Can you help me? — Yes, I can. / No, I can't."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "После can никогда не ставим to: правильно I can swim, неправильно I can to swim. Смысловой глагол после can не получает -s: правильно She can swim, неправильно She can swims или She cans swim. В вопросах с can не нужны do / does: правильно Can you swim?, неправильно Do you can swim? Отрицание can't пишется слитно: can't или cannot, но не can not. И помните: can не меняется по лицам — I can, she can, they can."
+    }
+  ],
+  "examples": [
+    { "en": "I can swim, but I can't drive.", "ru": "Я умею плавать, но не умею водить машину.", "audio": "a1-u2-l8-ex1" },
+    { "en": "She can play the piano.", "ru": "Она умеет играть на пианино.", "audio": "a1-u2-l8-ex2" },
+    { "en": "Can you help me?", "ru": "Ты можешь мне помочь?", "audio": "a1-u2-l8-ex3" },
+    { "en": "Yes, I can.", "ru": "Да (могу).", "audio": "a1-u2-l8-ex4" },
+    { "en": "He can't cook.", "ru": "Он не умеет готовить.", "audio": "a1-u2-l8-ex5" },
+    { "en": "Can I open the window?", "ru": "Можно мне открыть окно?", "audio": "a1-u2-l8-ex6" },
+    { "en": "Can you ride a bike?", "ru": "Ты умеешь кататься на велосипеде?", "audio": "a1-u2-l8-ex7" },
+    { "en": "No, she can't.", "ru": "Нет (не умеет).", "audio": "a1-u2-l8-ex8" }
+  ],
+  "vocab": [
+    { "id": "swim", "en": "swim", "ru": "плавать", "audio": "vocab-a1-u2-l8-swim" },
+    { "id": "cook", "en": "cook", "ru": "готовить (еду)", "audio": "vocab-a1-u2-l8-cook" },
+    { "id": "drive", "en": "drive", "ru": "водить машину", "audio": "vocab-a1-u2-l8-drive" },
+    { "id": "ride_a_bike", "en": "ride a bike", "ru": "кататься на велосипеде", "audio": "vocab-a1-u2-l8-ride_a_bike" },
+    { "id": "play_the_piano", "en": "play the piano", "ru": "играть на пианино", "audio": "vocab-a1-u2-l8-play_the_piano" },
+    { "id": "speak_english", "en": "speak English", "ru": "говорить по-английски", "audio": "vocab-a1-u2-l8-speak_english" },
+    { "id": "play_football", "en": "play football", "ru": "играть в футбол", "audio": "vocab-a1-u2-l8-play_football" },
+    { "id": "sing", "en": "sing", "ru": "петь", "audio": "vocab-a1-u2-l8-sing" },
+    { "id": "dance", "en": "dance", "ru": "танцевать", "audio": "vocab-a1-u2-l8-dance" },
+    { "id": "help", "en": "help", "ru": "помогать", "audio": "vocab-a1-u2-l8-help" },
+    { "id": "open", "en": "open", "ru": "открывать", "audio": "vocab-a1-u2-l8-open" },
+    { "id": "window", "en": "window", "ru": "окно", "audio": "vocab-a1-u2-l8-window" },
+    { "id": "of_course", "en": "of course", "ru": "конечно", "audio": "vocab-a1-u2-l8-of_course" },
+    { "id": "free_time", "en": "free time", "ru": "свободное время", "audio": "vocab-a1-u2-l8-free_time" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "can",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "I ___ swim, but I can't drive.",
+      "options": ["can", "cans", "can to"],
+      "answer": 0,
+      "explanation": "Can одинаков для всех местоимений и не требует to после себя: I can swim. Отрицание — can't drive."
+    },
+    {
+      "kind": "choice",
+      "id": "ex2",
+      "topic": "can",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "She can ___ the piano.",
+      "options": ["plays", "play", "to play"],
+      "answer": 1,
+      "explanation": "После can смысловой глагол ставится без to и без -s: She can play the piano."
+    },
+    {
+      "kind": "gap",
+      "id": "ex3",
+      "topic": "can",
+      "instruction": "Вставь пропущенный глагол по-английски. (помочь)",
+      "prompt": "Can you ___ me, please?",
+      "answers": ["help"],
+      "explanation": "После can глагол стоит без to: Can you help me, please? — Ты можешь мне помочь, пожалуйста?"
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "can",
+      "instruction": "Вставь пропущенный глагол по-английски. (кататься)",
+      "prompt": "My little sister can ___ a bike.",
+      "answers": ["ride"],
+      "explanation": "Ride a bike — «кататься на велосипеде». После can глагол стоит без to: My little sister can ride a bike."
+    },
+    {
+      "kind": "order",
+      "id": "ex5",
+      "topic": "word_order",
+      "instruction": "Составь вопрос из слов.",
+      "prompt": "Составь вопрос.",
+      "tokens": ["play", "Can", "you", "football"],
+      "answers": ["Can you play football"],
+      "explanation": "Вопрос с can строится так: can → подлежащее → глагол без to. Can you play football? — Ты умеешь играть в футбол?"
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "can",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "___ I open the window?",
+      "options": ["Do", "Am", "Can"],
+      "answer": 2,
+      "explanation": "Разрешение спрашивают с помощью can: Can I open the window? — Можно мне открыть окно? Глагол do здесь не нужен."
+    },
+    {
+      "kind": "gap",
+      "id": "ex7",
+      "topic": "can",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "Can she sing? — Yes, she ___.",
+      "answers": ["can"],
+      "explanation": "В кратком ответе повторяем can: Yes, she can. — Да, умеет."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "can",
+      "instruction": "Выбери правильный короткий ответ.",
+      "prompt": "— Can he cook? — No, he ___.",
+      "options": ["can't", "can", "doesn't"],
+      "answer": 0,
+      "explanation": "Отрицательный краткий ответ на вопрос с can: No, he can't. — Нет, не умеет."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["swim", "can't", "My brother"],
+      "answers": ["My brother can't swim", "My brother cannot swim"],
+      "explanation": "My brother can't swim. — Мой брат не умеет плавать. После can't глагол swim стоит без to."
+    },
+    {
+      "kind": "translate",
+      "id": "ex10",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она умеет танцевать.",
+      "answers": ["She can dance"],
+      "explanation": "She can dance. После can глагол dance стоит без to и без -s."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Можно мне открыть окно?",
+      "answers": ["Can I open the window", "May I open the window", "Could I open the window", "Can I open the window, please"],
+      "explanation": "Can I open the window? — так спрашивают разрешения: «Можно мне открыть окно?». После can глагол open стоит без to."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a1-u2-l8-listen1",
+      "audioText": "Can you help me?",
+      "options": ["Can you call me?", "Can I help you?", "Can you help me?"],
+      "answer": 2,
+      "explanation": "Can you help me? — Ты можешь мне помочь? Вариант Can I help you? означает «Я могу вам помочь?»."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "can",
+      "instruction": "Выбери правильный короткий ответ.",
+      "prompt": "— Can you ride a bike? — Yes, I ___.",
+      "options": ["do", "can", "am"],
+      "answer": 1,
+      "explanation": "В кратком ответе на вопрос с can повторяем can: Yes, I can. — Да, умею."
+    }
+  ],
+  "reading": {
+    "title": "Tom and Anna",
+    "audio": "a1-u2-l8-reading",
+    "paragraphs": [
+      "My name is Tom. I can swim and ride a bike, but I can't play the piano.",
+      "My sister Anna can draw and dance. She can't cook, but she can sing very well.",
+      "On Sundays we are at home. I can help my mum. Anna can play football with me. We are happy!"
+    ],
+    "glossary": [
+      { "en": "mum", "ru": "мама" },
+      { "en": "very well", "ru": "очень хорошо" },
+      { "en": "happy", "ru": "счастливый, довольный" },
+      { "en": "on Sundays", "ru": "по воскресеньям" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What can Tom do?",
+        "options": ["He can play the piano", "He can swim and ride a bike", "He can cook"],
+        "answer": 1,
+        "explanation": "В тексте: I can swim and ride a bike."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What can't Anna do?",
+        "options": ["She can't cook", "She can't dance", "She can't draw"],
+        "answer": 0,
+        "explanation": "В тексте: She can't cook."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Where are Tom and Anna on Sundays?",
+        "options": ["At school", "In the park", "At home"],
+        "answer": 2,
+        "explanation": "В тексте: On Sundays we are at home."
+      }
+    ]
+  }
+}

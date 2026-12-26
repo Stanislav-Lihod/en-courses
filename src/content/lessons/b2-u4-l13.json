@@ -1,0 +1,248 @@
+{
+  "id": "b2-u4-l13",
+  "level": "B2",
+  "unitId": "b2-u4",
+  "order": 1,
+  "title": "Инверсия",
+  "subtitle": "Обратный порядок слов для выразительности и формального стиля",
+  "description": "Разбираем инверсию после отрицательных и ограничительных обстоятельств: Never have I..., No sooner had he..., Not only did she..., Only when I got home did I realise... Учимся отличать её от вопроса и не забывать do/does/did.",
+  "minutes": 16,
+  "goals": [
+    "Замечать инверсию в формальной и эмоциональной речи и понимать её смысл",
+    "Строить предложения с Never, Rarely, Seldom, Little, Under no circumstances и Not only",
+    "Правильно использовать конструкции No sooner ... than и Hardly/Scarcely ... when",
+    "Ставить инверсию в главной части после Only when / Only after + придаточное и не допускать типичных ошибок"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Инверсия (inversion) — это обратный порядок слов, при котором вспомогательный или модальный глагол встаёт перед подлежащим: Never have I seen such a view (вместо Never I have seen...). Такое предложение не является вопросом: оно остаётся повествовательным, в конце ставится точка, а не вопросительный знак, и порядок слов лишь подчёркивает смысл. Инверсия нужна для эмоционального выделения и выразительности, поэтому характерна для формального стиля: письменной речи, публицистики, речей, официальных правил и литературы. В повседневном разговоре чаще скажут I've never seen such a view или We had no idea..., но инверсию носители понимают и используют, когда хотят звучать эффектно. Если в предложении нет вспомогательного глагола (Present Simple или Past Simple), после обстоятельства ставятся do/does/did, а смысловой глагол возвращается в начальную форму: Rarely does she complain. Little did we know."
+    },
+    {
+      "type": "table",
+      "title": "Отрицательные и ограничительные обстоятельства в начале предложения",
+      "columns": ["Начало предложения", "Схема", "Пример"],
+      "rows": [
+        ["Never / Rarely / Seldom", "наречие + вспомогательный глагол + подлежащее + смысловой глагол", "Never have I seen such a breathtaking view. — Никогда я не видел такого захватывающего вида. Rarely does she complain about her workload. — Она редко жалуется на свою нагрузку."],
+        ["Little", "Little + вспомогательный глагол + подлежащее + смысловой глагол", "Little did we know what was waiting for us. — Мы и не подозревали, что нас ждало."],
+        ["Under no circumstances / On no account / At no time", "обстоятельство + модальный или вспомогательный глагол + подлежащее + смысловой глагол", "Under no circumstances should you share your password. — Ни при каких обстоятельствах не сообщай свой пароль."],
+        ["Not only ... but also", "инверсия только в первой части: Not only + вспомогательный глагол + подлежащее + глагол ..., but + подлежащее + also + глагол", "Not only did she finish the project on time, but she also helped her colleagues. — Мало того что она закончила проект в срок, она ещё и помогла коллегам."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Конструкции No sooner / Hardly / Scarcely и предложения с Only",
+      "columns": ["Конструкция", "Схема", "Пример"],
+      "rows": [
+        ["No sooner ... than", "No sooner + had + подлежащее + Past Participle ..., than + Past Simple", "No sooner had he arrived than the meeting started. — Не успел он прийти, как началась встреча."],
+        ["Hardly ... when", "Hardly + had + подлежащее + Past Participle ..., when + Past Simple", "Hardly had I sat down when the phone rang. — Едва я сел, как зазвонил телефон."],
+        ["Scarcely ... when", "Scarcely + had + подлежащее + Past Participle ..., when + Past Simple", "Scarcely had she closed her eyes when the alarm went off. — Едва она закрыла глаза, как сработал будильник."],
+        ["Only when / Only after + придаточное", "Only when/after + придаточное (обычный порядок), затем в главном: вспомогательный глагол + подлежащее + глагол", "Only when I got home did I realise I had left my keys at the office. — Только когда я пришёл домой, я понял, что оставил ключи в офисе."],
+        ["Not until + обстоятельство или придаточное", "Not until + ..., затем в главном: вспомогательный глагол + подлежащее + глагол", "Not until I got home did I realise that I had lost my keys. — Только когда я пришёл домой, я понял, что потерял ключи."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Полезные нюансы. 1) Пары No sooner ... than, Hardly ... when и Scarcely ... when близки по смыслу к as soon as: первое событие передаётся с помощью Past Perfect (had + Past Participle), второе — с помощью Past Simple. Союзы перепутать нельзя: no sooner ... than (не when), hardly/scarcely ... when (не than). 2) В конструкции Not only ... but also инверсия есть только в первой части: Not only did she pass the exam, but she also got the highest score. 3) В предложениях с Only when / Only after / Not until придаточная часть сохраняет обычный порядок слов, а инверсия появляется в главной: Only when I got home did I realise... 4) Если only относится к подлежащему, инверсии нет: Only John knew the answer. — Только Джон знал ответ. 5) Обороты Little did we know / Little did she suspect подчёркивают, что говорящие ничего не знали или не подозревали. 6) Формальные обстоятельства Under no circumstances, On no account, At no time, In no way часто открывают правила и инструкции: Under no circumstances should you share your password."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Забывают саму инверсию: No sooner he had arrived... → No sooner had he arrived...; Not only she was tired... → Not only was she tired... 2) Забывают do/does/did, если в предложении нет вспомогательного глагола: Rarely she complains... → Rarely does she complain...; Little we knew... → Little did we know...; Only when I got home I realised... → Only when I got home did I realise... 3) Путают союзы: No sooner ... when/that → No sooner ... than; Hardly/Scarcely ... than → Hardly/Scarcely ... when. 4) Ставят инверсию во второй части Not only ... but also: ..., but also did she get... → ..., but she also got... 5) Делают инверсию после only, которое относится к подлежащему: Only John did know the answer → Only John knew the answer. 6) Добавляют лишнее to после модального глагола: Under no circumstances should you to share... → Under no circumstances should you share..."
+    }
+  ],
+  "examples": [
+    { "en": "Never have I seen such a breathtaking view.", "ru": "Никогда я не видел такого захватывающего вида.", "audio": "b2-u4-l13-ex1" },
+    { "en": "Rarely does she complain about her workload.", "ru": "Она редко жалуется на свою нагрузку.", "audio": "b2-u4-l13-ex2" },
+    { "en": "No sooner had he arrived than the meeting started.", "ru": "Не успел он прийти, как началась встреча.", "audio": "b2-u4-l13-ex3" },
+    { "en": "Hardly had I sat down when the phone rang.", "ru": "Едва я сел, как зазвонил телефон.", "audio": "b2-u4-l13-ex4" },
+    { "en": "Not only did she finish the project on time, but she also helped her colleagues.", "ru": "Мало того что она закончила проект в срок, она ещё и помогла коллегам.", "audio": "b2-u4-l13-ex5" },
+    { "en": "Little did we know what was waiting for us.", "ru": "Мы и не подозревали, что нас ждало.", "audio": "b2-u4-l13-ex6" },
+    { "en": "Under no circumstances should you share your password.", "ru": "Ни при каких обстоятельствах не сообщай свой пароль.", "audio": "b2-u4-l13-ex7" },
+    { "en": "Only when I got home did I realise I had left my keys at the office.", "ru": "Только когда я пришёл домой, я понял, что оставил ключи в офисе.", "audio": "b2-u4-l13-ex8" }
+  ],
+  "vocab": [
+    { "id": "never", "en": "never", "ru": "никогда (Never have I... — Никогда я не...)", "audio": "vocab-b2-u4-l13-never" },
+    { "id": "rarely", "en": "rarely", "ru": "редко", "audio": "vocab-b2-u4-l13-rarely" },
+    { "id": "seldom", "en": "seldom", "ru": "редко, нечасто (книжн.)", "audio": "vocab-b2-u4-l13-seldom" },
+    { "id": "little_did_we_know", "en": "little did we know", "ru": "мы и не подозревали", "audio": "vocab-b2-u4-l13-little_did_we_know" },
+    { "id": "no_sooner_than", "en": "no sooner ... than", "ru": "не успел… как", "audio": "vocab-b2-u4-l13-no_sooner_than" },
+    { "id": "hardly_when", "en": "hardly ... when", "ru": "едва… как", "audio": "vocab-b2-u4-l13-hardly_when" },
+    { "id": "scarcely", "en": "scarcely", "ru": "едва, почти не", "audio": "vocab-b2-u4-l13-scarcely" },
+    { "id": "not_only_but_also", "en": "not only ... but also", "ru": "не только… но и", "audio": "vocab-b2-u4-l13-not_only_but_also" },
+    { "id": "under_no_circumstances", "en": "under no circumstances", "ru": "ни при каких обстоятельствах", "audio": "vocab-b2-u4-l13-under_no_circumstances" },
+    { "id": "on_no_account", "en": "on no account", "ru": "ни в коем случае (формально)", "audio": "vocab-b2-u4-l13-on_no_account" },
+    { "id": "only_when", "en": "only when", "ru": "только когда", "audio": "vocab-b2-u4-l13-only_when" },
+    { "id": "only_after", "en": "only after", "ru": "только после того как", "audio": "vocab-b2-u4-l13-only_after" },
+    { "id": "not_until", "en": "not until", "ru": "только когда, лишь после того как", "audio": "vocab-b2-u4-l13-not_until" },
+    { "id": "breathtaking", "en": "breathtaking", "ru": "захватывающий дух, потрясающий", "audio": "vocab-b2-u4-l13-breathtaking" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "inversion",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "Never ___ such a stunning performance.",
+      "options": ["I have seen", "have I seen", "I saw"],
+      "answer": 1,
+      "explanation": "После never в начале предложения нужна инверсия: вспомогательный глагол have встаёт перед подлежащим I. Never have I seen such a stunning performance. — Никогда я не видел такого потрясающего выступления. Вариант I have seen нарушает порядок слов, а I saw не только нарушает инверсию, но и не сочетается с never в значении «никогда в жизни»: здесь нужно Present Perfect."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "inversion",
+      "instruction": "Вставь пропущенное слово (вспомогательный глагол).",
+      "prompt": "Rarely ___ she complain about the long hours — she loves her job.",
+      "answers": ["does"],
+      "explanation": "В Present Simple после rarely нужен вспомогательный глагол does (подлежащее she), а смысловой глагол стоит в начальной форме complain: Rarely does she complain about the long hours... — Она редко жалуется на долгие часы... Форма loves подсказывает, что речь идёт о настоящем времени."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "inversion",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "No sooner ___ the door than the phone rang.",
+      "options": ["had he opened", "he had opened", "he opened"],
+      "answer": 0,
+      "explanation": "Конструкция No sooner ... than требует инверсии и Past Perfect в первой части: No sooner had he opened the door than the phone rang. — Не успел он открыть дверь, как зазвонил телефон. Вспомогательный had ставится перед подлежащим he, а второе событие передаётся Past Simple (rang)."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["Under", "no", "circumstances", "should", "you", "lend", "him", "your", "car"],
+      "answers": ["Under no circumstances should you lend him your car"],
+      "explanation": "Under no circumstances — формальное отрицательное обстоятельство, после которого модальный глагол should выходит перед подлежащим you: Under no circumstances should you lend him your car. — Ни при каких обстоятельствах не одалживай ему свою машину. После should смысловой глагол lend стоит без to."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "inversion",
+      "instruction": "Вставь пропущенное слово (вспомогательный глагол).",
+      "prompt": "Hardly ___ we sat down when the lights went out.",
+      "answers": ["had"],
+      "explanation": "После hardly в значении «едва» используется инверсия с Past Perfect: Hardly had we sat down when the lights went out. — Едва мы сели, как погас свет. Вспомогательный had ставится перед подлежащим we, а второе событие передаётся Past Simple (went out)."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "inversion",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "Not only ___ the exam, but she also got the highest score in the class.",
+      "options": ["she passed", "did she passed", "did she pass"],
+      "answer": 2,
+      "explanation": "После Not only в начале предложения нужна инверсия с did, а смысловой глагол возвращается в начальную форму: Not only did she pass the exam, but she also got the highest score... — Мало того что она сдала экзамен, она ещё и получила самый высокий балл в классе. Вариант did she passed неверен: после did нужен инфинитив без to."
+    },
+    {
+      "kind": "translate",
+      "id": "ex7",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя инверсию и слово breathtaking.",
+      "promptRu": "Никогда я не видел такого захватывающего вида.",
+      "answers": ["Never have I seen such a breathtaking view", "Never had I seen such a breathtaking view"],
+      "explanation": "Правильный ответ: Never have I seen such a breathtaking view. После Never вспомогательный глагол have ставится перед подлежащим I, а смысловой глагол — в третьей форме seen. Present Perfect подчёркивает «никогда в жизни до сих пор»."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "inversion",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "Only when I got home ___ that I had left my umbrella on the bus.",
+      "options": ["I realised", "did I realise", "I did realise"],
+      "answer": 1,
+      "explanation": "После придаточной части с Only when инверсия ставится в главном предложении: Only when I got home did I realise... — Только когда я пришёл домой, я понял, что оставил зонт в автобусе. Порядок I realised был бы ошибкой, а вариант I did realise лишь усиливает глагол, но не даёт нужной инверсии."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "inversion",
+      "instruction": "Вставь пропущенное слово (вспомогательный глагол).",
+      "prompt": "Little ___ we know that we would never see him again.",
+      "answers": ["did"],
+      "explanation": "Little в начале предложения требует инверсии в Past Simple: Little did we know that we would never see him again. — Мы и не подозревали, что больше никогда его не увидим. Вспомогательный глагол did ставится перед подлежащим we, а know остаётся в начальной форме."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["Only", "after", "the", "meeting", "did", "I", "understand", "what", "he", "meant"],
+      "answers": ["Only after the meeting did I understand what he meant"],
+      "explanation": "Обстоятельство Only after the meeting открывает предложение, поэтому в главной части инверсия: did + I + understand. Придаточное what he meant сохраняет обычный порядок слов. Only after the meeting did I understand what he meant. — Только после встречи я понял, что он имел в виду."
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u4-l13-listen1",
+      "audioText": "Little did we know that the decision would change our lives forever.",
+      "options": ["We knew that the decision would change our lives forever.", "Little did we know that the decision would change our lives forever.", "We had no idea that the decision would change nothing in our lives."],
+      "answer": 1,
+      "explanation": "Little did we know that the decision would change our lives forever. — Мы и не подозревали, что это решение навсегда изменит нашу жизнь. В первом варианте пропало отрицательное значение (we knew — мы знали), а в третьем искажён смысл: nothing in our lives вместо forever."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя инверсию и выражение under no circumstances.",
+      "promptRu": "Ни при каких обстоятельствах не сообщай свой пароль.",
+      "answers": ["Under no circumstances should you share your password", "Under no circumstances should you tell anyone your password", "Under no circumstances must you share your password"],
+      "explanation": "Правильный ответ: Under no circumstances should you share your password. После отрицательного обстоятельства under no circumstances модальный глагол should ставится перед подлежащим you, а смысловой глагол share — без to."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "inversion",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "Under no circumstances ___ leave the building without permission.",
+      "options": ["should you", "you should", "should you to"],
+      "answer": 0,
+      "explanation": "После under no circumstances нужна инверсия: should you leave. Under no circumstances should you leave the building without permission. — Ни при каких обстоятельствах не покидай здание без разрешения. После модального should частица to не нужна."
+    }
+  ],
+  "reading": {
+    "title": "A Single Sentence",
+    "audio": "b2-u4-l13-reading",
+    "paragraphs": [
+      "Maya had always believed that words were just words. Never had she imagined that a single sentence could change the course of a friendship. It happened on an ordinary Tuesday, in a crowded café she had visited a hundred times before.",
+      "Her best friend Leo was late, which was not unusual. Rarely did he arrive on time, yet Maya had never minded waiting. That afternoon, however, he sat down without a smile and said something she did not expect. Not only had he accepted a job in another city, but he had also decided to leave the following week.",
+      "Only when he mentioned how excited he was did Maya realise how much she would miss him. Little did she know that their silence would eventually become a new kind of closeness."
+    ],
+    "glossary": [
+      { "en": "ordinary", "ru": "обычный" },
+      { "en": "crowded", "ru": "переполненный, людный" },
+      { "en": "mind (verb)", "ru": "возражать, быть против" },
+      { "en": "eventually", "ru": "в конце концов" },
+      { "en": "closeness", "ru": "близость" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What had Maya always believed about words?",
+        "options": ["That words could not really change a friendship", "That a single sentence could ruin any friendship", "That words mattered more than actions"],
+        "answer": 0,
+        "explanation": "В тексте: Maya had always believed that words were just words. Never had she imagined that a single sentence could change the course of a friendship."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What news did Leo share with Maya?",
+        "options": ["That he had lost his job in the city", "That he had accepted a job in another city", "That he wanted to open a café of his own"],
+        "answer": 1,
+        "explanation": "В тексте: Not only had he accepted a job in another city, but he had also decided to leave the following week."
+      },
+      {
+        "id": "rq3",
+        "prompt": "When did Maya realise how much she would miss Leo?",
+        "options": ["When he arrived late, as he usually did", "When he sat down without a smile", "When he mentioned how excited he was about the move"],
+        "answer": 2,
+        "explanation": "В тексте: Only when he mentioned how excited he was did Maya realise how much she would miss him."
+      }
+    ]
+  }
+}

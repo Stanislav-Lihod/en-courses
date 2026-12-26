@@ -1,0 +1,275 @@
+{
+  "id": "a2-u1-l4",
+  "level": "A2",
+  "unitId": "a2-u1",
+  "order": 4,
+  "title": "Past Simple vs Past Continuous",
+  "subtitle": "Фон и событие: I was walking home when I met Anna",
+  "description": "Учимся соединять длительное действие-фон и короткое событие: Past Continuous с when и while, Past Simple для последовательных действий и глаголы состояния без -ing.",
+  "minutes": 13,
+  "goals": [
+    "Понимать разницу между длительным фоном (Past Continuous) и коротким событием (Past Simple)",
+    "Правильно использовать when + Past Simple и while + Past Continuous",
+    "Строить предложения о прерванном действии: I was walking home when I met Anna",
+    "Не употреблять глаголы состояния (know, like, want, understand) в Continuous"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "В одном предложении о прошлом мы часто соединяем два действия: длительное (фон) и короткое (событие). Длительное действие, которое уже происходило в определённый момент, — это Past Continuous (was/were + V-ing). Короткое законченное действие, которое случилось на его фоне или прервало его, — Past Simple (V2). I was walking home when I met Anna. — Я шёл домой, когда встретил Анну. Was walking home — фон, действие длилось; met Anna — короткое событие. While I was cooking, the phone rang. — Пока я готовил, зазвонил телефон. Was cooking — фон; rang — событие. В русском обе части звучат похоже, поэтому смотрите на роль действия: что было процессом, а что просто произошло."
+    },
+    {
+      "type": "table",
+      "title": "when или while?",
+      "columns": ["Союз", "Что после него", "Пример"],
+      "rows": [
+        ["when", "Past Simple — короткое событие или момент", "I was walking home when I met Anna."],
+        ["while", "Past Continuous — длительное действие-фон", "While I was cooking, the phone rang."],
+        ["while (два процесса)", "Past Continuous + Past Continuous", "While I was reading, my sister was drawing."],
+        ["when (момент)", "Past Simple + Past Continuous", "When I opened the door, everyone was smiling."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Важно различать фон и порядок действий. Если два коротких действия идут одно за другим, оба ставим в Past Simple: When the phone rang, I answered it immediately. — Когда зазвонил телефон, я сразу же ответил. Если одно действие было фоном, а второе его прервало, получаем Past Continuous + Past Simple: When the phone rang, I was cooking dinner. — Когда зазвонил телефон, я готовил ужин. Порядок частей можно менять: I was walking home when I met Anna. = When I met Anna, I was walking home. = While I was walking home, I met Anna. Сравните также: When she arrived, we were having dinner. — Когда она пришла, мы уже ужинали (фон). When she arrived, we had dinner. — Когда она пришла, мы поужинали (действия друг за другом)."
+    },
+    {
+      "type": "table",
+      "title": "Глаголы состояния: обычно без Continuous",
+      "columns": ["Глагол", "Значение", "Пример"],
+      "rows": [
+        ["know", "знать", "I knew the answer."],
+        ["like", "нравиться", "She liked the film."],
+        ["want", "хотеть", "They wanted to help."],
+        ["understand", "понимать", "He understood the question."],
+        ["need", "нуждаться", "We needed more time."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Глаголы состояния и типичные ошибки",
+      "ru": "1) Глаголы состояния — это know, like, want, understand, need, а также have в значении «иметь». Они описывают состояние, а не процесс, поэтому обычно не употребляются в Continuous: *I was knowing the answer ✗ → I knew the answer ✓; *She was wanting to help ✗ → She wanted to help ✓. 2) Не ставьте оба действия в Past Continuous, если одно из них — короткое событие: *I was walking home when I was meeting Anna ✗ → I was walking home when I met Anna ✓. 3) После while для длительного действия-фона используем Past Continuous: While I was cooking, the phone rang. ✓ 4) В вопросе не смешивайте did и was/were: *Did you were watching TV? ✗ → Were you watching TV? ✓. 5) Когда одно событие просто следует за другим, нужны два Past Simple: When the phone rang, I answered it immediately. ✓ 6) Иногда have всё-таки может быть длительным действием: We were having lunch when she called. ✓ (have lunch = обедать) — но *I was having a car ✗ (have a car = иметь машину)."
+    }
+  ],
+  "examples": [
+    { "en": "I was walking home when I met Anna.", "ru": "Я шёл домой, когда встретил Анну.", "audio": "a2-u1-l4-ex1" },
+    { "en": "While I was cooking, the phone rang.", "ru": "Пока я готовил, зазвонил телефон.", "audio": "a2-u1-l4-ex2" },
+    { "en": "She was sleeping when I called her.", "ru": "Она спала, когда я ей позвонил.", "audio": "a2-u1-l4-ex3" },
+    { "en": "We were having a picnic when it started to rain.", "ru": "Мы были на пикнике, когда пошёл дождь.", "audio": "a2-u1-l4-ex4" },
+    { "en": "While Tom was playing football, his sister was reading.", "ru": "Пока Том играл в футбол, его сестра читала.", "audio": "a2-u1-l4-ex5" },
+    { "en": "When I arrived at the station, my friends were waiting for me.", "ru": "Когда я приехал на вокзал, мои друзья ждали меня.", "audio": "a2-u1-l4-ex6" },
+    { "en": "He was talking to a friend when I saw him.", "ru": "Он разговаривал с другом, когда я его увидел.", "audio": "a2-u1-l4-ex7" },
+    { "en": "I understood the question, but I didn't know the answer.", "ru": "Я понял вопрос, но не знал ответа.", "audio": "a2-u1-l4-ex8" }
+  ],
+  "vocab": [
+    { "id": "when", "en": "when", "ru": "когда", "audio": "vocab-a2-u1-l4-when" },
+    { "id": "while", "en": "while", "ru": "пока, в то время как", "audio": "vocab-a2-u1-l4-while" },
+    { "id": "ring", "en": "ring", "ru": "звонить (о телефоне)", "audio": "vocab-a2-u1-l4-ring" },
+    { "id": "meet", "en": "meet", "ru": "встретить (кого-то)", "audio": "vocab-a2-u1-l4-meet" },
+    { "id": "arrive", "en": "arrive", "ru": "приезжать, прибывать", "audio": "vocab-a2-u1-l4-arrive" },
+    { "id": "wait_for", "en": "wait for", "ru": "ждать", "audio": "vocab-a2-u1-l4-wait_for" },
+    { "id": "start", "en": "start", "ru": "начинать(ся)", "audio": "vocab-a2-u1-l4-start" },
+    { "id": "understand", "en": "understand", "ru": "понимать", "audio": "vocab-a2-u1-l4-understand" },
+    { "id": "know", "en": "know", "ru": "знать", "audio": "vocab-a2-u1-l4-know" },
+    { "id": "want", "en": "want", "ru": "хотеть", "audio": "vocab-a2-u1-l4-want" },
+    { "id": "need", "en": "need", "ru": "нуждаться", "audio": "vocab-a2-u1-l4-need" },
+    { "id": "like", "en": "like", "ru": "нравиться", "audio": "vocab-a2-u1-l4-like" },
+    { "id": "have_lunch", "en": "have lunch", "ru": "обедать", "audio": "vocab-a2-u1-l4-have_lunch" },
+    { "id": "walk_home", "en": "walk home", "ru": "идти домой", "audio": "vocab-a2-u1-l4-walk_home" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "past_continuous",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "I ___ home when I met Anna.",
+      "options": ["walked", "was walking", "were walking"],
+      "answer": 1,
+      "explanation": "Ходьба домой была длительным фоном, который прервало событие met Anna. Фон → Past Continuous, с I используем was: I was walking home when I met Anna. Were walking не подходит к I, а walked — просто факт без фона."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "past_simple",
+      "instruction": "Вставь вторую форму глагола ring.",
+      "prompt": "She was sleeping when the phone ___.",
+      "answers": ["rang"],
+      "explanation": "Короткое событие на фоне длительного действия → Past Simple. Ring — rang — rung: She was sleeping when the phone rang. — Она спала, когда зазвонил телефон."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "past_continuous",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "While I ___ cooking, the phone rang.",
+      "options": ["cooked", "were cooking", "was cooking"],
+      "answer": 2,
+      "explanation": "После while — длительное действие-фон в Past Continuous. С I используем was: While I was cooking, the phone rang. — Пока я готовил, зазвонил телефон. Were cooking не подходит к I, а cooked — Past Simple."
+    },
+    {
+      "kind": "choice",
+      "id": "ex4",
+      "topic": "past_simple",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "I ___ the answer, but the teacher didn't believe me.",
+      "options": ["knew", "was knowing", "were knowing"],
+      "answer": 0,
+      "explanation": "Know — глагол состояния (знать), он не употребляется в Continuous. Поэтому нужен Past Simple: I knew the answer. — Я знал ответ."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "past_simple",
+      "instruction": "Поставь глагол want в нужную форму прошедшего времени.",
+      "prompt": "She ___ to help, but she was very busy.",
+      "answers": ["wanted"],
+      "explanation": "Want — глагол состояния (хотеть), в Continuous он не используется. В прошлом: She wanted to help. — Она хотела помочь."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "past_continuous",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "When I arrived at the station, my friends ___ for me.",
+      "options": ["waited", "were waiting", "was waiting"],
+      "answer": 1,
+      "explanation": "Я приехал (короткое событие), а друзья уже ждали — это длительный фон в момент приезда, поэтому Past Continuous. My friends — это they → were waiting: When I arrived at the station, my friends were waiting for me."
+    },
+    {
+      "kind": "gap",
+      "id": "ex7",
+      "topic": "past_continuous",
+      "instruction": "Поставь глагол play в нужную форму.",
+      "prompt": "While Tom ___ football, his sister was reading.",
+      "answers": ["was playing"],
+      "explanation": "While + длительный фон в Past Continuous. Tom — это he, поэтому was playing: While Tom was playing football, his sister was reading."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "past_simple",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "When the phone rang, I ___ it immediately.",
+      "options": ["answered", "was answering", "were answering"],
+      "answer": 0,
+      "explanation": "Два коротких события идут одно за другим: сначала телефон зазвонил (rang), потом я сразу ответил (answered). Для последовательных событий нужен Past Simple, а не Continuous."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["I", "was", "walking", "home", "when", "I", "met", "Anna"],
+      "answers": ["I was walking home when I met Anna"],
+      "explanation": "Сначала фон — Past Continuous (I was walking home), потом событие — Past Simple (I met Anna): I was walking home when I met Anna. — Я шёл домой, когда встретил Анну."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["While", "I", "was", "cooking", "the", "phone", "rang"],
+      "answers": ["While I was cooking, the phone rang"],
+      "explanation": "После while — фон в Past Continuous (I was cooking), затем событие в Past Simple (the phone rang): While I was cooking, the phone rang. — Пока я готовил, зазвонил телефон."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она спала, когда я позвонил ей.",
+      "answers": [
+        "She was sleeping when I called her",
+        "She was sleeping when I phoned her",
+        "She was sleeping when I rang her",
+        "When I called her, she was sleeping",
+        "When I phoned her, she was sleeping",
+        "When I rang her, she was sleeping",
+        "She was asleep when I called her",
+        "She was asleep when I phoned her",
+        "She was asleep when I rang her",
+        "When I called her, she was asleep",
+        "When I phoned her, she was asleep",
+        "When I rang her, she was asleep"
+      ],
+      "explanation": "Сон был длительным фоном (Past Continuous), звонок — коротким событием (Past Simple): She was sleeping when I called her. (Подойдёт и She was asleep when I called her.)"
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Мы были на пикнике, когда пошёл дождь.",
+      "answers": [
+        "We were having a picnic when it started to rain",
+        "We were having a picnic when it started raining",
+        "We were having a picnic when it began to rain",
+        "When it started to rain, we were having a picnic",
+        "When it started raining, we were having a picnic",
+        "When it began to rain, we were having a picnic",
+        "We were at a picnic when it started to rain",
+        "We were at a picnic when it started raining",
+        "We were at a picnic when it began to rain",
+        "When it started to rain, we were at a picnic",
+        "When it started raining, we were at a picnic",
+        "When it began to rain, we were at a picnic"
+      ],
+      "explanation": "Пикник был длительным фоном (Past Continuous: We were having a picnic), дождь начался внезапно (Past Simple: it started to rain): We were having a picnic when it started to rain."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a2-u1-l4-listen1",
+      "audioText": "While I was cooking, the phone rang.",
+      "options": ["While I was reading, the phone rang.", "While I was cooking, the phone was ringing.", "While I was cooking, the phone rang."],
+      "answer": 2,
+      "explanation": "While I was cooking, the phone rang. — Пока я готовил, зазвонил телефон. Есть while и фон was cooking, а событие rang стоит в Past Simple."
+    }
+  ],
+  "reading": {
+    "title": "A picnic in the park",
+    "audio": "a2-u1-l4-reading",
+    "paragraphs": [
+      "Last Saturday my friends and I decided to have a picnic in the park. It was a warm and sunny morning.",
+      "At 2 p.m. we were sitting on the grass and eating sandwiches. Tom was playing the guitar, and Anna was taking photos. Suddenly, dark clouds appeared in the sky.",
+      "While we were packing our things, it started to rain. We ran to a small café near the park. We were laughing because our sandwiches were wet!",
+      "At 5 p.m. the sun came out again, so we went home. It was a funny day, and we didn't want the picnic to end."
+    ],
+    "glossary": [
+      { "en": "suddenly", "ru": "внезапно" },
+      { "en": "cloud", "ru": "облако, туча" },
+      { "en": "wet", "ru": "мокрый" },
+      { "en": "laugh", "ru": "смеяться" },
+      { "en": "guitar", "ru": "гитара" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Where were they sitting at 2 p.m.?",
+        "options": ["On the grass", "In a café", "At home"],
+        "answer": 0,
+        "explanation": "В тексте: At 2 p.m. we were sitting on the grass and eating sandwiches."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What happened while they were packing their things?",
+        "options": ["Tom broke his guitar", "It started to rain", "Anna lost her phone"],
+        "answer": 1,
+        "explanation": "В тексте: While we were packing our things, it started to rain."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Why were they laughing in the café?",
+        "options": ["Because the café was closed", "Because they were very hungry", "Because their sandwiches were wet"],
+        "answer": 2,
+        "explanation": "В тексте: We were laughing because our sandwiches were wet!"
+      }
+    ]
+  }
+}

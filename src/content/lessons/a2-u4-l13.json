@@ -1,0 +1,245 @@
+{
+  "id": "a2-u4-l13",
+  "level": "A2",
+  "unitId": "a2-u4",
+  "order": 1,
+  "title": "Used to: привычки и состояния в прошлом",
+  "subtitle": "Рассказываем, что раньше было привычкой, а теперь нет",
+  "description": "Учимся говорить о прошлых привычках и состояниях с помощью конструкции used to, строить отрицания и вопросы с did и не путать used to с be used to.",
+  "minutes": 13,
+  "goals": [
+    "Рассказывать о привычках и состояниях в прошлом с помощью used to + инфинитив",
+    "Строить отрицания didn't use to и вопросы Did you use to...?",
+    "Давать краткие ответы и сравнивать прошлое с настоящим",
+    "Не путать used to + инфинитив с be used to + -ing"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Конструкция used to + инфинитив помогает рассказать о том, что было привычкой или состоянием в прошлом, но сейчас уже не так. По-русски мы говорим «раньше», «бывало»: I used to live in a village. — Раньше я жил в деревне (сейчас не живу). She used to have long hair. — Раньше у неё были длинные волосы (сейчас короткие)."
+    },
+    {
+      "type": "table",
+      "title": "Утверждение: used to + инфинитив",
+      "columns": ["Кто", "Форма", "Пример"],
+      "rows": [
+        ["I", "used to + инфинитив", "I used to live in a village. — Раньше я жил в деревне."],
+        ["He / She / It", "used to + инфинитив", "She used to have long hair. — Раньше у неё были длинные волосы."],
+        ["We / You / They", "used to + инфинитив", "We used to play football every day. — Раньше мы каждый день играли в футбол."],
+        ["Все лица", "used to не меняется", "He used to be afraid of dogs. — Раньше он боялся собак."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Отрицание, вопрос и краткие ответы",
+      "columns": ["Тип", "Форма", "Пример"],
+      "rows": [
+        ["Отрицание", "didn't use to + инфинитив", "He didn't use to drink coffee. — Раньше он не пил кофе."],
+        ["Вопрос", "Did + подлежащее + use to + инфинитив?", "Did you use to have a bike? — У тебя раньше был велосипед?"],
+        ["Краткий ответ «да»", "Yes, I / he / she... did.", "Did you use to play football? — Yes, I did."],
+        ["Краткий ответ «нет»", "No, I / he / she... didn't.", "Did she use to have a bike? — No, she didn't."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Сравнивайте used to с настоящим и простым прошедшим. Present Simple со словами now, usually, every day говорит о том, что происходит сейчас: Now I usually get up at seven. Past Simple просто сообщает факт в прошлом: I lived in a village for ten years. А used to подчёркивает контраст «раньше было, а теперь нет»: I used to live in a village, but now I live in a city. С состояниями (be, have, live, like) used to тоже работает: She used to have long hair. My brother used to be afraid of dogs."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) После used to всегда стоит инфинитив: I used to live (не used to living и не used to lived). 2) В отрицании и вопросе после did / didn't буква d у use не нужна: didn't use to, Did you use to...? (не didn't used to). 3) Не путайте used to + инфинитив («раньше делал») с be used to + -ing («привык к чему-то»): I used to get up early. — Раньше я вставал рано. I am used to getting up early. — Я привык вставать рано. 4) В кратких ответах используйте did / didn't: Yes, I did. (не Yes, I used.)"
+    }
+  ],
+  "examples": [
+    { "en": "I used to live in a village.", "ru": "Раньше я жил в деревне.", "audio": "a2-u4-l13-ex1" },
+    { "en": "She used to have long hair.", "ru": "Раньше у неё были длинные волосы.", "audio": "a2-u4-l13-ex2" },
+    { "en": "We used to play football every day.", "ru": "Раньше мы каждый день играли в футбол.", "audio": "a2-u4-l13-ex3" },
+    { "en": "He didn't use to drink coffee.", "ru": "Раньше он не пил кофе.", "audio": "a2-u4-l13-ex4" },
+    { "en": "Did you use to have a bike?", "ru": "У тебя раньше был велосипед?", "audio": "a2-u4-l13-ex5" },
+    { "en": "Yes, I did. I used to ride it every day.", "ru": "Да. Раньше я каждый день катался на нём.", "audio": "a2-u4-l13-ex6" },
+    { "en": "Now I usually get up at seven.", "ru": "Сейчас я обычно встаю в семь.", "audio": "a2-u4-l13-ex7" },
+    { "en": "My brother used to be afraid of dogs.", "ru": "Мой брат раньше боялся собак.", "audio": "a2-u4-l13-ex8" }
+  ],
+  "vocab": [
+    { "id": "used_to", "en": "used to", "ru": "раньше, бывало (о прошлом)", "audio": "vocab-a2-u4-l13-used_to" },
+    { "id": "habit", "en": "habit", "ru": "привычка", "audio": "vocab-a2-u4-l13-habit" },
+    { "id": "village", "en": "village", "ru": "деревня", "audio": "vocab-a2-u4-l13-village" },
+    { "id": "long_hair", "en": "long hair", "ru": "длинные волосы", "audio": "vocab-a2-u4-l13-long_hair" },
+    { "id": "beard", "en": "beard", "ru": "борода", "audio": "vocab-a2-u4-l13-beard" },
+    { "id": "bicycle", "en": "bicycle", "ru": "велосипед", "audio": "vocab-a2-u4-l13-bicycle" },
+    { "id": "get_up", "en": "get up", "ru": "вставать (с постели)", "audio": "vocab-a2-u4-l13-get_up" },
+    { "id": "usually", "en": "usually", "ru": "обычно", "audio": "vocab-a2-u4-l13-usually" },
+    { "id": "now", "en": "now", "ru": "сейчас", "audio": "vocab-a2-u4-l13-now" },
+    { "id": "childhood", "en": "childhood", "ru": "детство", "audio": "vocab-a2-u4-l13-childhood" },
+    { "id": "move", "en": "move", "ru": "переезжать", "audio": "vocab-a2-u4-l13-move" },
+    { "id": "afraid_of", "en": "afraid of", "ru": "бояться чего-либо", "audio": "vocab-a2-u4-l13-afraid_of" },
+    { "id": "every_day", "en": "every day", "ru": "каждый день", "audio": "vocab-a2-u4-l13-every_day" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "used_to",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "She ___ have long hair, but now her hair is short.",
+      "options": ["used to", "use to", "is used to"],
+      "answer": 0,
+      "explanation": "В утверждении с used to после него стоит инфинитив, а сама конструкция не меняется по лицам: She used to have long hair. — Раньше у неё были длинные волосы."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "used_to",
+      "instruction": "Вставь пропущенное слово (конструкция used to).",
+      "prompt": "My brother ___ to be a teacher, but now he is a doctor.",
+      "answers": ["used"],
+      "explanation": "Утверждение: used to + инфинитив. My brother used to be a teacher, but now he is a doctor. — Раньше мой брат был учителем, а теперь он врач."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "used_to",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "He ___ drink coffee when he was a child.",
+      "options": ["didn't used to", "doesn't use to", "didn't use to"],
+      "answer": 2,
+      "explanation": "В отрицании с didn't у use нет буквы d: didn't use to. He didn't use to drink coffee when he was a child. — Раньше, когда он был ребёнком, он не пил кофе."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "used_to",
+      "instruction": "Вставь пропущенное слово (конструкция used to).",
+      "prompt": "Did she ___ to have a bike?",
+      "answers": ["use"],
+      "explanation": "В вопросе с Did у use нет буквы d: Did she use to have a bike? — У неё раньше был велосипед?"
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "used_to",
+      "instruction": "Выбери правильный краткий ответ.",
+      "prompt": "Did she use to have long hair? — Yes, she ___.",
+      "options": ["did", "used", "was"],
+      "answer": 0,
+      "explanation": "Вопрос начинается с Did, поэтому краткий ответ строится с did: Yes, she did. (не Yes, she used.)."
+    },
+    {
+      "kind": "gap",
+      "id": "ex6",
+      "topic": "used_to",
+      "instruction": "Вставь пропущенное слово (конструкция used to).",
+      "prompt": "They didn't use ___ have a car.",
+      "answers": ["to"],
+      "explanation": "После use в конструкции didn't use to всегда стоит to + инфинитив: They didn't use to have a car. — Раньше у них не было машины."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "past_simple",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "Yesterday I ___ my grandmother.",
+      "options": ["used to visit", "visited", "visit"],
+      "answer": 1,
+      "explanation": "Для одного законченного действия в прошлом с точным временем (yesterday) используется Past Simple: Yesterday I visited my grandmother. Конструкция used to здесь не подходит: она говорит о привычках и состояниях, а не об одном событии."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "used_to",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "I am used to ___ early.",
+      "options": ["getting up", "get up", "used to get up"],
+      "answer": 0,
+      "explanation": "Be used to + -ing означает «привык к чему-то»: I am used to getting up early. — Я привык вставать рано. А used to + инфинитив — это «раньше делал»: I used to get up early."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["live", "I", "in", "used", "village", "to", "a"],
+      "answers": ["I used to live in a village"],
+      "explanation": "Порядок слов: подлежащее → used to → инфинитив → остальное. I used to live in a village. — Раньше я жил в деревне."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь вопрос из слов.",
+      "prompt": "Составь вопрос.",
+      "tokens": ["to", "you", "have", "Did", "a", "use", "bike"],
+      "answers": ["Did you use to have a bike?", "Did you use to have a bike"],
+      "explanation": "В вопросе Did стоит первым, затем подлежащее, use to и инфинитив: Did you use to have a bike? — У тебя раньше был велосипед?"
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Раньше она жила в Лондоне.",
+      "answers": ["She used to live in London"],
+      "explanation": "«Раньше жила (сейчас нет)» → used to + инфинитив: She used to live in London."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Раньше он не пил кофе.",
+      "answers": ["He didn't use to drink coffee", "He did not use to drink coffee"],
+      "explanation": "Отрицание: didn't use to + инфинитив (у use нет буквы d): He didn't use to drink coffee."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a2-u4-l13-listen1",
+      "audioText": "She used to have long hair.",
+      "options": ["She used to have short hair.", "She used to have long hair.", "She didn't use to have long hair."],
+      "answer": 1,
+      "explanation": "She used to have long hair. — Раньше у неё были длинные волосы. В первом варианте short не совпадает с услышанным, а в третьем есть отрицание didn't use to."
+    }
+  ],
+  "reading": {
+    "title": "My childhood in a village",
+    "audio": "a2-u4-l13-reading",
+    "paragraphs": [
+      "I used to live in a small village near the sea. My family had a little house with a big garden. I used to get up at six and help my mother.",
+      "When I was a child, I used to play football with my friends every day. I didn't use to watch TV because we didn't have one. In the evening, my grandmother used to tell us stories.",
+      "Now I live in a city, and I usually get up at seven. I don't have a garden, but I often think about my childhood. Did you use to live in a village?"
+    ],
+    "glossary": [
+      { "en": "village", "ru": "деревня" },
+      { "en": "get up", "ru": "вставать" },
+      { "en": "childhood", "ru": "детство" },
+      { "en": "story", "ru": "история, рассказ" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Where did the author use to live?",
+        "options": ["In a small village near the sea", "In a big city near the sea", "In a village in the mountains"],
+        "answer": 0,
+        "explanation": "В тексте: I used to live in a small village near the sea."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Why didn't the author use to watch TV?",
+        "options": ["Because the family didn't have a TV", "Because the author didn't like TV", "Because the author was busy in the evening"],
+        "answer": 0,
+        "explanation": "В тексте: I didn't use to watch TV because we didn't have one (one = TV)."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What time does the author usually get up now?",
+        "options": ["At six", "At seven", "At eight"],
+        "answer": 1,
+        "explanation": "В тексте: Now I live in a city, and I usually get up at seven."
+      }
+    ]
+  }
+}

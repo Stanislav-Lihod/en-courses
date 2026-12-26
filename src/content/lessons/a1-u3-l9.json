@@ -1,0 +1,246 @@
+{
+  "id": "a1-u3-l9",
+  "level": "A1",
+  "unitId": "a1-u3",
+  "order": 1,
+  "title": "Past Simple: was и were",
+  "subtitle": "Рассказываем, где мы были и как себя чувствовали",
+  "description": "Учимся говорить о прошлом с глаголом to be: was и were, отрицания wasn't и weren't, вопросы Was/Were...? и указатели времени yesterday, last week, ago.",
+  "minutes": 11,
+  "goals": [
+    "Правильно выбирать was или were для разных местоимений",
+    "Строить отрицания с wasn't и weren't",
+    "Задавать вопросы Was/Were...? и давать краткие ответы",
+    "Использовать указатели прошлого: yesterday, last night, last week, in 2020, two days ago"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Глагол to be в прошедшем времени (Past Simple) помогает рассказать, где мы были и как себя чувствовали: I was at home yesterday. — Вчера я был дома. She was tired. — Она была уставшей. Форма was используется с I, he, she, it, а форма were — с you, we, they. В настоящем времени у to be три формы (am / is / are), а в прошедшем всего две — was и were, и выбор зависит от местоимения."
+    },
+    {
+      "type": "table",
+      "title": "to be: настоящее и прошедшее время",
+      "columns": ["Местоимение", "Сейчас: am / is / are", "В прошлом: was / were"],
+      "rows": [
+        ["I", "am", "was"],
+        ["He / She / It", "is", "was"],
+        ["You / We / They", "are", "were"]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Отрицание строится с помощью not: was not = wasn't, were not = weren't. I wasn't at school yesterday. — Вчера меня не было в школе. They weren't late. — Они не опоздали. В вопросе was или were ставится перед подлежащим: Was he at home? Were you tired? Вспомогательный глагол did здесь не нужен. Краткие ответы: Yes, I was. / No, I wasn't. Yes, they were. / No, they weren't."
+    },
+    {
+      "type": "table",
+      "title": "Указатели прошедшего времени",
+      "columns": ["Указатель", "Пример", "Перевод"],
+      "rows": [
+        ["yesterday", "I was at home yesterday.", "Вчера я был дома."],
+        ["last night", "She was tired last night.", "Вчера вечером она была уставшей."],
+        ["last week", "We were at school last week.", "На прошлой неделе мы были в школе."],
+        ["in 2020", "They were students in 2020.", "В 2020 году они были студентами."],
+        ["two days ago", "He was late two days ago.", "Два дня назад он опоздал."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "Запомните: I / he / she / it → was, you / we / they → were. Нельзя говорить I were или they was. В вопросах с was / were не используйте did: Was he at home? ✓, Did he was at home? ✗. В кратких ответах повторяем was / were: Was she late? — Yes, she was. (не Yes, she did.). С годами используем предлог in: in 2020, in 2015. Слово ago ставится после слов: two days ago, a week ago. В выражениях at home, at school, at work артикль не нужен."
+    }
+  ],
+  "examples": [
+    { "en": "I was at home yesterday.", "ru": "Вчера я был дома.", "audio": "a1-u3-l9-ex1" },
+    { "en": "She was tired last night.", "ru": "Вчера вечером она была уставшей.", "audio": "a1-u3-l9-ex2" },
+    { "en": "We were at school last week.", "ru": "На прошлой неделе мы были в школе.", "audio": "a1-u3-l9-ex3" },
+    { "en": "They were happy two days ago.", "ru": "Два дня назад они были счастливы.", "audio": "a1-u3-l9-ex4" },
+    { "en": "He wasn't at work yesterday.", "ru": "Вчера его не было на работе.", "audio": "a1-u3-l9-ex5" },
+    { "en": "We weren't at home last night.", "ru": "Вчера вечером нас не было дома.", "audio": "a1-u3-l9-ex6" },
+    { "en": "Was she late yesterday?", "ru": "Она вчера опоздала?", "audio": "a1-u3-l9-ex7" },
+    { "en": "Yes, she was.", "ru": "Да, была.", "audio": "a1-u3-l9-ex8" }
+  ],
+  "vocab": [
+    { "id": "yesterday", "en": "yesterday", "ru": "вчера", "audio": "vocab-a1-u3-l9-yesterday" },
+    { "id": "last_night", "en": "last night", "ru": "вчера вечером, прошлой ночью", "audio": "vocab-a1-u3-l9-last_night" },
+    { "id": "last_week", "en": "last week", "ru": "на прошлой неделе", "audio": "vocab-a1-u3-l9-last_week" },
+    { "id": "ago", "en": "ago", "ru": "назад (тому назад)", "audio": "vocab-a1-u3-l9-ago" },
+    { "id": "at_home", "en": "at home", "ru": "дома", "audio": "vocab-a1-u3-l9-at_home" },
+    { "id": "at_school", "en": "at school", "ru": "в школе", "audio": "vocab-a1-u3-l9-at_school" },
+    { "id": "at_work", "en": "at work", "ru": "на работе", "audio": "vocab-a1-u3-l9-at_work" },
+    { "id": "tired", "en": "tired", "ru": "уставший", "audio": "vocab-a1-u3-l9-tired" },
+    { "id": "happy", "en": "happy", "ru": "счастливый, довольный", "audio": "vocab-a1-u3-l9-happy" },
+    { "id": "late", "en": "late", "ru": "поздний; опоздавший", "audio": "vocab-a1-u3-l9-late" },
+    { "id": "was", "en": "was", "ru": "был, была (I / he / she / it)", "audio": "vocab-a1-u3-l9-was" },
+    { "id": "were", "en": "were", "ru": "были (you / we / they)", "audio": "vocab-a1-u3-l9-were" },
+    { "id": "wasnt", "en": "wasn't", "ru": "не был, не была", "audio": "vocab-a1-u3-l9-wasnt" },
+    { "id": "werent", "en": "weren't", "ru": "не были", "audio": "vocab-a1-u3-l9-werent" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "past_simple",
+      "instruction": "Выбери правильную форму глагола to be в прошедшем времени.",
+      "prompt": "I ___ at home yesterday.",
+      "options": ["were", "was", "am"],
+      "answer": 1,
+      "explanation": "С местоимением I в прошедшем времени используется was. Yesterday — указатель прошедшего времени: I was at home yesterday."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "past_simple",
+      "instruction": "Вставь глагол to be в Past Simple. (Утверждение.)",
+      "prompt": "She ___ tired last night.",
+      "answers": ["was"],
+      "explanation": "She → was, а last night указывает на прошлое: She was tired last night. — Вчера вечером она была уставшей."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "past_simple",
+      "instruction": "Выбери правильную форму глагола to be в прошедшем времени.",
+      "prompt": "They ___ at school two days ago.",
+      "options": ["was", "are", "were"],
+      "answer": 2,
+      "explanation": "They → were, а two days ago — указатель прошлого: They were at school two days ago."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "past_simple",
+      "instruction": "Вставь глагол to be в Past Simple. (Утверждение.)",
+      "prompt": "We ___ happy in 2020.",
+      "answers": ["were"],
+      "explanation": "We → were; in 2020 — прошлое: We were happy in 2020. — В 2020 году мы были счастливы."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "past_simple",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "He ___ at work yesterday.",
+      "options": ["wasn't", "weren't", "didn't"],
+      "answer": 0,
+      "explanation": "He → was, отрицание — wasn't (was not): He wasn't at work yesterday. — Вчера его не было на работе. Форма weren't используется с you, we, they."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "past_simple",
+      "instruction": "Выбери правильное слово для вопроса.",
+      "prompt": "___ she late yesterday?",
+      "options": ["Were", "Did", "Was"],
+      "answer": 2,
+      "explanation": "She → was, поэтому вопрос начинается с Was: Was she late yesterday? — Она вчера опоздала? С was / were вспомогательный глагол did не нужен."
+    },
+    {
+      "kind": "gap",
+      "id": "ex7",
+      "topic": "past_simple",
+      "instruction": "Вставь пропущенное слово. (Отрицание.)",
+      "prompt": "They ___ at school last week.",
+      "answers": ["weren't", "were not"],
+      "explanation": "They → were, отрицание — weren't (were not): They weren't at school last week. — На прошлой неделе они не были в школе."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "past_simple",
+      "instruction": "Выбери правильный краткий ответ.",
+      "prompt": "— Were you at home last night? — Yes, I ___.",
+      "options": ["was", "were", "am"],
+      "answer": 0,
+      "explanation": "В вопросе с you используется were, но краткий ответ согласуется с местоимением I: Yes, I was."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["was", "He", "at", "home", "yesterday"],
+      "answers": ["He was at home yesterday"],
+      "explanation": "Порядок слов: подлежащее → was → место → время. He was at home yesterday. — Вчера он был дома."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь вопрос.",
+      "tokens": ["Were", "they", "late", "yesterday"],
+      "answers": ["Were they late yesterday?"],
+      "explanation": "В вопросе were ставится перед подлежащим they: Were they late yesterday? — Они вчера опоздали?"
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Вчера я был дома.",
+      "answers": ["I was at home yesterday", "Yesterday I was at home"],
+      "explanation": "I → was, at home — «дома», yesterday — «вчера»: I was at home yesterday."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она не была в школе вчера.",
+      "answers": ["She wasn't at school yesterday", "She was not at school yesterday", "Yesterday she wasn't at school", "Yesterday she was not at school"],
+      "explanation": "She → was, отрицание wasn't (was not), at school — «в школе»: She wasn't at school yesterday."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a1-u3-l9-listen1",
+      "audioText": "We were at school last week.",
+      "options": ["We were at home last week.", "We were at school last week.", "They were at school last week."],
+      "answer": 1,
+      "explanation": "Прозвучало: We were at school last week. — На прошлой неделе мы были в школе. В первом варианте at home («дома»), в третьем — they вместо we."
+    }
+  ],
+  "reading": {
+    "title": "A busy day",
+    "audio": "a1-u3-l9-reading",
+    "paragraphs": [
+      "Yesterday was a busy day. In the morning I was at school with my friend Kate.",
+      "After school we were at home. We were tired, but we were happy. Our cat was at home too.",
+      "My brother wasn't at home yesterday. He was at work. He was very tired in the evening."
+    ],
+    "glossary": [
+      { "en": "busy", "ru": "занятой, насыщенный" },
+      { "en": "after school", "ru": "после школы" },
+      { "en": "in the evening", "ru": "вечером" },
+      { "en": "with", "ru": "с (кем-то)" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Where was Kate in the morning?",
+        "options": ["At home", "At school", "At work"],
+        "answer": 1,
+        "explanation": "В тексте: In the morning I was at school with my friend Kate. — Утром Кейт была в школе."
+      },
+      {
+        "id": "rq2",
+        "prompt": "How were they after school?",
+        "options": ["Tired and sad", "Happy and not tired", "Tired but happy"],
+        "answer": 2,
+        "explanation": "В тексте: We were tired, but we were happy. — Они были уставшими, но счастливыми."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Where was her brother yesterday?",
+        "options": ["At home", "At work", "At school"],
+        "answer": 1,
+        "explanation": "В тексте: My brother wasn't at home yesterday. He was at work. — Брат был на работе."
+      }
+    ]
+  }
+}

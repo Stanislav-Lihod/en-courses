@@ -1,0 +1,250 @@
+{
+  "id": "a1-u3-l11",
+  "level": "A1",
+  "unitId": "a1-u3",
+  "order": 3,
+  "title": "There is / there are и предлоги места",
+  "subtitle": "Рассказываем, что находится в комнате и где именно",
+  "description": "Учимся говорить о наличии предметов с there is / there are, задавать вопросы Is there...? / Are there...? и описывать место с помощью предлогов in, on, under, behind, next to, between, opposite, in front of.",
+  "minutes": 11,
+  "goals": [
+    "Выбирать there is или there are в утверждениях, отрицаниях и вопросах",
+    "Давать краткие ответы Yes, there is. / No, there aren't.",
+    "Использовать 8 предлогов места, чтобы описать, где находятся предметы",
+    "Узнавать прошедшую форму there was / there were и выражения at home / at work"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Конструкция there is / there are сообщает, что где-то что-то есть или находится: There is a cat on the sofa. — На диване (есть) кошка. There are two cats on the sofa. — На диване две кошки. There is используется с единственным числом, there are — с множественным. Порядок слов: there is / there are → предмет → место. В вопросах и отрицаниях с множественным числом часто появляется any: Are there any chairs? — There aren't any chairs."
+    },
+    {
+      "type": "table",
+      "title": "there is / there are: утверждение, отрицание, вопрос",
+      "columns": ["Тип предложения", "Единственное число", "Множественное число"],
+      "rows": [
+        ["Утверждение", "There is a cat on the sofa.", "There are two cats on the sofa."],
+        ["Отрицание", "There isn't a cat on the sofa.", "There aren't any cats on the sofa."],
+        ["Вопрос", "Is there a cat on the sofa?", "Are there any cats on the sofa?"],
+        ["Краткий ответ", "Yes, there is. / No, there isn't.", "Yes, there are. / No, there aren't."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Предлоги места",
+      "columns": ["Предлог", "Значение", "Пример"],
+      "rows": [
+        ["in", "в (внутри)", "The cat is in the box."],
+        ["on", "на (на поверхности)", "The book is on the table."],
+        ["under", "под", "The dog is under the table."],
+        ["behind", "за, позади", "The garden is behind the house."],
+        ["next to", "рядом с", "The bank is next to the shop."],
+        ["between", "между (двумя)", "The café is between the bank and the shop."],
+        ["opposite", "напротив", "The school is opposite the park."],
+        ["in front of", "перед (спереди от)", "There is a tree in front of the house."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "В прошедшем времени there is / there are превращаются в there was (единственное число) и there were (множественное число): There was a park here in 2020. — В 2020 году здесь был парк. There were two shops on this street. — На этой улице было два магазина. Вопросы строятся так же: Was there a park? — Yes, there was. Were there two shops? — Yes, there were. Отдельно запомните устойчивые выражения at home (дома) и at work (на работе): I am at home. — Я дома. She is at work. — Она на работе. Артикль перед home и work не нужен."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "Не путайте there is / there are с it is / they are. There is a book on the table. — На столе (есть) книга (сообщаем о наличии). It is a book. — Это книга (называем предмет). Нельзя сказать There are a book ✗ — только There is a book ✓. В вопросе меняем there и is / are местами: Is there...? Are there...? There isn't = there is not, there aren't = there are not. Предлоги: behind — «за, позади», in front of — «перед», opposite — «напротив», next to — «рядом с», between — «между». В выражениях at home и at work артикль не ставится."
+    }
+  ],
+  "examples": [
+    { "en": "There is a book on the table.", "ru": "На столе (есть) книга.", "audio": "a1-u3-l11-ex1" },
+    { "en": "There are two cats under the sofa.", "ru": "Под диваном две кошки.", "audio": "a1-u3-l11-ex2" },
+    { "en": "There isn't a TV in my room.", "ru": "В моей комнате нет телевизора.", "audio": "a1-u3-l11-ex3" },
+    { "en": "Are there any chairs in the kitchen?", "ru": "На кухне есть стулья?", "audio": "a1-u3-l11-ex4" },
+    { "en": "Is there a park next to the school?", "ru": "Рядом со школой есть парк?", "audio": "a1-u3-l11-ex5" },
+    { "en": "Yes, there is.", "ru": "Да (есть).", "audio": "a1-u3-l11-ex6" },
+    { "en": "There is a tree in front of the house.", "ru": "Перед домом (есть) дерево.", "audio": "a1-u3-l11-ex7" },
+    { "en": "There were two shops here in 2020.", "ru": "В 2020 году здесь было два магазина.", "audio": "a1-u3-l11-ex8" }
+  ],
+  "vocab": [
+    { "id": "there_is", "en": "there is", "ru": "есть, находится (ед. ч.)", "audio": "vocab-a1-u3-l11-there_is" },
+    { "id": "there_are", "en": "there are", "ru": "есть, находятся (мн. ч.)", "audio": "vocab-a1-u3-l11-there_are" },
+    { "id": "room", "en": "room", "ru": "комната", "audio": "vocab-a1-u3-l11-room" },
+    { "id": "table", "en": "table", "ru": "стол", "audio": "vocab-a1-u3-l11-table" },
+    { "id": "sofa", "en": "sofa", "ru": "диван", "audio": "vocab-a1-u3-l11-sofa" },
+    { "id": "chair", "en": "chair", "ru": "стул", "audio": "vocab-a1-u3-l11-chair" },
+    { "id": "in", "en": "in", "ru": "в (внутри)", "audio": "vocab-a1-u3-l11-in" },
+    { "id": "on", "en": "on", "ru": "на (на поверхности)", "audio": "vocab-a1-u3-l11-on" },
+    { "id": "under", "en": "under", "ru": "под", "audio": "vocab-a1-u3-l11-under" },
+    { "id": "behind", "en": "behind", "ru": "за, позади", "audio": "vocab-a1-u3-l11-behind" },
+    { "id": "next_to", "en": "next to", "ru": "рядом с", "audio": "vocab-a1-u3-l11-next_to" },
+    { "id": "between", "en": "between", "ru": "между", "audio": "vocab-a1-u3-l11-between" },
+    { "id": "opposite", "en": "opposite", "ru": "напротив", "audio": "vocab-a1-u3-l11-opposite" },
+    { "id": "in_front_of", "en": "in front of", "ru": "перед (спереди от)", "audio": "vocab-a1-u3-l11-in_front_of" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "there_is_are",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "___ a book on the table.",
+      "options": ["There are", "There is", "It is"],
+      "answer": 1,
+      "explanation": "Book стоит в единственном числе, поэтому выбираем There is: There is a book on the table. — На столе (есть) книга."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "there_is_are",
+      "instruction": "Вставь глагол to be в Present Simple. (Утверждение.)",
+      "prompt": "There ___ two cats under the sofa.",
+      "answers": ["are"],
+      "explanation": "Two cats — множественное число, поэтому There are: There are two cats under the sofa. — Под диваном две кошки."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "there_is_are",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "There ___ a TV in my room.",
+      "options": ["isn't", "aren't", "not"],
+      "answer": 0,
+      "explanation": "A TV — единственное число, отрицание образуется с isn't (is not): There isn't a TV in my room. — В моей комнате нет телевизора."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "there_is_are",
+      "instruction": "Вставь пропущенное слово. (Отрицание, Present Simple.)",
+      "prompt": "There ___ any chairs in the kitchen.",
+      "answers": ["aren't", "are not"],
+      "explanation": "Chairs — множественное число, поэтому отрицание с aren't (are not): There aren't any chairs in the kitchen. — На кухне нет стульев."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "there_is_are",
+      "instruction": "Вставь пропущенное слово. (Утверждение, прошедшее время.)",
+      "prompt": "There ___ two shops here in 2020.",
+      "answers": ["were"],
+      "explanation": "In 2020 — прошлое, shops — множественное число, поэтому there were: There were two shops here in 2020. — В 2020 году здесь было два магазина."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "prepositions",
+      "instruction": "Выбери правильный предлог.",
+      "prompt": "The cat is ___ the table. (под столом)",
+      "options": ["on", "in", "under"],
+      "answer": 2,
+      "explanation": "«Под столом» — under the table: The cat is under the table. On — «на», in — «в»."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "prepositions",
+      "instruction": "Выбери правильный предлог.",
+      "prompt": "There is a tree ___ the house. (перед домом)",
+      "options": ["behind", "in front of", "next to"],
+      "answer": 1,
+      "explanation": "«Перед домом» — in front of the house: There is a tree in front of the house. Behind — «за, позади», next to — «рядом с»."
+    },
+    {
+      "kind": "gap",
+      "id": "ex8",
+      "topic": "prepositions",
+      "instruction": "Вставь пропущенный предлог. (между)",
+      "prompt": "The café is ___ the bank and the shop.",
+      "answers": ["between"],
+      "explanation": "«Между двумя объектами» — between ... and ...: The café is between the bank and the shop. — Кафе находится между банком и магазином."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["is", "There", "a", "cat", "on", "the", "sofa"],
+      "answers": ["There is a cat on the sofa"],
+      "explanation": "Порядок слов: There is → предмет (a cat) → место (on the sofa). There is a cat on the sofa. — На диване кошка."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь вопрос.",
+      "tokens": ["Is", "there", "a", "park", "next", "to", "the", "school"],
+      "answers": ["Is there a park next to the school?"],
+      "explanation": "В вопросе is встаёт перед there: Is there a park next to the school? — Рядом со школой есть парк?"
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "В комнате есть стол.",
+      "answers": ["There is a table in the room", "There's a table in the room"],
+      "explanation": "Сообщаем о наличии предмета: There is a table in the room. There's — сокращённая форма от There is."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Кошка под столом.",
+      "answers": ["The cat is under the table", "The cat's under the table"],
+      "explanation": "The cat is under the table. Предлог under означает «под»."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a1-u3-l11-listen1",
+      "audioText": "There are three chairs in the kitchen.",
+      "options": ["There are three chairs in the kitchen.", "There are three chairs in the room.", "There is a chair in the kitchen."],
+      "answer": 0,
+      "explanation": "Прозвучало: There are three chairs in the kitchen. — На кухне три стула. Стульев три, поэтому there are; in the kitchen — «на кухне»."
+    }
+  ],
+  "reading": {
+    "title": "My room",
+    "audio": "a1-u3-l11-reading",
+    "paragraphs": [
+      "This is my room. There is a small sofa in it. There is a big table too. There isn't a TV.",
+      "My cat is under the table. My bag is on the sofa. There are two chairs next to the table.",
+      "There is a park opposite my house. There are a lot of trees in it. I like my room!"
+    ],
+    "glossary": [
+      { "en": "small", "ru": "маленький" },
+      { "en": "opposite", "ru": "напротив" },
+      { "en": "a lot of", "ru": "много" },
+      { "en": "tree", "ru": "дерево" },
+      { "en": "like", "ru": "нравиться, любить" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What is there in the room?",
+        "options": ["A sofa and a table", "A TV and a sofa", "Two TVs"],
+        "answer": 0,
+        "explanation": "В тексте: There is a small sofa in it. There is a big table too. — В комнате есть диван и стол."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Where is the cat?",
+        "options": ["On the sofa", "Under the table", "Next to the house"],
+        "answer": 1,
+        "explanation": "В тексте: My cat is under the table. — Кошка под столом."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What is opposite the house?",
+        "options": ["A school", "A shop", "A park"],
+        "answer": 2,
+        "explanation": "В тексте: There is a park opposite my house. — Напротив дома находится парк."
+      }
+    ]
+  }
+}

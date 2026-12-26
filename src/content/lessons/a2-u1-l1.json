@@ -1,0 +1,254 @@
+{
+  "id": "a2-u1-l1",
+  "level": "A2",
+  "unitId": "a2-u1",
+  "order": 1,
+  "title": "Present Perfect: опыт и результат",
+  "subtitle": "have / has + V3: говорим об опыте и результате сейчас",
+  "description": "Учимся строить Present Perfect с have/has и третьей формой глагола, рассказывать об опыте с ever и never и говорить о результате с just, already и yet.",
+  "minutes": 13,
+  "goals": [
+    "Понимать, когда нужен Present Perfect: опыт в жизни и результат сейчас",
+    "Строить утверждения, отрицания и вопросы с have/has + V3",
+    "Правильно использовать ever, never, just, already, yet",
+    "Различать have been to и have gone to и не путать V3 со V2"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Present Perfect образуется просто: have или has + третья форма глагола (V3). Have используется с I, you, we, they, а has — только с he, she, it. У правильных глаголов третья форма совпадает со второй: work — worked — worked, live — lived — lived. У неправильных её нужно запоминать: go — went — gone, see — saw — seen. Типичные ошибки: *I has, *She have (путают have и has); *I have saw, *She has went, *He has wrote (ставят вторую форму V2 вместо третьей V3). Запомните: после have/has всегда стоит V3, а не V2."
+    },
+    {
+      "type": "table",
+      "title": "Present Perfect: все формы",
+      "columns": ["Форма", "Схема", "Пример"],
+      "rows": [
+        ["Утверждение", "I / you / we / they + have + V3; he / she / it + has + V3", "I have visited London. She has written a letter."],
+        ["Отрицание", "have / has + not + V3 (haven't / hasn't)", "I haven't seen this film. He hasn't finished yet."],
+        ["Вопрос", "Have / Has + подлежащее + V3 ...?", "Have you ever been to Spain? Has she done her homework?"],
+        ["Краткий ответ", "Yes, I have. / No, she hasn't.", "— Have you eaten? — Yes, I have."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Present Perfect связывает прошлое с настоящим, и у него два главных значения. 1) Опыт: что вы делали в жизни до сих пор, без точного времени. Здесь помогают ever («когда-нибудь» — в вопросах) и never («никогда»): Have you ever eaten sushi? — No, I have never eaten sushi. 2) Результат сейчас: действие уже произошло, и мы видим его результат. Слова just («только что») и already («уже») ставятся между have/has и V3, а yet («ещё») — в конце отрицания или вопроса: She has just finished her homework. They have already bought the tickets. We haven't seen this film yet. Have you done your homework yet? В утверждениях yet не используется."
+    },
+    {
+      "type": "table",
+      "title": "Три формы глагола: V1 — V2 — V3",
+      "columns": ["V1 (словарная форма)", "V2 (Past Simple)", "V3 (Past Participle)"],
+      "rows": [
+        ["work", "worked", "worked"],
+        ["live", "lived", "lived"],
+        ["go", "went", "gone"],
+        ["be", "was / were", "been"],
+        ["see", "saw", "seen"],
+        ["do", "did", "done"],
+        ["have", "had", "had"],
+        ["write", "wrote", "written"],
+        ["eat", "ate", "eaten"],
+        ["buy", "bought", "bought"]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "have been to или have gone to? И ещё три частые ошибки",
+      "ru": "Have been to значит «побывать где-то и вернуться» (это опыт): I have been to London twice. — Я был в Лондоне дважды (и уже вернулся). Have gone to значит «уехать, уйти куда-то» (человека сейчас здесь нет): He has gone to the shop. — Он ушёл в магазин. Не говорите I have gone to London, если хотите рассказать об опыте поездки, — используйте I have been to London. И ещё ошибки: не путайте have и has (He has gone, а не *He have gone); после have/has ставьте V3, а не V2 (I have seen, а не *I have saw; She has written, а не *She has wrote); не заменяйте Present Perfect на Past Simple в вопросах с ever и в рассказе об опыте: *Did you ever been to Paris? ✗ → Have you ever been to Paris? ✓, *I have never went to Paris ✗ → I have never been to Paris ✓; не ставьте never с not: *I haven't never been to Paris ✗ → I have never been to Paris ✓."
+    }
+  ],
+  "examples": [
+    { "en": "I have been to London twice.", "ru": "Я был в Лондоне дважды.", "audio": "a2-u1-l1-ex1" },
+    { "en": "She has just finished her homework.", "ru": "Она только что закончила домашнюю работу.", "audio": "a2-u1-l1-ex2" },
+    { "en": "Have you ever eaten sushi?", "ru": "Ты когда-нибудь ел суши?", "audio": "a2-u1-l1-ex3" },
+    { "en": "We haven't seen this film yet.", "ru": "Мы ещё не видели этот фильм.", "audio": "a2-u1-l1-ex4" },
+    { "en": "He has gone to the shop.", "ru": "Он ушёл в магазин.", "audio": "a2-u1-l1-ex5" },
+    { "en": "They have already bought the tickets.", "ru": "Они уже купили билеты.", "audio": "a2-u1-l1-ex6" },
+    { "en": "I have never written a poem.", "ru": "Я никогда не писал стихотворение.", "audio": "a2-u1-l1-ex7" },
+    { "en": "My brother has broken his phone.", "ru": "Мой брат разбил свой телефон.", "audio": "a2-u1-l1-ex8" }
+  ],
+  "vocab": [
+    { "id": "ever", "en": "ever", "ru": "когда-нибудь", "audio": "vocab-a2-u1-l1-ever" },
+    { "id": "never", "en": "never", "ru": "никогда", "audio": "vocab-a2-u1-l1-never" },
+    { "id": "just", "en": "just", "ru": "только что", "audio": "vocab-a2-u1-l1-just" },
+    { "id": "already", "en": "already", "ru": "уже", "audio": "vocab-a2-u1-l1-already" },
+    { "id": "yet", "en": "yet", "ru": "ещё (в отрицаниях и вопросах)", "audio": "vocab-a2-u1-l1-yet" },
+    { "id": "recently", "en": "recently", "ru": "недавно", "audio": "vocab-a2-u1-l1-recently" },
+    { "id": "twice", "en": "twice", "ru": "дважды", "audio": "vocab-a2-u1-l1-twice" },
+    { "id": "abroad", "en": "abroad", "ru": "за границей, за рубеж", "audio": "vocab-a2-u1-l1-abroad" },
+    { "id": "have_been_to", "en": "have been to", "ru": "побывать где-то (и вернуться)", "audio": "vocab-a2-u1-l1-have_been_to" },
+    { "id": "have_gone_to", "en": "have gone to", "ru": "уехать, уйти куда-то (сейчас там)", "audio": "vocab-a2-u1-l1-have_gone_to" },
+    { "id": "finish", "en": "finish", "ru": "заканчивать", "audio": "vocab-a2-u1-l1-finish" },
+    { "id": "homework", "en": "homework", "ru": "домашняя работа", "audio": "vocab-a2-u1-l1-homework" },
+    { "id": "ticket", "en": "ticket", "ru": "билет", "audio": "vocab-a2-u1-l1-ticket" },
+    { "id": "film", "en": "film", "ru": "фильм", "audio": "vocab-a2-u1-l1-film" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "present_perfect",
+      "instruction": "Выбери правильный короткий ответ.",
+      "prompt": "— Have you ever been to Africa? — No, I ___.",
+      "options": ["haven't", "hasn't", "didn't"],
+      "answer": 0,
+      "explanation": "Вопрос задан с Have you...?, поэтому в кратком отрицательном ответе повторяем haven't: — No, I haven't. (Не *No, I didn't.) Полный ответ: I have never been to Africa. Have используется с I, you, we, they."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "present_perfect",
+      "instruction": "Вставь have или has.",
+      "prompt": "She ___ already done her homework.",
+      "answers": ["has"],
+      "explanation": "She — это he/she/it, поэтому нужен has: She has already done her homework. Already стоит между has и третьей формой done."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "present_perfect",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "___ she ever eaten sushi?",
+      "options": ["Have", "Has", "Is"],
+      "answer": 1,
+      "explanation": "She требует has. Вопрос об опыте в Present Perfect: Has she ever eaten sushi? Have используется с I, you, we, they, а после is третья форма eaten невозможна."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "present_perfect",
+      "instruction": "Вставь третью форму глагола eat.",
+      "prompt": "They have just ___ their lunch.",
+      "answers": ["eaten"],
+      "explanation": "После have нужна третья форма глагола: eat — ate — eaten. They have just eaten their lunch. — Они только что поели."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "present_perfect",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "He ___ his homework, so he is free now.",
+      "options": ["have already done", "has already did", "has already done"],
+      "answer": 2,
+      "explanation": "He → has. После has нужна третья форма done (do — did — done), а не вторая форма did. He has already done his homework. — Он уже сделал домашнюю работу."
+    },
+    {
+      "kind": "order",
+      "id": "ex6",
+      "topic": "word_order",
+      "instruction": "Составь вопрос из слов.",
+      "prompt": "Составь вопрос.",
+      "tokens": ["Have", "you", "ever", "been", "to", "Spain"],
+      "answers": ["Have you ever been to Spain?"],
+      "explanation": "Вопрос в Present Perfect: Have + подлежащее + ever + V3 + ...? Have you ever been to Spain? — Ты когда-нибудь бывал в Испании?"
+    },
+    {
+      "kind": "order",
+      "id": "ex7",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["She", "has", "never", "eaten", "sushi"],
+      "answers": ["She has never eaten sushi", "She's never eaten sushi"],
+      "explanation": "Never ставится между has и третьей формой глагола: She has never eaten sushi. — Она никогда не ела суши."
+    },
+    {
+      "kind": "translate",
+      "id": "ex8",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я никогда не был в Лондоне.",
+      "answers": ["I have never been to London", "I've never been to London", "I have never visited London", "I've never visited London"],
+      "explanation": "Опыт в жизни: I have never been to London. После have ставим never и третью форму been, а не went или was."
+    },
+    {
+      "kind": "translate",
+      "id": "ex9",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она уже купила билеты.",
+      "answers": ["She has already bought the tickets", "She's already bought the tickets", "She has already bought tickets", "She's already bought tickets", "She has bought the tickets already", "She's bought the tickets already", "She has bought tickets already", "She's bought tickets already"],
+      "explanation": "Результат сейчас: She has already bought the tickets. Buy — bought — bought, поэтому после has стоит bought, а already — между has и bought."
+    },
+    {
+      "kind": "choice",
+      "id": "ex10",
+      "topic": "present_perfect",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "We haven't finished our project ___.",
+      "options": ["yet", "already", "just"],
+      "answer": 0,
+      "explanation": "Yet («ещё») ставится в конце отрицания или вопроса: We haven't finished our project yet. — Мы ещё не закончили наш проект."
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "present_perfect",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "He ___ to the bank. He will be back in an hour.",
+      "options": ["has been", "has gone", "have gone"],
+      "answer": 1,
+      "explanation": "Он ушёл в банк и ещё не вернулся (сейчас его здесь нет), поэтому has gone to. Has been to значило бы, что он уже побывал там и вернулся."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a2-u1-l1-listen1",
+      "audioText": "I have never been to Italy.",
+      "options": ["I have just been to Italy.", "I have never been to Italy.", "I have never been to India."],
+      "answer": 1,
+      "explanation": "I have never been to Italy. — Я никогда не был в Италии. В предложении есть never (никогда) и Italy (Италия)."
+    },
+    {
+      "kind": "gap",
+      "id": "ex13",
+      "topic": "present_perfect",
+      "instruction": "Вставь have или has.",
+      "prompt": "My parents ___ lived in this house all their lives.",
+      "answers": ["have"],
+      "explanation": "My parents — это they, поэтому нужен have: My parents have lived in this house all their lives. Has используется только с he, she и it."
+    }
+  ],
+  "reading": {
+    "title": "Kate's travel list",
+    "audio": "a2-u1-l1-reading",
+    "paragraphs": [
+      "Kate is a student from Moscow. She loves travelling and has already visited ten countries. She has been to Spain, Italy and Japan.",
+      "Kate has also been to Morocco. The food there was amazing, and she has just written a blog post about the trip.",
+      "Her brother Tom has never left Russia. He has not been abroad yet, but he has already bought a ticket to London. He has gone to the airport to catch his plane.",
+      "Kate is happy for Tom. She has just made a list of places for him: Big Ben, the British Museum and the Tower of London."
+    ],
+    "glossary": [
+      { "en": "travelling", "ru": "путешествия" },
+      { "en": "amazing", "ru": "удивительный, потрясающий" },
+      { "en": "abroad", "ru": "за границей, за рубежом" },
+      { "en": "airport", "ru": "аэропорт" },
+      { "en": "list", "ru": "список" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "How many countries has Kate visited?",
+        "options": ["Three", "Ten", "Five"],
+        "answer": 1,
+        "explanation": "В тексте: She loves travelling and has already visited ten countries."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What has Tom bought?",
+        "options": ["A plane", "A blog post", "A ticket to London"],
+        "answer": 2,
+        "explanation": "В тексте: he has already bought a ticket to London."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Where has Tom gone?",
+        "options": ["To the airport", "To Morocco", "To Spain"],
+        "answer": 0,
+        "explanation": "В тексте: He has gone to the airport to catch his plane."
+      }
+    ]
+  }
+}

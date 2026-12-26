@@ -1,0 +1,255 @@
+{
+  "id": "b1-u2-l7",
+  "level": "B1",
+  "unitId": "b1-u2",
+  "order": 3,
+  "title": "Косвенная речь",
+  "subtitle": "Reported speech: пересказываем чужие слова, вопросы и просьбы",
+  "description": "Учимся передавать чужие слова в косвенной речи: выбираем say или tell, сдвигаем времена, меняем местоимения и указатели времени, пересказываем вопросы, просьбы и приказы.",
+  "minutes": 15,
+  "goals": [
+    "Правильно выбирать say и tell и перестраивать прямую речь в косвенную",
+    "Применять сдвиг времён и менять местоимения, указатели времени и места",
+    "Передавать общие и специальные вопросы, просьбы и приказы",
+    "Избегать типичных ошибок в косвенной речи"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Косвенная речь (reported speech) передаёт смысл чужих слов, а не цитирует их дословно. Если вводящий глагол стоит в прошедшем времени (said, told, asked), в придаточной части обычно происходит сдвиг времён на шаг назад, а местоимения и указатели времени и места меняются по смыслу. Глагол say используется без адресата: She said that she was tired. После tell обязательно указываем, кому говорили: She told me that she was tired. Конструкция ✗ She told that... неверна. Союз that можно опустить: He said (that) he would come. В русском переводе кавычки и «что» часто сохраняются: Он сказал, что придёт."
+    },
+    {
+      "type": "table",
+      "title": "Сдвиг времён в косвенной речи",
+      "columns": ["Прямая речь", "Косвенная речь", "Пример"],
+      "rows": [
+        ["Present Simple", "Past Simple", "«I like coffee». → He said he liked coffee."],
+        ["Present Continuous", "Past Continuous", "«I am reading». → She said she was reading."],
+        ["Past Simple", "Past Perfect", "«I saw Tom». → He said he had seen Tom."],
+        ["will", "would", "«I will call you». → She said she would call me."],
+        ["can", "could", "«I can swim». → He said he could swim."],
+        ["must", "had to", "«I must go». → She said she had to go."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Указатели времени, места и местоимения",
+      "columns": ["Прямая речь", "Косвенная речь", "Пример"],
+      "rows": [
+        ["now", "then", "«I am busy now». → He said he was busy then."],
+        ["today", "that day", "«I am tired today». → She said she was tired that day."],
+        ["tomorrow", "the next day", "«I will call you tomorrow». → He said he would call me the next day."],
+        ["yesterday", "the day before", "«I saw her yesterday». → He said he had seen her the day before."],
+        ["tonight", "that night", "«I am going out tonight». → She said she was going out that night."],
+        ["here", "there", "«I live here». → She said she lived there."],
+        ["this / these", "that / those", "«I like this book». → He said he liked that book."],
+        ["last week / next week", "the week before / the following week", "«We met last week». → They said they had met the week before."],
+        ["ago", "before", "«I met him two days ago». → She said she had met him two days before."],
+        ["I / my / you", "he or she / his or her / me, us, them", "«I lost my keys». → He said he had lost his keys."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Общий вопрос (без вопросительного слова) переводим в косвенный с помощью if или whether: «Do you like tea?» → She asked if I liked tea. «Are you tired?» → He asked whether I was tired. Вспомогательные do / does / did исчезают, порядок слов становится прямым (подлежащее + глагол), вопросительный знак не ставится. Специальный вопрос сохраняет вопросительное слово, но тоже получает прямой порядок слов: «Where do you live?» → She asked where I lived. «What time is it?» → He asked what time it was. Сравни: ✗ She asked where did I live. Просьбы передаём с помощью ask somebody to do something, а приказы — tell somebody to do something: «Please, help me». → She asked me to help her. «Open the window!» → He told me to open the window. Отрицательные просьбы и приказы: not to do: «Don't be late». → She told us not to be late."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Tell требует адресата: ✗ He told that he was ill. ✓ He told me that he was ill. Если адресата нет, используй said: He said that he was ill. 2) В косвенном вопросе не сохраняем вопросительный порядок слов: ✗ She asked where was I from. ✓ She asked where I was from. 3) В косвенном вопросе нет do / does / did: ✗ He asked did I like coffee. ✓ He asked if I liked coffee. 4) Не забывай о сдвиге времён: «I am tired» → She said she was tired (не is). 5) В приказах и просьбах используем to + глагол или not to + глагол: He told me to wait / not to go. 6) Слова now, today, tomorrow часто меняются на then, that day, the next day. 7) После ask в косвенном вопросе не ставим запятую и вопросительный знак."
+    }
+  ],
+  "examples": [
+    { "en": "She said that she was tired.", "ru": "Она сказала, что устала.", "audio": "b1-u2-l7-ex1" },
+    { "en": "He told me he would call me the next day.", "ru": "Он сказал мне, что позвонит на следующий день.", "audio": "b1-u2-l7-ex2" },
+    { "en": "Tom said he had seen the film.", "ru": "Том сказал, что видел этот фильм.", "audio": "b1-u2-l7-ex3" },
+    { "en": "My sister said she could swim very well.", "ru": "Моя сестра сказала, что хорошо умеет плавать.", "audio": "b1-u2-l7-ex4" },
+    { "en": "Anna asked if I liked coffee.", "ru": "Анна спросила, люблю ли я кофе.", "audio": "b1-u2-l7-ex5" },
+    { "en": "He asked me where I lived.", "ru": "Он спросил меня, где я живу.", "audio": "b1-u2-l7-ex6" },
+    { "en": "The teacher told us to open our books.", "ru": "Учитель велел нам открыть учебники.", "audio": "b1-u2-l7-ex7" },
+    { "en": "Mum asked me not to be late.", "ru": "Мама попросила меня не опаздывать.", "audio": "b1-u2-l7-ex8" }
+  ],
+  "vocab": [
+    { "id": "say", "en": "say", "ru": "говорить, сказать", "audio": "vocab-b1-u2-l7-say" },
+    { "id": "tell", "en": "tell", "ru": "говорить, рассказывать (кому-то)", "audio": "vocab-b1-u2-l7-tell" },
+    { "id": "ask", "en": "ask", "ru": "спрашивать; просить", "audio": "vocab-b1-u2-l7-ask" },
+    { "id": "reported_speech", "en": "reported speech", "ru": "косвенная речь", "audio": "vocab-b1-u2-l7-reported_speech" },
+    { "id": "question", "en": "question", "ru": "вопрос", "audio": "vocab-b1-u2-l7-question" },
+    { "id": "whether", "en": "whether", "ru": "ли", "audio": "vocab-b1-u2-l7-whether" },
+    { "id": "promise", "en": "promise", "ru": "обещать", "audio": "vocab-b1-u2-l7-promise" },
+    { "id": "explain", "en": "explain", "ru": "объяснять", "audio": "vocab-b1-u2-l7-explain" },
+    { "id": "invite", "en": "invite", "ru": "приглашать", "audio": "vocab-b1-u2-l7-invite" },
+    { "id": "remind", "en": "remind", "ru": "напоминать", "audio": "vocab-b1-u2-l7-remind" },
+    { "id": "warn", "en": "warn", "ru": "предупреждать", "audio": "vocab-b1-u2-l7-warn" },
+    { "id": "then", "en": "then", "ru": "тогда (в тот момент)", "audio": "vocab-b1-u2-l7-then" },
+    { "id": "that_day", "en": "that day", "ru": "в тот день", "audio": "vocab-b1-u2-l7-that_day" },
+    { "id": "the_next_day", "en": "the next day", "ru": "на следующий день", "audio": "vocab-b1-u2-l7-the_next_day" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "reported_speech",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "Tom: «I am tired.» → Tom said that he ___ tired.",
+      "options": ["was", "is", "were"],
+      "answer": 0,
+      "explanation": "В косвенной речи после said происходит сдвиг времён: Present Simple (am) → Past Simple (was). Tom said that he was tired. — Том сказал, что устал."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "reported_speech",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "Ann: «I will call you tomorrow.» → Ann told me she ___ call me the next day.",
+      "answers": ["would"],
+      "explanation": "Будущее время will в косвенной речи меняется на would: she would call. Слово tomorrow заменяется на the next day, а tell требует адресата: told me."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "reported_speech",
+      "instruction": "Выбери грамматически правильное предложение.",
+      "prompt": "Which sentence is correct?",
+      "options": ["He said me that he was busy.", "He told me that he was busy.", "He told that he was busy."],
+      "answer": 1,
+      "explanation": "Tell обязательно требует адресата: told me. Say используется без адресата: said that... Поэтому верно: He told me that he was busy. (или He said that he was busy.)"
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["was", "said", "She", "reading", "she", "that"],
+      "answers": ["She said that she was reading"],
+      "explanation": "Косвенная речь с глаголом say: She said that she was reading. — Она сказала, что читает. Present Continuous (is reading) переходит в Past Continuous (was reading), а союз that можно опустить."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "reported_speech",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "«Where do you live?» — He asked me ___.",
+      "options": ["where did I live", "where I live", "where I lived"],
+      "answer": 2,
+      "explanation": "В косвенном специальном вопросе сохраняется вопросительное слово where, но порядок слов становится прямым, как в утверждении, а вспомогательный did исчезает. Время сдвигается: live → lived. Получаем: He asked me where I lived."
+    },
+    {
+      "kind": "gap",
+      "id": "ex6",
+      "topic": "reported_speech",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "«Don't be late!» — Mum told me ___ to be late.",
+      "answers": ["not"],
+      "explanation": "Отрицательный приказ передаём конструкцией tell somebody not to do something: Mum told me not to be late. — Мама велела мне не опаздывать."
+    },
+    {
+      "kind": "translate",
+      "id": "ex7",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она сказала, что не любит кофе.",
+      "answers": ["She said that she didn't like coffee", "She said she didn't like coffee", "She said that she did not like coffee", "She said she did not like coffee"],
+      "explanation": "Косвенная речь: She said (that) she didn't like coffee. После said адресат не нужен, Present Simple (doesn't like) переходит в Past Simple (didn't like)."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "reported_speech",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "«I saw this film yesterday.» — She said she ___ that film the day before.",
+      "options": ["had seen", "saw", "has seen"],
+      "answer": 0,
+      "explanation": "Past Simple в косвенной речи переходит в Past Perfect: saw → had seen. Указатели тоже меняются: this → that, yesterday → the day before."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["asked", "me", "if", "She", "liked", "I", "coffee"],
+      "answers": ["She asked me if I liked coffee"],
+      "explanation": "Косвенный общий вопрос вводится с помощью if или whether: She asked me if I liked coffee. — Она спросила меня, люблю ли я кофе. Порядок слов прямой (I liked), без do и без вопросительного знака, а like переходит в liked."
+    },
+    {
+      "kind": "gap",
+      "id": "ex10",
+      "topic": "reported_speech",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "«I can swim.» — He said he ___ swim.",
+      "answers": ["could"],
+      "explanation": "Модальный глагол can в косвенной речи меняется на could: He said he could swim. — Он сказал, что умеет плавать."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она попросила меня не опаздывать.",
+      "answers": ["She asked me not to be late"],
+      "explanation": "Просьба в косвенной речи: ask somebody not to do something. Она попросила меня не опаздывать. → She asked me not to be late."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u2-l7-listen1",
+      "audioText": "He said he would call me the next day.",
+      "options": ["He said he would call me that day.", "He said he would call me the next day.", "He said he called me the next day."],
+      "answer": 1,
+      "explanation": "Ты услышал: He said he would call me the next day. — Он сказал, что позвонит мне на следующий день. Will переходит в would, а tomorrow — в the next day."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "reported_speech",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "«I must go now.» — She said she ___ go then.",
+      "options": ["must", "has to", "had to"],
+      "answer": 2,
+      "explanation": "Глагол must в косвенной речи меняется на had to: «I must go now» → She said she had to go then. Обязанность передаётся формой прошедшего времени, а now меняется на then."
+    }
+  ],
+  "reading": {
+    "title": "The Surprise Party",
+    "audio": "b1-u2-l7-reading",
+    "paragraphs": [
+      "On Friday, Kate told her brother Mark that she was going to a concert that night. Mark said he had a surprise for her, but he did not tell her what it was.",
+      "At school, Kate's friends said they would come to her house at six. They asked her if she liked chocolate cake, and she said she loved it.",
+      "In the evening, her mother told her to close her eyes. When Kate opened them, she saw five friends and a big cake. Kate asked how they had done it, and Mark said they had planned the party the week before."
+    ],
+    "glossary": [
+      { "en": "surprise", "ru": "сюрприз" },
+      { "en": "concert", "ru": "концерт" },
+      { "en": "chocolate cake", "ru": "шоколадный торт" },
+      { "en": "close your eyes", "ru": "закрыть глаза" },
+      { "en": "plan", "ru": "планировать" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What did Kate tell her brother?",
+        "options": ["That she was going to a concert that night.", "That she was having a party at school.", "That she had bought a chocolate cake."],
+        "answer": 0,
+        "explanation": "В тексте: Kate told her brother Mark that she was going to a concert that night."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What did Kate's friends ask her?",
+        "options": ["If she could come at six.", "If she liked chocolate cake.", "Where her brother was."],
+        "answer": 1,
+        "explanation": "В тексте: They asked her if she liked chocolate cake."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What did Mark say about the party?",
+        "options": ["That Kate's mother had planned it.", "That they had planned it that morning.", "That they had planned it the week before."],
+        "answer": 2,
+        "explanation": "В тексте: Mark said they had planned the party the week before."
+      }
+    ]
+  }
+}

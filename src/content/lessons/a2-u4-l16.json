@@ -1,0 +1,263 @@
+{
+  "id": "a2-u4-l16",
+  "level": "A2",
+  "unitId": "a2-u4",
+  "order": 4,
+  "title": "A2: повторяем и рассказываем истории",
+  "subtitle": "Связки для рассказа, повторение грамматики и полезные советы",
+  "description": "Обзорный урок: повторяем Present Perfect и Past Simple, Past Continuous, будущее, условные предложения, пассив, relative clauses, quantifiers, герундий и инфинитив, used to и предлоги, а также учимся связно рассказывать истории и давать советы.",
+  "minutes": 15,
+  "goals": [
+    "Повторить главные темы A2: времена, условные предложения, пассив, relative clauses, quantifiers, gerund/infinitive, used to и предлоги",
+    "Связно рассказывать историю о прошлом с помощью слов-связок first, then, suddenly, in the end",
+    "Рассказывать о планах на будущее с will и be going to",
+    "Давать советы с should и Why don't you…?"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Чтобы рассказ звучал связно, используйте слова-связки: First / At first (сначала), Then (потом), After that (после этого), Suddenly (вдруг), Finally / In the end (наконец, в итоге). Основные события истории обычно идут в Past Simple, фон и длительные действия — в Past Continuous (While we were swimming, it started to rain), а Present Perfect пригодится, когда важен результат сейчас или опыт: We have already visited five cities."
+    },
+    {
+      "type": "table",
+      "title": "Времена и конструкции A2",
+      "columns": ["Конструкция", "Когда используем", "Пример"],
+      "rows": [
+        ["Present Perfect: have / has + V3", "результат сейчас, опыт, слова already, just, yet, never", "We have already visited five cities."],
+        ["Past Simple: V2", "законченное действие в прошлом с точным временем", "We went to Italy last summer."],
+        ["Past Continuous: was / were + -ing", "длительное действие в прошлом, часто с while / when", "While I was cooking, the phone rang."],
+        ["will + инфинитив", "предсказание, решение сейчас, обещание", "If it rains, we will stay at home."],
+        ["be going to + инфинитив", "план, намерение или очевидный признак", "Look at those clouds! It is going to rain."],
+        ["used to + инфинитив", "привычка или состояние в прошлом, которых сейчас нет", "My father used to play football."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Остальная грамматика A2",
+      "columns": ["Правило", "Формула", "Пример"],
+      "rows": [
+        ["Conditional 0", "If + Present Simple, Present Simple", "If you heat water, it boils."],
+        ["Conditional 1", "If + Present Simple, will + инфинитив", "If it rains, we will stay at home."],
+        ["Passive", "be + V3", "This bridge was built in 1990."],
+        ["Relative clauses", "who — люди, which / that — вещи, where — место", "This is the town where my grandmother grew up."],
+        ["Quantifiers", "much + неисчисляемые, many + исчисляемые, a lot of — с обоими", "How much sugar do we need?"],
+        ["Gerund / infinitive", "enjoy / stop + -ing; want / decide / plan + to + инфинитив", "I want to learn English. I enjoy listening to music."],
+        ["Предлоги", "at 7 o'clock, on Monday, in July; by bus, for two hours, since Monday", "I have lived here since Monday."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Фразы-связки и как дать совет",
+      "ru": "Начинайте историю с First… или At first…, продолжайте Then…, After that…, неожиданный поворот вводите словом Suddenly…, а завершайте Finally… или In the end…. Чтобы дать совет, используйте should + инфинитив без to (You should visit the old bridge.), Why don't you + инфинитив? (Why don't you take a break?) или It's a good idea to + инфинитив (It's a good idea to book a hotel early.)."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Не используйте Present Perfect с точным временем в прошлом: I saw Tom yesterday (не I have seen Tom yesterday). 2) В условных предложениях 1-го типа will стоит только в главной части: If it rains, we will stay at home (не If it will rain…). 3) После should — инфинитив без to: You should visit (не should to visit). 4) В пассиве обязательно нужен be: The bridge was built (не The bridge built). 5) В relative clause не повторяйте местоимение: This is the town where I grew up (не …where I grew up there). 6) После used to — инфинитив, а в отрицании didn't use to пишется без d."
+    }
+  ],
+  "examples": [
+    { "en": "Last summer we went to Sochi by train.", "ru": "Прошлым летом мы поехали в Сочи на поезде.", "audio": "a2-u4-l16-ex1" },
+    { "en": "We have already visited five cities.", "ru": "Мы уже посетили пять городов.", "audio": "a2-u4-l16-ex2" },
+    { "en": "While we were swimming, it started to rain.", "ru": "Пока мы плавали, начался дождь.", "audio": "a2-u4-l16-ex3" },
+    { "en": "First we booked a hotel, and then we bought the tickets.", "ru": "Сначала мы забронировали отель, а потом купили билеты.", "audio": "a2-u4-l16-ex4" },
+    { "en": "If the weather is good, we will go to the beach.", "ru": "Если погода будет хорошей, мы пойдём на пляж.", "audio": "a2-u4-l16-ex5" },
+    { "en": "The tickets were bought online.", "ru": "Билеты были куплены онлайн.", "audio": "a2-u4-l16-ex6" },
+    { "en": "This is the town where my grandmother grew up.", "ru": "Это город, где выросла моя бабушка.", "audio": "a2-u4-l16-ex7" },
+    { "en": "In the end, we were tired but very happy.", "ru": "В итоге мы устали, но были очень счастливы.", "audio": "a2-u4-l16-ex8" }
+  ],
+  "vocab": [
+    { "id": "first", "en": "first", "ru": "сначала, во-первых", "audio": "vocab-a2-u4-l16-first" },
+    { "id": "at_first", "en": "at first", "ru": "поначалу, сначала", "audio": "vocab-a2-u4-l16-at_first" },
+    { "id": "then", "en": "then", "ru": "потом, затем", "audio": "vocab-a2-u4-l16-then" },
+    { "id": "after_that", "en": "after that", "ru": "после этого", "audio": "vocab-a2-u4-l16-after_that" },
+    { "id": "suddenly", "en": "suddenly", "ru": "вдруг, внезапно", "audio": "vocab-a2-u4-l16-suddenly" },
+    { "id": "finally", "en": "finally", "ru": "наконец", "audio": "vocab-a2-u4-l16-finally" },
+    { "id": "in_the_end", "en": "in the end", "ru": "в итоге, в конце концов", "audio": "vocab-a2-u4-l16-in_the_end" },
+    { "id": "while", "en": "while", "ru": "пока, в то время как", "audio": "vocab-a2-u4-l16-while" },
+    { "id": "because", "en": "because", "ru": "потому что", "audio": "vocab-a2-u4-l16-because" },
+    { "id": "so", "en": "so", "ru": "поэтому, так что", "audio": "vocab-a2-u4-l16-so" },
+    { "id": "trip", "en": "trip", "ru": "поездка", "audio": "vocab-a2-u4-l16-trip" },
+    { "id": "advice", "en": "advice", "ru": "совет", "audio": "vocab-a2-u4-l16-advice" },
+    { "id": "should", "en": "should", "ru": "следует (для совета)", "audio": "vocab-a2-u4-l16-should" },
+    { "id": "have_a_great_time", "en": "have a great time", "ru": "отлично провести время", "audio": "vocab-a2-u4-l16-have_a_great_time" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "past_simple",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "We ___ to Italy last summer.",
+      "options": ["have gone", "went", "go"],
+      "answer": 1,
+      "explanation": "Last summer — точное время в прошлом, поэтому нужен Past Simple: We went to Italy last summer. Present Perfect (have gone) используют, когда точного времени нет, а важен результат сейчас."
+    },
+    {
+      "kind": "choice",
+      "id": "ex2",
+      "topic": "past_continuous",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "While I ___ dinner, the phone rang.",
+      "options": ["cooked", "am cooking", "was cooking"],
+      "answer": 2,
+      "explanation": "Длительное действие в прошлом прервало короткое: Past Continuous was cooking + Past Simple rang. While подчёркивает процесс: While I was cooking dinner, the phone rang."
+    },
+    {
+      "kind": "gap",
+      "id": "ex3",
+      "topic": "future_forms",
+      "instruction": "Вставь пропущенное слово (конструкция be going to).",
+      "prompt": "Look at those black clouds! It ___ going to rain.",
+      "answers": ["is"],
+      "explanation": "Очевидный признак сейчас (чёрные тучи) подсказывает конструкцию be going to: It is going to rain. — Кажется, сейчас пойдёт дождь. С местоимением it используется is."
+    },
+    {
+      "kind": "choice",
+      "id": "ex4",
+      "topic": "conditionals",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "If it ___ tomorrow, we won't go to the park.",
+      "options": ["will rain", "rains", "rained"],
+      "answer": 1,
+      "explanation": "В условной части после if для будущего используем Present Simple, а не will: If it rains tomorrow, we won't go to the park. Will стоит только в главной части."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "passive",
+      "instruction": "Вставь пропущенное слово (пассивный залог).",
+      "prompt": "This bridge ___ built in 1990.",
+      "answers": ["was"],
+      "explanation": "Мост не строил сам — действие выполнялось над ним, значит нужен пассив. Past Simple Passive: was + V3 (built): This bridge was built in 1990. — Этот мост был построен в 1990 году."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "relative_clauses",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "This is the town ___ my grandmother grew up.",
+      "options": ["where", "which", "who"],
+      "answer": 0,
+      "explanation": "После слова town (место) нужно where: This is the town where my grandmother grew up. Which — для вещей, who — для людей, а второе местоимение в придаточной части не нужно."
+    },
+    {
+      "kind": "gap",
+      "id": "ex7",
+      "topic": "quantifiers",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "How ___ sugar do we need for the cake?",
+      "answers": ["much"],
+      "explanation": "Sugar — неисчисляемое существительное, поэтому «сколько» — how much: How much sugar do we need for the cake? Для исчисляемых используем how many: How many eggs…?"
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "I want ___ a new language this year.",
+      "options": ["learning", "learn", "to learn"],
+      "answer": 2,
+      "explanation": "После want ставим to + инфинитив: I want to learn a new language. После enjoy, наоборот, нужен -ing: I enjoy learning English."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["football", "to", "My", "play", "used", "father"],
+      "answers": ["My father used to play football"],
+      "explanation": "Used to + инфинитив говорит о привычке в прошлом: My father used to play football. — Мой отец раньше играл в футбол."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["had", "In", "time", "we", "a", "the", "end", "great"],
+      "answers": ["In the end, we had a great time", "In the end we had a great time"],
+      "explanation": "In the end — «в итоге», have a great time — «отлично провести время». In the end we had a great time. — В итоге мы отлично провели время."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Мы ждали автобус двадцать минут.",
+      "answers": [
+        "We waited for the bus for twenty minutes",
+        "We were waiting for the bus for twenty minutes",
+        "We waited twenty minutes for the bus",
+        "We were waiting twenty minutes for the bus",
+        "We waited for the bus for 20 minutes",
+        "We were waiting for the bus for 20 minutes",
+        "We waited 20 minutes for the bus",
+        "We were waiting 20 minutes for the bus"
+      ],
+      "explanation": "Ждать что-то — wait for, а длительность «двадцать минут» — for twenty minutes: We waited for the bus for twenty minutes."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Если завтра будет дождь, мы останемся дома.",
+      "answers": ["If it rains tomorrow, we will stay at home", "If it rains tomorrow, we'll stay at home", "If it rains tomorrow, we will stay home", "If it rains tomorrow, we'll stay home"],
+      "explanation": "В условной части после if — Present Simple (rains), а в главной — will + инфинитив (will stay): If it rains tomorrow, we will stay at home. Вариант «If it will rain» — типичная ошибка."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a2-u4-l16-listen1",
+      "audioText": "We have already visited five cities.",
+      "options": ["We have already visited five cities.", "We have already visited five countries.", "We didn't visit five cities."],
+      "answer": 0,
+      "explanation": "We have already visited five cities. — Мы уже посетили пять городов. Слово already — подсказка для Present Perfect: have + V3 (visited)."
+    }
+  ],
+  "reading": {
+    "title": "The best trip of my life",
+    "audio": "a2-u4-l16-reading",
+    "paragraphs": [
+      "Last summer my friend and I decided to visit Prague. First, we booked a small hotel in the city centre, and then we bought train tickets.",
+      "When we arrived, it was raining. While we were looking for our hotel, we got lost. A kind woman helped us and showed us the way.",
+      "The next day the weather was sunny. We took a lot of photos and tried traditional food. I have visited many cities, but Prague is my favourite.",
+      "In the end, we were tired but very happy. If you go to Prague, you should visit the old bridge and take a boat trip on the river."
+    ],
+    "glossary": [
+      { "en": "book", "ru": "бронировать" },
+      { "en": "get lost", "ru": "заблудиться" },
+      { "en": "arrive", "ru": "прибывать" },
+      { "en": "traditional", "ru": "традиционный" },
+      { "en": "in the end", "ru": "в итоге" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "How did the friends go to Prague?",
+        "options": ["By train", "By plane", "By bus"],
+        "answer": 0,
+        "explanation": "В тексте: …and then we bought train tickets."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What happened while they were looking for their hotel?",
+        "options": ["They lost their tickets", "They got lost", "They met an old friend"],
+        "answer": 1,
+        "explanation": "В тексте: While we were looking for our hotel, we got lost."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What is the author's advice for people who go to Prague?",
+        "options": ["Take a lot of warm clothes", "Book a hotel far from the centre", "Visit the old bridge and take a boat trip"],
+        "answer": 2,
+        "explanation": "В тексте: If you go to Prague, you should visit the old bridge and take a boat trip on the river."
+      }
+    ]
+  }
+}

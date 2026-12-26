@@ -1,0 +1,246 @@
+{
+  "id": "b1-u2-l8",
+  "level": "B1",
+  "unitId": "b1-u2",
+  "order": 4,
+  "title": "Модальные глаголы предположения: must, can't, might, could",
+  "subtitle": "must be, can't be, might be: уверенные и осторожные догадки о настоящем",
+  "description": "Учимся высказывать предположения о настоящем: must be для уверенности «да», can't be для уверенности «нет», might / may / could be для возможности, а также must be + -ing для действия в момент речи.",
+  "minutes": 15,
+  "goals": [
+    "Строить предположения о настоящем: must be, can't be, might / may / could be",
+    "Различать уверенность (must / can't) и возможность (might / could)",
+    "Говорить о действии в момент речи: must / can't / might + be + -ing",
+    "Не путать must (догадка) с mustn't (запрет) и shouldn't be (ожидание)"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Когда мы делаем вывод о настоящем на основе того, что видим или знаем, в английском используют модальные глаголы предположения. Must be выражает уверенность «да»: говорящий почти не сомневается. Can't be — уверенность «нет»: «этого не может быть». Might be, may be и could be выражают возможность: «может быть, возможно». Эти конструкции не меняются по лицам и числам: he must be, they must be. После модального глагола всегда стоит be в начальной форме: He must be tired. — Он наверняка устал. She can't be at home. — Её точно нет дома. He might be at work. — Он, возможно, на работе."
+    },
+    {
+      "type": "table",
+      "title": "Предположение о настоящем: состояние или факт",
+      "columns": ["Смысл", "Конструкция", "Пример"],
+      "rows": [
+        ["Уверенность «да»", "must + be", "He must be tired. — Он наверняка устал."],
+        ["Уверенность «нет»", "can't + be", "She can't be at home. — Её точно нет дома."],
+        ["Возможность", "might / may / could + be", "He might be at work. — Он, возможно, на работе."],
+        ["Ожидание, что это не так", "shouldn't + be", "He shouldn't be at work today. — Его не должно быть сегодня на работе."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Если действие происходит прямо сейчас",
+      "columns": ["Смысл", "Конструкция", "Пример"],
+      "rows": [
+        ["Уверен, что да", "must + be + V-ing", "He must be working. — Он наверняка сейчас работает."],
+        ["Уверен, что нет", "can't + be + V-ing", "She can't be sleeping. — Она точно не спит."],
+        ["Возможно", "might / could + be + V-ing", "They might be having lunch. — Возможно, они сейчас обедают."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Must может выражать и долженствование (You must wear a helmet — ты должен носить шлем), и уверенную догадку (You must be tired — ты наверняка устал). Во втором случае речь идёт о выводе, а не об обязанности. А вот mustn't — это всегда запрет: You mustn't park here. — Здесь нельзя парковаться. Для отрицательной догадки mustn't не подходит: вместо ✗ He mustn't be tired говорим He can't be tired. — Он не может быть уставшим. Shouldn't be выражает ожидание, что что-то не так, как должно быть: The keys shouldn't be on the table — I put them in my bag. — Ключей не должно быть на столе, я положила их в сумку. Здесь нет ни запрета, ни полной уверенности «нет» — это скорее удивление или логичное ожидание. Если речь о действии в момент речи, после be ставим глагол с -ing: He must be working now. — Он наверняка сейчас работает."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Для отрицательной догадки используем can't, а не mustn't: ✓ He can't be tired. — Он не может быть уставшим; ✗ He mustn't be tired. 2) После модального глагола — только be, без to и без -s: ✓ She must be tired; ✗ She must to be tired, ✗ She musts be tired. 3) Отрицание ставится в модальном глаголе, а не после be: ✓ He can't be at home; ✗ He must be not at home. 4) Если речь о действии в момент речи, нужна форма be + -ing: ✓ He must be working now; ✗ He must work now (это звучит как приказ или обязанность). 5) Might be / could be — это только возможность, а не уверенность. 6) Shouldn't be — «не должно быть» (ожидание), can't be — «не может быть» (уверенность)."
+    }
+  ],
+  "examples": [
+    { "en": "He must be tired after the long trip.", "ru": "Он наверняка устал после долгой поездки.", "audio": "b1-u2-l8-ex1" },
+    { "en": "She can't be at home: I saw her at the office.", "ru": "Её точно нет дома: я видел её в офисе.", "audio": "b1-u2-l8-ex2" },
+    { "en": "He might be at work now.", "ru": "Возможно, он сейчас на работе.", "audio": "b1-u2-l8-ex3" },
+    { "en": "They could be our new neighbours.", "ru": "Возможно, они наши новые соседи.", "audio": "b1-u2-l8-ex4" },
+    { "en": "He must be working in the garden.", "ru": "Он наверняка сейчас работает в саду.", "audio": "b1-u2-l8-ex5" },
+    { "en": "She can't be sleeping: the light is on.", "ru": "Она точно не спит: свет горит.", "audio": "b1-u2-l8-ex6" },
+    { "en": "They might be having lunch.", "ru": "Возможно, они сейчас обедают.", "audio": "b1-u2-l8-ex7" },
+    { "en": "The keys shouldn't be on the table.", "ru": "Ключей не должно быть на столе.", "audio": "b1-u2-l8-ex8" }
+  ],
+  "vocab": [
+    { "id": "must", "en": "must", "ru": "наверняка, должно быть (уверенная догадка)", "audio": "vocab-b1-u2-l8-must" },
+    { "id": "cant", "en": "can't", "ru": "не может быть; нельзя", "audio": "vocab-b1-u2-l8-cant" },
+    { "id": "might", "en": "might", "ru": "возможно, может быть", "audio": "vocab-b1-u2-l8-might" },
+    { "id": "could", "en": "could", "ru": "возможно; мог бы", "audio": "vocab-b1-u2-l8-could" },
+    { "id": "may", "en": "may", "ru": "возможно, может", "audio": "vocab-b1-u2-l8-may" },
+    { "id": "be", "en": "be", "ru": "быть (после модального глагола)", "audio": "vocab-b1-u2-l8-be" },
+    { "id": "tired", "en": "tired", "ru": "уставший", "audio": "vocab-b1-u2-l8-tired" },
+    { "id": "neighbour", "en": "neighbour", "ru": "сосед", "audio": "vocab-b1-u2-l8-neighbour" },
+    { "id": "office", "en": "office", "ru": "офис", "audio": "vocab-b1-u2-l8-office" },
+    { "id": "garden", "en": "garden", "ru": "сад", "audio": "vocab-b1-u2-l8-garden" },
+    { "id": "light", "en": "light", "ru": "свет; лампа", "audio": "vocab-b1-u2-l8-light" },
+    { "id": "key", "en": "key", "ru": "ключ", "audio": "vocab-b1-u2-l8-key" },
+    { "id": "at_work", "en": "at work", "ru": "на работе", "audio": "vocab-b1-u2-l8-at_work" },
+    { "id": "perhaps", "en": "perhaps", "ru": "возможно, пожалуй", "audio": "vocab-b1-u2-l8-perhaps" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "modals_deduction",
+      "instruction": "Выбери правильный модальный глагол.",
+      "prompt": "He has worked for twelve hours. He ___ be very tired.",
+      "options": ["mustn't", "must", "can't"],
+      "answer": 1,
+      "explanation": "Мы уверены, что он устал: это догадка «да» → must be. Mustn't — запрет («нельзя»), can't — уверенность «нет» («не может быть»)."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "modals_deduction",
+      "instruction": "Вставь модальный глагол ожидания «не должно быть».",
+      "prompt": "The keys ___ be on the table: I put them in my bag.",
+      "answers": ["shouldn't"],
+      "explanation": "Shouldn't be выражает ожидание, что что-то не так: «Ключей не должно быть на столе». Говорящий не утверждает это категорично, а удивляется или опирается на логику."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "modals_deduction",
+      "instruction": "Выбери правильный модальный глагол.",
+      "prompt": "A: Where's Anna? B: I'm not sure. She ___ be in the garden.",
+      "options": ["can't", "must", "might"],
+      "answer": 2,
+      "explanation": "Говорящий не уверен, поэтому использует might be — «возможно, она в саду». Must be — уверенность «да», can't be — уверенность «нет»; они не сочетаются с фразой I'm not sure."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["working", "He", "in", "be", "garden", "must", "the"],
+      "answers": ["He must be working in the garden"],
+      "explanation": "Предположение о действии, которое происходит сейчас: must + be + глагол с -ing. He must be working in the garden. — Он наверняка сейчас работает в саду."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "modals_deduction",
+      "instruction": "Вставь модальный глагол уверенной догадки «наверняка».",
+      "prompt": "You have worked all day. You ___ be very tired.",
+      "answers": ["must"],
+      "explanation": "Уверенная догадка «да»: must be. You must be very tired. — Ты наверняка очень устал."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "modals_deduction",
+      "instruction": "Выбери грамматически правильное предложение.",
+      "prompt": "Which sentence is correct?",
+      "options": ["He mustn't be tired — he slept for ten hours.", "He can't be tired — he slept for ten hours.", "He must be not tired — he slept for ten hours."],
+      "answer": 1,
+      "explanation": "Отрицательная догадка строится с can't be: He can't be tired. — Он не может быть уставшим. Mustn't be — это запрет, а must be not — неверный порядок слов."
+    },
+    {
+      "kind": "translate",
+      "id": "ex7",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Он наверняка сейчас работает.",
+      "answers": ["He must be working now", "He must be working", "He must be working right now"],
+      "explanation": "Предположение о действии в момент речи: must + be + V-ing. Он наверняка сейчас работает. → He must be working now."
+    },
+    {
+      "kind": "gap",
+      "id": "ex8",
+      "topic": "modals_deduction",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "They ___ be at home: all the lights are off.",
+      "answers": ["can't", "cannot", "can not"],
+      "explanation": "Уверенность «нет»: can't be. They can't be at home. — Их точно нет дома. После can't используем be без to."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["be", "She", "sleeping", "can't"],
+      "answers": ["She can't be sleeping", "She cannot be sleeping"],
+      "explanation": "Уверенность «нет» в действии, которое происходит сейчас: can't + be + V-ing. She can't be sleeping. — Она точно не спит."
+    },
+    {
+      "kind": "choice",
+      "id": "ex10",
+      "topic": "modals_deduction",
+      "instruction": "Выбери правильный модальный глагол.",
+      "prompt": "The museum is closed today, so there ___ be many visitors.",
+      "options": ["must", "mustn't", "shouldn't"],
+      "answer": 2,
+      "explanation": "Shouldn't be выражает ожидание, что ситуация не такая, как обычно: «Посетителей, скорее всего, не должно быть». Must be — уверенность «да», а mustn't be — запрет; оба не подходят по смыслу."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Он не может быть уставшим после десяти часов сна.",
+      "answers": ["He can't be tired after ten hours of sleep", "He cannot be tired after ten hours of sleep", "He can not be tired after ten hours of sleep", "He can't be tired after ten hours' sleep", "He cannot be tired after ten hours' sleep", "He can not be tired after ten hours' sleep", "He can't be tired after sleeping for ten hours", "He cannot be tired after sleeping for ten hours"],
+      "explanation": "Отрицательная догадка: can't + be. Он не может быть уставшим после десяти часов сна. → He can't be tired after ten hours of sleep. Не используем mustn't: это был бы запрет."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u2-l8-listen1",
+      "audioText": "He must be working in the garden.",
+      "options": ["He might be working in the garden.", "He can't be working in the garden.", "He must be working in the garden."],
+      "answer": 2,
+      "explanation": "Ты услышал: He must be working in the garden. — Он наверняка сейчас работает в саду. Must be + -ing выражает уверенность «да»; might be — лишь возможность, can't be — уверенность «нет»."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "modals_deduction",
+      "instruction": "Выбери предложение, которое выражает запрет, а не догадку.",
+      "prompt": "Which sentence expresses a rule, not a guess?",
+      "options": ["You mustn't smoke here.", "You must be tired.", "You can't be serious."],
+      "answer": 0,
+      "explanation": "Mustn't + глагол — это запрет: You mustn't smoke here. — Здесь нельзя курить. You must be tired — догадка «наверняка устал», а You can't be serious — догадка «не может быть, чтобы ты говорил серьёзно»."
+    }
+  ],
+  "reading": {
+    "title": "The Mystery of the Missing Cake",
+    "audio": "b1-u2-l8-reading",
+    "paragraphs": [
+      "Mrs Brown came into the kitchen and looked at the table. The chocolate cake was not there. 'Where is my cake?' she thought. 'Someone must be in the house. I can hear footsteps upstairs. Or maybe the dog is in the garden — it might be playing there. No, the dog can't be in the garden, because the gate is closed.'",
+      "Just then her son Jack came in. His face was covered in chocolate. 'Jack, you must be the thief!' Mrs Brown laughed. 'You can't be hungry now — you've just eaten a whole cake!'",
+      "Jack smiled. 'I might be full, but I could always eat another cake,' he said."
+    ],
+    "glossary": [
+      { "en": "kitchen", "ru": "кухня" },
+      { "en": "footsteps", "ru": "шаги" },
+      { "en": "upstairs", "ru": "наверху, на верхнем этаже" },
+      { "en": "gate", "ru": "калитка" },
+      { "en": "thief", "ru": "вор" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What does Mrs Brown hear?",
+        "options": ["Footsteps upstairs", "The dog barking in the garden", "Someone knocking at the door"],
+        "answer": 0,
+        "explanation": "В тексте: I can hear footsteps upstairs."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Why can't the dog be in the garden?",
+        "options": ["Because it is sleeping upstairs", "Because the gate is closed", "Because it is eating the cake"],
+        "answer": 1,
+        "explanation": "В тексте: No, the dog can't be in the garden, because the gate is closed."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Who ate the chocolate cake?",
+        "options": ["The dog", "Mrs Brown's neighbour", "Jack, her son"],
+        "answer": 2,
+        "explanation": "Лицо Джека было в шоколаде, а миссис Браун называет его вором: Jack, you must be the thief!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "id": "b1-u4-l14",
+  "level": "B1",
+  "unitId": "b1-u4",
+  "order": 2,
+  "title": "Союзы и связки: although, however, despite, because, so",
+  "subtitle": "Учимся связывать мысли: контраст, причина, следствие и цель",
+  "description": "Разбираем, как правильно соединять части предложения: although, even though, despite, in spite of, however, because, because of, so, therefore, whereas, while, in order to и so as to.",
+  "minutes": 15,
+  "goals": [
+    "Различать союзы контраста although / even though и предлоги despite / in spite of",
+    "Правильно использовать however и therefore и не путать их с союзами",
+    "Выражать причину и следствие: because, because of, so",
+    "Говорить о контрасте (whereas / while) и цели (in order to / so as to)"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Связки показывают, как части предложения соотносятся друг с другом. Для контраста есть две группы слов. Союзы although, even though и though присоединяют целое предложение с подлежащим и глаголом: Although it was raining, we went for a walk. Even though — более сильный вариант («даже хотя», «несмотря на то что»). Though в разговорной речи часто ставят в конец предложения: It was raining. We went for a walk, though. После этих союзов не ставится but: в английском предложении не может быть одновременно although и but. Предлоги despite и in spite of значат «несмотря на» и требуют после себя существительное или герундий (-ing): despite the rain, in spite of being tired. У despite нет of, а у in spite of есть: пишем despite the rain или in spite of the rain, но не despite of the rain."
+    },
+    {
+      "type": "table",
+      "title": "Контраст: although, despite, however, whereas",
+      "columns": ["Связка", "Что после неё", "Пример"],
+      "rows": [
+        ["although / even though / though", "подлежащее + глагол (целое предложение)", "Although it was raining, we went for a walk. / Even though I was tired, I finished the report."],
+        ["despite / in spite of", "существительное или глагол с окончанием -ing", "Despite the rain, we went out. / In spite of being tired, she came to the party."],
+        ["however", "наречие: обычно начинает новое предложение, после него запятая", "It was raining. However, we went for a walk."],
+        ["whereas / while", "подлежащее + глагол; контраст двух фактов", "I like coffee, whereas my sister prefers tea. / While I like coffee, my sister prefers tea."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Причина, следствие и цель",
+      "columns": ["Связка", "Что после неё", "Пример"],
+      "rows": [
+        ["because", "подлежащее + глагол (причина)", "We stayed at home because it was raining."],
+        ["because of", "существительное или -ing", "We stayed at home because of the rain."],
+        ["so", "результат; подлежащее + глагол, перед so обычно запятая", "It was raining, so we stayed at home."],
+        ["therefore", "наречие «следовательно, поэтому»; обычно начинает новое предложение с запятой", "The tickets were expensive. Therefore, we didn't buy them."],
+        ["in order to / so as to", "инфинитив (цель)", "I called him in order to apologise. / She left early so as to catch the bus."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Типичные ошибки",
+      "columns": ["Неправильно", "Правильно", "Почему"],
+      "rows": [
+        ["despite of the rain", "despite the rain / in spite of the rain", "у despite нет of, а in spite of пишется с of"],
+        ["although the rain, we went out", "although it was raining, we went out / despite the rain, we went out", "после although нужно подлежащее и глагол; с существительным используется despite"],
+        ["despite he was tired", "despite being tired / although he was tired", "после despite — существительное или -ing, а не подлежащее с глаголом"],
+        ["because of it was cold", "because it was cold / because of the cold weather", "после because of — существительное, а не предложение"],
+        ["Although it was late, but we continued", "Although it was late, we continued", "в английском нельзя ставить although и but в одном предложении"],
+        ["It was raining. However we went out", "It was raining. However, we went out", "после however в начале предложения ставится запятая"]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Быстрый способ выбрать связку",
+      "ru": "Смотрите на то, что стоит после пропуска. Если это подлежащее и глагол — нужен союз: although / even though / though (контраст) или because (причина). Если это существительное или -ing — нужен предлог: despite / in spite of или because of. However и therefore — наречия, а не союзы: они не соединяют две части предложения одной запятой, а начинают новое предложение (после них ставится запятая). Цель выражается инфинитивом: in order to do / so as to do; отрицательная цель — in order not to do / so as not to do."
+    }
+  ],
+  "examples": [
+    { "en": "Although it was raining, we went for a walk.", "ru": "Хотя шёл дождь, мы пошли гулять.", "audio": "b1-u4-l14-ex1" },
+    { "en": "Despite the heavy rain, the football match continued.", "ru": "Несмотря на сильный дождь, футбольный матч продолжался.", "audio": "b1-u4-l14-ex2" },
+    { "en": "In spite of being tired, she came to the party.", "ru": "Несмотря на то что она устала, она пришла на вечеринку.", "audio": "b1-u4-l14-ex3" },
+    { "en": "The hotel was expensive. However, the service was excellent.", "ru": "Отель был дорогим. Однако обслуживание было отличным.", "audio": "b1-u4-l14-ex4" },
+    { "en": "We stayed at home because of the rain.", "ru": "Мы остались дома из-за дождя.", "audio": "b1-u4-l14-ex5" },
+    { "en": "It was raining, so we stayed at home.", "ru": "Шёл дождь, поэтому мы остались дома.", "audio": "b1-u4-l14-ex6" },
+    { "en": "I like coffee, whereas my sister prefers tea.", "ru": "Я люблю кофе, тогда как моя сестра предпочитает чай.", "audio": "b1-u4-l14-ex7" },
+    { "en": "I called him in order to apologise.", "ru": "Я позвонил ему, чтобы извиниться.", "audio": "b1-u4-l14-ex8" }
+  ],
+  "vocab": [
+    { "id": "although", "en": "although", "ru": "хотя", "audio": "vocab-b1-u4-l14-although" },
+    { "id": "even_though", "en": "even though", "ru": "даже хотя; несмотря на то что", "audio": "vocab-b1-u4-l14-even_though" },
+    { "id": "despite", "en": "despite", "ru": "несмотря на", "audio": "vocab-b1-u4-l14-despite" },
+    { "id": "in_spite_of", "en": "in spite of", "ru": "несмотря на", "audio": "vocab-b1-u4-l14-in_spite_of" },
+    { "id": "however", "en": "however", "ru": "однако, тем не менее", "audio": "vocab-b1-u4-l14-however" },
+    { "id": "because", "en": "because", "ru": "потому что", "audio": "vocab-b1-u4-l14-because" },
+    { "id": "because_of", "en": "because of", "ru": "из-за", "audio": "vocab-b1-u4-l14-because_of" },
+    { "id": "therefore", "en": "therefore", "ru": "следовательно, поэтому", "audio": "vocab-b1-u4-l14-therefore" },
+    { "id": "whereas", "en": "whereas", "ru": "тогда как", "audio": "vocab-b1-u4-l14-whereas" },
+    { "id": "while", "en": "while", "ru": "в то время как; пока", "audio": "vocab-b1-u4-l14-while" },
+    { "id": "in_order_to", "en": "in order to", "ru": "чтобы", "audio": "vocab-b1-u4-l14-in_order_to" },
+    { "id": "so_as_to", "en": "so as to", "ru": "чтобы", "audio": "vocab-b1-u4-l14-so_as_to" },
+    { "id": "apologise", "en": "apologise", "ru": "извиняться", "audio": "vocab-b1-u4-l14-apologise" },
+    { "id": "service", "en": "service", "ru": "обслуживание", "audio": "vocab-b1-u4-l14-service" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "connectors",
+      "instruction": "Выбери правильную связку.",
+      "prompt": "___ it was very cold, we decided to go skiing.",
+      "options": ["Despite", "Even though", "However"],
+      "answer": 1,
+      "explanation": "После пропуска стоит целое предложение с подлежащим it и глаголом was, поэтому нужен союз even though. Despite требует существительного или -ing, а however — наречие и не соединяет части предложения."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "connectors",
+      "instruction": "Вставь despite или in spite of.",
+      "prompt": "___ the heavy traffic, we arrived at the airport on time.",
+      "answers": ["Despite", "In spite of"],
+      "explanation": "После пропуска — существительное the heavy traffic, поэтому нужен предлог despite или in spite of. У despite нет of, а in spite of пишется с of."
+    },
+    {
+      "kind": "order",
+      "id": "ex3",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["She", "felt", "tired", "although", "she", "had", "slept", "well"],
+      "answers": ["She felt tired although she had slept well", "Although she had slept well, she felt tired"],
+      "explanation": "She felt tired although she had slept well. — Она чувствовала себя уставшей, хотя хорошо спала. После although стоит подлежащее she и глагол had slept; although может стоять в середине предложения."
+    },
+    {
+      "kind": "choice",
+      "id": "ex4",
+      "topic": "connectors",
+      "instruction": "Выбери правильную связку.",
+      "prompt": "The hotel was expensive. ___, the service was excellent.",
+      "options": ["However", "Although", "Despite"],
+      "answer": 0,
+      "explanation": "However — наречие со значением «однако». Оно начинает новое предложение, а после него ставится запятая. Although и despite не могут стоять перед запятой как вводное слово."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "connectors",
+      "instruction": "Вставь because или because of.",
+      "prompt": "The match was cancelled ___ the heavy snow.",
+      "answers": ["because of"],
+      "explanation": "После пропуска — существительное the heavy snow, поэтому нужно because of. Союз because потребовал бы подлежащего и глагола: because it was snowing heavily."
+    },
+    {
+      "kind": "translate",
+      "id": "ex6",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Мы не пошли гулять из-за дождя.",
+      "answers": ["We didn't go for a walk because of the rain", "We did not go for a walk because of the rain", "We didn't go for a walk because of rain", "We did not go for a walk because of rain", "We didn't go out for a walk because of the rain", "We did not go out for a walk because of the rain"],
+      "explanation": "Правильно: We didn't go for a walk because of the rain. «Из-за дождя» = because of the rain: после because of ставится существительное, а не предложение."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "connectors",
+      "instruction": "Выбери правильную связку.",
+      "prompt": "My brother loves football, ___ I prefer basketball.",
+      "options": ["despite", "because", "whereas"],
+      "answer": 2,
+      "explanation": "Whereas (как и while) используется для контраста двух фактов и соединяет два предложения: My brother loves football, whereas I prefer basketball. Despite требует существительного или -ing, because выражает причину."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u4-l14-listen1",
+      "audioText": "Although the film was long, we really enjoyed it.",
+      "options": [
+        "The film was long, so we didn't really enjoy it.",
+        "Although the film was long, we really enjoyed it.",
+        "Although the film was short, we really enjoyed it."
+      ],
+      "answer": 1,
+      "explanation": "Although the film was long, we really enjoyed it. — Хотя фильм был длинным, он нам очень понравился. В аудио фильм длинный, и он понравился, а не наоборот."
+    },
+    {
+      "kind": "choice",
+      "id": "ex9",
+      "topic": "connectors",
+      "instruction": "Выбери правильную связку.",
+      "prompt": "It was raining heavily, ___ we decided to stay at home.",
+      "options": ["so", "because", "although"],
+      "answer": 0,
+      "explanation": "Вторая часть — результат первой, перед пропуском стоит запятая, поэтому нужно so: It was raining heavily, so we decided to stay at home. Because выражает причину, although — уступку."
+    },
+    {
+      "kind": "gap",
+      "id": "ex10",
+      "topic": "connectors",
+      "instruction": "Вставь глагол be в нужной форме.",
+      "prompt": "In spite of ___ (be) very tired, she finished the report.",
+      "answers": ["being"],
+      "explanation": "После in spite of и despite глагол ставится в форме -ing: in spite of being tired. С подлежащим и глаголом нужен союз although: although she was very tired."
+    },
+    {
+      "kind": "order",
+      "id": "ex11",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["She", "left", "early", "so", "as", "to", "catch", "the", "bus"],
+      "answers": ["She left early so as to catch the bus"],
+      "explanation": "She left early so as to catch the bus. — Она ушла рано, чтобы успеть на автобус. So as to и in order to + инфинитив выражают цель."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "connectors",
+      "instruction": "Выбери правильную связку.",
+      "prompt": "The shop was closed. ___, we couldn't buy any bread.",
+      "options": ["Despite", "Although", "Therefore"],
+      "answer": 2,
+      "explanation": "Therefore — наречие со значением «следовательно, поэтому». Оно начинает новое предложение, после него ставится запятая. Although и despite не являются вводными словами и требуют другой структуры."
+    },
+    {
+      "kind": "translate",
+      "id": "ex13",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Мы остались дома, потому что шёл дождь.",
+      "answers": [
+        "We stayed at home because it was raining",
+        "We stayed home because it was raining",
+        "We stayed at home because it rained",
+        "We stayed home because it rained"
+      ],
+      "explanation": "Правильно: We stayed at home because it was raining. После because стоит подлежащее it и глагол was raining. Вариант because of the rain переводился бы «из-за дождя»."
+    }
+  ],
+  "reading": {
+    "title": "A Rainy Monday",
+    "audio": "b1-u4-l14-reading",
+    "paragraphs": [
+      "On Monday morning, Anna woke up late. Although her interview was at ten o'clock, she decided to walk to the office because of the traffic. However, it started to rain heavily, so she was soon wet and cold.",
+      "Even though she was tired and nervous, she didn't give up. She ran to a café in order to call a taxi. In spite of the rain, the taxi arrived in five minutes.",
+      "Anna got to the interview on time. She was nervous, whereas the other candidates looked calm. Despite her wet shoes, she smiled and answered every question well. Two days later, she got the job."
+    ],
+    "glossary": [
+      { "en": "woke up", "ru": "проснулась" },
+      { "en": "interview", "ru": "собеседование" },
+      { "en": "wet", "ru": "мокрый" },
+      { "en": "nervous", "ru": "взволнованная, нервничающая" },
+      { "en": "candidates", "ru": "кандидаты" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Why did Anna decide to walk to the office?",
+        "options": ["Because the traffic was bad", "Because the rain had stopped", "Because the office was very far"],
+        "answer": 0,
+        "explanation": "В тексте: she decided to walk to the office because of the traffic."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What did Anna do in order to call a taxi?",
+        "options": ["She went back home", "She ran to a café", "She called from the bus stop"],
+        "answer": 1,
+        "explanation": "В тексте: She ran to a café in order to call a taxi."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What happened two days later?",
+        "options": ["She moved to another city", "She had a second interview", "She got the job"],
+        "answer": 2,
+        "explanation": "В тексте: Two days later, she got the job."
+      }
+    ]
+  }
+}

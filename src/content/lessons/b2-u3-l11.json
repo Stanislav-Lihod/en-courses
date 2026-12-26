@@ -1,0 +1,243 @@
+{
+  "id": "b2-u3-l11",
+  "level": "B2",
+  "unitId": "b2-u3",
+  "order": 3,
+  "title": "Сложные сравнения",
+  "subtitle": "Чем больше практики, тем увереннее результат",
+  "description": "Осваиваем продвинутые сравнительные конструкции: the sooner..., the earlier..., усиление сравнения (much, far, slightly, considerably), better and better, as...as / nowhere near as...as, like и as, а также would rather + инфинитив и would rather somebody did.",
+  "minutes": 16,
+  "goals": [
+    "Строить конструкции the + сравнительная степень..., the + сравнительная степень...",
+    "Усиливать сравнение с помощью much, far, slightly, considerably и передавать постепенные изменения через better and better",
+    "Различать as...as, not nearly as...as, nowhere near as...as, like и as",
+    "Употреблять would rather + инфинитив без to и would rather somebody did и избегать ошибок more better, the more easier"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Конструкция the + сравнительная степень..., the + сравнительная степень... выражает зависимость: «чем..., тем...». Артикль the ставится перед обеими частями, а сравнительная степень образуется по обычным правилам. The sooner you start, the earlier you'll finish. — Чем раньше начнёшь, тем раньше закончишь. The more you practise, the more confident you become. — Чем больше практикуешься, тем увереннее становишься. Если прилагательное или наречие односложное, используем форму с -er: The colder it gets, the more energy we need. — Чем холоднее становится, тем больше энергии нам нужно. Если слово длинное, ставим more: The more carefully you plan, the fewer mistakes you will make. — Чем тщательнее ты планируешь, тем меньше ошибок сделаешь. В первой части обычно Present Simple, во второй может быть будущее время: The harder you work, the more you will achieve. — Чем больше ты работаешь, тем большего добьёшься. Глагол-связка в коротких фразах часто опускается: The sooner, the better. — Чем скорее, тем лучше. The more, the merrier. — Чем больше, тем веселее."
+    },
+    {
+      "type": "table",
+      "title": "Усиление сравнения, as...as и like / as",
+      "columns": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["much / far / a lot + сравнительная степень", "намного, гораздо", "The new version is far more reliable than the old one. — Новая версия гораздо надёжнее старой."],
+        ["slightly / a bit / a little + сравнительная степень", "немного, слегка", "Prices are slightly higher this year. — В этом году цены немного выше."],
+        ["considerably + сравнительная степень", "значительно", "The second test was considerably more difficult. — Второй тест был значительно сложнее."],
+        ["сравнительная + and + сравнительная", "всё более и более (постепенное изменение)", "The city is getting bigger and bigger. — Город становится всё больше. English is becoming more and more important. — Английский становится всё более важным."],
+        ["as + прилагательное + as", "такой же..., как", "My new laptop is as fast as the old one. — Мой новый ноутбук такой же быстрый, как старый."],
+        ["not nearly as...as / nowhere near as...as", "далеко не такой..., как", "The hotel wasn't nearly as good as the photos suggested. = The hotel was nowhere near as good as the photos suggested. — Отель оказался далеко не таким хорошим, как на фото."],
+        ["like + существительное или местоимение", "как, похожий на (сравнение)", "She sings like a professional. — Она поёт как профессионал."],
+        ["as + существительное", "в качестве, в роли", "She works as a professional singer. — Она работает профессиональной певицей."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Конструкция as + прилагательное или наречие + as означает «такой же..., как»: My new laptop is as fast as the old one. В отрицательных предложениях она превращается в not as...as: The film wasn't as interesting as the book. — Фильм был не таким интересным, как книга. Чтобы усилить отрицание, говорят not nearly as...as или nowhere near as...as — «далеко не такой..., как»: The hotel wasn't nearly as good as the photos suggested. He is nowhere near as qualified as he claims. Обратите внимание: nearly употребляется с not (wasn't nearly as...), а nowhere near — без not (was nowhere near as...). Не путайте like и as. Like — это предлог «как, похожий на», после него стоит существительное, местоимение или -ing: She sings like a professional. He looks like his father. As — «в качестве, в роли»: She works as a nurse. Кроме того, as используется в устойчивых сочетаниях as usual, as always, as I said."
+    },
+    {
+      "type": "text",
+      "ru": "Конструкция would rather («предпочёл бы, лучше») требует инфинитива без to: I'd rather stay at home tonight. — Я бы лучше остался сегодня дома. Отрицание строится с not: I'd rather not go out. — Я бы предпочёл не выходить. Если мы говорим о том, что предпочли бы сделать не мы, а другой человек, после would rather ставится подлежащее и глагол в Past Simple, хотя речь идёт о настоящем или будущем: I'd rather you didn't mention this to anyone. — Я бы предпочёл, чтобы ты никому об этом не говорил. Would you rather I came tomorrow? — Ты предпочтёшь, чтобы я пришёл завтра? Сравнить два действия можно с помощью than + инфинитив без to: I'd rather walk than wait for a bus. — Я лучше пойду пешком, чем буду ждать автобус."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Нельзя соединять more с формой на -er: more better, more easier, more faster → much better, far easier, a lot faster. 2) В конструкции the + сравнительная степень не ставьте more дважды: the more easier → the easier; но с длинным словом more обязателен: the more difficult. 3) Не забывайте the перед обеими частями: The more you read, the more you know. (не The more you read, more you know.) 4) После would rather — инфинитив без to: I'd rather go (не I'd rather to go и не I'd rather going). 5) Сравните: I'd rather you didn't... (Past Simple после you) и I'd rather not... (отрицание своего действия). 6) После like не ставьте подлежащее и глагол: She looks like a doctor (не like she is a doctor); для «как» перед целым предложением используйте as: Do as I say. 7) Не используйте very со сравнительной степенью: very better → much better; very good — правильная положительная форма. 8) После nowhere near обязательно стоит as...as: He's nowhere near as experienced as he claims (не nowhere near experienced than). 9) Сравнения than me и than I оба встречаются в современном английском; в официальном стиле надёжнее than I am: She's taller than I am."
+    }
+  ],
+  "examples": [
+    { "en": "The sooner you start, the earlier you'll finish.", "ru": "Чем раньше начнёшь, тем раньше закончишь.", "audio": "b2-u3-l11-ex1" },
+    { "en": "The more you practise, the more confident you become.", "ru": "Чем больше практикуешься, тем увереннее становишься.", "audio": "b2-u3-l11-ex2" },
+    { "en": "The new version is far more reliable than the old one.", "ru": "Новая версия гораздо надёжнее старой.", "audio": "b2-u3-l11-ex3" },
+    { "en": "Prices are slightly higher than they were last year.", "ru": "Цены немного выше, чем в прошлом году.", "audio": "b2-u3-l11-ex4" },
+    { "en": "My English is getting better and better.", "ru": "Мой английский становится всё лучше и лучше.", "audio": "b2-u3-l11-ex5" },
+    { "en": "He is nowhere near as experienced as he claims.", "ru": "Он далеко не так опытен, как утверждает.", "audio": "b2-u3-l11-ex6" },
+    { "en": "She works as a nurse, but she sings like a professional.", "ru": "Она работает медсестрой, но поёт как профессионалка.", "audio": "b2-u3-l11-ex7" },
+    { "en": "I'd rather you didn't mention this to anyone.", "ru": "Я бы предпочёл, чтобы ты никому об этом не говорил.", "audio": "b2-u3-l11-ex8" }
+  ],
+  "vocab": [
+    { "id": "reliable", "en": "reliable", "ru": "надёжный, безотказный", "audio": "vocab-b2-u3-l11-reliable" },
+    { "id": "confident", "en": "confident", "ru": "уверенный в себе", "audio": "vocab-b2-u3-l11-confident" },
+    { "id": "slightly", "en": "slightly", "ru": "слегка, совсем немного", "audio": "vocab-b2-u3-l11-slightly" },
+    { "id": "considerably", "en": "considerably", "ru": "значительно, намного", "audio": "vocab-b2-u3-l11-considerably" },
+    { "id": "experienced", "en": "experienced", "ru": "опытный", "audio": "vocab-b2-u3-l11-experienced" },
+    { "id": "qualified", "en": "qualified", "ru": "квалифицированный, имеющий квалификацию", "audio": "vocab-b2-u3-l11-qualified" },
+    { "id": "claim", "en": "claim", "ru": "утверждать, заявлять", "audio": "vocab-b2-u3-l11-claim" },
+    { "id": "professional", "en": "professional", "ru": "профессионал; профессиональный", "audio": "vocab-b2-u3-l11-professional" },
+    { "id": "gradually", "en": "gradually", "ru": "постепенно", "audio": "vocab-b2-u3-l11-gradually" },
+    { "id": "progress", "en": "progress", "ru": "прогресс; делать успехи", "audio": "vocab-b2-u3-l11-progress" },
+    { "id": "improve", "en": "improve", "ru": "улучшать(ся)", "audio": "vocab-b2-u3-l11-improve" },
+    { "id": "would_rather", "en": "would rather", "ru": "предпочёл бы, лучше", "audio": "vocab-b2-u3-l11-would_rather" },
+    { "id": "nowhere_near", "en": "nowhere near", "ru": "далеко не (перед as...as)", "audio": "vocab-b2-u3-l11-nowhere_near" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "comparatives_advanced",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "The ___ you start, the earlier you'll finish.",
+      "options": ["soon", "more soon", "sooner"],
+      "answer": 2,
+      "explanation": "Конструкция the + сравнительная степень..., the + сравнительная степень... означает «чем..., тем...». Наречие soon образует сравнительную степень с помощью -er: sooner. The sooner you start, the earlier you'll finish. — Чем раньше начнёшь, тем раньше закончишь."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "comparatives_advanced",
+      "instruction": "Вставь нужную форму слова confident.",
+      "prompt": "The more you practise, the ___ you become.",
+      "answers": ["more confident"],
+      "explanation": "В конструкции «чем..., тем...» с длинным прилагательным используется more + прилагательное: the more confident you become. The more you practise, the more confident you become. — Чем больше практикуешься, тем увереннее становишься."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "comparatives_advanced",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "Her new bike is ___ than mine.",
+      "options": ["much better", "more better", "more good"],
+      "answer": 0,
+      "explanation": "Нельзя соединять more с формой на -er (more better) и образовывать сравнение от good через more (more good). Правильно: much better. Much усиливает сравнительную степень: Her new bike is much better than mine. — Её новый велосипед намного лучше моего."
+    },
+    {
+      "kind": "choice",
+      "id": "ex4",
+      "topic": "comparatives_advanced",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "Prices are ___ higher than last year, but the difference is only about one percent.",
+      "options": ["far", "considerably", "slightly"],
+      "answer": 2,
+      "explanation": "Разница всего около одного процента, поэтому нужно slightly — «немного, слегка»: Prices are slightly higher than last year... Far и considerably означали бы «гораздо, значительно» и противоречили бы второй части предложения."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "comparatives_advanced",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "The city is getting bigger ___ bigger every year.",
+      "answers": ["and"],
+      "explanation": "Повтор сравнительной степени с союзом and означает постепенное изменение: bigger and bigger — «всё больше и больше». The city is getting bigger and bigger every year. — Город становится всё больше и больше с каждым годом."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "comparatives_advanced",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "Don't bother asking Dan — he's ___ as qualified as the other candidates.",
+      "options": ["nowhere near", "almost", "nearly"],
+      "answer": 0,
+      "explanation": "Конструкция nowhere near as...as означает «далеко не такой..., как»: He's nowhere near as qualified as the other candidates. — Он далеко не так квалифицирован, как остальные кандидаты. Almost и nearly означали бы «почти так же», что противоречит смыслу «не стоит даже спрашивать»."
+    },
+    {
+      "kind": "order",
+      "id": "ex7",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["I'd", "rather", "walk", "than", "wait", "for", "a", "bus"],
+      "answers": ["I'd rather walk than wait for a bus", "I would rather walk than wait for a bus"],
+      "explanation": "Would rather + инфинитив без to, а для сравнения двух действий используется than + инфинитив без to: I'd rather walk than wait for a bus. — Я лучше пойду пешком, чем буду ждать автобус."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "comparatives_advanced",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "She sings ___ a professional, even though she has never taken a single lesson.",
+      "options": ["as", "like", "alike"],
+      "answer": 1,
+      "explanation": "Like — предлог «как, подобно кому-то» (сравнение): She sings like a professional. — Она поёт как профессионал. As значило бы «в качестве» (она работает профессионалом), а alike — «похожий» — не употребляется в такой конструкции."
+    },
+    {
+      "kind": "translate",
+      "id": "ex9",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я бы лучше остался дома, чем пошёл в кино.",
+      "answers": ["I'd rather stay at home than go to the cinema", "I would rather stay at home than go to the cinema", "I'd rather stay at home than go to the movies", "I would rather stay at home than go to the movies", "I'd rather stay home than go to the cinema", "I would rather stay home than go to the cinema", "I'd rather stay home than go to the movies", "I would rather stay home than go to the movies"],
+      "explanation": "Would rather + инфинитив без to (stay), сравнение — than + инфинитив без to (go): I'd rather stay at home than go to the cinema. После would rather частица to не ставится."
+    },
+    {
+      "kind": "gap",
+      "id": "ex10",
+      "topic": "comparatives_advanced",
+      "instruction": "Вставь пропущенное слово (отрицание).",
+      "prompt": "I'd rather you ___ tell anyone about this.",
+      "answers": ["didn't", "did not"],
+      "explanation": "Если речь идёт о действии другого человека, после would rather ставится подлежащее и глагол в Past Simple: I'd rather you didn't tell anyone about this. — Я бы предпочёл, чтобы ты никому об этом не говорил. Отрицание передаётся через didn't."
+    },
+    {
+      "kind": "order",
+      "id": "ex11",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["She", "works", "as", "a", "nurse", "and", "sings", "like", "a", "professional"],
+      "answers": ["She works as a nurse and sings like a professional"],
+      "explanation": "As употребляется в значении «в качестве» перед названием профессии (works as a nurse), а like — для сравнения «как, подобно» (sings like a professional). She works as a nurse and sings like a professional. — Она работает медсестрой и поёт как профессионал."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Чем больше ты читаешь, тем больше узнаёшь.",
+      "answers": ["The more you read, the more you know", "The more you read, the more you learn", "The more you read the more you know", "The more you read the more you learn", "The more you read, the more you find out", "The more you read the more you find out"],
+      "explanation": "Конструкция the + сравнительная степень..., the + сравнительная степень...: The more you read, the more you know. (или The more you read, the more you learn.) Артикль the нужен перед обеими частями, а more ставится перед длинным словом."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u3-l11-listen1",
+      "audioText": "The film wasn't nearly as good as the book.",
+      "options": ["The film was much better than the book.", "The film wasn't nearly as good as the book.", "The film was nowhere near as bad as the book."],
+      "answer": 1,
+      "explanation": "The film wasn't nearly as good as the book. — Фильм оказался далеко не таким хорошим, как книга, то есть книга понравилась больше. Варианты «much better» (намного лучше) и «nowhere near as bad» (далеко не такой плохой) утверждают обратное."
+    }
+  ],
+  "reading": {
+    "title": "A slower way to get better",
+    "audio": "b2-u3-l11-reading",
+    "paragraphs": [
+      "When I started learning Spanish two years ago, I wanted to speak like a native speaker within a month. I compared myself to people who had lived in Spain for years, and the more I compared, the worse I felt.",
+      "Then my teacher gave me some simple advice. 'The more slowly you build a habit, the longer it lasts,' she said. 'Don't try to be as good as the people around you. Try to be slightly better than you were last week.'",
+      "It sounded too simple to work, but she was right. Now I read a few pages in Spanish every evening, and I'd rather spend twenty minutes on a short story than an hour on grammar rules. My progress isn't always visible, but I'm becoming more and more confident. Looking back, I don't miss the pressure I used to put on myself."
+    ],
+    "glossary": [
+      { "en": "native speaker", "ru": "носитель языка" },
+      { "en": "habit", "ru": "привычка" },
+      { "en": "visible", "ru": "заметный, видимый" },
+      { "en": "pressure", "ru": "давление (психологическое)" },
+      { "en": "compare", "ru": "сравнивать" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What did the author do at the beginning of her learning?",
+        "options": ["She compared herself to people who had lived in Spain for years.", "She moved to Spain for a month.", "She gave up after a few weeks."],
+        "answer": 0,
+        "explanation": "В тексте: I compared myself to people who had lived in Spain for years... Конструкция the more I compared, the worse I felt."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What was the teacher's advice?",
+        "options": ["To study grammar rules for an hour every day", "To speak to native speakers as often as possible", "To build a slow, regular habit and aim to be slightly better each week"],
+        "answer": 2,
+        "explanation": "В тексте: 'The more slowly you build a habit, the longer it lasts... Try to be slightly better than you were last week.'"
+      },
+      {
+        "id": "rq3",
+        "prompt": "How does the author feel now?",
+        "options": ["She misses the pressure she used to feel.", "She is becoming more confident and doesn't miss the old pressure.", "She still wants to sound like a native speaker within a month."],
+        "answer": 1,
+        "explanation": "В тексте: I'm becoming more and more confident... I don't miss the pressure I used to put on myself."
+      }
+    ]
+  }
+}

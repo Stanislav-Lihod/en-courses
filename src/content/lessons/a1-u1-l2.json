@@ -1,0 +1,416 @@
+{
+  "id": "a1-u1-l2",
+  "level": "A1",
+  "unitId": "a1-u1",
+  "order": 2,
+  "title": "Вопросы и отрицания с to be",
+  "subtitle": "Спрашиваем и отрицаем: Is he...? Where are you from?",
+  "description": "Учимся строить отрицания с not, задавать общие вопросы и вопросы со словами where, what, who.",
+  "minutes": 12,
+  "goals": [
+    "Строить отрицания с am / is / are + not",
+    "Задавать вопросы, ставя am / is / are перед подлежащим",
+    "Отвечать на вопросы словами where, what, who"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Чтобы сделать предложение отрицательным, частица not ставится после am, is или are: I am not a teacher. She is not at home."
+    },
+    {
+      "type": "table",
+      "title": "Утверждение, отрицание и сокращение",
+      "columns": [
+        "Утверждение",
+        "Отрицание",
+        "Сокращение"
+      ],
+      "rows": [
+        [
+          "I am a student.",
+          "I am not a student.",
+          "I'm not a student."
+        ],
+        [
+          "He is at home.",
+          "He is not at home.",
+          "He isn't at home."
+        ],
+        [
+          "They are friends.",
+          "They are not friends.",
+          "They aren't friends."
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "В вопросе am / is / are ставится перед подлежащим: Are you a student? Is he from London? Если есть вопросительное слово (where, what, who), оно ставится первым: Where are you from? What is your name?"
+    },
+    {
+      "type": "tip",
+      "title": "Короткие ответы",
+      "ru": "В коротком утвердительном ответе сокращение не используют: Are you a student? — Yes, I am. (не Yes, I'm.) В отрицательном можно сокращать: No, I'm not. / No, she isn't. / No, they aren't."
+    }
+  ],
+  "examples": [
+    {
+      "en": "I am not a teacher.",
+      "ru": "Я не учитель.",
+      "audio": "a1-u1-l2-ex1"
+    },
+    {
+      "en": "She isn't at home.",
+      "ru": "Её нет дома.",
+      "audio": "a1-u1-l2-ex2"
+    },
+    {
+      "en": "Are you a student?",
+      "ru": "Ты студент?",
+      "audio": "a1-u1-l2-ex3"
+    },
+    {
+      "en": "Yes, I am.",
+      "ru": "Да (есть).",
+      "audio": "a1-u1-l2-ex4"
+    },
+    {
+      "en": "No, I'm not.",
+      "ru": "Нет.",
+      "audio": "a1-u1-l2-ex5"
+    },
+    {
+      "en": "Is he your friend?",
+      "ru": "Он твой друг?",
+      "audio": "a1-u1-l2-ex6"
+    },
+    {
+      "en": "Where are you from?",
+      "ru": "Откуда ты?",
+      "audio": "a1-u1-l2-ex7"
+    },
+    {
+      "en": "What is your name?",
+      "ru": "Как тебя зовут?",
+      "audio": "a1-u1-l2-ex8"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "not",
+      "en": "not",
+      "ru": "не",
+      "audio": "vocab-a1-u1-l2-not"
+    },
+    {
+      "id": "yes",
+      "en": "yes",
+      "ru": "да",
+      "audio": "vocab-a1-u1-l2-yes"
+    },
+    {
+      "id": "no",
+      "en": "no",
+      "ru": "нет",
+      "audio": "vocab-a1-u1-l2-no"
+    },
+    {
+      "id": "where",
+      "en": "where",
+      "ru": "где / откуда",
+      "audio": "vocab-a1-u1-l2-where"
+    },
+    {
+      "id": "what",
+      "en": "what",
+      "ru": "что / какой",
+      "audio": "vocab-a1-u1-l2-what"
+    },
+    {
+      "id": "who",
+      "en": "who",
+      "ru": "кто",
+      "audio": "vocab-a1-u1-l2-who"
+    },
+    {
+      "id": "how",
+      "en": "how",
+      "ru": "как",
+      "audio": "vocab-a1-u1-l2-how"
+    },
+    {
+      "id": "and",
+      "en": "and",
+      "ru": "и",
+      "audio": "vocab-a1-u1-l2-and"
+    },
+    {
+      "id": "but",
+      "en": "but",
+      "ru": "но",
+      "audio": "vocab-a1-u1-l2-but"
+    },
+    {
+      "id": "too",
+      "en": "too",
+      "ru": "тоже",
+      "audio": "vocab-a1-u1-l2-too"
+    },
+    {
+      "id": "now",
+      "en": "now",
+      "ru": "сейчас",
+      "audio": "vocab-a1-u1-l2-now"
+    },
+    {
+      "id": "good",
+      "en": "good",
+      "ru": "хороший",
+      "audio": "vocab-a1-u1-l2-good"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "questions_negatives",
+      "instruction": "Выбери правильную форму глагола to be.",
+      "prompt": "I ___ not a doctor.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "I am not a doctor. — Я не врач."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "questions_negatives",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "He ___ not at home.",
+      "answers": [
+        "is"
+      ],
+      "explanation": "He is not at home. или He isn't at home."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "questions_negatives",
+      "instruction": "Выбери правильную форму глагола to be.",
+      "prompt": "___ you from London?",
+      "options": [
+        "Is",
+        "Am",
+        "Are"
+      ],
+      "answer": 2,
+      "explanation": "You → are, в вопросе are выходит на первое место: Are you from London?"
+    },
+    {
+      "kind": "choice",
+      "id": "ex4",
+      "topic": "questions_negatives",
+      "instruction": "Выбери правильную форму глагола to be.",
+      "prompt": "___ she a teacher?",
+      "options": [
+        "Is",
+        "Are",
+        "Am"
+      ],
+      "answer": 0,
+      "explanation": "She → is: Is she a teacher?"
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "questions_negatives",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "Where ___ you from?",
+      "answers": [
+        "are"
+      ],
+      "explanation": "Where are you from? — Откуда ты?"
+    },
+    {
+      "kind": "order",
+      "id": "ex6",
+      "topic": "word_order",
+      "instruction": "Составь вопрос из слов.",
+      "prompt": "Составь вопрос.",
+      "tokens": [
+        "your",
+        "What",
+        "name",
+        "is"
+      ],
+      "answers": [
+        "What is your name",
+        "What's your name"
+      ],
+      "explanation": "Вопросительное слово → to be → подлежащее: What is your name?"
+    },
+    {
+      "kind": "translate",
+      "id": "ex7",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я не студент.",
+      "answers": [
+        "I am not a student",
+        "I'm not a student"
+      ],
+      "explanation": "I am not a student. В отрицании not ставится после am."
+    },
+    {
+      "kind": "translate",
+      "id": "ex8",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Он твой друг?",
+      "answers": [
+        "Is he your friend"
+      ],
+      "explanation": "Is he your friend? Глагол is встаёт перед подлежащим he."
+    },
+    {
+      "kind": "choice",
+      "id": "ex9",
+      "topic": "questions_negatives",
+      "instruction": "Выбери правильный короткий ответ.",
+      "prompt": "Is she from Russia? — Yes, she ___.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 0,
+      "explanation": "В коротком ответе повторяем глагол из вопроса: Yes, she is."
+    },
+    {
+      "kind": "gap",
+      "id": "ex10",
+      "topic": "questions_negatives",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "They ___ not students.",
+      "answers": [
+        "are"
+      ],
+      "explanation": "They are not students. или They aren't students."
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "listening",
+      "instruction": "Послушай и выбери вопрос, который ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a1-u1-l2-listen1",
+      "audioText": "Where are you from?",
+      "options": [
+        "Where are you from?",
+        "What is your name?",
+        "Who is your friend?"
+      ],
+      "answer": 0,
+      "explanation": "Where are you from? — Откуда ты?"
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "possessives",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "What is ___ name?",
+      "options": [
+        "your",
+        "you",
+        "you're"
+      ],
+      "answer": 0,
+      "explanation": "Перед существительным name нужно притяжательное местоимение your: What is your name?"
+    },
+    {
+      "kind": "order",
+      "id": "ex13",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": [
+        "is",
+        "He",
+        "not",
+        "a",
+        "doctor"
+      ],
+      "answers": [
+        "He is not a doctor",
+        "He isn't a doctor"
+      ],
+      "explanation": "Отрицание с to be: is + not. He is not a doctor. = He isn't a doctor. — Он не врач."
+    }
+  ],
+  "reading": {
+    "title": "Tom and Anna",
+    "audio": "a1-u1-l2-reading",
+    "paragraphs": [
+      "Tom and Anna are friends. Tom is from London. He is a teacher.",
+      "Anna is from Russia. She is a student.",
+      "Tom asks: Where are you from? Anna says: I am from Russia.",
+      "Anna asks: Is your friend from London too? Tom says: No, he isn't. He is from Canada. His name is Mark."
+    ],
+    "glossary": [
+      {
+        "en": "ask",
+        "ru": "спрашивать"
+      },
+      {
+        "en": "say",
+        "ru": "говорить"
+      },
+      {
+        "en": "his",
+        "ru": "его"
+      },
+      {
+        "en": "Canada",
+        "ru": "Канада"
+      }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Where is Tom from?",
+        "options": [
+          "London",
+          "Russia",
+          "Canada"
+        ],
+        "answer": 0,
+        "explanation": "В тексте: Tom is from London."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What is Tom?",
+        "options": [
+          "A teacher",
+          "A student",
+          "A doctor"
+        ],
+        "answer": 0,
+        "explanation": "В тексте: He is a teacher."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Where is Mark from?",
+        "options": [
+          "Canada",
+          "London",
+          "Russia"
+        ],
+        "answer": 0,
+        "explanation": "В тексте: He is from Canada."
+      }
+    ]
+  }
+}

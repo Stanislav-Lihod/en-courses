@@ -1,0 +1,245 @@
+{
+  "id": "a1-u2-l7",
+  "level": "A1",
+  "unitId": "a1-u2",
+  "order": 3,
+  "title": "Present Continuous: что происходит сейчас",
+  "subtitle": "Говорим о том, что происходит прямо сейчас: I am reading now",
+  "description": "Учимся описывать действия в момент речи: разбираем формулу am/is/are + глагол-ing, правописание -ing, отрицания, вопросы и краткие ответы с now, at the moment, Look! и Listen!.",
+  "minutes": 11,
+  "goals": [
+    "Образовывать Present Continuous по формуле am/is/are + глагол-ing",
+    "Правильно писать глаголы с -ing: make → making, write → writing, sit → sitting, run → running",
+    "Строить отрицания, вопросы и краткие ответы в Present Continuous",
+    "Использовать слова-подсказки now, at the moment, Look!, Listen! и отличать Present Continuous от Present Simple"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Present Continuous (настоящее длительное время) описывает действие, которое происходит прямо сейчас, в момент речи: I am reading a book now. Формула: am / is / are + смысловой глагол с окончанием -ing. Обе части обязательны: нельзя сказать I reading или She playing."
+    },
+    {
+      "type": "table",
+      "title": "am / is / are + глагол-ing",
+      "columns": ["Подлежащее", "to be", "Пример"],
+      "rows": [
+        ["I", "am", "I am watching TV. (= I'm watching TV.)"],
+        ["He / She / It", "is", "She is reading. (= She's reading.)"],
+        ["You / We / They", "are", "They are playing football. (= They're playing football.)"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Как писать глаголы с -ing",
+      "columns": ["Правило", "Примеры"],
+      "rows": [
+        ["Обычно просто добавляем -ing", "read → reading, play → playing, sing → singing"],
+        ["Немая -e на конце уходит", "make → making, write → writing, live → living"],
+        ["Короткий глагол (один слог) заканчивается на одну согласную — согласная удваивается", "sit → sitting, run → running, swim → swimming, get → getting"]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Отрицание: частица not ставится после am / is / are — I am not sleeping. He is not working. (= He isn't working.) They are not listening. (= They aren't listening.) Вопрос: am / is / are ставится перед подлежащим — Are you listening? Is she cooking? What are they doing? Краткие ответы повторяют am / is / are: Are you listening? — Yes, I am. / No, I'm not. Is he working? — Yes, he is. / No, he isn't. В утвердительном кратком ответе сокращение не используют: Yes, I am. (не Yes, I'm.)"
+    },
+    {
+      "type": "tip",
+      "title": "Обычно или сейчас?",
+      "ru": "Present Simple говорит о том, что происходит обычно, каждый день, по привычке: I get up at seven every day. Present Continuous — о том, что происходит прямо сейчас, в этот момент: I am getting up now. Слова-подсказки Present Continuous: now (сейчас), at the moment (в данный момент), Look! (Смотри!), Listen! (Послушай!). После Look! и Listen! действие происходит прямо на глазах, поэтому почти всегда нужен Present Continuous: Look! She is dancing. Listen! The birds are singing. Не забывайте про am / is / are: He is playing (не He playing)."
+    }
+  ],
+  "examples": [
+    { "en": "I am reading a book now.", "ru": "Я сейчас читаю книгу.", "audio": "a1-u2-l7-ex1" },
+    { "en": "She is making breakfast.", "ru": "Она готовит завтрак.", "audio": "a1-u2-l7-ex2" },
+    { "en": "Look! The boys are playing football.", "ru": "Смотри! Мальчики играют в футбол.", "audio": "a1-u2-l7-ex3" },
+    { "en": "Listen! Anna is singing.", "ru": "Послушай! Анна поёт.", "audio": "a1-u2-l7-ex4" },
+    { "en": "They are sitting in the park at the moment.", "ru": "В данный момент они сидят в парке.", "audio": "a1-u2-l7-ex5" },
+    { "en": "He isn't watching TV.", "ru": "Он не смотрит телевизор.", "audio": "a1-u2-l7-ex6" },
+    { "en": "Are you listening to me?", "ru": "Ты меня слушаешь?", "audio": "a1-u2-l7-ex7" },
+    { "en": "What is she writing?", "ru": "Что она пишет?", "audio": "a1-u2-l7-ex8" }
+  ],
+  "vocab": [
+    { "id": "write", "en": "write", "ru": "писать", "audio": "vocab-a1-u2-l7-write" },
+    { "id": "draw", "en": "draw", "ru": "рисовать", "audio": "vocab-a1-u2-l7-draw" },
+    { "id": "cook", "en": "cook", "ru": "готовить (еду)", "audio": "vocab-a1-u2-l7-cook" },
+    { "id": "run", "en": "run", "ru": "бегать", "audio": "vocab-a1-u2-l7-run" },
+    { "id": "swim", "en": "swim", "ru": "плавать", "audio": "vocab-a1-u2-l7-swim" },
+    { "id": "sit", "en": "sit", "ru": "сидеть", "audio": "vocab-a1-u2-l7-sit" },
+    { "id": "stand", "en": "stand", "ru": "стоять", "audio": "vocab-a1-u2-l7-stand" },
+    { "id": "sleep", "en": "sleep", "ru": "спать", "audio": "vocab-a1-u2-l7-sleep" },
+    { "id": "dance", "en": "dance", "ru": "танцевать", "audio": "vocab-a1-u2-l7-dance" },
+    { "id": "sing", "en": "sing", "ru": "петь", "audio": "vocab-a1-u2-l7-sing" },
+    { "id": "listen", "en": "listen", "ru": "слушать", "audio": "vocab-a1-u2-l7-listen" },
+    { "id": "talk", "en": "talk", "ru": "разговаривать", "audio": "vocab-a1-u2-l7-talk" },
+    { "id": "now", "en": "now", "ru": "сейчас", "audio": "vocab-a1-u2-l7-now" },
+    { "id": "at_the_moment", "en": "at the moment", "ru": "в данный момент", "audio": "vocab-a1-u2-l7-at_the_moment" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "present_continuous",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "She ___ a book now.",
+      "options": ["is reading", "reading", "are reading"],
+      "answer": 0,
+      "explanation": "She → is, а смысловой глагол получает -ing: She is reading a book now. Без is предложение неполное."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "present_continuous",
+      "instruction": "Вставь глагол to be в Present Continuous. (Утверждение.)",
+      "prompt": "Look! The cat ___ sleeping on the sofa.",
+      "answers": ["is"],
+      "explanation": "The cat — это it, поэтому нужен is: The cat is sleeping on the sofa. Слово Look! подсказывает, что действие происходит сейчас."
+    },
+    {
+      "kind": "order",
+      "id": "ex3",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["playing", "They", "are", "football"],
+      "answers": ["They are playing football", "They're playing football"],
+      "explanation": "They → are, play + -ing = playing: They are playing football. — Они играют в футбол."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "present_continuous",
+      "instruction": "Вставь глагол sing в форме -ing.",
+      "prompt": "Listen! Anna is ___ a song.",
+      "answers": ["singing"],
+      "explanation": "Sing + -ing = singing (просто добавляем -ing, согласная не удваивается). Listen! Anna is singing a song. — Послушай! Анна поёт песню."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "present_continuous",
+      "instruction": "Выбери правильное написание.",
+      "prompt": "Look! Tom is ___ in the park.",
+      "options": ["runing", "running", "run"],
+      "answer": 1,
+      "explanation": "Run — короткий глагол с одной согласной на конце, поэтому n удваивается: run → running. После is нужна форма с -ing."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "present_continuous",
+      "instruction": "Выбери правильное написание.",
+      "prompt": "She is ___ a letter now.",
+      "options": ["writeing", "writting", "writing"],
+      "answer": 2,
+      "explanation": "В глаголе write на конце немая -e, перед -ing она уходит: write → writing."
+    },
+    {
+      "kind": "order",
+      "id": "ex7",
+      "topic": "word_order",
+      "instruction": "Составь вопрос из слов.",
+      "prompt": "Составь вопрос.",
+      "tokens": ["is", "What", "doing", "she"],
+      "answers": ["What is she doing", "What's she doing"],
+      "explanation": "Вопросительное слово → is → подлежащее → глагол с -ing: What is she doing? — Что она делает?"
+    },
+    {
+      "kind": "translate",
+      "id": "ex8",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Смотри! Дети играют в парке.",
+      "answers": ["Look! The children are playing in the park", "Look! Children are playing in the park"],
+      "explanation": "Look! The children are playing in the park. После Look! используем Present Continuous: the children → are, play → playing."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "present_continuous",
+      "instruction": "Вставь глагол to be в Present Continuous. (Утверждение.)",
+      "prompt": "Listen! The birds ___ singing.",
+      "answers": ["are"],
+      "explanation": "The birds — это they (множественное число), поэтому нужен are: The birds are singing."
+    },
+    {
+      "kind": "choice",
+      "id": "ex10",
+      "topic": "present_continuous",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "He ___ watching TV now.",
+      "options": ["aren't", "don't", "isn't"],
+      "answer": 2,
+      "explanation": "He → is, отрицание — isn't: He isn't watching TV now. Вариант don't не подходит, потому что после него глагол не получает -ing."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Что ты делаешь сейчас?",
+      "answers": ["What are you doing now", "What are you doing right now"],
+      "explanation": "What are you doing now? Слово now подсказывает Present Continuous: are + you + doing (do → doing)."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a1-u2-l7-listen1",
+      "audioText": "They are swimming in the pool now.",
+      "options": ["They are sleeping in the pool now.", "They are swimming in the pool now.", "They are swimming in the park now."],
+      "answer": 1,
+      "explanation": "They are swimming in the pool now. — Они сейчас плавают в бассейне."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "present_continuous",
+      "instruction": "Выбери правильный короткий ответ.",
+      "prompt": "— Are you listening to me? — Yes, I ___.",
+      "options": ["do", "am", "is"],
+      "answer": 1,
+      "explanation": "В кратком ответе на вопрос с are повторяем am: Yes, I am. Сокращение Yes, I'm в кратком ответе не используют."
+    }
+  ],
+  "reading": {
+    "title": "A Quiet Evening at Home",
+    "audio": "a1-u2-l7-reading",
+    "paragraphs": [
+      "It is seven o'clock in the evening. The Brown family is at home.",
+      "Mr Brown is reading a newspaper. Mrs Brown is cooking dinner. Their son Tom is doing his homework.",
+      "Their daughter Lily is drawing a picture. Look! The cat is sleeping on the sofa. The family isn't watching TV."
+    ],
+    "glossary": [
+      { "en": "newspaper", "ru": "газета" },
+      { "en": "dinner", "ru": "ужин" },
+      { "en": "homework", "ru": "домашнее задание" },
+      { "en": "picture", "ru": "рисунок" },
+      { "en": "sofa", "ru": "диван" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What is Mr Brown doing?",
+        "options": ["He is cooking dinner", "He is reading a newspaper", "He is watching TV"],
+        "answer": 1,
+        "explanation": "В тексте: Mr Brown is reading a newspaper."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Where is the cat?",
+        "options": ["On the sofa", "In the kitchen", "In the park"],
+        "answer": 0,
+        "explanation": "В тексте: The cat is sleeping on the sofa."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What is Lily doing?",
+        "options": ["She is doing her homework", "She is cooking dinner", "She is drawing a picture"],
+        "answer": 2,
+        "explanation": "В тексте: Their daughter Lily is drawing a picture."
+      }
+    ]
+  }
+}

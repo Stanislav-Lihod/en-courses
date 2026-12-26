@@ -1,0 +1,249 @@
+{
+  "id": "b2-u3-l10",
+  "level": "B2",
+  "unitId": "b2-u3",
+  "order": 2,
+  "title": "Артикли и детерминативы",
+  "subtitle": "The, нулевой артикль и слова вроде most, both, each, few",
+  "description": "Систематизируем продвинутые случаи употребления артиклей и детерминативов: the с уникальными объектами, превосходной степенью, группами людей, национальностями и инструментами; нулевой артикль с устойчивыми выражениями, приёмами пищи, языками, спортом и транспортом; all / most / some / none / both / either / neither / each / every и few / a few / little / a little.",
+  "minutes": 16,
+  "goals": [
+    "Ставить the с уникальными объектами, превосходной степенью, группами людей (the rich), национальностями (the French) и музыкальными инструментами",
+    "Уверенно употреблять нулевой артикль: go to bed / school, приёмы пищи, языки, спорт, by car и общие понятия",
+    "Различать most people и most of my friends, each of the students и every student, both / either / neither",
+    "Правильно выбирать few / a few и little / a little и не допускать ошибок most of people, every of, I go to the bed"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Определённый артикль the говорит собеседнику: «ты знаешь, о каком именно предмете или явлении идёт речь». Он обязателен в нескольких случаях. 1) Уникальные, единственные в своём роде объекты: the sun, the moon, the sky, the sea, the world, the internet. The sun is the brightest object in our sky. 2) Предмет, который уже упоминался или очевиден из ситуации: I bought a book yesterday. The book is about Italy. Could you pass me the salt? 3) Превосходная степень прилагательных, а также слова first, second, only, same: She's the most talented musician I know. It's the second time I've forgotten my password. That's the only solution. 4) Музыкальные инструменты: He plays the piano. She plays the violin. Но с видами спорта и играми артикля нет: play football, play chess. 5) Прилагательные и некоторые названия национальностей, когда речь идёт о группе людей: the rich, the young, the French."
+    },
+    {
+      "type": "table",
+      "title": "The с прилагательными, национальностями и инструментами",
+      "columns": ["Случай", "Примеры", "Что важно"],
+      "rows": [
+        ["the + прилагательное = группа людей", "the rich, the poor, the young, the elderly, the unemployed", "Глагол во множественном числе: The rich are getting richer. Неверно: the rich is, a rich."],
+        ["Национальности на -sh, -ch, -ss, -ese", "the French, the Dutch, the Chinese, the Japanese, the Swiss", "Без окончания -s и всегда с the: the French are..., the Dutch are..."],
+        ["Остальные национальности", "Italians, Russians, Brazilians, Germans", "С окончанием -s и без артикля: Italians drink a lot of coffee. (не the Italians в общем значении)"],
+        ["Музыкальные инструменты", "play the piano, play the guitar, play the violin", "С артиклем the: She plays the violin."],
+        ["Виды спорта и игры", "play football, play tennis, play chess", "Нулевой артикль («—»): артикль не нужен."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Нулевой артикль («—»): когда артикль не нужен",
+      "columns": ["Ситуация", "Примеры", "Комментарий"],
+      "rows": [
+        ["Устойчивые выражения: деятельность или статус", "go to bed, go to school, go to university, go to prison, be in prison, go to church", "Ложиться спать, учиться, сидеть в тюрьме — без артикля. О здании — с the: go to the school (в здание школы, например на собрание)."],
+        ["Больница: британский и американский варианты", "BrE: He is in hospital. AmE: He is in the hospital.", "В британском английском пациент «в больнице» — без артикля, в американском обычно с the. Оба варианта правильные, ориентируйтесь на британскую норму."],
+        ["Приёмы пищи", "have breakfast, have lunch, have dinner", "What did you have for lunch? — без артикля."],
+        ["Языки", "speak English, learn French, read Spanish", "Название языка — без артикля: She speaks Spanish fluently."],
+        ["Транспорт (способ передвижения)", "by car, by bus, by train, by plane", "Нулевой артикль. Но: on foot, in my car, on the bus (в британском английском — в том числе о поездке на автобусе вообще)."],
+        ["Общие понятия и отвлечённые существительные", "Life is short. Laughter is the best medicine. I love music. Honesty is the best policy.", "Когда говорим о явлении вообще, артикль не нужен; the остаётся только в превосходной степени the best."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Слова all, most, some, none, both, either, neither, each требуют особого внимания. Если после них стоит определитель (the, my, this, these, those) или местоимение (us, you, them, it), необходимо of: most of the students, most of my friends, some of these photos, none of them, both of my parents (или both my parents), both of us, neither of the two options. Если же дальше идёт существительное без определителя, of не нужен: most people (не most of people), some students, all children, both answers, either option, neither answer. С местоимениями of обязателен всегда: all of us, most of them, none of it. У each и every свои особенности: each of the students и each of them — правильно, а every с of не употребляется: every student или every one of the students. После every и each глагол стоит в единственном числе: Every seat was taken. Each room has its own balcony. Both означает «оба» и требует множественного числа: Both proposals look promising. Either — «любой из двух» (утверждение): Either option would work. Neither — «ни один из двух» (отрицание): Neither answer is correct. Наконец, few и a few используются с исчисляемыми существительными, little и a little — с неисчисляемыми. Без артикля эти слова звучат пессимистично, «мало, почти нет»: Few people came to the meeting. — Пришло мало людей. We have little time. — У нас мало времени. С артиклем a значение положительное, «несколько, немного»: A few people came. — Пришло несколько человек. We have a little time. — У нас есть немного времени."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) most of people → most people (без of, потому что после most нет the, my или them). 2) every of my friends → every one of my friends или each of my friends. 3) I go to the bed → I go to bed (ложиться спать); но He sat on the bed — «он сидел на кровати» (на конкретном предмете). 4) I have a breakfast → I have breakfast; I like the music → I like music (музыка вообще). 5) I play the football → I play football; I play piano → I play the piano. 6) I speak the English → I speak English. 7) I go to work by a bus → I go to work by bus. 8) Every students → Every student (после every и each — только единственное число). 9) The rich is... → The rich are... (the + прилагательное = множественное число). 10) Помните про больницу: в британском варианте He is in hospital, в американском — He is in the hospital; оба варианта правильные."
+    }
+  ],
+  "examples": [
+    { "en": "Could you pass me the salt, please?", "ru": "Передай мне, пожалуйста, соль.", "audio": "b2-u3-l10-ex1" },
+    { "en": "The sun is the brightest object in our sky.", "ru": "Солнце — самый яркий объект на нашем небе.", "audio": "b2-u3-l10-ex2" },
+    { "en": "The rich are getting richer while the poor are struggling.", "ru": "Богатые становятся богаче, а бедным приходится нелегко.", "audio": "b2-u3-l10-ex3" },
+    { "en": "The Dutch are known for their love of bicycles.", "ru": "Нидерландцы известны своей любовью к велосипедам.", "audio": "b2-u3-l10-ex4" },
+    { "en": "My sister plays the violin in a school orchestra.", "ru": "Моя сестра играет на скрипке в школьном оркестре.", "audio": "b2-u3-l10-ex5" },
+    { "en": "I usually go to work by bus.", "ru": "Я обычно езжу на работу на автобусе.", "audio": "b2-u3-l10-ex6" },
+    { "en": "Most people prefer to have lunch at home.", "ru": "Большинство людей предпочитают обедать дома.", "audio": "b2-u3-l10-ex7" },
+    { "en": "Neither of my brothers speaks French, but both understand it.", "ru": "Ни один из моих братьев не говорит по-французски, но оба понимают его.", "audio": "b2-u3-l10-ex8" }
+  ],
+  "vocab": [
+    { "id": "wealthy", "en": "wealthy", "ru": "богатый, состоятельный", "audio": "vocab-b2-u3-l10-wealthy" },
+    { "id": "overcrowded", "en": "overcrowded", "ru": "переполненный (о транспорте, жилье)", "audio": "vocab-b2-u3-l10-overcrowded" },
+    { "id": "neighbourhood", "en": "neighbourhood", "ru": "район города", "audio": "vocab-b2-u3-l10-neighbourhood" },
+    { "id": "cuisine", "en": "cuisine", "ru": "кухня (национальная)", "audio": "vocab-b2-u3-l10-cuisine" },
+    { "id": "fluently", "en": "fluently", "ru": "бегло, свободно (говорить)", "audio": "vocab-b2-u3-l10-fluently" },
+    { "id": "orchestra", "en": "orchestra", "ru": "оркестр", "audio": "vocab-b2-u3-l10-orchestra" },
+    { "id": "honesty", "en": "honesty", "ru": "честность", "audio": "vocab-b2-u3-l10-honesty" },
+    { "id": "unemployed", "en": "unemployed", "ru": "безработный; the unemployed — безработные", "audio": "vocab-b2-u3-l10-unemployed" },
+    { "id": "elderly", "en": "elderly", "ru": "пожилой; the elderly — пожилые люди", "audio": "vocab-b2-u3-l10-elderly" },
+    { "id": "population", "en": "population", "ru": "население", "audio": "vocab-b2-u3-l10-population" },
+    { "id": "tradition", "en": "tradition", "ru": "традиция", "audio": "vocab-b2-u3-l10-tradition" },
+    { "id": "century", "en": "century", "ru": "век, столетие", "audio": "vocab-b2-u3-l10-century" },
+    { "id": "traffic", "en": "traffic", "ru": "дорожное движение, транспортный поток", "audio": "vocab-b2-u3-l10-traffic" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "articles_determiners",
+      "instruction": "Выбери правильный вариант. «—» означает, что артикль не нужен.",
+      "prompt": "___ is the best medicine.",
+      "options": ["The laughter", "A laughter", "Laughter"],
+      "answer": 2,
+      "explanation": "Отвлечённые существительные в общем значении (laughter, happiness, love) употребляются без артикля: Laughter is the best medicine. — Смех — лучшее лекарство. Laughter неисчисляемое, поэтому a laughter невозможно; the остаётся только в превосходной степени the best."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "articles_determiners",
+      "instruction": "Впиши артикль the, если он нужен.",
+      "prompt": "Last night ___ moon was incredibly bright.",
+      "answers": ["the"],
+      "explanation": "Луна — единственный в своём роде объект, поэтому с ней всегда the: the moon. Так же: the sun, the sky, the sea, the world, the internet."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "articles_determiners",
+      "instruction": "Выбери правильный вариант. «—» означает, что артикль не нужен.",
+      "prompt": "My sister is only seven, so she is still at ___ school.",
+      "options": ["—", "the", "a"],
+      "answer": 0,
+      "explanation": "At school без артикля означает «учится в школе» (деятельность, статус). Вариант «—» означает, что артикль не нужен. At the school значило бы «в здании школы» (например, мама пришла туда на собрание), а at a school — «в какой-то школе»."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "articles_determiners",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "I tried on two jackets, but neither ___ them suited me.",
+      "answers": ["of"],
+      "explanation": "После neither перед местоимением them обязательно ставится of: neither of them. — ни одна из них. То же с either и both: either of them, both of them. Без of: neither jacket (без местоимения)."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "articles_determiners",
+      "instruction": "Выбери правильный вариант. «—» означает, что артикль не нужен.",
+      "prompt": "In many big cities, ___ poor live in overcrowded neighbourhoods.",
+      "options": ["the", "a", "—"],
+      "answer": 0,
+      "explanation": "The + прилагательное обозначает группу людей: the poor — бедные, the rich — богатые, the young — молодые. Такие сочетания всегда стоят с the и требуют глагола во множественном числе: the poor live..."
+    },
+    {
+      "kind": "gap",
+      "id": "ex6",
+      "topic": "articles_determiners",
+      "instruction": "Впиши артикль the, если он нужен.",
+      "prompt": "Many tourists say that ___ French are very proud of their cuisine.",
+      "answers": ["the"],
+      "explanation": "Названия национальностей на -sh, -ch, -ss, -ese не получают окончания -s и употребляются с the: the French, the Dutch, the Chinese, the Swiss. Глагол при этом стоит во множественном числе: the French are..."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "articles_determiners",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "___ of the students has to give a short presentation.",
+      "options": ["Every", "Both", "Each"],
+      "answer": 2,
+      "explanation": "Each of the students has to... — «каждый из студентов должен...»: после each можно поставить of + the + существительное во множественном числе. Every с of не употребляется: every student или every one of the students. Both потребовало бы глагола have (both of the students have)."
+    },
+    {
+      "kind": "order",
+      "id": "ex8",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["Most", "people", "in", "my", "office", "travel", "to", "work", "by", "train"],
+      "answers": ["Most people in my office travel to work by train"],
+      "explanation": "После most без определителя (the, my, them) of не нужен: most people (не most of people). Способ передвижения: by train — без артикля. Most people in my office travel to work by train. — Большинство людей в моём офисе ездят на работу на поезде."
+    },
+    {
+      "kind": "translate",
+      "id": "ex9",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Мои родители обычно ужинают дома.",
+      "answers": ["My parents usually have dinner at home", "My parents usually eat dinner at home"],
+      "explanation": "Названия приёмов пищи употребляются без артикля: have dinner (не have a dinner). My parents usually have dinner at home. — Мои родители обычно ужинают дома."
+    },
+    {
+      "kind": "choice",
+      "id": "ex10",
+      "topic": "articles_determiners",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "We still have ___ milk left, so we can make pancakes.",
+      "options": ["little", "a little", "few"],
+      "answer": 1,
+      "explanation": "A little + неисчисляемое существительное = «немного, но достаточно»: We still have a little milk left, so we can make pancakes. Little значило бы «мало, почти нет» и противоречило бы второй части. Few употребляется только с исчисляемыми существительными."
+    },
+    {
+      "kind": "order",
+      "id": "ex11",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["Both", "of", "my", "sisters", "speak", "French", "and", "Spanish", "fluently"],
+      "answers": ["Both of my sisters speak French and Spanish fluently"],
+      "explanation": "Both + of + my + существительное во множественном числе: both of my sisters; глагол тоже во множественном числе: speak. Названия языков употребляются без артикля: speak French and Spanish. Both of my sisters speak French and Spanish fluently. — Обе мои сестры свободно говорят по-французски и по-испански."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она играет на гитаре, и её брат играет в теннис.",
+      "answers": ["She plays the guitar, and her brother plays tennis", "She plays the guitar and her brother plays tennis"],
+      "explanation": "С музыкальными инструментами нужен the: play the guitar. С видами спорта и играми артикль не ставится: play tennis. She plays the guitar, and her brother plays tennis."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u3-l10-listen1",
+      "audioText": "A few of my colleagues cycle to work.",
+      "options": ["Few of my colleagues cycle to work.", "A few of my colleagues cycle to work.", "Most of my colleagues cycle to work."],
+      "answer": 1,
+      "explanation": "A few of my colleagues cycle to work. — Несколько моих коллег ездят на работу на велосипеде: a few — «несколько», положительный оттенок. Few of my colleagues... значило бы «мало кто из моих коллег...» (почти никто), а Most of... — «большинство моих коллег»."
+    }
+  ],
+  "reading": {
+    "title": "A week without the internet",
+    "audio": "b2-u3-l10-reading",
+    "paragraphs": [
+      "Last summer I spent a week in a small village in the mountains. Most of my friends thought I would be bored without the internet, but I wanted to know what real life was like without it.",
+      "The first two days felt strange. I had little to do in the evenings, so I went to bed early and read a few old books from the shelf. Every morning I had breakfast with the family I was staying with. They spoke a local dialect, and I learned a few new words every day.",
+      "By the end of the week, I felt calmer than I had in years. Few things seemed as important as they had before. I still use the internet every day, but I now spend a little time offline each evening, and I don't miss the noise at all."
+    ],
+    "glossary": [
+      { "en": "shelf", "ru": "полка" },
+      { "en": "dialect", "ru": "диалект, говор" },
+      { "en": "calm", "ru": "спокойный" },
+      { "en": "offline", "ru": "офлайн, без интернета" },
+      { "en": "noise", "ru": "шум" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What did most of the author's friends think about her plan?",
+        "options": ["That she would get bored without the internet", "That she would spend too much money", "That she would learn a new dialect"],
+        "answer": 0,
+        "explanation": "В тексте: Most of my friends thought I would be bored without the internet."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Why did the author go to bed early during the first days?",
+        "options": ["She was tired after long walks.", "She had little to do in the evenings.", "The family asked her to save electricity."],
+        "answer": 1,
+        "explanation": "В тексте: I had little to do in the evenings, so I went to bed early..."
+      },
+      {
+        "id": "rq3",
+        "prompt": "How does the author use the internet now?",
+        "options": ["She has given it up completely.", "She only uses it at work.", "She still uses it every day but spends a little time offline each evening."],
+        "answer": 2,
+        "explanation": "В тексте: I still use the internet every day, but I now spend a little time offline each evening..."
+      }
+    ]
+  }
+}

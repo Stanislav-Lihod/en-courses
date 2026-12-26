@@ -1,0 +1,249 @@
+{
+  "id": "b1-u1-l1",
+  "level": "B1",
+  "unitId": "b1-u1",
+  "order": 1,
+  "title": "Present Perfect vs Past Simple",
+  "subtitle": "Когда говорить I saw, а когда I have seen",
+  "description": "Учимся различать Past Simple и Present Perfect: законченное время в прошлом, опыт, результат и незавершённый период, а также for, since и вопросы When did...? / How long have...?",
+  "minutes": 15,
+  "goals": [
+    "Различать законченное время в прошлом (yesterday, last week, in 2020, ago) и незавершённый период",
+    "Употреблять Present Perfect для опыта и результата, когда время не указано",
+    "Правильно использовать for и since и не путать I have worked здесь с I worked там",
+    "Поддерживать разговор вопросами When did...? и How long have...? и избегать типичных ошибок"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "title": "Past Simple: законченное время в прошлом",
+      "ru": "Past Simple описывает действие в законченном отрезке прошлого. Мы знаем или подразумеваем, когда оно произошло: yesterday, last week, in 2020, two days ago. С настоящим такое действие не связано: I saw him yesterday. — Я видел его вчера. Правильные глаголы образуют Past Simple с помощью -ed (worked, moved), неправильные нужно запоминать: see — saw, meet — met, go — went, lose — lost."
+    },
+    {
+      "type": "table",
+      "title": "Что выбрать: Past Simple или Present Perfect?",
+      "columns": ["Ситуация", "Подсказки", "Пример"],
+      "rows": [
+        ["Законченное время в прошлом", "yesterday, last week, in 2020, two days ago", "She moved to London in 2020."],
+        ["Незаконченный период (он ещё идёт)", "today, this morning, this week, this year", "I have written three letters today."],
+        ["Опыт в жизни: когда — неважно", "ever, never, before", "I have never been to Japan."],
+        ["Результат, важный сейчас", "время не указано; часто just, already", "He has lost his phone. (Он сейчас без телефона.)"],
+        ["Началось в прошлом и идёт до сих пор", "for + период, since + точка отсчёта", "I have worked here for five years."]
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Present Perfect, for и since",
+      "ru": "Present Perfect образуется с помощью have или has + третья форма глагола (V3): I have seen, she has gone. Он связывает прошлое с настоящим: нам важен опыт или результат сейчас, а не момент в прошлом. Сравни: I worked there for five years. — Я проработал там пять лет (уже не работаю). I have worked here for five years. — Я работаю здесь уже пять лет (начал в прошлом и продолжаю сейчас). С for указывают отрезок времени (for five years, for a week), а с since — момент, когда всё началось (since 2020, since Monday)."
+    },
+    {
+      "type": "tip",
+      "title": "Как продолжить разговор и типичные ошибки",
+      "ru": "Чтобы узнать о моменте в прошлом, задай вопрос в Past Simple: When did you meet him? — I met him at university. Чтобы узнать, как долго длится ситуация, используй How long + Present Perfect: How long have you known him? — I have known him since 2020. Две частые ошибки: нельзя говорить I have seen him yesterday (нужно I saw him yesterday), нельзя говорить I know him since 2020 (нужно I have known him since 2020 или I met him in 2020)."
+    },
+    {
+      "type": "table",
+      "title": "Вопросы и ответы",
+      "columns": ["Вопрос", "Когда используем", "Пример ответа"],
+      "rows": [
+        ["When did you meet Kate?", "О моменте в прошлом → Past Simple", "I met her in 2015."],
+        ["How long have you known her?", "О длительности до настоящего → Present Perfect", "I have known her for ten years."],
+        ["Have you ever been to Canada?", "Об опыте в жизни → Present Perfect", "Yes, I have. / No, I haven't."],
+        ["Did you like the film?", "О законченном событии → Past Simple", "Yes, I did. / No, I didn't."]
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "I saw him yesterday.", "ru": "Я видел его вчера.", "audio": "b1-u1-l1-ex1" },
+    { "en": "She moved to London in 2020.", "ru": "Она переехала в Лондон в 2020 году.", "audio": "b1-u1-l1-ex2" },
+    { "en": "I have never been to Japan.", "ru": "Я никогда не был в Японии.", "audio": "b1-u1-l1-ex3" },
+    { "en": "We have just finished our homework.", "ru": "Мы только что закончили домашнюю работу.", "audio": "b1-u1-l1-ex4" },
+    { "en": "He has lost his phone.", "ru": "Он потерял телефон.", "audio": "b1-u1-l1-ex5" },
+    { "en": "I have worked here for five years.", "ru": "Я работаю здесь уже пять лет.", "audio": "b1-u1-l1-ex6" },
+    { "en": "I worked there for five years.", "ru": "Я проработал там пять лет.", "audio": "b1-u1-l1-ex7" },
+    { "en": "How long have you known her?", "ru": "Как давно ты её знаешь?", "audio": "b1-u1-l1-ex8" }
+  ],
+  "vocab": [
+    { "id": "yesterday", "en": "yesterday", "ru": "вчера", "audio": "vocab-b1-u1-l1-yesterday" },
+    { "id": "last_week", "en": "last week", "ru": "на прошлой неделе", "audio": "vocab-b1-u1-l1-last_week" },
+    { "id": "ago", "en": "ago", "ru": "тому назад", "audio": "vocab-b1-u1-l1-ago" },
+    { "id": "ever", "en": "ever", "ru": "когда-либо", "audio": "vocab-b1-u1-l1-ever" },
+    { "id": "never", "en": "never", "ru": "никогда", "audio": "vocab-b1-u1-l1-never" },
+    { "id": "before", "en": "before", "ru": "раньше, прежде", "audio": "vocab-b1-u1-l1-before" },
+    { "id": "already", "en": "already", "ru": "уже", "audio": "vocab-b1-u1-l1-already" },
+    { "id": "just", "en": "just", "ru": "только что", "audio": "vocab-b1-u1-l1-just" },
+    { "id": "recently", "en": "recently", "ru": "недавно, в последнее время", "audio": "vocab-b1-u1-l1-recently" },
+    { "id": "since", "en": "since", "ru": "с (какого-то момента)", "audio": "vocab-b1-u1-l1-since" },
+    { "id": "for", "en": "for", "ru": "в течение (какого-то периода)", "audio": "vocab-b1-u1-l1-for" },
+    { "id": "experience", "en": "experience", "ru": "опыт", "audio": "vocab-b1-u1-l1-experience" },
+    { "id": "result", "en": "result", "ru": "результат", "audio": "vocab-b1-u1-l1-result" },
+    { "id": "move", "en": "move", "ru": "переезжать, переезд", "audio": "vocab-b1-u1-l1-move" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "present_perfect_vs_past",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "I ___ him at the conference last week.",
+      "options": ["met", "have met", "meet"],
+      "answer": 0,
+      "explanation": "Last week — законченное время в прошлом, поэтому нужен Past Simple: I met him at the conference last week."
+    },
+    {
+      "kind": "choice",
+      "id": "ex2",
+      "topic": "present_perfect_vs_past",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "She ___ her keys, so she can't open the door.",
+      "options": ["lost", "has lost", "loses"],
+      "answer": 1,
+      "explanation": "Важен результат сейчас: она не может открыть дверь, потому что потеряла ключи. Время не указано, поэтому используем Present Perfect: has lost."
+    },
+    {
+      "kind": "gap",
+      "id": "ex3",
+      "topic": "present_perfect_vs_past",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "She ___ already seen this film.",
+      "answers": ["has", "'s"],
+      "explanation": "She → has; already — маркер Present Perfect (have/has + V3 seen). Можно сократить: She's already seen this film."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "present_perfect_vs_past",
+      "instruction": "Вставь глагол в скобках в правильной форме.",
+      "prompt": "My parents ___ (move) to Madrid in 2019.",
+      "answers": ["moved"],
+      "explanation": "In 2019 — законченное время в прошлом, поэтому Past Simple: moved."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "present_perfect_vs_past",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "How long ___ you known your best friend?",
+      "options": ["did", "do", "have"],
+      "answer": 2,
+      "explanation": "Вопрос о длительности до настоящего: How long + Present Perfect. После you нужен have: How long have you known your best friend?"
+    },
+    {
+      "kind": "order",
+      "id": "ex6",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["here", "I", "for", "worked", "have", "five", "years"],
+      "answers": ["I have worked here for five years", "I've worked here for five years", "For five years I have worked here", "For five years I've worked here"],
+      "explanation": "Порядок слов: подлежащее → have + V3 → остальное. I have worked here for five years. — Я работаю здесь уже пять лет (и продолжаю)."
+    },
+    {
+      "kind": "order",
+      "id": "ex7",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["to", "went", "last", "We", "Italy", "summer"],
+      "answers": ["We went to Italy last summer", "Last summer we went to Italy"],
+      "explanation": "Last summer — законченное время в прошлом, поэтому Past Simple: We went to Italy last summer. — Мы ездили в Италию прошлым летом."
+    },
+    {
+      "kind": "translate",
+      "id": "ex8",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я никогда не был в Париже.",
+      "answers": ["I have never been to Paris", "I've never been to Paris", "I have never visited Paris", "I've never visited Paris"],
+      "explanation": "Речь об опыте в жизни, время не указано → Present Perfect: I have never been to Paris. Сокращённо: I've never been to Paris."
+    },
+    {
+      "kind": "choice",
+      "id": "ex9",
+      "topic": "present_perfect_vs_past",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "The week isn't over yet. We ___ three new clients this week.",
+      "options": ["signed", "have signed", "sign"],
+      "answer": 1,
+      "explanation": "Неделя ещё не закончилась — это незавершённый период, поэтому нужен Present Perfect: have signed. Past Simple signed означал бы, что неделя уже позади."
+    },
+    {
+      "kind": "translate",
+      "id": "ex10",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она переехала в Лондон в 2020 году.",
+      "answers": ["She moved to London in 2020"],
+      "explanation": "In 2020 — законченное время, поэтому Past Simple: She moved to London in 2020."
+    },
+    {
+      "kind": "gap",
+      "id": "ex11",
+      "topic": "present_perfect_vs_past",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "He has lived in Rome ___ 2018.",
+      "answers": ["since"],
+      "explanation": "2018 — точка отсчёта, с которой всё началось, поэтому since: He has lived in Rome since 2018."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u1-l1-listen1",
+      "audioText": "I have worked here for five years.",
+      "options": ["I have lived here for five years.", "I have worked here for five years.", "I worked here two years ago."],
+      "answer": 1,
+      "explanation": "Прозвучало: I have worked here for five years. — Я работаю здесь уже пять лет (и продолжаю работать)."
+    },
+    {
+      "kind": "translate",
+      "id": "ex13",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она знает его с 2020 года.",
+      "answers": ["She has known him since 2020", "She's known him since 2020"],
+      "explanation": "Действие началось в 2020 году и продолжается до сих пор, поэтому Present Perfect: She has known him since 2020. Частая ошибка — She knows him since 2020 — неверна."
+    }
+  ],
+  "reading": {
+    "title": "A Message from an Old Friend",
+    "audio": "b1-u1-l1-reading",
+    "paragraphs": [
+      "Yesterday I received a message from my old friend Kate. We met at university in 2015, and we were best friends for three years. Then she moved to Canada, and we lost touch.",
+      "Kate has had a difficult year. She lost her job in March, and her dog has been ill since then. But something good has happened too: she has just opened a small coffee shop in Toronto!",
+      "She says she has missed our long conversations. I have already bought a ticket — I am flying to Toronto next month. We haven't seen each other for seven years, and I can't wait to meet her again."
+    ],
+    "glossary": [
+      { "en": "receive", "ru": "получать" },
+      { "en": "lose touch", "ru": "потерять связь" },
+      { "en": "conversation", "ru": "разговор" },
+      { "en": "ticket", "ru": "билет" },
+      { "en": "can't wait", "ru": "не могу дождаться" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "When did the writer and Kate meet?",
+        "options": ["At university in 2015", "In Canada three years ago", "At a coffee shop in Toronto"],
+        "answer": 0,
+        "explanation": "В тексте: We met at university in 2015. Это законченное время, поэтому Past Simple."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What has Kate just done?",
+        "options": ["She has found a new job in March", "She has opened a small coffee shop", "She has moved back to her home country"],
+        "answer": 1,
+        "explanation": "В тексте: she has just opened a small coffee shop in Toronto!"
+      },
+      {
+        "id": "rq3",
+        "prompt": "How long haven't they seen each other?",
+        "options": ["For three years", "Since March", "For seven years"],
+        "answer": 2,
+        "explanation": "В тексте: We haven't seen each other for seven years."
+      }
+    ]
+  }
+}

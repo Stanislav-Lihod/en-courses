@@ -1,0 +1,266 @@
+{
+  "id": "b1-u4-l13",
+  "level": "B1",
+  "unitId": "b1-u4",
+  "order": 1,
+  "title": "So и such",
+  "subtitle": "Такие разные усилители: so tired, such a nice day",
+  "description": "Учимся правильно использовать so и such, говорить о количестве с so much/many и such a lot of, а также строить предложения результата с so...that и such...that.",
+  "minutes": 15,
+  "goals": [
+    "Понимать, чем so отличается от such, и выбирать нужное слово",
+    "Правильно строить сочетания so + прилагательное/наречие и such + (a/an) + прилагательное + существительное",
+    "Говорить о количестве: so much/many/little/few и such a lot of",
+    "Строить предложения результата с so...that и such...that"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "So и such — это усилители со значением «такой, так». Выбор между ними зависит от того, что стоит после них. После so ставится только прилагательное или наречие, без существительного: so tired (такой усталый), so quickly (так быстро). После such обязательно нужно существительное, а прилагательное встаёт между such и существительным: such a nice day (такой хороший день), such terrible weather (такая ужасная погода). Если существительное исчисляемое и стоит в единственном числе, после such нужен артикль a/an: such a nice day, such an interesting book. С неисчисляемыми существительными и с множественным числом артикль не ставится: such terrible weather, such nice people."
+    },
+    {
+      "type": "table",
+      "title": "So или such: смотрим, что стоит после",
+      "columns": ["Конструкция", "Что стоит после", "Примеры"],
+      "rows": [
+        ["so + прилагательное / наречие", "прилагательное или наречие, без существительного", "so tired, so slowly, so expensive"],
+        ["such + (a/an) + прилагательное + существительное", "существительное обязательно", "such a nice day, such terrible weather, such nice people"],
+        ["so + much / many / little / few + существительное", "слово количества и существительное", "so much time, so many people, so little money, so few friends"],
+        ["such + a lot of + существительное", "много (разговорный вариант)", "such a lot of work, such a lot of people"]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Если за конструкцией с so или such следует результат, мы присоединяем его союзом that: The coffee was so hot that I couldn't drink it. — Кофе был таким горячим, что я не мог его пить. It was such a cold day that we stayed at home. — Это был такой холодный день, что мы остались дома. В разговорной речи that часто опускают: I was so tired I fell asleep at once. Есть ещё конструкция so + прилагательное + a/an + существительное: so beautiful a day. Она звучит формально и встречается редко; главное — узнавать её и понимать, что по смыслу она равна such a beautiful day. В обычной речи говорите such a beautiful day."
+    },
+    {
+      "type": "table",
+      "title": "Типичные ошибки",
+      "columns": ["Неправильно", "Правильно", "Почему"],
+      "rows": [
+        ["so nice weather", "such nice weather", "weather — неисчисляемое существительное, поэтому нужно such, а артикль a не ставится"],
+        ["such a nice weather", "such nice weather", "с неисчисляемыми существительными артикль a не используется"],
+        ["so a nice day", "such a nice day", "после so не ставится a/an; нужен such + a/an + прилагательное + существительное"],
+        ["such tired", "so tired", "после such должно быть существительное, а tired — прилагательное"],
+        ["so much people", "so many people", "people — исчисляемое существительное во множественном числе, поэтому many, а не much"]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Как выбрать за секунду",
+      "ru": "Посмотрите на слово сразу после усилителя. Если это прилагательное или наречие без существительного — выбирайте so (so tired, so quickly). Если существительное (с прилагательным или без) — выбирайте such (such a day, such terrible weather). Исключение — слова количества: с much, many, little, few используем so (so many people, so little time), а с a lot of — such (such a lot of people). Проверка: после such почти всегда можно найти существительное, а после so — нет: he is such a nice man, но the weather is so nice."
+    }
+  ],
+  "examples": [
+    { "en": "I was so tired after work that I went to bed at nine.", "ru": "Я так устал после работы, что лёг спать в девять.", "audio": "b1-u4-l13-ex1" },
+    { "en": "She speaks English so quickly that I can't understand her.", "ru": "Она говорит по-английски так быстро, что я её не понимаю.", "audio": "b1-u4-l13-ex2" },
+    { "en": "It was such a nice day that we had lunch in the park.", "ru": "День был такой хороший, что мы пообедали в парке.", "audio": "b1-u4-l13-ex3" },
+    { "en": "We had such terrible weather last weekend.", "ru": "В прошлые выходные у нас была такая ужасная погода.", "audio": "b1-u4-l13-ex4" },
+    { "en": "There were so many people at the party!", "ru": "На вечеринке было так много людей!", "audio": "b1-u4-l13-ex5" },
+    { "en": "He has so little free time these days.", "ru": "В последнее время у него так мало свободного времени.", "audio": "b1-u4-l13-ex6" },
+    { "en": "We spent such a lot of money on the trip.", "ru": "Мы потратили так много денег на поездку.", "audio": "b1-u4-l13-ex7" },
+    { "en": "It was so beautiful a day that we stayed outside until evening.", "ru": "Был такой прекрасный день, что мы оставались на улице до вечера.", "audio": "b1-u4-l13-ex8" }
+  ],
+  "vocab": [
+    { "id": "tired", "en": "tired", "ru": "усталый", "audio": "vocab-b1-u4-l13-tired" },
+    { "id": "quickly", "en": "quickly", "ru": "быстро", "audio": "vocab-b1-u4-l13-quickly" },
+    { "id": "nice", "en": "nice", "ru": "хороший, приятный", "audio": "vocab-b1-u4-l13-nice" },
+    { "id": "terrible", "en": "terrible", "ru": "ужасный", "audio": "vocab-b1-u4-l13-terrible" },
+    { "id": "weather", "en": "weather", "ru": "погода", "audio": "vocab-b1-u4-l13-weather" },
+    { "id": "crowded", "en": "crowded", "ru": "людный, переполненный", "audio": "vocab-b1-u4-l13-crowded" },
+    { "id": "expensive", "en": "expensive", "ru": "дорогой (по цене)", "audio": "vocab-b1-u4-l13-expensive" },
+    { "id": "delicious", "en": "delicious", "ru": "очень вкусный", "audio": "vocab-b1-u4-l13-delicious" },
+    { "id": "noisy", "en": "noisy", "ru": "шумный", "audio": "vocab-b1-u4-l13-noisy" },
+    { "id": "boring", "en": "boring", "ru": "скучный", "audio": "vocab-b1-u4-l13-boring" },
+    { "id": "hungry", "en": "hungry", "ru": "голодный", "audio": "vocab-b1-u4-l13-hungry" },
+    { "id": "quiet", "en": "quiet", "ru": "тихий, спокойный", "audio": "vocab-b1-u4-l13-quiet" },
+    { "id": "rainy", "en": "rainy", "ru": "дождливый", "audio": "vocab-b1-u4-l13-rainy" },
+    { "id": "lucky", "en": "lucky", "ru": "везучий, удачливый", "audio": "vocab-b1-u4-l13-lucky" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "so_such",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "The film was ___ boring that I fell asleep.",
+      "options": ["so", "such", "such a"],
+      "answer": 0,
+      "explanation": "Boring — прилагательное, после которого нет существительного, поэтому используем so: so boring that I fell asleep. Such без существительного не ставится."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "so_such",
+      "instruction": "Вставь пропущенное слово или словосочетание.",
+      "prompt": "They were ___ beautiful flowers that we decided to take a photo.",
+      "answers": ["such"],
+      "explanation": "Flowers — исчисляемое существительное во множественном числе, поэтому нужен such без артикля: such beautiful flowers. Слово so здесь не подходит: so ставится перед прилагательным или наречием без существительного, а конструкция so + прилагательное + a/an + существительное возможна только с единственным числом."
+    },
+    {
+      "kind": "order",
+      "id": "ex3",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["The", "coffee", "was", "so", "hot", "that", "I", "couldn't", "drink", "it"],
+      "answers": ["The coffee was so hot that I couldn't drink it", "The coffee was so hot that I could not drink it"],
+      "explanation": "The coffee was so hot that I couldn't drink it. — Кофе был таким горячим, что я не мог его пить. So стоит перед прилагательным hot, а результат присоединяется через that."
+    },
+    {
+      "kind": "choice",
+      "id": "ex4",
+      "topic": "so_such",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "We had ___ weather last weekend.",
+      "options": ["so nice", "such nice", "such a nice"],
+      "answer": 1,
+      "explanation": "Weather — неисчисляемое существительное, поэтому нужен such без артикля: such nice weather. Варианты so nice weather и such a nice weather — типичные ошибки."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "so_such",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "There were ___ many people at the station that we couldn't get on the bus.",
+      "answers": ["so"],
+      "explanation": "Со словами количества many, much, little, few используется so: so many people. Such many people сказать нельзя."
+    },
+    {
+      "kind": "translate",
+      "id": "ex6",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она говорит по-английски так быстро, что я её не понимаю.",
+      "answers": [
+        "She speaks English so quickly that I don't understand her",
+        "She speaks English so quickly that I do not understand her",
+        "She speaks English so quickly that I can't understand her",
+        "She speaks English so quickly that I cannot understand her",
+        "She speaks English so fast that I don't understand her",
+        "She speaks English so fast that I do not understand her",
+        "She speaks English so fast that I can't understand her",
+        "She speaks English so fast that I cannot understand her"
+      ],
+      "explanation": "Правильно: She speaks English so quickly that I can't understand her. So стоит перед наречием quickly (существительного нет), а результат присоединяется через that. Вариант so fast тоже верен."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "so_such",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "He has ___ free time that he hardly ever watches TV.",
+      "options": ["such a little", "so few", "so little"],
+      "answer": 2,
+      "explanation": "Time — неисчисляемое существительное, поэтому «так мало» = so little + существительное: so little free time. So few используется с исчисляемыми во множественном числе."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u4-l13-listen1",
+      "audioText": "It was such a cold day that we stayed at home.",
+      "options": [
+        "It was so cold a day that we went to the park.",
+        "It was such a cold day that we stayed at home.",
+        "It was such cold weather that we stayed at home."
+      ],
+      "answer": 1,
+      "explanation": "It was such a cold day that we stayed at home. — Это был такой холодный день, что мы остались дома. Day — исчисляемое, поэтому such a cold day; в аудио говорится, что они остались дома, а не пошли в парк."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "so_such",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "We spent ___ a lot of money on the new flat.",
+      "answers": ["such"],
+      "explanation": "Устойчивое сочетание such a lot of + существительное: such a lot of money. So a lot of сказать нельзя."
+    },
+    {
+      "kind": "choice",
+      "id": "ex10",
+      "topic": "so_such",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "___ beautiful a day is rare in November.",
+      "options": ["Such", "Such a", "So"],
+      "answer": 2,
+      "explanation": "Конструкция so + прилагательное + a/an + существительное (so beautiful a day) — формальный вариант сочетания such a beautiful day. Она редкая, но её нужно узнавать. С such артикль a стоял бы перед прилагательным, а не после него."
+    },
+    {
+      "kind": "order",
+      "id": "ex11",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["It", "was", "such", "a", "noisy", "party", "that", "we", "left", "early"],
+      "answers": ["It was such a noisy party that we left early"],
+      "explanation": "It was such a noisy party that we left early. — Это была такая шумная вечеринка, что мы ушли рано. Such + a + прилагательное + существительное; результат присоединяется через that."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "so_such",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "There are ___ few tickets left that we should book now.",
+      "options": ["so", "such", "such a"],
+      "answer": 0,
+      "explanation": "Few — слово количества, поэтому используется so: so few tickets. Such с few не ставится."
+    },
+    {
+      "kind": "translate",
+      "id": "ex13",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "У нас было так мало времени, что мы не посетили музей.",
+      "answers": [
+        "We had so little time that we didn't visit the museum",
+        "We had so little time that we did not visit the museum",
+        "We had so little time that we couldn't visit the museum",
+        "We had so little time that we could not visit the museum"
+      ],
+      "explanation": "Правильно: We had so little time that we didn't visit the museum. Time — неисчисляемое существительное, поэтому «так мало» = so little + существительное. Вариант couldn't visit тоже подходит по смыслу."
+    }
+  ],
+  "reading": {
+    "title": "Such a Long Day",
+    "audio": "b1-u4-l13-reading",
+    "paragraphs": [
+      "Last Saturday was my sister's birthday. We planned a picnic in the park, but the weather was so terrible that we had to stay at home. It was such a cold and rainy day!",
+      "My sister has so many friends that our small flat was soon crowded. There was such a lot of delicious food on the table, and everyone was so hungry that we started eating at noon. It was a noisy party, but nobody complained.",
+      "In the evening, the rain finally stopped. We were so tired that nobody wanted to go out. We were lucky to have such a quiet and happy evening at home, and we still talk about it."
+    ],
+    "glossary": [
+      { "en": "had to", "ru": "пришлось" },
+      { "en": "noon", "ru": "полдень" },
+      { "en": "complained", "ru": "жаловался" },
+      { "en": "finally", "ru": "наконец" },
+      { "en": "still", "ru": "всё ещё" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Why did the family stay at home?",
+        "options": ["Because it was the sister's birthday", "Because the weather was terrible", "Because their flat was too small"],
+        "answer": 1,
+        "explanation": "В тексте: the weather was so terrible that we had to stay at home."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What happened at noon?",
+        "options": ["The rain finally stopped", "The guests went home", "The family started eating"],
+        "answer": 2,
+        "explanation": "В тексте: everyone was so hungry that we started eating at noon."
+      },
+      {
+        "id": "rq3",
+        "prompt": "How did the family feel in the evening?",
+        "options": ["They were so tired that nobody wanted to go out", "They were bored and wanted to go to the park", "They were hungry and ordered more food"],
+        "answer": 0,
+        "explanation": "В тексте: We were so tired that nobody wanted to go out."
+      }
+    ]
+  }
+}

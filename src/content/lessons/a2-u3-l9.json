@@ -1,0 +1,259 @@
+{
+  "id": "a2-u3-l9",
+  "level": "A2",
+  "unitId": "a2-u3",
+  "order": 1,
+  "title": "Passive Voice: настоящее и прошедшее",
+  "subtitle": "Говорим о действии, а не о том, кто его выполняет",
+  "description": "Научимся строить пассивные конструкции в Present Simple и Past Simple: be + V3, агент с предлогом by, вопросы и отрицания.",
+  "minutes": 13,
+  "goals": [
+    "Понимать, зачем нужен пассив и чем он отличается от актива",
+    "Строить Present Simple Passive (is/are made) и Past Simple Passive (was/were built)",
+    "Задавать вопросы и строить отрицания в пассиве",
+    "Использовать by + агент, когда исполнитель важен, и избегать типичных ошибок"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Пассивный залог (Passive Voice) нужен, когда мы хотим поставить в центр внимания действие или объект, а не того, кто его выполняет. Сравни: «Рабочие строят дом» (актив: важен тот, кто строит) и «Дом строится» (пассив: важно, что происходит с домом). По-русски пассив часто переводится глаголом с частицей -ся или неопределённо-личным предложением: English is spoken all over the world. — На английском говорят по всему миру. This bridge was built in 1900. — Этот мост был построен в 1900 году."
+    },
+    {
+      "type": "table",
+      "title": "Формула пассива: be + V3",
+      "columns": ["Форма", "Как строится", "Пример"],
+      "rows": [
+        ["Present Simple Passive", "am / is / are + V3", "The room is cleaned every day. — Комнату убирают каждый день."],
+        ["Past Simple Passive", "was / were + V3", "The house was built in 1990. — Дом был построен в 1990 году."],
+        ["Отрицание", "isn't / aren't / wasn't / weren't + V3", "The letter wasn't sent. — Письмо не отправили."],
+        ["Вопрос", "Is / Are / Was / Were + подлежащее + V3?", "Was the film made in Italy? — Фильм сняли в Италии?"],
+        ["Исполнитель (агент)", "be + V3 + by + кто/что", "The novel was written by Tolstoy. — Роман был написан Толстым."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Три формы глагола: V1, V2 и V3",
+      "columns": ["V1 (инфинитив)", "V2 (Past Simple)", "V3 (Past Participle)"],
+      "rows": [
+        ["write — писать", "wrote", "written"],
+        ["build — строить", "built", "built"],
+        ["make — делать", "made", "made"],
+        ["speak — говорить", "spoke", "spoken"],
+        ["break — ломать", "broke", "broken"],
+        ["send — отправлять", "sent", "sent"],
+        ["clean — убирать", "cleaned", "cleaned"]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Время в пассиве определяется формой глагола be: is / are — настоящее (Present Simple Passive), was / were — прошедшее (Past Simple Passive). Смысловой глагол всегда стоит в третьей форме (V3): правильные глаголы получают окончание -ed (cleaned, opened), неправильные нужно запоминать (written, built, made). Глагол be согласуется с подлежащим: It is made — They are made; It was made — They were made. Агент действия с предлогом by добавляется только тогда, когда он важен для смысла: The window was broken by Tom. — Окно разбил Том. Если исполнитель неизвестен, неважен или очевиден, мы его опускаем: The window was broken. — Окно разбито (неважно кем)."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Забыли глагол be: «The house built in 1990» — неверно, правильно The house was built in 1990. 2) Поставили V2 вместо V3: «The book was wrote» — неверно, правильно The book was written. 3) Перепутали время: «The museum is opened in 1950» — неверно, правильно The museum was opened in 1950. 4) Согласовали глагол с исполнителем: «These cars is made in Japan» — неверно, правильно These cars are made in Japan: be согласуется с подлежащим (cars), поэтому нужен are, а не is."
+    }
+  ],
+  "examples": [
+    { "en": "English is spoken in many countries.", "ru": "На английском говорят во многих странах.", "audio": "a2-u3-l9-ex1" },
+    { "en": "This bridge was built in 1920.", "ru": "Этот мост был построен в 1920 году.", "audio": "a2-u3-l9-ex2" },
+    { "en": "The rooms are cleaned every morning.", "ru": "Комнаты убирают каждое утро.", "audio": "a2-u3-l9-ex3" },
+    { "en": "The window was broken by the boys.", "ru": "Окно разбили мальчики.", "audio": "a2-u3-l9-ex4" },
+    { "en": "The letter wasn't sent yesterday.", "ru": "Письмо не отправили вчера.", "audio": "a2-u3-l9-ex5" },
+    { "en": "Was this film made in France?", "ru": "Этот фильм сняли во Франции?", "audio": "a2-u3-l9-ex6" },
+    { "en": "The novel was written by a famous writer.", "ru": "Роман был написан известным писателем.", "audio": "a2-u3-l9-ex7" },
+    { "en": "These cars are made in Japan.", "ru": "Эти машины производят в Японии.", "audio": "a2-u3-l9-ex8" }
+  ],
+  "vocab": [
+    { "id": "build", "en": "build", "ru": "строить", "audio": "vocab-a2-u3-l9-build" },
+    { "id": "write", "en": "write", "ru": "писать", "audio": "vocab-a2-u3-l9-write" },
+    { "id": "make", "en": "make", "ru": "делать, производить", "audio": "vocab-a2-u3-l9-make" },
+    { "id": "speak", "en": "speak", "ru": "говорить (на языке)", "audio": "vocab-a2-u3-l9-speak" },
+    { "id": "invent", "en": "invent", "ru": "изобретать", "audio": "vocab-a2-u3-l9-invent" },
+    { "id": "discover", "en": "discover", "ru": "открывать, обнаруживать", "audio": "vocab-a2-u3-l9-discover" },
+    { "id": "grow", "en": "grow", "ru": "выращивать", "audio": "vocab-a2-u3-l9-grow" },
+    { "id": "clean", "en": "clean", "ru": "убирать, чистить", "audio": "vocab-a2-u3-l9-clean" },
+    { "id": "break", "en": "break", "ru": "ломать, разбивать", "audio": "vocab-a2-u3-l9-break" },
+    { "id": "send", "en": "send", "ru": "отправлять", "audio": "vocab-a2-u3-l9-send" },
+    { "id": "famous", "en": "famous", "ru": "известный", "audio": "vocab-a2-u3-l9-famous" },
+    { "id": "by", "en": "by", "ru": "кем-то (исполнитель действия в пассиве)", "audio": "vocab-a2-u3-l9-by" },
+    { "id": "all_over_the_world", "en": "all over the world", "ru": "по всему миру", "audio": "vocab-a2-u3-l9-all_over_the_world" },
+    { "id": "every_day", "en": "every day", "ru": "каждый день", "audio": "vocab-a2-u3-l9-every_day" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "passive",
+      "instruction": "Выбери правильную форму пассива.",
+      "prompt": "This book ___ in 2010.",
+      "options": ["wrote", "was written", "were written"],
+      "answer": 1,
+      "explanation": "Past Simple Passive: was + V3 written. Книга (this book) — единственное число, а wrote — это V2 (Past Simple), а не V3."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "passive",
+      "instruction": "Вставь пропущенное слово (форму глагола be).",
+      "prompt": "English ___ spoken all over the world.",
+      "answers": ["is"],
+      "explanation": "Present Simple Passive: English (единственное число) + is + V3 spoken. В настоящем времени используем is/are, а не was/were."
+    },
+    {
+      "kind": "order",
+      "id": "ex3",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["the", "built", "house", "in", "was", "1990"],
+      "answers": ["The house was built in 1990"],
+      "explanation": "The house was built in 1990. Схема пассива: подлежащее + was + V3 (built) + in 1990."
+    },
+    {
+      "kind": "choice",
+      "id": "ex4",
+      "topic": "passive",
+      "instruction": "Выбери правильную форму пассива.",
+      "prompt": "These cars ___ in Japan.",
+      "options": ["are made", "is made", "made"],
+      "answer": 0,
+      "explanation": "Подлежащее these cars — множественное число, время настоящее (Present Simple Passive): are + V3 made. Форма made без be — ошибка."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "passive",
+      "instruction": "Вставь глагол в правильной форме.",
+      "prompt": "The letter was ___ by my brother. (write)",
+      "answers": ["written"],
+      "explanation": "После was в пассиве нужна третья форма (V3): write — wrote — written. Форма wrote (V2) здесь неверна."
+    },
+    {
+      "kind": "translate",
+      "id": "ex6",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя пассивный залог.",
+      "promptRu": "Этот мост был построен в 1920 году.",
+      "answers": ["This bridge was built in 1920"],
+      "explanation": "This bridge was built in 1920. Past Simple Passive: was (единственное число) + built (V3) + in 1920."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a2-u3-l9-listen1",
+      "audioText": "The window was broken by the boys.",
+      "options": [
+        "The window is broken by the boys.",
+        "The boys broke the window.",
+        "The window was broken by the boys."
+      ],
+      "answer": 2,
+      "explanation": "The window was broken by the boys. — Окно разбили мальчики. В записи звучит пассив в прошедшем времени (was broken), а не настоящее время (is broken) и не актив (The boys broke the window)."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "passive",
+      "instruction": "Выбери правильную форму пассива.",
+      "prompt": "Was this film ___ in France?",
+      "options": ["make", "makes", "made"],
+      "answer": 2,
+      "explanation": "Вопрос в Past Simple Passive строится так: Was + подлежащее + V3. Нужна третья форма made: Was this film made in France? — Этот фильм сняли во Франции?"
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "passive",
+      "instruction": "Вставь пропущенное слово (форму глагола be).",
+      "prompt": "These oranges ___ grown in Spain.",
+      "answers": ["are"],
+      "explanation": "Present Simple Passive с подлежащим во множественном числе (these oranges): are + V3 grown."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь вопрос из слов.",
+      "prompt": "Составь вопрос.",
+      "tokens": ["opened", "1950", "the", "was", "museum", "in"],
+      "answers": ["Was the museum opened in 1950?", "Was the museum opened in 1950"],
+      "explanation": "Вопрос в Past Simple Passive: Was + подлежащее (the museum) + V3 (opened) + in 1950? В вопросе was стоит перед подлежащим."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя пассивный залог.",
+      "promptRu": "Роман был написан известным писателем.",
+      "answers": ["The novel was written by a famous writer"],
+      "explanation": "The novel was written by a famous writer. Past Simple Passive: was + V3 written; исполнитель важен, поэтому добавляем by + агент."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "passive",
+      "instruction": "Выбери правильную форму пассива.",
+      "prompt": "The dinner ___ by my mother yesterday.",
+      "options": ["was cooked", "were cooked", "is cooked"],
+      "answer": 0,
+      "explanation": "Слово yesterday указывает на прошедшее время, dinner — единственное число: was + V3 cooked. Were cooked не подходит для единственного числа, is cooked — настоящее время."
+    },
+    {
+      "kind": "translate",
+      "id": "ex13",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя пассивный залог.",
+      "promptRu": "Письмо не отправили вчера.",
+      "answers": ["The letter wasn't sent yesterday", "The letter was not sent yesterday"],
+      "explanation": "The letter wasn't sent yesterday. Отрицание в Past Simple Passive: was not (wasn't) + V3 sent. Исполнитель неважен, поэтому by не нужен."
+    }
+  ],
+  "reading": {
+    "title": "My Small Town",
+    "audio": "a2-u3-l9-reading",
+    "paragraphs": [
+      "My town is small, but it has a long history. It was founded more than three hundred years ago. The first houses were built near the river.",
+      "Today, many old buildings are protected. The local museum is visited by thousands of tourists every year. Its most famous painting was painted by a local artist in 1815.",
+      "A new bridge was opened last month. It was designed by a young engineer from our town. Now the bridge is used by people every day.",
+      "Every summer, a big festival is organized in the main square. Music is played, and traditional food is cooked. I love my town!"
+    ],
+    "glossary": [
+      { "en": "founded", "ru": "основанный (be founded — быть основанным)" },
+      { "en": "protect", "ru": "охранять, защищать" },
+      { "en": "local", "ru": "местный" },
+      { "en": "engineer", "ru": "инженер" },
+      { "en": "main square", "ru": "главная площадь" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Where were the first houses built?",
+        "options": ["Near the river", "In the mountains", "Next to the museum"],
+        "answer": 0,
+        "explanation": "В тексте: The first houses were built near the river."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Who painted the famous painting?",
+        "options": ["A young engineer", "A local artist", "Thousands of tourists"],
+        "answer": 1,
+        "explanation": "В тексте: Its most famous painting was painted by a local artist in 1815. В пассиве исполнитель вводится с помощью by."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What happens every summer?",
+        "options": [
+          "A big festival is organized in the main square.",
+          "A new bridge is opened.",
+          "A famous painting is sold."
+        ],
+        "answer": 0,
+        "explanation": "В тексте: Every summer, a big festival is organized in the main square."
+      }
+    ]
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "id": "a1-u3-l10",
+  "level": "A1",
+  "unitId": "a1-u3",
+  "order": 2,
+  "title": "Past Simple: действия",
+  "subtitle": "Что ты делал вчера: правильные и неправильные глаголы",
+  "description": "Учимся рассказывать о законченных действиях в прошлом: правильные глаголы с -ed, неправильные глаголы, отрицания с didn't и вопросы с Did.",
+  "minutes": 11,
+  "goals": [
+    "Образовывать Past Simple правильных глаголов с помощью -ed и знать правила правописания",
+    "Запомнить 12 неправильных глаголов: went, saw, ate, had и другие",
+    "Строить отрицания с didn't и вопросы с Did, давать краткие ответы",
+    "Использовать указатели yesterday, last night, last week, ago"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Past Simple (простое прошедшее время) рассказывает о законченных действиях в прошлом: что произошло вчера, на прошлой неделе или два дня назад. Форма глагола в утверждении одинакова для всех лиц: I worked, she worked, they worked. Указатели: yesterday (вчера), last night (вчера вечером), last week (на прошлой неделе), two days ago (два дня назад)."
+    },
+    {
+      "type": "table",
+      "title": "Правильные глаголы: как добавить -ed",
+      "columns": ["Правило", "Пример", "Перевод"],
+      "rows": [
+        ["Обычный глагол + -ed", "work → worked", "работать → работал(а)"],
+        ["Глагол на -e + -d", "live → lived", "жить → жил(а)"],
+        ["Согласная + y → -ied", "study → studied", "учиться → учился"],
+        ["Короткий слог, удваиваем согласную", "stop → stopped", "останавливаться → остановился"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Неправильные глаголы: запомните!",
+      "columns": ["Начальная форма", "Past Simple", "Перевод"],
+      "rows": [
+        ["go", "went", "идти, ехать"],
+        ["see", "saw", "видеть"],
+        ["eat", "ate", "есть, кушать"],
+        ["have", "had", "иметь"],
+        ["do", "did", "делать"],
+        ["come", "came", "приходить"],
+        ["buy", "bought", "покупать"],
+        ["get", "got", "получать, добираться"],
+        ["make", "made", "делать, создавать"],
+        ["take", "took", "брать"],
+        ["say", "said", "говорить, сказать"],
+        ["give", "gave", "давать"]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Отрицание и вопрос. В отрицании перед смысловым глаголом ставим didn't (did not), а сам глагол возвращаем в начальную форму: I went → I didn't go. I didn't go to work yesterday. В вопросе did ставится перед подлежащим, а глагол снова стоит в начальной форме: Did you go to school yesterday? — Yes, I did. / No, I didn't. Глагол did работает со всеми лицами: Did he see...? Did they buy...?"
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "Не добавляйте -ed после didn't: I didn't went ✗ → I didn't go ✓. В вопросе с did глагол тоже в начальной форме: Did you saw...? ✗ → Did you see...? ✓. Не образуйте Past Simple неправильных глаголов с помощью -ed: goed ✗ → went ✓, buyed ✗ → bought ✓. С глаголом was / were вспомогательный did не нужен: Was he at home? ✓, Did he was at home? ✗. Слово ago ставится после слов: two days ago, a week ago."
+    }
+  ],
+  "examples": [
+    { "en": "I worked at home yesterday.", "ru": "Вчера я работал дома.", "audio": "a1-u3-l10-ex1" },
+    { "en": "We lived in Moscow two years ago.", "ru": "Мы жили в Москве два года назад.", "audio": "a1-u3-l10-ex2" },
+    { "en": "She studied English yesterday.", "ru": "Вчера она учила английский.", "audio": "a1-u3-l10-ex3" },
+    { "en": "He went to London last week.", "ru": "На прошлой неделе он ездил в Лондон.", "audio": "a1-u3-l10-ex4" },
+    { "en": "We ate pizza last night.", "ru": "Вчера вечером мы ели пиццу.", "audio": "a1-u3-l10-ex5" },
+    { "en": "I didn't see Tom yesterday.", "ru": "Вчера я не видел Тома.", "audio": "a1-u3-l10-ex6" },
+    { "en": "Did you go to school yesterday?", "ru": "Ты вчера ходил в школу?", "audio": "a1-u3-l10-ex7" },
+    { "en": "Yes, I did.", "ru": "Да, ходил.", "audio": "a1-u3-l10-ex8" }
+  ],
+  "vocab": [
+    { "id": "yesterday", "en": "yesterday", "ru": "вчера", "audio": "vocab-a1-u3-l10-yesterday" },
+    { "id": "ago", "en": "ago", "ru": "назад (тому назад)", "audio": "vocab-a1-u3-l10-ago" },
+    { "id": "last_week", "en": "last week", "ru": "на прошлой неделе", "audio": "vocab-a1-u3-l10-last_week" },
+    { "id": "work", "en": "work", "ru": "работать", "audio": "vocab-a1-u3-l10-work" },
+    { "id": "live", "en": "live", "ru": "жить", "audio": "vocab-a1-u3-l10-live" },
+    { "id": "stop", "en": "stop", "ru": "останавливаться, прекращать", "audio": "vocab-a1-u3-l10-stop" },
+    { "id": "study", "en": "study", "ru": "учиться, изучать", "audio": "vocab-a1-u3-l10-study" },
+    { "id": "go", "en": "go", "ru": "идти, ехать", "audio": "vocab-a1-u3-l10-go" },
+    { "id": "see", "en": "see", "ru": "видеть", "audio": "vocab-a1-u3-l10-see" },
+    { "id": "eat", "en": "eat", "ru": "есть, кушать", "audio": "vocab-a1-u3-l10-eat" },
+    { "id": "have", "en": "have", "ru": "иметь", "audio": "vocab-a1-u3-l10-have" },
+    { "id": "do", "en": "do", "ru": "делать", "audio": "vocab-a1-u3-l10-do" },
+    { "id": "buy", "en": "buy", "ru": "покупать", "audio": "vocab-a1-u3-l10-buy" },
+    { "id": "say", "en": "say", "ru": "говорить, сказать", "audio": "vocab-a1-u3-l10-say" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "past_simple",
+      "instruction": "Выбери правильную форму глагола в Past Simple.",
+      "prompt": "Yesterday I ___ at home.",
+      "options": ["worked", "works", "work"],
+      "answer": 0,
+      "explanation": "Yesterday — указатель прошедшего времени. Правильный глагол work образует Past Simple с помощью -ed: I worked at home yesterday."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "past_simple",
+      "instruction": "Вставь глагол study в форме Past Simple.",
+      "prompt": "She ___ English yesterday.",
+      "answers": ["studied"],
+      "explanation": "У глагола study перед y стоит согласная d, поэтому y меняется на i и добавляется -ed: study → studied. She studied English yesterday."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "past_simple",
+      "instruction": "Выбери правильную форму глагола в Past Simple.",
+      "prompt": "He ___ to school last week.",
+      "options": ["go", "went", "goed"],
+      "answer": 1,
+      "explanation": "Go — неправильный глагол, его форма Past Simple — went. Формы goed не существует: He went to school last week."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "past_simple",
+      "instruction": "Вставь глагол eat в форме Past Simple.",
+      "prompt": "We ___ pizza last night.",
+      "answers": ["ate"],
+      "explanation": "Eat — неправильный глагол: eat → ate. Last night — указатель прошлого: We ate pizza last night."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "past_simple",
+      "instruction": "Выбери правильный вариант отрицания.",
+      "prompt": "She ___ go to work yesterday.",
+      "options": ["didn't", "wasn't", "don't"],
+      "answer": 0,
+      "explanation": "Перед смысловым глаголом go в прошлом ставим didn't: She didn't go to work yesterday. Wasn't используется без смыслового глагола: She wasn't at work."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "past_simple",
+      "instruction": "Выбери правильный вариант отрицания.",
+      "prompt": "They ___ a new car last week.",
+      "options": ["didn't bought", "not bought", "didn't buy"],
+      "answer": 2,
+      "explanation": "После didn't глагол возвращается в начальную форму: didn't buy (не didn't bought). They didn't buy a new car last week."
+    },
+    {
+      "kind": "gap",
+      "id": "ex7",
+      "topic": "past_simple",
+      "instruction": "Вставь пропущенное слово в краткий ответ.",
+      "prompt": "— Did you see Anna yesterday? — Yes, I ___.",
+      "answers": ["did"],
+      "explanation": "Вопрос начинается с Did, поэтому краткий утвердительный ответ: Yes, I did."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "past_simple",
+      "instruction": "Выбери правильное слово для вопроса.",
+      "prompt": "___ you go to the park yesterday?",
+      "options": ["Were", "Did", "Was"],
+      "answer": 1,
+      "explanation": "Смысловой глагол go стоит в начальной форме, значит, вопрос строится с Did: Did you go to the park yesterday? Was / were используются только с глаголом to be."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["worked", "She", "at", "home", "yesterday"],
+      "answers": ["She worked at home yesterday"],
+      "explanation": "Порядок слов: подлежащее → глагол в Past Simple → место → время. She worked at home yesterday. — Вчера она работала дома."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["didn't", "We", "eat", "at", "school"],
+      "answers": ["We didn't eat at school"],
+      "explanation": "Отрицание: подлежащее → didn't → глагол в начальной форме → остальное. We didn't eat at school. — Мы не ели в школе."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Вчера я ходил в школу.",
+      "answers": ["I went to school yesterday", "Yesterday I went to school"],
+      "explanation": "Go — неправильный глагол, Past Simple — went. «Ходить в школу» — go to school, без артикля: I went to school yesterday."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она не купила машину.",
+      "answers": ["She didn't buy a car", "She did not buy a car", "She didn't buy the car", "She did not buy the car"],
+      "explanation": "Отрицание в Past Simple: didn't + начальная форма buy (не bought): She didn't buy a car."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a1-u3-l10-listen1",
+      "audioText": "We went to the park yesterday.",
+      "options": ["We go to the park every day.", "We were at the park yesterday.", "We went to the park yesterday."],
+      "answer": 2,
+      "explanation": "Прозвучало: We went to the park yesterday. — Вчера мы ходили в парк. We were at the park — «мы были в парке», а We go to the park every day — Present Simple и «каждый день»."
+    }
+  ],
+  "reading": {
+    "title": "My weekend",
+    "audio": "a1-u3-l10-reading",
+    "paragraphs": [
+      "Last Saturday I visited my grandmother. We cooked dinner together. I helped her in the kitchen.",
+      "After dinner we watched a film and ate cake. Then I said goodbye and went home.",
+      "On Sunday I didn't go to school. I studied English and worked at home. It was a good weekend."
+    ],
+    "glossary": [
+      { "en": "visit", "ru": "навещать, гостить" },
+      { "en": "grandmother", "ru": "бабушка" },
+      { "en": "dinner", "ru": "ужин" },
+      { "en": "together", "ru": "вместе" },
+      { "en": "goodbye", "ru": "до свидания" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What did she do last Saturday?",
+        "options": ["She visited her grandmother.", "She went to school.", "She studied English."],
+        "answer": 0,
+        "explanation": "В тексте: Last Saturday I visited my grandmother. — В прошлую субботу она навестила бабушку."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What did they eat after dinner?",
+        "options": ["Pizza", "Cake", "Apples"],
+        "answer": 1,
+        "explanation": "В тексте: After dinner we watched a film and ate cake. — После ужина они ели торт."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Did she go to school on Sunday?",
+        "options": ["Yes, she did.", "No, she didn't.", "Yes, she was."],
+        "answer": 1,
+        "explanation": "В тексте: On Sunday I didn't go to school. — В воскресенье она не ходила в школу, поэтому No, she didn't."
+      }
+    ]
+  }
+}

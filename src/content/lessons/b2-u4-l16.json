@@ -1,0 +1,263 @@
+{
+  "id": "b2-u4-l16",
+  "level": "B2",
+  "unitId": "b2-u4",
+  "order": 4,
+  "title": "Лексика B2: коллокации и устойчивые выражения",
+  "subtitle": "Говорим естественно: find a solution, meet a deadline, take responsibility",
+  "description": "Осваиваем устойчивые словосочетания уровня B2 (find a solution, launch a product, meet a deadline, raise awareness, bridge the gap и другие) и глаголы с предлогами (depend on, result in, benefit from, insist on, object to), учимся различать формальный и нейтральный регистр.",
+  "minutes": 16,
+  "goals": [
+    "Усвоить 16 устойчивых коллокаций уровня B2 и употреблять их в правильном контексте",
+    "Правильно использовать глаголы с предлогами depend on, result in, benefit from, insist on, object to",
+    "Различать формальный и нейтральный регистр и подбирать подходящий вариант",
+    "Избегать типичных ошибок словоупотребления (do a conclusion, depend of, object against и другие)"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Коллокация (collocation) — это устойчивое словосочетание, в котором слова привычно употребляются вместе: make progress, draw a conclusion, meet a deadline. Русскоязычные учащиеся часто переводят такие сочетания пословно и говорят do progress или make attention, поэтому коллокации лучше учить целиком: глагол + существительное + предлог. Выбор глагола здесь часто нелогичен: мы говорим make progress, но take responsibility, pay attention, draw a conclusion, meet a deadline, raise awareness. Отдельная группа — глаголы с фиксированными предлогами: depend on, result in, benefit from, insist on, object to. Важен и регистр. Формальные, книжные варианты уместны в отчёте, статье, официальном письме: find a solution (to a problem), be satisfied with, draw a conclusion, come to an agreement, take into account, object to, put pressure on, bridge the gap, raise awareness. В непринуждённом разговоре им часто соответствуют более простые выражения: sort out a problem, be happy with, make a deal, think about, be against. Коллокации meet a deadline, make progress, take responsibility, pay attention to, take advantage of, play a key role, make a difference, launch a product звучат естественно и в нейтральной, и в деловой речи."
+    },
+    {
+      "type": "table",
+      "title": "Коллокации B2: глагол + существительное",
+      "columns": ["Коллокация", "Значение", "Пример"],
+      "rows": [
+        ["find a solution (to)", "находить решение (проблемы)", "We need to find a solution to this problem. — Нам нужно найти решение этой проблемы."],
+        ["launch a product", "выпускать продукт на рынок, запускать", "The company plans to launch a new product in May. — Компания планирует выпустить новый продукт в мае."],
+        ["be satisfied with", "быть довольным чем-либо", "Are you satisfied with the service? — Вы довольны обслуживанием?"],
+        ["make progress", "делать успехи, прогрессировать", "She has made great progress in English. — Она добилась больших успехов в английском."],
+        ["take responsibility (for)", "брать на себя ответственность (за)", "Everyone should take responsibility for their own actions. — Каждый должен нести ответственность за свои поступки."],
+        ["pay attention to", "обращать внимание на", "Please pay attention to the details. — Пожалуйста, обращайте внимание на детали."],
+        ["draw a conclusion", "делать вывод", "Before we draw a conclusion, let's look at all the facts. — Прежде чем делать вывод, давайте посмотрим на все факты."],
+        ["meet a deadline", "уложиться в срок, сдать работу вовремя", "We must meet the deadline, or the client will cancel the contract. — Мы должны уложиться в срок, иначе клиент расторгнет контракт."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Коллокации B2: продолжаем",
+      "columns": ["Коллокация", "Значение", "Пример"],
+      "rows": [
+        ["raise awareness (of)", "повышать осведомлённость, привлекать внимание (к проблеме)", "The campaign aims to raise awareness of mental health issues. — Кампания направлена на повышение осведомлённости о проблемах психического здоровья."],
+        ["bridge the gap (between)", "сокращать разрыв, преодолевать барьер (между)", "The scheme aims to bridge the gap between school and work. — Программа призвана сократить разрыв между школой и работой."],
+        ["take advantage of", "воспользоваться (возможностью, ситуацией)", "Students can take advantage of free language courses. — Студенты могут воспользоваться бесплатными языковыми курсами."],
+        ["play a key role (in)", "играть ключевую роль (в)", "She played a key role in the negotiations. — Она сыграла ключевую роль в переговорах."],
+        ["come to an agreement", "прийти к соглашению", "After long talks, the two sides came to an agreement. — После долгих переговоров стороны пришли к соглашению."],
+        ["put pressure on", "оказывать давление на", "The media put pressure on the government to act. — СМИ оказывали давление на правительство, требуя действий."],
+        ["make a difference", "менять ситуацию к лучшему, многое значить", "Small daily changes can make a big difference. — Небольшие ежедневные перемены могут многое изменить."],
+        ["take into account", "принимать во внимание, учитывать", "Good managers take their employees' opinions into account. — Хорошие руководители учитывают мнение сотрудников."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Глаголы с предлогами",
+      "columns": ["Глагол + предлог", "Значение", "Пример"],
+      "rows": [
+        ["depend on", "зависеть от", "Success depends on hard work. — Успех зависит от упорного труда."],
+        ["result in", "приводить к, иметь результатом", "The strike resulted in a serious delay. — Забастовка привела к серьёзной задержке."],
+        ["benefit from", "получать пользу, выгоду от", "Small businesses will benefit from the new tax rules. — Малый бизнес выиграет от новых налоговых правил."],
+        ["insist on", "настаивать на", "She insisted on paying for dinner. — Она настояла на том, чтобы заплатить за ужин."],
+        ["object to", "возражать против, быть против", "Many residents object to the new airport. — Многие жители возражают против нового аэропорта."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки и регистр",
+      "ru": "1) Путают глагол в коллокации: do a conclusion → draw a conclusion; do progress → make progress; make attention → pay attention; make responsibility → take responsibility; rise awareness → raise awareness. 2) Неверный предлог: be satisfied of/from → be satisfied with; depend of/from → depend on; insist to → insist on; object against → object to; benefit of → benefit from. 3) После предлога to в object to и look forward to нужен герундий: I object to smoke → I object to smoking. 4) Result in и result from — не одно и то же: result in = приводить к (The delay resulted in lost sales), result from = быть следствием (The delay resulted from a technical fault). 5) Take into account не может стоять без дополнения: take into account all the facts = take all the facts into account; с местоимением — take it into account. 6) Launch пишется через au: launch a product (не lunch). 7) Регистр: в официальном отчёте уместны come to an agreement, draw a conclusion, take into account, object to, put pressure on; в дружеском разговоре естественнее make a deal, sort out, think about, be against. 8) Pay attention to + существительное или -ing: Pay attention to spelling! Pay attention to checking the details."
+    }
+  ],
+  "examples": [
+    { "en": "We need to find a solution to this problem as soon as possible.", "ru": "Нам нужно как можно скорее найти решение этой проблемы.", "audio": "b2-u4-l16-ex1" },
+    { "en": "The company is planning to launch a new product next month.", "ru": "Компания планирует выпустить на рынок новый продукт в следующем месяце.", "audio": "b2-u4-l16-ex2" },
+    { "en": "Are you satisfied with the service you received?", "ru": "Вы довольны обслуживанием, которое получили?", "audio": "b2-u4-l16-ex3" },
+    { "en": "She has made great progress since she started this course.", "ru": "Она добилась больших успехов с тех пор, как начала этот курс.", "audio": "b2-u4-l16-ex4" },
+    { "en": "Everyone should take responsibility for their own actions.", "ru": "Каждый должен нести ответственность за свои поступки.", "audio": "b2-u4-l16-ex5" },
+    { "en": "Before we draw a conclusion, let's look at all the facts.", "ru": "Прежде чем делать вывод, давайте посмотрим на все факты.", "audio": "b2-u4-l16-ex6" },
+    { "en": "We must meet the deadline, or the client will cancel the contract.", "ru": "Мы должны уложиться в срок, иначе клиент расторгнет контракт.", "audio": "b2-u4-l16-ex7" },
+    { "en": "The campaign aims to raise awareness of mental health issues.", "ru": "Кампания направлена на повышение осведомлённости о проблемах психического здоровья.", "audio": "b2-u4-l16-ex8" }
+  ],
+  "vocab": [
+    { "id": "find_a_solution", "en": "find a solution", "ru": "находить решение (find a solution to a problem)", "audio": "vocab-b2-u4-l16-find_a_solution" },
+    { "id": "launch_a_product", "en": "launch a product", "ru": "выпускать продукт на рынок", "audio": "vocab-b2-u4-l16-launch_a_product" },
+    { "id": "be_satisfied_with", "en": "be satisfied with", "ru": "быть довольным чем-либо", "audio": "vocab-b2-u4-l16-be_satisfied_with" },
+    { "id": "make_progress", "en": "make progress", "ru": "делать успехи, продвигаться вперёд", "audio": "vocab-b2-u4-l16-make_progress" },
+    { "id": "take_responsibility", "en": "take responsibility", "ru": "брать на себя ответственность", "audio": "vocab-b2-u4-l16-take_responsibility" },
+    { "id": "pay_attention_to", "en": "pay attention to", "ru": "обращать внимание на", "audio": "vocab-b2-u4-l16-pay_attention_to" },
+    { "id": "draw_a_conclusion", "en": "draw a conclusion", "ru": "делать вывод", "audio": "vocab-b2-u4-l16-draw_a_conclusion" },
+    { "id": "meet_a_deadline", "en": "meet a deadline", "ru": "уложиться в срок, сдать работу вовремя", "audio": "vocab-b2-u4-l16-meet_a_deadline" },
+    { "id": "raise_awareness", "en": "raise awareness", "ru": "повышать осведомлённость, привлекать внимание (к проблеме)", "audio": "vocab-b2-u4-l16-raise_awareness" },
+    { "id": "bridge_the_gap", "en": "bridge the gap", "ru": "сокращать разрыв, преодолевать барьер", "audio": "vocab-b2-u4-l16-bridge_the_gap" },
+    { "id": "take_advantage_of", "en": "take advantage of", "ru": "воспользоваться (возможностью, ситуацией)", "audio": "vocab-b2-u4-l16-take_advantage_of" },
+    { "id": "play_a_key_role", "en": "play a key role", "ru": "играть ключевую роль", "audio": "vocab-b2-u4-l16-play_a_key_role" },
+    { "id": "come_to_an_agreement", "en": "come to an agreement", "ru": "прийти к соглашению", "audio": "vocab-b2-u4-l16-come_to_an_agreement" },
+    { "id": "make_a_difference", "en": "make a difference", "ru": "менять ситуацию к лучшему, многое значить", "audio": "vocab-b2-u4-l16-make_a_difference" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "vocabulary",
+      "instruction": "Выбери правильный глагол.",
+      "prompt": "The government has promised to ___ awareness of environmental issues among young people.",
+      "options": ["raise", "rise", "arise"],
+      "answer": 0,
+      "explanation": "Raise awareness — устойчивое сочетание «повышать осведомлённость». Raise — переходный глагол («поднимать, повышать») и может иметь дополнение awareness; rise и arise непереходные и дополнения не принимают."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "vocabulary",
+      "instruction": "Вставь пропущенный предлог.",
+      "prompt": "After months of negotiations, the two companies finally came ___ an agreement.",
+      "answers": ["to"],
+      "explanation": "Come to an agreement — «прийти к соглашению»: came to an agreement. After months of negotiations, the two companies finally came to an agreement. — После нескольких месяцев переговоров компании наконец пришли к соглашению."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "vocabulary",
+      "instruction": "Выбери правильный глагол.",
+      "prompt": "We must ___ the deadline, so let's focus on the most urgent tasks.",
+      "options": ["make", "take", "meet"],
+      "answer": 2,
+      "explanation": "Meet a deadline — «уложиться в срок»: We must meet the deadline. — Мы должны уложиться в срок. С глаголами make и take существительное deadline в этом значении не сочетается."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["The", "company", "plans", "to", "launch", "a", "new", "product", "next", "month"],
+      "answers": ["The company plans to launch a new product next month"],
+      "explanation": "Launch a product — «выпустить продукт на рынок»; после plan используется инфинитив с to. The company plans to launch a new product next month. — Компания планирует выпустить на рынок новый продукт в следующем месяце."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "vocabulary",
+      "instruction": "Вставь пропущенный предлог.",
+      "prompt": "Whether we succeed will depend ___ how much effort we put in.",
+      "answers": ["on", "upon"],
+      "explanation": "Depend on (реже upon) — «зависеть от»: depend on how much effort we put in. Whether we succeed will depend on how much effort we put in. — Добьёмся ли мы успеха, будет зависеть от того, сколько усилий мы приложим."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "prepositions",
+      "instruction": "Выбери правильный предлог.",
+      "prompt": "The committee objected ___ the proposal because it was too expensive.",
+      "options": ["against", "to", "for"],
+      "answer": 1,
+      "explanation": "Object to — «возражать против»: object to the proposal. После предлога to может стоять и герундий: object to paying more. Многие по ошибке говорят objected against, но в литературном английском это неверно: нужен только предлог to."
+    },
+    {
+      "kind": "translate",
+      "id": "ex7",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя словосочетание launch a product.",
+      "promptRu": "Компания планирует выпустить на рынок новый продукт в следующем месяце.",
+      "answers": ["The company plans to launch a new product next month", "The company is planning to launch a new product next month"],
+      "explanation": "Правильный ответ: The company plans to launch a new product next month (или The company is planning to launch...). Launch a product — «выпустить продукт на рынок»; после plan используется инфинитив с to."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "vocabulary",
+      "instruction": "Выбери правильный глагол.",
+      "prompt": "Don't ___ a conclusion before you have heard both sides of the story.",
+      "options": ["do", "draw", "make"],
+      "answer": 1,
+      "explanation": "Draw a conclusion — «делать вывод»: Don't draw a conclusion before you have heard both sides of the story. — Не делай выводов, пока не выслушал обе стороны. Глаголы do и make с существительным conclusion в этом значении не употребляются."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "vocabulary",
+      "instruction": "Вставь пропущенное слово (глагол в начальной форме).",
+      "prompt": "The new sports centre should help ___ the gap between young and old residents.",
+      "answers": ["bridge"],
+      "explanation": "Bridge the gap (between) — «сокращать разрыв, преодолевать барьер»: bridge the gap between young and old residents. The new sports centre should help bridge the gap... — Новый спортивный центр должен помочь сократить разрыв между молодёжью и пожилыми жителями."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["You", "should", "take", "all", "the", "facts", "into", "account"],
+      "answers": ["You should take all the facts into account", "You should take into account all the facts"],
+      "explanation": "Take into account — «принимать во внимание, учитывать». Дополнение может стоять после account (take all the facts into account) или после into (take into account all the facts); с местоимением — take it into account. You should take all the facts into account. — Тебе следует принять во внимание все факты."
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u4-l16-listen1",
+      "audioText": "The new manager insisted on checking every report herself.",
+      "options": ["The new manager refused to check any of the reports herself.", "The new manager asked her team to check every report for her.", "The new manager insisted on checking every report herself."],
+      "answer": 2,
+      "explanation": "The new manager insisted on checking every report herself. — Менеджер настояла на том, чтобы проверять каждый отчёт сама. Insist on + -ing (insisted on checking); первый и второй варианты искажают смысл: она не отказывалась и не перепоручала проверку команде."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя словосочетание play a key role.",
+      "promptRu": "Она играет ключевую роль в успехе нашей команды.",
+      "answers": ["She plays a key role in the success of our team", "She plays a key role in our team's success", "She is playing a key role in the success of our team", "She is playing a key role in our team's success"],
+      "explanation": "Правильный ответ: She plays a key role in the success of our team (или ...in our team's success). Play a key role in — «играть ключевую роль в чём-либо»; после in ставится существительное или герундий."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "vocabulary",
+      "instruction": "Выбери правильный глагол.",
+      "prompt": "Since she joined the course, she has ___ real progress in English.",
+      "options": ["made", "done", "taken"],
+      "answer": 0,
+      "explanation": "Make progress — «делать успехи»: has made real progress. Do и take с progress в этом значении не употребляются. Since she joined the course, she has made real progress in English. — С тех пор как она записалась на курс, она добилась реальных успехов в английском."
+    }
+  ],
+  "reading": {
+    "title": "The Village Library",
+    "audio": "b2-u4-l16-reading",
+    "paragraphs": [
+      "When the council announced that the village library would close, few people expected anything to change. Most residents were satisfied with the convenience of online shopping and paid little attention to the old building on the high street.",
+      "Then a retired teacher decided to take action. She launched a campaign to raise awareness of what the library actually offered: free internet access, homework clubs and a warm place for elderly people to spend the day. “We must bridge the gap between the generations,” she insisted.",
+      "Volunteers came forward, and after months of talks the council came to an agreement with the community. The library is now run by residents, and it has made a real difference. Not only did it survive, but it has also become the heart of the village."
+    ],
+    "glossary": [
+      { "en": "council", "ru": "местный совет" },
+      { "en": "resident", "ru": "житель" },
+      { "en": "launch a campaign", "ru": "начать кампанию" },
+      { "en": "awareness", "ru": "осведомлённость" },
+      { "en": "come to an agreement", "ru": "прийти к соглашению" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Why did most residents pay little attention to the library at first?",
+        "options": ["They were happy with the convenience of online shopping", "They thought the building was too old to repair", "They had never borrowed a book in their lives"],
+        "answer": 0,
+        "explanation": "В тексте: Most residents were satisfied with the convenience of online shopping and paid little attention to the old building."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What did the retired teacher want to achieve with her campaign?",
+        "options": ["To sell the library building to a local business", "To raise awareness of the library's real value to the community", "To replace the library with an online service"],
+        "answer": 1,
+        "explanation": "В тексте: She launched a campaign to raise awareness of what the library actually offered."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What was the final result of the campaign?",
+        "options": ["The library was closed and turned into a café", "The council took over the library from the volunteers", "The library survived and became the heart of the village"],
+        "answer": 2,
+        "explanation": "В тексте: The library is now run by residents... Not only did it survive, but it has also become the heart of the village."
+      }
+    ]
+  }
+}

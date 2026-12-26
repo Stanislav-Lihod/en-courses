@@ -1,0 +1,249 @@
+{
+  "id": "b2-u3-l9",
+  "level": "B2",
+  "unitId": "b2-u3",
+  "order": 1,
+  "title": "Gerund и infinitive: тонкости",
+  "subtitle": "Когда -ing и to + глагол меняют смысл предложения",
+  "description": "Разбираем глаголы, после которых герундий и инфинитив дают разный смысл: remember, forget, regret, stop, try и need, а также be used to, каузативные make / let / have и глаголы восприятия see / hear.",
+  "minutes": 16,
+  "goals": [
+    "Понимать разницу между remember, forget, regret, stop и try с герундием и инфинитивом",
+    "Употреблять need + -ing для пассивного значения и не путать be used to + -ing с used to + инфинитив",
+    "Строить конструкции make / let / have somebody do и see / hear somebody do или doing",
+    "Замечать и исправлять типичные ошибки: regret to saying, I'm used to get up, make me to wait"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "После некоторых глаголов можно поставить и герундий (-ing), и инфинитив (to + глагол), но смысл фразы при этом меняется. Remember + -ing «смотрит назад», в прошлое: I clearly remember locking the door. — Я отчётливо помню, что запер дверь. Remember + to do, наоборот, направлено в будущее: не забыть сделать то, что нужно: Please remember to lock the door. — Пожалуйста, не забудь запереть дверь. С forget всё так же, только со значением «забыть»: I'll never forget seeing the sea for the first time. — Я никогда не забуду, как впервые увидел море. Don't forget to take your keys. — Не забудь взять ключи. Regret + -ing означает «сожалеть о том, что уже сделано»: I regret saying that. — Сожалею, что это сказал. А regret + to say / to inform / to tell you — это вежливая формула для сообщения неприятной новости: We regret to inform you that the flight is delayed. — С сожалением сообщаем, что рейс задержан."
+    },
+    {
+      "type": "text",
+      "ru": "Stop + -ing — перестать делать то, что делал: He stopped smoking. — Он бросил курить. Stop + to do — остановиться по ходу движения, чтобы что-то сделать: On the way home we stopped to buy some bread. — По дороге домой мы остановились купить хлеба. Try + -ing — попробовать что-то как эксперимент, чтобы посмотреть, что получится: If the stain doesn't come out, try using a little vinegar. — Если пятно не выведется, попробуй использовать немного уксуса. Try + to do — приложить усилие, стараться: I tried to open the box, but it was too heavy. — Я пытался открыть коробку, но она была слишком тяжёлой. Особое место занимает need. Если действие выполняет само подлежащее, нужно need + to + инфинитив: I need to wash the car. — Мне нужно помыть машину. Если же действие происходит над подлежащим (пассивное значение), используется need + -ing: The car needs washing. — Машину нужно помыть. То же значение можно передать пассивным инфинитивом: The car needs to be washed. Фразу The car needs to wash в значении «машину нужно помыть» использовать нельзя: она означала бы, что машина сама что-то моет."
+    },
+    {
+      "type": "table",
+      "title": "Сводная таблица: -ing или to + инфинитив",
+      "columns": ["Глагол", "+ -ing (раньше / уже идёт / эксперимент)", "+ to + инфинитив (позже / усилие / новость)"],
+      "rows": [
+        ["remember", "I remember posting the letter. — Помню, что отправил письмо.", "I remembered to post the letter. — Я не забыл отправить письмо."],
+        ["forget", "I'll never forget meeting her. — Никогда не забуду, как встретил её.", "Don't forget to meet her at the station. — Не забудь встретить её на вокзале."],
+        ["regret", "I regret not taking that job. — Сожалею, что не принял ту работу.", "We regret to inform you that the concert is cancelled. — С сожалением сообщаем, что концерт отменён."],
+        ["stop", "She stopped working at midnight. — Она перестала работать в полночь.", "She stopped to answer the phone. — Она остановилась, чтобы ответить на звонок."],
+        ["try", "Try restarting your computer. — Попробуй перезагрузить компьютер (как эксперимент).", "I tried to lift the box, but I couldn't. — Я пытался поднять коробку (прилагал усилие), но не смог."],
+        ["need", "The plants need watering. — Растения нужно полить (= need to be watered).", "I need to water the plants. — Мне нужно полить растения (действие выполняю я)."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Другие конструкции с инфинитивом и герундием",
+      "columns": ["Конструкция", "Форма и значение", "Пример"],
+      "rows": [
+        ["be used to", "be used to + -ing или существительное — «быть привыкшим к чему-то» (to — предлог)", "I'm used to getting up early. — Я привык вставать рано. She is used to the noise. — Она привыкла к шуму."],
+        ["used to", "used to + инфинитив — «раньше делал, а теперь нет»", "I used to get up at noon. — Раньше я вставал в полдень (сейчас нет)."],
+        ["make / let / have", "make / let / have + somebody + инфинитив без to: заставлять, разрешать, поручать", "She made me apologise. — Она заставила меня извиниться. Let me help you. — Позволь мне помочь. I had the plumber fix the tap. — Я поручил сантехнику починить кран."],
+        ["see / hear somebody do", "полное действие, от начала до конца", "I saw him cross the street and enter the bank. — Я видел, как он перешёл улицу и зашёл в банк."],
+        ["see / hear somebody doing", "действие в процессе, в момент наблюдения", "I saw him crossing the street. — Я видел, как он переходил улицу."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) После stop, try, remember, forget, regret никогда не ставьте to перед -ing: He stopped to smoking → He stopped smoking; I regret to saying → I regret saying. 2) После be used to нужен -ing, а не инфинитив: I'm used to get up early → I'm used to getting up early. Сравните: I used to get up early. — Раньше я вставал рано. 3) После make, let и have частица to не нужна: She made me to wait → She made me wait. Но с глаголом get она обязательна: She got me to wait. 4) После see и hear перед инфинитивом to тоже не ставится: I saw him to cross the street → I saw him cross the street. 5) Пассивное значение «что-то нужно сделать» передаётся через need + -ing или need to be + третья форма: The car needs washing. = The car needs to be washed. (не The car needs to wash). 6) Путаница смыслов: He stopped to smoke означает «он остановился, чтобы покурить», а не «он бросил курить» — для этого нужно He stopped smoking."
+    }
+  ],
+  "examples": [
+    { "en": "I clearly remember locking the door before we left.", "ru": "Я отчётливо помню, что запер дверь перед тем, как мы ушли.", "audio": "b2-u3-l9-ex1" },
+    { "en": "Please remember to lock the door when you leave.", "ru": "Пожалуйста, не забудь запереть дверь, когда будешь уходить.", "audio": "b2-u3-l9-ex2" },
+    { "en": "We regret to inform you that your application has been unsuccessful.", "ru": "С сожалением сообщаем, что ваша заявка отклонена.", "audio": "b2-u3-l9-ex3" },
+    { "en": "We stopped to take some photos on the way.", "ru": "Мы остановились, чтобы сделать несколько фотографий по дороге.", "audio": "b2-u3-l9-ex4" },
+    { "en": "If the stain doesn't come out, try using a little vinegar.", "ru": "Если пятно не выведется, попробуй использовать немного уксуса.", "audio": "b2-u3-l9-ex5" },
+    { "en": "The kitchen ceiling needs painting.", "ru": "Потолок на кухне нужно покрасить.", "audio": "b2-u3-l9-ex6" },
+    { "en": "I'm still not used to working night shifts.", "ru": "Я всё ещё не привык работать в ночную смену.", "audio": "b2-u3-l9-ex7" },
+    { "en": "She made me promise not to tell anyone.", "ru": "Она заставила меня пообещать никому не рассказывать.", "audio": "b2-u3-l9-ex8" }
+  ],
+  "vocab": [
+    { "id": "regret", "en": "regret", "ru": "сожалеть (о чём-либо)", "audio": "vocab-b2-u3-l9-regret" },
+    { "id": "inform", "en": "inform", "ru": "сообщать, информировать", "audio": "vocab-b2-u3-l9-inform" },
+    { "id": "application", "en": "application", "ru": "заявка, заявление", "audio": "vocab-b2-u3-l9-application" },
+    { "id": "stain", "en": "stain", "ru": "пятно (на ткани, мебели)", "audio": "vocab-b2-u3-l9-stain" },
+    { "id": "vinegar", "en": "vinegar", "ru": "уксус", "audio": "vocab-b2-u3-l9-vinegar" },
+    { "id": "ceiling", "en": "ceiling", "ru": "потолок", "audio": "vocab-b2-u3-l9-ceiling" },
+    { "id": "night_shift", "en": "night shift", "ru": "ночная смена", "audio": "vocab-b2-u3-l9-night_shift" },
+    { "id": "lock", "en": "lock", "ru": "запирать (на замок)", "audio": "vocab-b2-u3-l9-lock" },
+    { "id": "apologise", "en": "apologise", "ru": "извиняться", "audio": "vocab-b2-u3-l9-apologise" },
+    { "id": "make_an_effort", "en": "make an effort", "ru": "приложить усилие", "audio": "vocab-b2-u3-l9-make_an_effort" },
+    { "id": "give_up", "en": "give up", "ru": "бросить (привычку); сдаться", "audio": "vocab-b2-u3-l9-give_up" },
+    { "id": "get_used_to", "en": "get used to", "ru": "привыкать к чему-либо", "audio": "vocab-b2-u3-l9-get_used_to" },
+    { "id": "quit", "en": "quit", "ru": "бросить, прекратить", "audio": "vocab-b2-u3-l9-quit" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "I clearly remember ___ the letter, so I can't understand why it never arrived.",
+      "options": ["to post", "post", "posting"],
+      "answer": 2,
+      "explanation": "Remember + -ing означает «помнить, что действие уже совершено»: I clearly remember posting the letter. — Я отчётливо помню, что отправил письмо. Remember + to do значило бы «не забыть сделать что-то» (действие ещё впереди)."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "gerund_infinitive",
+      "instruction": "Вставь нужную форму глагола take.",
+      "prompt": "Don't forget ___ your umbrella; it looks like rain.",
+      "answers": ["to take"],
+      "explanation": "Forget + to do = «не забыть сделать то, что ещё предстоит»: Don't forget to take your umbrella. — Не забудь взять зонт. Forget + -ing означало бы «забыть, как что-то делал»."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "We regret ___ that your flight has been cancelled.",
+      "options": ["informing", "to inform", "to informing"],
+      "answer": 1,
+      "explanation": "Regret to inform — устойчивая формула для сообщения плохой новости в настоящем: We regret to inform you that... — С сожалением сообщаем, что... Regret + -ing означает «сожалеть о чём-то уже сделанном» (I regret saying that). После regret не ставится to + -ing."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "gerund_infinitive",
+      "instruction": "Вставь нужную форму глагола water (одним словом или короткой фразой).",
+      "prompt": "The plants look dry — they need ___.",
+      "answers": ["watering", "to be watered"],
+      "explanation": "Действие совершается над растениями, поэтому пассивное значение: need + -ing (need watering) или need to be + третья форма (need to be watered). Need to water означало бы, что растения сами кого-то поливают."
+    },
+    {
+      "kind": "order",
+      "id": "ex5",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["stopped", "to", "We", "buy", "some", "bread", "on", "the", "way", "home"],
+      "answers": ["We stopped to buy some bread on the way home"],
+      "explanation": "Stop + to + инфинитив = остановиться по пути, чтобы что-то сделать: We stopped to buy some bread on the way home. — Мы остановились купить хлеба по дороге домой. Stop + -ing (We stopped buying bread) значило бы «мы перестали покупать хлеб»."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "I tried ___ the door, but it was stuck, so I called a locksmith.",
+      "options": ["to open", "opening", "open"],
+      "answer": 0,
+      "explanation": "Try + to do = приложить усилие, попытаться что-то сделать: I tried to open the door, but it was stuck. — Я пытался открыть дверь, но она заела. Try + -ing означало бы «попробовать открыть как эксперимент», что плохо сочетается с «но она заела»."
+    },
+    {
+      "kind": "gap",
+      "id": "ex7",
+      "topic": "gerund_infinitive",
+      "instruction": "Вставь нужную форму глагола get.",
+      "prompt": "After a few weeks, I got used to ___ up at five.",
+      "answers": ["getting"],
+      "explanation": "Get used to + -ing = привыкнуть к тому, что делаешь. Здесь to — предлог, поэтому после него нужен герундий: got used to getting up at five. — привык вставать в пять."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "My parents never let me ___ up late when I was a child.",
+      "options": ["to stay", "staying", "stay"],
+      "answer": 2,
+      "explanation": "После let (разрешать) перед вторым глаголом ставится инфинитив без to: let me stay up late. — разрешали мне не ложиться допоздна. Частица to или -ing здесь не нужны."
+    },
+    {
+      "kind": "choice",
+      "id": "ex9",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "I saw him ___ the street and go into the bank.",
+      "options": ["crossing", "cross", "to cross"],
+      "answer": 1,
+      "explanation": "See + somebody + инфинитив без to используется, когда действие увидено целиком, от начала до конца: saw him cross the street and go into the bank. — видел, как он перешёл улицу и зашёл в банк. See somebody doing описывало бы действие в процессе (saw him crossing the street). Частица to после see не ставится."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["She", "made", "me", "promise", "not", "to", "tell", "anyone"],
+      "answers": ["She made me promise not to tell anyone"],
+      "explanation": "Make + somebody + инфинитив без to: made me promise. Отрицательный инфинитив образуется с not to: promise not to tell anyone. She made me promise not to tell anyone. — Она заставила меня пообещать никому не рассказывать."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Раньше он играл в теннис, а теперь он тренер.",
+      "answers": ["He used to play tennis, but now he is a coach", "He used to play tennis, but now he's a coach", "He used to play tennis but now he is a coach", "He used to play tennis but now he's a coach"],
+      "explanation": "«Раньше делал, а теперь нет» → used to + инфинитив: He used to play tennis, but now he is a coach. Не перепутайте с be used to + -ing («привык»): He is used to playing tennis."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я не привык вставать так рано.",
+      "answers": ["I'm not used to getting up so early", "I am not used to getting up so early", "I'm not used to getting up this early", "I am not used to getting up this early", "I'm not used to getting up that early", "I am not used to getting up that early", "I haven't got used to getting up so early", "I haven't got used to getting up this early", "I haven't gotten used to getting up so early", "I haven't gotten used to getting up this early"],
+      "explanation": "«Быть привыкшим к чему-то» → be used to + -ing: I'm not used to getting up so early. To здесь предлог, поэтому после него только герундий (getting), а не инфинитив get."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u3-l9-listen1",
+      "audioText": "He stopped to check his messages.",
+      "options": ["He stopped to check his messages.", "He stopped checking his messages.", "He forgot to check his messages."],
+      "answer": 0,
+      "explanation": "He stopped to check his messages. — Он остановился, чтобы проверить сообщения (stop + to do). He stopped checking his messages значило бы «он перестал проверять сообщения», а He forgot to check his messages — «он забыл проверить сообщения»."
+    }
+  ],
+  "reading": {
+    "title": "Stop waiting for the perfect moment",
+    "audio": "b2-u3-l9-reading",
+    "paragraphs": [
+      "For years I kept promising myself that I would learn to play the guitar. I remember buying one on a rainy Saturday, full of enthusiasm. Then it stood in the corner for months. Every time I saw it, I felt guilty and told myself I would start when I had more free time.",
+      "Last spring a friend came over and tried to play a simple tune on it. It sounded awful, and we laughed. She said, 'Stop waiting for the right moment. Try playing for ten minutes every day.' I regretted not listening to that kind of advice earlier.",
+      "So I did. I'm still not used to making mistakes in front of others, and I don't need to be reminded to play — the guitar now lives next to my desk. Looking back, I don't regret starting late. I only regret not starting sooner."
+    ],
+    "glossary": [
+      { "en": "enthusiasm", "ru": "энтузиазм, воодушевление" },
+      { "en": "guilty", "ru": "виноватый" },
+      { "en": "tune", "ru": "мелодия, мотив" },
+      { "en": "in front of", "ru": "перед (кем-то)" },
+      { "en": "remind", "ru": "напоминать" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What does the author remember doing on a rainy Saturday?",
+        "options": ["Buying a guitar", "Playing a simple tune", "Meeting a friend"],
+        "answer": 0,
+        "explanation": "В тексте: I remember buying one on a rainy Saturday, full of enthusiasm. One здесь заменяет a guitar."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What did the friend advise the author to do?",
+        "options": ["To sell the guitar", "To wait for more free time", "To practise for ten minutes every day"],
+        "answer": 2,
+        "explanation": "В тексте: 'Stop waiting for the right moment. Try playing for ten minutes every day.' Try + -ing здесь — попробовать как эксперимент."
+      },
+      {
+        "id": "rq3",
+        "prompt": "How does the author feel at the end of the story?",
+        "options": ["She regrets buying the guitar.", "She regrets not starting earlier, but she doesn't regret starting late.", "She is still waiting for the perfect moment."],
+        "answer": 1,
+        "explanation": "В тексте: I don't regret starting late. I only regret not starting sooner. Автор не жалеет о позднем старте, а жалеет лишь о том, что не начала раньше."
+      }
+    ]
+  }
+}

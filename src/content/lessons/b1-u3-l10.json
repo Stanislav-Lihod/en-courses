@@ -1,0 +1,264 @@
+{
+  "id": "b1-u3-l10",
+  "level": "B1",
+  "unitId": "b1-u3",
+  "order": 2,
+  "title": "Gerund и infinitive: глагольные конструкции",
+  "subtitle": "enjoy doing, decide to do, ask somebody to do — учим глаголы группами",
+  "description": "Разбираем, после каких глаголов нужен -ing, а после каких — to + инфинитив, как работают конструкции с объектом, make/let и прилагательные.",
+  "minutes": 15,
+  "goals": [
+    "Выбирать между -ing и to + инфинитив после изученных глаголов",
+    "Использовать конструкцию глагол + объект + to (tell / ask / advise somebody to do)",
+    "Правильно употреблять make и let + инфинитив без to, а также прилагательное + to",
+    "Избегать типичных ошибок: enjoy to do, make me to do, look forward to see"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "После глаголов в английском может стоять либо -ing-форма (герундий), либо to + инфинитив. Выбор зависит от конкретного глагола, поэтому их удобнее учить группами. Одни глаголы требуют только -ing: enjoy, avoid, suggest, mind, keep, finish. Другие требуют только to + инфинитив: want, decide, promise, manage, offer, hope, plan, afford. После предлогов (after, before, without, instead of, for, about) всегда используется -ing-форма: Thank you for helping me. He left without saying goodbye. Выражения look forward to и be interested in тоже заканчиваются предлогом to, поэтому после них ставим -ing: I'm looking forward to seeing you. She is interested in learning Spanish."
+    },
+    {
+      "type": "table",
+      "title": "Глагол + -ing и глагол + to + инфинитив",
+      "columns": ["Конструкция", "Глаголы и выражения", "Пример"],
+      "rows": [
+        ["глагол + -ing", "enjoy, avoid, suggest, mind, keep, finish", "I enjoy learning new words. She suggested going to the cinema."],
+        ["глагол + to + инфинитив", "want, decide, promise, manage, offer, hope, plan, afford", "He decided to buy a new car. We can't afford to rent a flat."],
+        ["предлог + -ing", "after, before, without, instead of, thank you for", "He left without saying goodbye. Thank you for helping me."],
+        ["look forward to / be interested in + -ing", "to в этих выражениях — предлог", "I'm looking forward to hearing from you. She is interested in learning Spanish."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "После некоторых глаголов между глаголом и инфинитивом ставится объект — человек или предмет: tell, ask, advise, want, expect somebody to do something. She asked me to close the window. The doctor advised him to rest. My parents want me to study medicine. После make («заставлять») и let («позволять») инфинитив употребляется без to: My parents made me clean my room. Let me help you. После прилагательных (easy, difficult, glad, nice, afraid) также ставится to + инфинитив: This book is easy to read. I'm glad to see you."
+    },
+    {
+      "type": "table",
+      "title": "Глагол + объект + to; make / let; прилагательное + to",
+      "columns": ["Конструкция", "Пример", "Примечание"],
+      "rows": [
+        ["tell / ask / advise / want / expect + somebody + to", "She asked me to close the window. I expect you to be on time.", "между глаголом и to стоит объект"],
+        ["make + somebody + инфинитив без to", "My parents made me clean my room.", "нельзя make me to do"],
+        ["let + somebody + инфинитив без to", "Let me help you with your bags.", "нельзя let me to help"],
+        ["прилагательное + to + инфинитив", "This book is easy to read. I'm glad to see you.", "easy, difficult, glad, nice, afraid"],
+        ["look forward to / be interested in + -ing", "She is interested in learning Spanish.", "to — предлог, поэтому дальше только -ing"]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) enjoy to do, avoid to go, suggest to come, mind to open, finish to write → правильно только с -ing: enjoy doing, avoid going, suggest coming, mind opening, finish writing. 2) make me to do, let me to go → make me do, let me go (без to). 3) look forward to see, be interested in learn → look forward to seeing, be interested in learning (после предлога to — только -ing). 4) want that I do → want me to do: My parents want me to study medicine. 5) После promise, afford, manage, decide, offer, hope, plan всегда ставим to + инфинитив."
+    }
+  ],
+  "examples": [
+    { "en": "I enjoy reading detective stories.", "ru": "Я люблю читать детективы.", "audio": "b1-u3-l10-ex1" },
+    { "en": "She suggested going to the cinema.", "ru": "Она предложила пойти в кино.", "audio": "b1-u3-l10-ex2" },
+    { "en": "He promised to help me with the report.", "ru": "Он пообещал помочь мне с отчётом.", "audio": "b1-u3-l10-ex3" },
+    { "en": "My parents made me clean my room.", "ru": "Родители заставили меня убрать свою комнату.", "audio": "b1-u3-l10-ex4" },
+    { "en": "Let me help you with your bags.", "ru": "Позволь мне помочь тебе с сумками.", "audio": "b1-u3-l10-ex5" },
+    { "en": "I'm looking forward to seeing you again.", "ru": "Я с нетерпением жду, когда снова тебя увижу.", "audio": "b1-u3-l10-ex6" },
+    { "en": "She asked me to close the window.", "ru": "Она попросила меня закрыть окно.", "audio": "b1-u3-l10-ex7" },
+    { "en": "This book is easy to read.", "ru": "Эту книгу легко читать.", "audio": "b1-u3-l10-ex8" }
+  ],
+  "vocab": [
+    { "id": "enjoy", "en": "enjoy", "ru": "получать удовольствие, любить (enjoy + -ing)", "audio": "vocab-b1-u3-l10-enjoy" },
+    { "id": "avoid", "en": "avoid", "ru": "избегать", "audio": "vocab-b1-u3-l10-avoid" },
+    { "id": "suggest", "en": "suggest", "ru": "предлагать", "audio": "vocab-b1-u3-l10-suggest" },
+    { "id": "mind", "en": "mind", "ru": "возражать, быть против (mind + -ing)", "audio": "vocab-b1-u3-l10-mind" },
+    { "id": "keep", "en": "keep", "ru": "продолжать (keep doing)", "audio": "vocab-b1-u3-l10-keep" },
+    { "id": "finish", "en": "finish", "ru": "заканчивать", "audio": "vocab-b1-u3-l10-finish" },
+    { "id": "look_forward_to", "en": "look forward to", "ru": "с нетерпением ждать", "audio": "vocab-b1-u3-l10-look_forward_to" },
+    { "id": "be_interested_in", "en": "be interested in", "ru": "интересоваться", "audio": "vocab-b1-u3-l10-be_interested_in" },
+    { "id": "decide", "en": "decide", "ru": "решать", "audio": "vocab-b1-u3-l10-decide" },
+    { "id": "promise", "en": "promise", "ru": "обещать", "audio": "vocab-b1-u3-l10-promise" },
+    { "id": "manage", "en": "manage", "ru": "суметь, справиться", "audio": "vocab-b1-u3-l10-manage" },
+    { "id": "afford", "en": "afford", "ru": "позволить себе (о деньгах или времени)", "audio": "vocab-b1-u3-l10-afford" },
+    { "id": "advise", "en": "advise", "ru": "советовать", "audio": "vocab-b1-u3-l10-advise" },
+    { "id": "expect", "en": "expect", "ru": "ожидать, рассчитывать", "audio": "vocab-b1-u3-l10-expect" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "I really enjoy ___ to music.",
+      "options": ["to listen", "listening", "listen"],
+      "answer": 1,
+      "explanation": "После enjoy всегда ставим -ing-форму: enjoy listening. Вариант enjoy to listen — типичная ошибка."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "gerund_infinitive",
+      "instruction": "Вставь глагол в правильной форме: -ing или to + инфинитив.",
+      "prompt": "He suggested ___ (take) a taxi to the airport.",
+      "answers": ["taking"],
+      "explanation": "После suggest нужна только -ing-форма, частица to не ставится: He suggested taking a taxi to the airport. — Он предложил взять такси до аэропорта."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "The teacher made us ___ the text again.",
+      "options": ["to read", "reading", "read"],
+      "answer": 2,
+      "explanation": "После make («заставлять») инфинитив употребляется без to: make somebody do something. The teacher made us read the text again. — Учитель заставил нас перечитать текст."
+    },
+    {
+      "kind": "choice",
+      "id": "ex4",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "I'm looking forward to ___ from you soon.",
+      "options": ["hearing", "hear", "to hear"],
+      "answer": 0,
+      "explanation": "В выражении look forward to слово to — предлог, поэтому после него ставим -ing: looking forward to hearing from you. Вариант to hear — типичная ошибка."
+    },
+    {
+      "kind": "translate",
+      "id": "ex5",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я с нетерпением жду, когда снова тебя увижу.",
+      "answers": [
+        "I'm looking forward to seeing you again",
+        "I am looking forward to seeing you again"
+      ],
+      "explanation": "I'm looking forward to seeing you again. После look forward to — только -ing-форма, потому что to здесь предлог, а не частица инфинитива."
+    },
+    {
+      "kind": "order",
+      "id": "ex6",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["She", "told", "me", "to", "wait", "outside"],
+      "answers": ["She told me to wait outside"],
+      "explanation": "She told me to wait outside. — Она сказала мне подождать снаружи. Конструкция tell somebody to do something: между tell и to стоит объект me."
+    },
+    {
+      "kind": "gap",
+      "id": "ex7",
+      "topic": "gerund_infinitive",
+      "instruction": "Вставь глагол в правильной форме: -ing или to + инфинитив.",
+      "prompt": "Would you mind ___ (open) the window?",
+      "answers": ["opening"],
+      "explanation": "После mind — только -ing-форма: Would you mind opening the window? — Ты не против открыть окно?"
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "She promised ___ me a new phone for my birthday.",
+      "options": ["buying", "to buy", "buy"],
+      "answer": 1,
+      "explanation": "После promise ставим to + инфинитив: She promised to buy me a new phone for my birthday. — Она пообещала купить мне новый телефон на день рождения."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "gerund_infinitive",
+      "instruction": "Вставь глагол в правильной форме: -ing или to + инфинитив.",
+      "prompt": "We can't afford ___ (buy) a new car.",
+      "answers": ["to buy"],
+      "explanation": "После afford — to + инфинитив: We can't afford to buy a new car. — Мы не можем позволить себе купить новую машину."
+    },
+    {
+      "kind": "translate",
+      "id": "ex10",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Спасибо, что помог мне с домашним заданием.",
+      "answers": [
+        "Thank you for helping me with my homework",
+        "Thanks for helping me with my homework",
+        "Thank you for your help with my homework",
+        "Thanks for your help with my homework",
+        "Thank you for helping me with the homework",
+        "Thanks for helping me with the homework",
+        "Thank you for your help with the homework",
+        "Thanks for your help with the homework"
+      ],
+      "explanation": "Thank you for helping me with my homework. После предлога for ставим -ing-форму: по-английски буквально «спасибо за помощь мне с домашним заданием»."
+    },
+    {
+      "kind": "order",
+      "id": "ex11",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["Let", "me", "carry", "your", "bag"],
+      "answers": ["Let me carry your bag"],
+      "explanation": "Let me carry your bag. — Позволь мне донести твою сумку. После let инфинитив ставится без to: let me carry (не let me to carry)."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u3-l10-listen1",
+      "audioText": "He promised to help me with the report.",
+      "options": [
+        "He refused to help me with the report.",
+        "He promised to help me with the project.",
+        "He promised to help me with the report."
+      ],
+      "answer": 2,
+      "explanation": "Ты услышал: He promised to help me with the report. — Он пообещал помочь мне с отчётом. В остальных вариантах другие слова: refused (отказался) и project (проект)."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "This exercise is easy ___.",
+      "options": ["to do", "doing", "do"],
+      "answer": 0,
+      "explanation": "После прилагательных easy, difficult, glad, nice, afraid ставим to + инфинитив: This exercise is easy to do. — Это упражнение легко сделать."
+    }
+  ],
+  "reading": {
+    "title": "A new hobby",
+    "audio": "b1-u3-l10-reading",
+    "paragraphs": [
+      "When my friend Tom suggested starting a running club, I thought it was a terrible idea. I preferred reading books on the sofa, and I had always avoided doing sports because I hated getting tired.",
+      "Tom promised to help me, and he advised me to buy good shoes. On the first morning, I wanted to give up after ten minutes, but Tom made me keep going.",
+      "Now I get up at six every morning, and I'm looking forward to my first race. My parents are glad to see me so active. If you are thinking about starting a new hobby, don't be afraid to try!"
+    ],
+    "glossary": [
+      { "en": "running club", "ru": "беговой клуб" },
+      { "en": "give up", "ru": "сдаваться, бросать" },
+      { "en": "race", "ru": "забег, соревнование" },
+      { "en": "active", "ru": "активный, подвижный" },
+      { "en": "be afraid to", "ru": "бояться (что-то сделать)" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What did Tom suggest?",
+        "options": ["Joining a swimming club", "Starting a running club", "Buying new shoes"],
+        "answer": 1,
+        "explanation": "В тексте: When my friend Tom suggested starting a running club..."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What did Tom do on the first morning?",
+        "options": ["He made the writer keep going", "He advised the writer to stop", "He bought the writer good shoes"],
+        "answer": 0,
+        "explanation": "В тексте: ... but Tom made me keep going. — ... но Том заставил меня продолжать."
+      },
+      {
+        "id": "rq3",
+        "prompt": "How does the writer feel now?",
+        "options": ["He wants to give up running", "He is afraid to try new hobbies", "He is looking forward to his first race"],
+        "answer": 2,
+        "explanation": "В тексте: I'm looking forward to my first race. — Я с нетерпением жду своего первого забега."
+      }
+    ]
+  }
+}

@@ -1,0 +1,464 @@
+{
+  "id": "a1-u1-l4",
+  "level": "A1",
+  "unitId": "a1-u1",
+  "order": 4,
+  "title": "My, your, his, her и have got",
+  "subtitle": "Говорим о том, что у нас есть",
+  "description": "Притяжательные местоимения и конструкция have got: у меня есть брат, у неё есть кошка.",
+  "minutes": 12,
+  "goals": [
+    "Использовать my, your, his, her, our, their",
+    "Рассказывать, что у тебя или у кого-то есть, с have got / has got",
+    "Строить вопросы и отрицания с have got"
+  ],
+  "theory": [
+    {
+      "type": "table",
+      "title": "Притяжательные местоимения",
+      "columns": [
+        "Местоимение",
+        "Притяжательное",
+        "Перевод"
+      ],
+      "rows": [
+        [
+          "I",
+          "my",
+          "мой"
+        ],
+        [
+          "you",
+          "your",
+          "твой / ваш"
+        ],
+        [
+          "he",
+          "his",
+          "его"
+        ],
+        [
+          "she",
+          "her",
+          "её"
+        ],
+        [
+          "we",
+          "our",
+          "наш"
+        ],
+        [
+          "they",
+          "their",
+          "их"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Притяжательное местоимение ставится перед существительным и не меняется: my book, her name, their house. Не путайте he / his и she / her."
+    },
+    {
+      "type": "text",
+      "ru": "Конструкция have got означает «иметь, у кого-то есть»: I have got a brother. — У меня есть брат. С I, you, we, they используем have got, с he, she, it — has got."
+    },
+    {
+      "type": "table",
+      "title": "have got: утверждение, отрицание, вопрос",
+      "columns": [
+        "Утверждение",
+        "Отрицание",
+        "Вопрос"
+      ],
+      "rows": [
+        [
+          "I have got a sister.",
+          "I haven't got a sister.",
+          "Have you got a sister?"
+        ],
+        [
+          "She has got a cat.",
+          "She hasn't got a cat.",
+          "Has she got a cat?"
+        ],
+        [
+          "They have got a dog.",
+          "They haven't got a dog.",
+          "Have they got a dog?"
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Сокращения и короткие ответы",
+      "ru": "I have got = I've got, she has got = she's got. Короткие ответы: Yes, I have. / No, I haven't. Yes, she has. / No, she hasn't."
+    }
+  ],
+  "examples": [
+    {
+      "en": "I have got a brother.",
+      "ru": "У меня есть брат.",
+      "audio": "a1-u1-l4-ex1"
+    },
+    {
+      "en": "She has got a cat.",
+      "ru": "У неё есть кошка.",
+      "audio": "a1-u1-l4-ex2"
+    },
+    {
+      "en": "My brother is a student.",
+      "ru": "Мой брат студент.",
+      "audio": "a1-u1-l4-ex3"
+    },
+    {
+      "en": "This is her book.",
+      "ru": "Это её книга.",
+      "audio": "a1-u1-l4-ex4"
+    },
+    {
+      "en": "What is his name?",
+      "ru": "Как его зовут?",
+      "audio": "a1-u1-l4-ex5"
+    },
+    {
+      "en": "Have you got a dog?",
+      "ru": "У тебя есть собака?",
+      "audio": "a1-u1-l4-ex6"
+    },
+    {
+      "en": "Yes, I have.",
+      "ru": "Да (есть).",
+      "audio": "a1-u1-l4-ex7"
+    },
+    {
+      "en": "I haven't got a car.",
+      "ru": "У меня нет машины.",
+      "audio": "a1-u1-l4-ex8"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "mother",
+      "en": "mother",
+      "ru": "мама",
+      "audio": "vocab-a1-u1-l4-mother"
+    },
+    {
+      "id": "father",
+      "en": "father",
+      "ru": "папа",
+      "audio": "vocab-a1-u1-l4-father"
+    },
+    {
+      "id": "brother",
+      "en": "brother",
+      "ru": "брат",
+      "audio": "vocab-a1-u1-l4-brother"
+    },
+    {
+      "id": "sister",
+      "en": "sister",
+      "ru": "сестра",
+      "audio": "vocab-a1-u1-l4-sister"
+    },
+    {
+      "id": "have_got",
+      "en": "have got",
+      "ru": "иметь, иметься",
+      "audio": "vocab-a1-u1-l4-have_got"
+    },
+    {
+      "id": "my",
+      "en": "my",
+      "ru": "мой",
+      "audio": "vocab-a1-u1-l4-my"
+    },
+    {
+      "id": "your",
+      "en": "your",
+      "ru": "твой / ваш",
+      "audio": "vocab-a1-u1-l4-your"
+    },
+    {
+      "id": "his",
+      "en": "his",
+      "ru": "его",
+      "audio": "vocab-a1-u1-l4-his"
+    },
+    {
+      "id": "her",
+      "en": "her",
+      "ru": "её",
+      "audio": "vocab-a1-u1-l4-her"
+    },
+    {
+      "id": "our",
+      "en": "our",
+      "ru": "наш",
+      "audio": "vocab-a1-u1-l4-our"
+    },
+    {
+      "id": "their",
+      "en": "their",
+      "ru": "их",
+      "audio": "vocab-a1-u1-l4-their"
+    },
+    {
+      "id": "car",
+      "en": "car",
+      "ru": "машина",
+      "audio": "vocab-a1-u1-l4-car"
+    },
+    {
+      "id": "house",
+      "en": "house",
+      "ru": "дом",
+      "audio": "vocab-a1-u1-l4-house"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "possessives",
+      "instruction": "Выбери правильное притяжательное местоимение.",
+      "prompt": "This is ___ book. (мой)",
+      "options": [
+        "my",
+        "your",
+        "his"
+      ],
+      "answer": 0,
+      "explanation": "I → my: This is my book."
+    },
+    {
+      "kind": "choice",
+      "id": "ex2",
+      "topic": "possessives",
+      "instruction": "Выбери правильное притяжательное местоимение.",
+      "prompt": "She has got a dog. ___ dog is big.",
+      "options": [
+        "Her",
+        "His",
+        "Your"
+      ],
+      "answer": 0,
+      "explanation": "She → her: Her dog is big."
+    },
+    {
+      "kind": "gap",
+      "id": "ex3",
+      "topic": "have_got",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "I have ___ a cat.",
+      "answers": [
+        "got"
+      ],
+      "explanation": "Конструкция have got: I have got a cat."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "have_got",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "He ___ got a car.",
+      "answers": [
+        "has"
+      ],
+      "explanation": "С he используется has got."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "have_got",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "Have you ___ a brother?",
+      "options": [
+        "get",
+        "got",
+        "have"
+      ],
+      "answer": 1,
+      "explanation": "Вопрос с have got: Have you got a brother?"
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "have_got",
+      "instruction": "Выбери правильный короткий ответ.",
+      "prompt": "Has she got a house? — No, she ___.",
+      "options": [
+        "hasn't",
+        "haven't",
+        "isn't"
+      ],
+      "answer": 0,
+      "explanation": "В вопросе has, значит в коротком ответе hasn't: No, she hasn't."
+    },
+    {
+      "kind": "order",
+      "id": "ex7",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": [
+        "got",
+        "I",
+        "a",
+        "have",
+        "brother"
+      ],
+      "answers": [
+        "I have got a brother",
+        "I've got a brother"
+      ],
+      "explanation": "I have got a brother. — У меня есть брат."
+    },
+    {
+      "kind": "translate",
+      "id": "ex8",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "У меня есть сестра.",
+      "answers": [
+        "I have got a sister",
+        "I've got a sister"
+      ],
+      "explanation": "I have got a sister. Слово «есть» не переводится отдельно — используется have got."
+    },
+    {
+      "kind": "translate",
+      "id": "ex9",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "У него есть машина.",
+      "answers": [
+        "He has got a car",
+        "He's got a car"
+      ],
+      "explanation": "He has got a car. С he используем has got."
+    },
+    {
+      "kind": "gap",
+      "id": "ex10",
+      "topic": "possessives",
+      "instruction": "Вставь притяжательное местоимение (его).",
+      "prompt": "What is ___ name? (его)",
+      "answers": [
+        "his"
+      ],
+      "explanation": "He → his: What is his name?"
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a1-u1-l4-listen1",
+      "audioText": "My house is big.",
+      "options": [
+        "My house is big.",
+        "My house is small.",
+        "Her house is big."
+      ],
+      "answer": 0,
+      "explanation": "My house is big. — Мой дом большой."
+    },
+    {
+      "kind": "gap",
+      "id": "ex12",
+      "topic": "have_got",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "We haven't ___ a car.",
+      "answers": [
+        "got"
+      ],
+      "explanation": "Отрицание: haven't got — We haven't got a car."
+    },
+    {
+      "kind": "order",
+      "id": "ex13",
+      "topic": "possessives",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "explanation": "These are their books. — Это их книги. Перед существительным стоит притяжательное местоимение their (их).",
+      "tokens": [
+        "are",
+        "These",
+        "their",
+        "books"
+      ],
+      "answers": [
+        "These are their books"
+      ]
+    }
+  ],
+  "reading": {
+    "title": "Mark and his family",
+    "audio": "a1-u1-l4-reading",
+    "paragraphs": [
+      "My name is Mark. I am from Canada. I have got a big family.",
+      "I have got a mother, a father, a sister and a brother.",
+      "My mother is a doctor. My father is a teacher. My sister is a student. My brother is a little child.",
+      "We have got a dog and a cat. Our house is small, but it is good. I love my family."
+    ],
+    "glossary": [
+      {
+        "en": "big",
+        "ru": "большой"
+      },
+      {
+        "en": "small",
+        "ru": "маленький"
+      },
+      {
+        "en": "but",
+        "ru": "но"
+      },
+      {
+        "en": "love",
+        "ru": "любить"
+      },
+      {
+        "en": "our",
+        "ru": "наш"
+      }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Where is Mark from?",
+        "options": [
+          "Canada",
+          "London",
+          "Russia"
+        ],
+        "answer": 0,
+        "explanation": "В тексте: I am from Canada."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What is Mark's mother?",
+        "options": [
+          "A doctor",
+          "A teacher",
+          "A student"
+        ],
+        "answer": 0,
+        "explanation": "В тексте: My mother is a doctor."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Has Mark got a brother?",
+        "options": [
+          "Yes, he has.",
+          "No, he hasn't.",
+          "Yes, she has."
+        ],
+        "answer": 0,
+        "explanation": "В тексте: I have got a mother, a father, a sister and a brother."
+      }
+    ]
+  }
+}

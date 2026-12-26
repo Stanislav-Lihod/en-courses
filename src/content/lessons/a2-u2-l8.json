@@ -1,0 +1,245 @@
+{
+  "id": "a2-u2-l8",
+  "level": "A2",
+  "unitId": "a2-u2",
+  "order": 4,
+  "title": "Условные предложения 0 и 1 типа",
+  "subtitle": "If it rains... — правила, истины и планы на будущее",
+  "description": "Учимся строить условные предложения Zero Conditional и First Conditional, использовать unless и не ставить will после if.",
+  "minutes": 13,
+  "goals": [
+    "Строить Zero Conditional для общих истин, правил и привычек",
+    "Строить First Conditional для реальных ситуаций в будущем",
+    "Использовать unless (= if not) и повелительное наклонение в главной части",
+    "Не ставить will в условии с if и правильно расставлять запятые"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Условные предложения состоят из двух частей: условие (обычно с if или when) и результат. В Zero Conditional речь идёт об общих истинах, правилах, научных фактах и привычках, которые происходят всегда. В обеих частях используется Present Simple: If you heat ice, it melts. — «Если нагреть лёд, он тает»; When I drink coffee at night, I can't sleep. — «Когда я пью кофе вечером, я не могу уснуть». В таких предложениях if близко по смыслу к when / whenever — «каждый раз, когда»."
+    },
+    {
+      "type": "table",
+      "title": "Zero Conditional и First Conditional",
+      "columns": ["Тип", "Условие (if / when)", "Результат"],
+      "rows": [
+        ["Zero Conditional (общая истина)", "If + Present Simple", "Present Simple: If you press this button, the machine stops."],
+        ["Zero Conditional (привычка)", "When + Present Simple", "Present Simple: When I am tired, I go to bed early."],
+        ["First Conditional (реальное будущее)", "If + Present Simple", "will + инфинитив: If it rains tomorrow, we will stay at home."],
+        ["First Conditional (просьба, совет)", "If + Present Simple", "повелительное наклонение: If you see Anna, tell her about the meeting."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "First Conditional говорит о реальном, возможном будущем. В условии после if используем Present Simple, даже если речь о будущем: If it rains tomorrow... (не If it will rain). В главной части ставим will + инфинитив или повелительное наклонение: If she doesn't hurry, she will miss the train. — «Если она не поторопится, она опоздает на поезд»; If you see Anna, tell her about the meeting. — «Если увидишь Анну, скажи ей о встрече». Запятая ставится, когда условие стоит в начале: If it rains, we will stay at home. Если главная часть идёт первой, запятая не нужна: We will stay at home if it rains. Unless = if not («если не»): You won't pass the exam unless you study. = If you don't study, you won't pass the exam."
+    },
+    {
+      "type": "table",
+      "title": "unless = if not",
+      "columns": ["Предложение с unless", "То же самое с if ... not"],
+      "rows": [
+        ["Unless you hurry, you will miss the bus.", "If you don't hurry, you will miss the bus."],
+        ["She won't go to the party unless you invite her.", "She won't go to the party if you don't invite her."],
+        ["I will help you unless I am busy.", "I will help you if I am not busy."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) В условии после if не ставим will: If it rains, I will stay at home (не If it will rain). 2) После unless не нужно ещё одно отрицание: Unless you study, you won't pass the exam (не Unless you don't study). 3) Не забывайте запятую, если предложение начинается с условия: If you are free, call me. 4) После if — Present Simple, даже когда мы говорим о будущем: If I have time, I will call you (не If I will have time). 5) Для просьбы или совета в главной части используем повелительное наклонение: If you see Anna, tell her (не will tell her)."
+    }
+  ],
+  "examples": [
+    { "en": "If you heat ice, it melts.", "ru": "Если нагреть лёд, он тает.", "audio": "a2-u2-l8-ex1" },
+    { "en": "When I drink coffee at night, I can't sleep.", "ru": "Когда я пью кофе вечером, я не могу уснуть.", "audio": "a2-u2-l8-ex2" },
+    { "en": "If it rains tomorrow, we will stay at home.", "ru": "Если завтра пойдёт дождь, мы останемся дома.", "audio": "a2-u2-l8-ex3" },
+    { "en": "If you see Anna, tell her about the meeting.", "ru": "Если увидишь Анну, скажи ей о встрече.", "audio": "a2-u2-l8-ex4" },
+    { "en": "I will call you if I have time.", "ru": "Я позвоню тебе, если у меня будет время.", "audio": "a2-u2-l8-ex5" },
+    { "en": "You won't pass the exam unless you study.", "ru": "Ты не сдашь экзамен, если не будешь учиться.", "audio": "a2-u2-l8-ex6" },
+    { "en": "If she doesn't hurry, she will miss the train.", "ru": "Если она не поторопится, она опоздает на поезд.", "audio": "a2-u2-l8-ex7" },
+    { "en": "If you don't water the flowers, they die.", "ru": "Если не поливать цветы, они погибают.", "audio": "a2-u2-l8-ex8" }
+  ],
+  "vocab": [
+    { "id": "if", "en": "if", "ru": "если", "audio": "vocab-a2-u2-l8-if" },
+    { "id": "when", "en": "when", "ru": "когда", "audio": "vocab-a2-u2-l8-when" },
+    { "id": "unless", "en": "unless", "ru": "если не", "audio": "vocab-a2-u2-l8-unless" },
+    { "id": "melt", "en": "melt", "ru": "таять", "audio": "vocab-a2-u2-l8-melt" },
+    { "id": "heat", "en": "heat", "ru": "нагревать", "audio": "vocab-a2-u2-l8-heat" },
+    { "id": "rain", "en": "rain", "ru": "дождь; идти (о дожде)", "audio": "vocab-a2-u2-l8-rain" },
+    { "id": "hurry", "en": "hurry", "ru": "торопиться", "audio": "vocab-a2-u2-l8-hurry" },
+    { "id": "miss", "en": "miss", "ru": "пропустить; опоздать (на поезд, автобус)", "audio": "vocab-a2-u2-l8-miss" },
+    { "id": "pass", "en": "pass", "ru": "сдавать (экзамен); проходить", "audio": "vocab-a2-u2-l8-pass" },
+    { "id": "exam", "en": "exam", "ru": "экзамен", "audio": "vocab-a2-u2-l8-exam" },
+    { "id": "stay", "en": "stay", "ru": "оставаться", "audio": "vocab-a2-u2-l8-stay" },
+    { "id": "meeting", "en": "meeting", "ru": "встреча", "audio": "vocab-a2-u2-l8-meeting" },
+    { "id": "invite", "en": "invite", "ru": "приглашать", "audio": "vocab-a2-u2-l8-invite" },
+    { "id": "tired", "en": "tired", "ru": "усталый", "audio": "vocab-a2-u2-l8-tired" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "conditionals",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "If it ___ tomorrow, we will stay at home.",
+      "options": ["will rain", "rains", "rain"],
+      "answer": 1,
+      "explanation": "В условии после if используем Present Simple, а не will: If it rains tomorrow... С it глагол получает окончание -s: rains."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "conditionals",
+      "instruction": "Вставь глагол в правильной форме (Zero Conditional).",
+      "prompt": "If you heat ice, it ___. (melt)",
+      "answers": ["melts"],
+      "explanation": "Zero Conditional: общая истина, в обеих частях Present Simple. Ice — это it, поэтому melts."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "conditionals",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "If you see Anna, ___ her about the meeting.",
+      "options": ["tell", "will tell", "telling"],
+      "answer": 0,
+      "explanation": "В главной части First Conditional для просьбы или совета используем повелительное наклонение: If you see Anna, tell her about the meeting. — «Если увидишь Анну, скажи ей о встрече»."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["don't", "If", "hurry", "you", "will", "be", "late", "you"],
+      "answers": ["If you don't hurry, you will be late", "If you don't hurry you will be late", "If you don't hurry, you'll be late"],
+      "explanation": "First Conditional: If + Present Simple (if you don't hurry), в главной части will + инфинитив (you will be late). If стоит в начале, поэтому после условия ставим запятую."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "conditionals",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "You won't pass the exam ___ you study.",
+      "options": ["if", "unless", "when"],
+      "answer": 1,
+      "explanation": "Unless = if not («если не»): You won't pass the exam unless you study. — «Ты не сдашь экзамен, если не будешь учиться». С if смысл получился бы противоположным."
+    },
+    {
+      "kind": "gap",
+      "id": "ex6",
+      "topic": "conditionals",
+      "instruction": "Вставь глагол have в правильной форме.",
+      "prompt": "If I ___ time, I will call you.",
+      "answers": ["have"],
+      "explanation": "В условии после if — Present Simple, а не will: If I have time, I will call you. — «Если у меня будет время, я позвоню тебе»."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a2-u2-l8-listen1",
+      "audioText": "If you see Anna, tell her to call me.",
+      "options": ["If you see Anna, tell her to text me.", "If you see Anna, tell her to call me.", "If Anna calls you, tell her to see me."],
+      "answer": 1,
+      "explanation": "Прозвучало: If you see Anna, tell her to call me. — «Если увидишь Анну, скажи ей, чтобы она позвонила мне». В главной части — повелительное наклонение tell."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "conditionals",
+      "instruction": "Выбери грамматически правильное предложение.",
+      "prompt": "Какое предложение построено без ошибки?",
+      "options": ["If it will rain, I will take an umbrella.", "If I will have time, I will help you.", "If it rains, I will take an umbrella."],
+      "answer": 2,
+      "explanation": "В условии после if не ставим will: If it rains, I will take an umbrella. — «Если пойдёт дождь, я возьму зонт»."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "conditionals",
+      "instruction": "Вставь if или unless.",
+      "prompt": "You will miss the bus ___ you hurry.",
+      "answers": ["unless"],
+      "explanation": "Unless = if not: You will miss the bus unless you hurry. — «Ты опоздаешь на автобус, если не поторопишься». С if предложение значило бы «если поторопишься, опоздаешь на автобус» — это неверно по смыслу."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["We", "won't", "go", "out", "unless", "the", "rain", "stops"],
+      "answers": ["We won't go out unless the rain stops", "We will not go out unless the rain stops"],
+      "explanation": "Unless = if not: We won't go out unless the rain stops. — «Мы не выйдем, если дождь не прекратится». После unless глагол стоит в утвердительной форме: stops."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Если завтра пойдёт дождь, мы останемся дома.",
+      "answers": ["If it rains tomorrow, we will stay at home", "If it rains tomorrow, we'll stay at home", "If it rains tomorrow we will stay at home", "If it rains tomorrow we'll stay at home", "If it rains tomorrow, we will stay home", "If it rains tomorrow, we'll stay home"],
+      "explanation": "First Conditional: If + Present Simple (if it rains tomorrow), в главной части will + инфинитив (we will stay at home). Условие в начале, поэтому после него ставим запятую: If it rains tomorrow, we will stay at home."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя unless.",
+      "promptRu": "Ты не сдашь экзамен, если не будешь учиться.",
+      "answers": ["You won't pass the exam unless you study", "You will not pass the exam unless you study"],
+      "explanation": "Unless = if not: You won't pass the exam unless you study. После unless — утвердительная форма глагола: study, без don't."
+    },
+    {
+      "kind": "gap",
+      "id": "ex13",
+      "topic": "conditionals",
+      "instruction": "Вставь глагол be в правильной форме.",
+      "prompt": "When I ___ tired, I go to bed early.",
+      "answers": ["am"],
+      "explanation": "Zero Conditional: привычка, when + Present Simple, в главной части тоже Present Simple. С I глагол be имеет форму am: When I am tired, I go to bed early."
+    }
+  ],
+  "reading": {
+    "title": "If the Weather Is Good",
+    "audio": "a2-u2-l8-reading",
+    "paragraphs": [
+      "On Friday evening, Dan and his friends talk about their weekend. 'If the weather is good on Saturday, we will go to the lake,' says Dan. 'If it rains, we will stay at home and watch films.'",
+      "Dan's friend Kate has a new boat. 'We will use my boat unless my dad needs it,' she says. 'And if you see Alex, tell him to bring some sandwiches and water.'",
+      "Everyone is excited. Dan knows one rule: if they go to the lake, they always clean the place after the picnic. 'We must leave it as clean as before,' he says."
+    ],
+    "glossary": [
+      { "en": "lake", "ru": "озеро" },
+      { "en": "boat", "ru": "лодка" },
+      { "en": "bring", "ru": "принести" },
+      { "en": "excited", "ru": "взволнованный, в предвкушении" },
+      { "en": "picnic", "ru": "пикник" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Where will Dan and his friends go if the weather is good?",
+        "options": ["To the cinema", "To the mountains", "To the lake"],
+        "answer": 2,
+        "explanation": "В тексте: 'If the weather is good on Saturday, we will go to the lake,' says Dan."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What will they do if it rains?",
+        "options": ["Stay at home and watch films", "Go to the lake", "Clean the park"],
+        "answer": 0,
+        "explanation": "В тексте: 'If it rains, we will stay at home and watch films.'"
+      },
+      {
+        "id": "rq3",
+        "prompt": "What must they do after the picnic?",
+        "options": ["Buy more water", "Clean the place", "Call Alex's dad"],
+        "answer": 1,
+        "explanation": "В тексте: ... if they go to the lake, they always clean the place after the picnic."
+      }
+    ]
+  }
+}

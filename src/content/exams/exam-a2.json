@@ -1,0 +1,841 @@
+{
+  "id": "exam-a2",
+  "level": "A2",
+  "title": "Экзамен A2",
+  "description": "Проверяем базовый уровень: Present Perfect, прошедшие времена, планы, сравнения, условные предложения и повседневная лексика.",
+  "rules": [
+    "30 минут на весь экзамен",
+    "35 вопросов: 22 грамматика и лексика, 5 чтение, 8 аудирование",
+    "Зачёт: не меньше 80% за весь экзамен и не меньше 60% за каждый раздел",
+    "Когда время выйдет, экзамен завершится автоматически"
+  ],
+  "timeLimitSec": 1800,
+  "passPercent": 80,
+  "sectionMinPercent": 60,
+  "topics": {
+    "present_perfect": "Present Perfect",
+    "past_simple": "Past Simple",
+    "past_continuous": "Past Continuous",
+    "comparatives": "Степени сравнения",
+    "future_forms": "Будущее: will / going to",
+    "modals": "Must, have to, should",
+    "conditionals": "Условные предложения 0 и 1 типа",
+    "passive": "Passive Voice",
+    "used_to": "Used to",
+    "gerund_infinitive": "Gerund и infinitive",
+    "quantifiers": "Some, any, much, many",
+    "relative_clauses": "Relative clauses",
+    "prepositions": "Предлоги",
+    "vocabulary": "Лексика A2",
+    "reading": "Чтение",
+    "listening": "Аудирование"
+  },
+  "recommendations": {
+    "present_perfect": {
+      "text": "Повтори урок «Present Perfect: опыт и результат»: have / has + третья форма, ever / never, just / already / yet.",
+      "lessonId": "a2-u1-l1"
+    },
+    "past_simple": {
+      "text": "Повтори урок «Present Perfect vs Past Simple»: конкретное время в прошлом (yesterday, ago, in 2020) требует Past Simple.",
+      "lessonId": "a2-u1-l2"
+    },
+    "past_continuous": {
+      "text": "Повтори урок «Past Continuous: действие в процессе»: was / were + -ing и маркеры while, at 5 p.m. yesterday.",
+      "lessonId": "a2-u1-l3"
+    },
+    "comparatives": {
+      "text": "Повтори урок «Степени сравнения»: -er / -est для коротких прилагательных, more / most для длинных и исключения good / better / best.",
+      "lessonId": "a2-u2-l6"
+    },
+    "future_forms": {
+      "text": "Повтори урок «Будущее: will и be going to»: will для спонтанных решений и обещаний, be going to для планов и предсказаний по признакам.",
+      "lessonId": "a2-u2-l5"
+    },
+    "modals": {
+      "text": "Повтори урок «Must, have to и should»: mustn't — запрет, don't have to — не обязательно, should — совет.",
+      "lessonId": "a2-u2-l7"
+    },
+    "conditionals": {
+      "text": "Повтори урок «Условные предложения 0 и 1 типа»: if + Present Simple, will в главной части; в условии не ставим will.",
+      "lessonId": "a2-u2-l8"
+    },
+    "passive": {
+      "text": "Повтори урок «Passive Voice: настоящее и прошедшее»: be + третья форма (is made, was built) и by, если исполнитель важен.",
+      "lessonId": "a2-u3-l9"
+    },
+    "used_to": {
+      "text": "Повтори урок «Used to: привычки и состояния в прошлом»: used to + инфинитив, didn't use to, Did you use to...?",
+      "lessonId": "a2-u4-l13"
+    },
+    "gerund_infinitive": {
+      "text": "Повтори урок «Gerund и infinitive»: enjoy / finish / mind + -ing, want / decide / hope + to, make / let + глагол без to.",
+      "lessonId": "a2-u3-l12"
+    },
+    "quantifiers": {
+      "text": "Повтори урок «Some, any, much, many, a lot of»: some в утверждениях, any в вопросах и отрицаниях, much с неисчисляемыми, many с исчисляемыми.",
+      "lessonId": "a2-u3-l11"
+    },
+    "relative_clauses": {
+      "text": "Повтори урок «Relative clauses»: who для людей, which для предметов, whose для принадлежности, where для места.",
+      "lessonId": "a2-u3-l10"
+    },
+    "prepositions": {
+      "text": "Повтори урок «Предлоги: время, место и устойчивые сочетания»: at 7 o'clock, on Monday, in July; interested in, good at, afraid of.",
+      "lessonId": "a2-u4-l14"
+    },
+    "vocabulary": {
+      "text": "Повтори урок «Лексика A2: профессии, чувства и решения»: make a decision, take a photo, get married, be nervous about.",
+      "lessonId": "a2-u4-l15"
+    },
+    "reading": {
+      "text": "Чтение: сначала прочитай вопросы, затем найди в тексте предложения с ключевыми словами и проверь времена глаголов."
+    },
+    "listening": {
+      "text": "Аудирование: слушай предложение целиком и сравнивай похожие варианты по смыслу, а не по отдельным словам."
+    }
+  },
+  "sections": {
+    "grammar": {
+      "title": "Грамматика и лексика",
+      "pick": 22,
+      "items": [
+        {
+          "id": "g1",
+          "kind": "choice",
+          "topic": "present_perfect",
+          "prompt": "I have already ___ my homework.",
+          "options": [
+            "finish",
+            "finished",
+            "finishing"
+          ],
+          "answer": 1,
+          "explanation": "После have используется третья форма глагола: have finished."
+        },
+        {
+          "id": "g2",
+          "kind": "choice",
+          "topic": "present_perfect",
+          "prompt": "She ___ in London since 2020.",
+          "options": [
+            "lives",
+            "lived",
+            "has lived"
+          ],
+          "answer": 2,
+          "explanation": "Since + Present Perfect, когда ситуация началась в прошлом и продолжается сейчас."
+        },
+        {
+          "id": "g3",
+          "kind": "gap",
+          "topic": "present_perfect",
+          "prompt": "I have ___ my keys. I can't find them.",
+          "answers": [
+            "lost"
+          ],
+          "explanation": "Результат виден сейчас: I have lost my keys."
+        },
+        {
+          "id": "g4",
+          "kind": "choice",
+          "topic": "past_simple",
+          "prompt": "We ___ to the park yesterday.",
+          "options": [
+            "go",
+            "went",
+            "gone"
+          ],
+          "answer": 1,
+          "explanation": "Yesterday — Past Simple: go → went."
+        },
+        {
+          "id": "g5",
+          "kind": "gap",
+          "topic": "past_simple",
+          "prompt": "She ___ a new phone last week.",
+          "answers": [
+            "bought"
+          ],
+          "explanation": "Last week — Past Simple, buy → bought."
+        },
+        {
+          "id": "g6",
+          "kind": "choice",
+          "topic": "past_continuous",
+          "prompt": "At eight o'clock yesterday I ___ dinner.",
+          "options": [
+            "cook",
+            "cooked",
+            "was cooking"
+          ],
+          "answer": 2,
+          "explanation": "Действие в конкретный момент в прошлом: was cooking."
+        },
+        {
+          "id": "g7",
+          "kind": "choice",
+          "topic": "past_continuous",
+          "prompt": "They ___ football when it started to rain.",
+          "options": [
+            "played",
+            "were playing",
+            "have played"
+          ],
+          "answer": 1,
+          "explanation": "Фоновое действие в прошлом: were playing."
+        },
+        {
+          "id": "g8",
+          "kind": "gap",
+          "topic": "past_continuous",
+          "prompt": "While she was reading, he ___ TV.",
+          "answers": [
+            "was watching"
+          ],
+          "explanation": "Действия шли одновременно: was watching."
+        },
+        {
+          "id": "g9",
+          "kind": "choice",
+          "topic": "comparatives",
+          "prompt": "This book is ___ than that one.",
+          "options": [
+            "interesting",
+            "more interesting",
+            "most interesting"
+          ],
+          "answer": 1,
+          "explanation": "Сравнение двух предметов: more interesting than."
+        },
+        {
+          "id": "g10",
+          "kind": "choice",
+          "topic": "comparatives",
+          "prompt": "He is the ___ student in our class.",
+          "options": [
+            "taller",
+            "tallest",
+            "more tall"
+          ],
+          "answer": 1,
+          "explanation": "Превосходная степень с the: the tallest."
+        },
+        {
+          "id": "g11",
+          "kind": "gap",
+          "topic": "comparatives",
+          "prompt": "My car is ___ than yours. (old)",
+          "answers": [
+            "older"
+          ],
+          "explanation": "Короткое прилагательное old → older."
+        },
+        {
+          "id": "g12",
+          "kind": "choice",
+          "topic": "future_forms",
+          "prompt": "Look at the clouds! It ___ rain.",
+          "options": [
+            "will",
+            "is going to",
+            "goes"
+          ],
+          "answer": 1,
+          "explanation": "Есть очевидное доказательство в настоящем: is going to rain."
+        },
+        {
+          "id": "g13",
+          "kind": "choice",
+          "topic": "future_forms",
+          "prompt": "I think Tom ___ come tomorrow.",
+          "options": [
+            "will",
+            "is going to",
+            "goes"
+          ],
+          "answer": 0,
+          "explanation": "Предсказание с I think — will."
+        },
+        {
+          "id": "g14",
+          "kind": "gap",
+          "topic": "future_forms",
+          "prompt": "We are going ___ visit our grandparents next week.",
+          "answers": [
+            "to"
+          ],
+          "explanation": "Конструкция be going to + глагол."
+        },
+        {
+          "id": "g15",
+          "kind": "choice",
+          "topic": "modals",
+          "prompt": "You ___ wear a helmet when you ride a bike. It's the law.",
+          "options": [
+            "should",
+            "must",
+            "might"
+          ],
+          "answer": 1,
+          "explanation": "Закон и строгая обязанность — must."
+        },
+        {
+          "id": "g16",
+          "kind": "choice",
+          "topic": "modals",
+          "prompt": "I have a headache. I ___ take a painkiller.",
+          "options": [
+            "should",
+            "mustn't",
+            "can't"
+          ],
+          "answer": 0,
+          "explanation": "Совет самому себе — should."
+        },
+        {
+          "id": "g17",
+          "kind": "gap",
+          "topic": "modals",
+          "prompt": "You ___ not smoke here. It's forbidden.",
+          "answers": [
+            "must"
+          ],
+          "explanation": "Строгий запрет: must not / mustn't."
+        },
+        {
+          "id": "g18",
+          "kind": "choice",
+          "topic": "conditionals",
+          "prompt": "If it ___ tomorrow, we will stay at home.",
+          "options": [
+            "rains",
+            "will rain",
+            "rained"
+          ],
+          "answer": 0,
+          "explanation": "В условии 1-го типа после if — Present Simple, без will."
+        },
+        {
+          "id": "g19",
+          "kind": "choice",
+          "topic": "conditionals",
+          "prompt": "If you heat ice, it ___.",
+          "options": [
+            "melts",
+            "will melt",
+            "melted"
+          ],
+          "answer": 0,
+          "explanation": "Нулевой conditional описывает общий факт: if + Present Simple, Present Simple."
+        },
+        {
+          "id": "g20",
+          "kind": "gap",
+          "topic": "conditionals",
+          "prompt": "If I ___ more time, I will help you.",
+          "answers": [
+            "have"
+          ],
+          "explanation": "После if в реальном условии — Present Simple: If I have time."
+        },
+        {
+          "id": "g21",
+          "kind": "choice",
+          "topic": "passive",
+          "prompt": "This bridge ___ in 1990.",
+          "options": [
+            "built",
+            "was built",
+            "is building"
+          ],
+          "answer": 1,
+          "explanation": "Passive в Past Simple: was built."
+        },
+        {
+          "id": "g22",
+          "kind": "choice",
+          "topic": "passive",
+          "prompt": "English ___ all over the world.",
+          "options": [
+            "speaks",
+            "is spoken",
+            "is speaking"
+          ],
+          "answer": 1,
+          "explanation": "Passive в Present Simple: is spoken."
+        },
+        {
+          "id": "g23",
+          "kind": "choice",
+          "topic": "used_to",
+          "prompt": "I ___ play football every day when I was a child.",
+          "options": [
+            "used to",
+            "use to",
+            "am used to"
+          ],
+          "answer": 0,
+          "explanation": "Привычка в прошлом: used to + глагол."
+        },
+        {
+          "id": "g24",
+          "kind": "gap",
+          "topic": "used_to",
+          "prompt": "He didn't ___ to like coffee.",
+          "answers": [
+            "use"
+          ],
+          "explanation": "После didn't частица to уходит от used: didn't use to."
+        },
+        {
+          "id": "g25",
+          "kind": "choice",
+          "topic": "gerund_infinitive",
+          "prompt": "I enjoy ___ music.",
+          "options": [
+            "listen",
+            "listening",
+            "to listen"
+          ],
+          "answer": 1,
+          "explanation": "После enjoy — герундий: enjoy listening."
+        },
+        {
+          "id": "g26",
+          "kind": "choice",
+          "topic": "gerund_infinitive",
+          "prompt": "She wants ___ a doctor.",
+          "options": [
+            "become",
+            "becoming",
+            "to become"
+          ],
+          "answer": 2,
+          "explanation": "После want — инфинитив с to: want to become."
+        },
+        {
+          "id": "g27",
+          "kind": "choice",
+          "topic": "quantifiers",
+          "prompt": "How ___ milk do we need?",
+          "options": [
+            "many",
+            "much",
+            "a lot"
+          ],
+          "answer": 1,
+          "explanation": "Milk — неисчисляемое, поэтому much."
+        },
+        {
+          "id": "g28",
+          "kind": "choice",
+          "topic": "quantifiers",
+          "prompt": "There aren't ___ apples in the fridge.",
+          "options": [
+            "some",
+            "any",
+            "much"
+          ],
+          "answer": 1,
+          "explanation": "В отрицаниях обычно any: aren't any apples."
+        },
+        {
+          "id": "g29",
+          "kind": "choice",
+          "topic": "relative_clauses",
+          "prompt": "That's the man ___ helped me yesterday.",
+          "options": [
+            "which",
+            "who",
+            "whose"
+          ],
+          "answer": 1,
+          "explanation": "О человеке-подлежащем — who."
+        },
+        {
+          "id": "g30",
+          "kind": "choice",
+          "topic": "prepositions",
+          "prompt": "I'm interested ___ photography.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": 0,
+          "explanation": "Устойчивое сочетание: interested in."
+        },
+        {
+          "id": "g31",
+          "kind": "choice",
+          "topic": "vocabulary",
+          "prompt": "A person who flies a plane is a ___.",
+          "options": [
+            "driver",
+            "pilot",
+            "sailor"
+          ],
+          "answer": 1,
+          "explanation": "Pilot — пилот, лётчик."
+        },
+        {
+          "id": "g32",
+          "kind": "choice",
+          "topic": "vocabulary",
+          "prompt": "If you are very tired, you feel ___.",
+          "options": [
+            "exhausted",
+            "excited",
+            "bored"
+          ],
+          "answer": 0,
+          "explanation": "Exhausted — истощённый, очень уставший."
+        },
+        {
+          "id": "g33",
+          "kind": "gap",
+          "topic": "vocabulary",
+          "prompt": "I need to ___ a decision before Friday.",
+          "answers": [
+            "make"
+          ],
+          "explanation": "Устойчивое сочетание: make a decision."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Чтение",
+      "pick": 1,
+      "passages": [
+        {
+          "id": "exam-a2-passage-1",
+          "title": "A weekend in Prague",
+          "audio": "exam-a2-reading-1",
+          "paragraphs": [
+            "Last weekend my sister and I travelled to Prague. We went there by train and arrived on Friday evening. We stayed in a small hotel in the city centre.",
+            "On Saturday morning we visited the old castle and took a lot of photos. In the afternoon it started to rain, so we went to a museum. In the evening we tried traditional Czech food in a restaurant near the river.",
+            "On Sunday we bought some presents for our parents and went back home. It was a great trip, and I want to go there again next year."
+          ],
+          "questions": [
+            {
+              "id": "r1-q1",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "How did they travel to Prague?",
+              "options": [
+                "By train",
+                "By plane",
+                "By bus"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: We went there by train."
+            },
+            {
+              "id": "r1-q2",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "Where did they stay?",
+              "options": [
+                "In a small hotel",
+                "At a friend's house",
+                "In a castle"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: We stayed in a small hotel in the city centre."
+            },
+            {
+              "id": "r1-q3",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What did they do on Saturday morning?",
+              "options": [
+                "Visited the old castle",
+                "Went to a museum",
+                "Bought presents"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: On Saturday morning we visited the old castle."
+            },
+            {
+              "id": "r1-q4",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "Why did they go to a museum in the afternoon?",
+              "options": [
+                "Because it started to rain",
+                "Because it was free",
+                "Because they were tired"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: it started to rain, so we went to a museum."
+            },
+            {
+              "id": "r1-q5",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "When did they go back home?",
+              "options": [
+                "On Sunday",
+                "On Friday",
+                "On Saturday"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: On Sunday we bought some presents and went back home."
+            }
+          ]
+        },
+        {
+          "id": "exam-a2-passage-2",
+          "title": "Sarah's new job",
+          "audio": "exam-a2-reading-2",
+          "paragraphs": [
+            "Sarah works in a bank in Manchester. She gets up at six o'clock because her office is far from her house. She usually goes to work by metro and reads a book on the train.",
+            "Last month the bank opened a new office in the city centre, so Sarah's journey is shorter now. She starts work at nine and has lunch at half past twelve.",
+            "After work she sometimes meets her friends for coffee. At the weekend she likes walking in the park and cooking dinner for her family."
+          ],
+          "questions": [
+            {
+              "id": "r2-q1",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "Where does Sarah work?",
+              "options": [
+                "In a bank",
+                "In a school",
+                "In a hospital"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: Sarah works in a bank in Manchester."
+            },
+            {
+              "id": "r2-q2",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "How does she usually go to work?",
+              "options": [
+                "By metro",
+                "By car",
+                "By bike"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: She usually goes to work by metro."
+            },
+            {
+              "id": "r2-q3",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "Why is her journey shorter now?",
+              "options": [
+                "The bank opened a new office in the city centre",
+                "She moved to a new house",
+                "She started working from home"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: the bank opened a new office in the city centre, so her journey is shorter now."
+            },
+            {
+              "id": "r2-q4",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What time does she have lunch?",
+              "options": [
+                "At half past twelve",
+                "At nine o'clock",
+                "At six o'clock"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: She has lunch at half past twelve."
+            },
+            {
+              "id": "r2-q5",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What does she like doing at the weekend?",
+              "options": [
+                "Walking in the park and cooking",
+                "Working in the office",
+                "Meeting friends for coffee"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: At the weekend she likes walking in the park and cooking dinner."
+            }
+          ]
+        }
+      ]
+    },
+    "listening": {
+      "title": "Аудирование",
+      "pick": 8,
+      "items": [
+        {
+          "id": "l1",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a2-listen-1",
+          "audioText": "I have lived here for five years.",
+          "options": [
+            "I have lived here for five years.",
+            "I lived here five years ago.",
+            "I will live here for five years."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l2",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a2-listen-2",
+          "audioText": "She was cooking dinner when I called.",
+          "options": [
+            "She cooked dinner and called me.",
+            "She was cooking dinner when I called.",
+            "She is cooking dinner now."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l3",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a2-listen-3",
+          "audioText": "We are going to visit our grandmother on Sunday.",
+          "options": [
+            "We visited our grandmother on Sunday.",
+            "We visit our grandmother every Sunday.",
+            "We are going to visit our grandmother on Sunday."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "l4",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a2-listen-4",
+          "audioText": "You must turn off your phone in the library.",
+          "options": [
+            "You must turn off your phone in the library.",
+            "You can use your phone in the library.",
+            "You mustn't turn off your phone."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l5",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a2-listen-5",
+          "audioText": "If it rains, we will stay at home.",
+          "options": [
+            "If it rained, we stayed at home.",
+            "If it rains, we will stay at home.",
+            "If it will rain, we stay at home."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l6",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a2-listen-6",
+          "audioText": "This house was built in 1985.",
+          "options": [
+            "They built this house in 1985.",
+            "They are building this house now.",
+            "This house was built in 1985."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "l7",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a2-listen-7",
+          "audioText": "I used to play tennis when I was younger.",
+          "options": [
+            "I play tennis now.",
+            "I used to play tennis when I was younger.",
+            "I never played tennis."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l8",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a2-listen-8",
+          "audioText": "He is taller than his brother.",
+          "options": [
+            "His brother is taller.",
+            "They are the same height.",
+            "He is taller than his brother."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "l9",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a2-listen-9",
+          "audioText": "Have you ever been to Spain?",
+          "options": [
+            "Have you ever been to Spain?",
+            "Did you go to Spain yesterday?",
+            "Are you going to Spain?"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l10",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a2-listen-10",
+          "audioText": "The film was more interesting than the book.",
+          "options": [
+            "The book was better.",
+            "The film was more interesting than the book.",
+            "The film was boring."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l11",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a2-listen-11",
+          "audioText": "You should see a doctor.",
+          "options": [
+            "You should see a doctor.",
+            "You mustn't see a doctor.",
+            "You can't be a doctor."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l12",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a2-listen-12",
+          "audioText": "I enjoy listening to music in the evening.",
+          "options": [
+            "I enjoy listening to music in the morning.",
+            "I listen to music every day at work.",
+            "I enjoy listening to music in the evening."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  }
+}

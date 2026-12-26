@@ -1,0 +1,273 @@
+{
+  "id": "b1-u4-l16",
+  "level": "B1",
+  "unitId": "b1-u4",
+  "order": 4,
+  "title": "Лексика B1: коллокации и словообразование",
+  "subtitle": "Устойчивые сочетания, суффиксы, приставки и предлоги",
+  "description": "Учимся говорить естественно: разбираем полезные словосочетания (make a decision, do a favour), словообразование (happy → happiness, possible → impossible) и предлоги в устойчивых сочетаниях.",
+  "minutes": 15,
+  "goals": [
+    "Запоминать устойчивые сочетания слов и не путать do и make",
+    "Образовывать существительные и прилагательные с помощью суффиксов и приставок",
+    "Правильно использовать предлоги: depend on, interested in, good at, proud of, afraid of",
+    "Использовать новую лексику в связной речи"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Коллокации — это слова, которые привычно употребляются вместе. По-русски мы говорим «принять решение» и «сделать одолжение», а по-английски: make a decision и do a favour. Глаголы do и make часто путают, поэтому сочетания лучше заучивать целиком, а не переводить слово в слово. Запомните 12 полезных сочетаний уровня B1: do a favour (сделать одолжение), take your time (не торопиться), make a decision (принять решение), get a message (получить сообщение), pay attention to (обращать внимание на), keep a promise (сдержать обещание), take part in (участвовать в), make progress (делать успехи), have a break (сделать перерыв), get ready for (готовиться к), take care of (заботиться о), give advice (давать совет)."
+    },
+    {
+      "type": "table",
+      "title": "Полезные коллокации",
+      "columns": ["Сочетание", "Перевод", "Пример"],
+      "rows": [
+        ["do a favour", "сделать одолжение", "Could you do me a favour?"],
+        ["take your time", "не торопиться", "Take your time; there's no hurry."],
+        ["make a decision", "принять решение", "We need to make a decision by Friday."],
+        ["get a message", "получить сообщение", "I got a message from Anna yesterday."],
+        ["pay attention", "обращать внимание", "Please pay attention to the details."],
+        ["keep a promise", "сдержать обещание", "He always keeps his promises."],
+        ["take part in", "участвовать в", "She took part in a singing competition."],
+        ["make progress", "делать успехи", "You're making great progress in English."],
+        ["have a break", "сделать перерыв", "Let's have a break at twelve."],
+        ["get ready", "готовиться, собираться", "I need an hour to get ready for the party."],
+        ["take care of", "заботиться о", "Who takes care of your dog when you travel?"],
+        ["give advice", "давать совет", "My grandfather often gives me good advice."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Словообразование: суффиксы и приставки",
+      "columns": ["Что образуем", "Суффикс или приставка", "Примеры"],
+      "rows": [
+        ["Существительное", "-ness, -tion / -sion, -ment", "happy → happiness, decide → decision, agree → agreement"],
+        ["Прилагательное", "-ful, -less, -ive, -able", "care → careful / careless, success → successful, create → creative, comfort → comfortable"],
+        ["Отрицательное значение", "un-, im-, in-, dis-", "happy → unhappy, possible → impossible, correct → incorrect, agree → disagree"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Предлоги в устойчивых сочетаниях",
+      "columns": ["Сочетание", "Перевод", "Пример"],
+      "rows": [
+        ["depend on", "зависеть от", "The price depends on the size."],
+        ["interested in", "интересоваться чем-то", "I'm interested in art."],
+        ["good at", "хорошо уметь что-то", "She's really good at maths."],
+        ["proud of", "гордиться", "We're proud of our students."],
+        ["afraid of", "бояться", "My little sister is afraid of the dark."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "Запомните самые частые ошибки. С глаголом make: make a decision (не do a decision), make progress (не do progress), make a promise; с глаголом do: do a favour (не make a favour). Advice — неисчисляемое существительное: give advice или a piece of advice, но не an advice и не advices. Предлоги нельзя угадывать по русскому: depend on (не depend of), interested in (не interested on), good at (не good in), afraid of (не afraid from), proud of. В словообразовании помните: перед p пишем im- (impossible), с happy и correct работают un- и in- (unhappy, incorrect), с agree — dis- (disagree), а careless значит «невнимательный», противоположность careful."
+    }
+  ],
+  "examples": [
+    { "en": "Could you do me a favour and open the window?", "ru": "Не мог бы ты сделать мне одолжение и открыть окно?", "audio": "b1-u4-l16-ex1" },
+    { "en": "Take your time — there's no hurry.", "ru": "Не торопись — спешки нет.", "audio": "b1-u4-l16-ex2" },
+    { "en": "We need to make a decision by Friday.", "ru": "Нам нужно принять решение до пятницы.", "audio": "b1-u4-l16-ex3" },
+    { "en": "Please pay attention to the details.", "ru": "Пожалуйста, обращай внимание на детали.", "audio": "b1-u4-l16-ex4" },
+    { "en": "You're making great progress in English.", "ru": "Ты делаешь большие успехи в английском.", "audio": "b1-u4-l16-ex5" },
+    { "en": "Success depends on hard work, not luck.", "ru": "Успех зависит от упорного труда, а не от удачи.", "audio": "b1-u4-l16-ex6" },
+    { "en": "It's impossible to be happy all the time.", "ru": "Невозможно быть счастливым всё время.", "audio": "b1-u4-l16-ex7" },
+    { "en": "My sister is interested in art, and she's very creative.", "ru": "Моя сестра интересуется искусством, и она очень творческая.", "audio": "b1-u4-l16-ex8" }
+  ],
+  "vocab": [
+    { "id": "do_a_favour", "en": "do a favour", "ru": "сделать одолжение", "audio": "vocab-b1-u4-l16-do_a_favour" },
+    { "id": "take_your_time", "en": "take your time", "ru": "не торопиться", "audio": "vocab-b1-u4-l16-take_your_time" },
+    { "id": "make_a_decision", "en": "make a decision", "ru": "принять решение", "audio": "vocab-b1-u4-l16-make_a_decision" },
+    { "id": "get_a_message", "en": "get a message", "ru": "получить сообщение", "audio": "vocab-b1-u4-l16-get_a_message" },
+    { "id": "pay_attention", "en": "pay attention", "ru": "обращать внимание", "audio": "vocab-b1-u4-l16-pay_attention" },
+    { "id": "keep_a_promise", "en": "keep a promise", "ru": "сдержать обещание", "audio": "vocab-b1-u4-l16-keep_a_promise" },
+    { "id": "take_part_in", "en": "take part in", "ru": "участвовать в", "audio": "vocab-b1-u4-l16-take_part_in" },
+    { "id": "make_progress", "en": "make progress", "ru": "делать успехи", "audio": "vocab-b1-u4-l16-make_progress" },
+    { "id": "have_a_break", "en": "have a break", "ru": "сделать перерыв", "audio": "vocab-b1-u4-l16-have_a_break" },
+    { "id": "get_ready", "en": "get ready", "ru": "готовиться, собираться", "audio": "vocab-b1-u4-l16-get_ready" },
+    { "id": "take_care_of", "en": "take care of", "ru": "заботиться о", "audio": "vocab-b1-u4-l16-take_care_of" },
+    { "id": "give_advice", "en": "give advice", "ru": "давать совет", "audio": "vocab-b1-u4-l16-give_advice" },
+    { "id": "depend_on", "en": "depend on", "ru": "зависеть от", "audio": "vocab-b1-u4-l16-depend_on" },
+    { "id": "interested_in", "en": "interested in", "ru": "интересоваться чем-то", "audio": "vocab-b1-u4-l16-interested_in" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "vocabulary",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "Could you do me a ___? I need to move this table.",
+      "options": ["favour", "decision", "promise"],
+      "answer": 0,
+      "explanation": "Do someone a favour = сделать одолжение. С существительным favour используется глагол do: do me a favour. Make a decision — принять решение, keep a promise — сдержать обещание."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "vocabulary",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "Don't worry — take your ___, there's no hurry.",
+      "answers": ["time"],
+      "explanation": "Take your time = не торопиться, делать что-то без спешки. Устойчивое сочетание с глаголом take."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "vocabulary",
+      "instruction": "Выбери правильный глагол.",
+      "prompt": "We need to ___ a decision before Friday.",
+      "options": ["do", "take", "make"],
+      "answer": 2,
+      "explanation": "Make a decision = принять решение. С существительным decision используется глагол make, а не do или take."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "vocabulary",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "Please pay ___ to the details in the contract.",
+      "answers": ["attention"],
+      "explanation": "Pay attention to = обращать внимание на. После pay в этом сочетании стоит существительное attention."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "prepositions",
+      "instruction": "Выбери правильный предлог.",
+      "prompt": "The price of the ticket depends ___ the day of the week.",
+      "options": ["of", "on", "from"],
+      "answer": 1,
+      "explanation": "Depend on = зависеть от. После depend всегда используется предлог on, а не of или from."
+    },
+    {
+      "kind": "gap",
+      "id": "ex6",
+      "topic": "prepositions",
+      "instruction": "Вставь пропущенный предлог.",
+      "prompt": "My sister is really good ___ maths.",
+      "answers": ["at"],
+      "explanation": "Be good at something = хорошо уметь что-то, разбираться в чём-то. После good в этом значении ставится предлог at."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "vocabulary",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "She was very ___ and didn't check her work.",
+      "options": ["careful", "care", "careless"],
+      "answer": 2,
+      "explanation": "Careless = невнимательный, безответственный (care + -less «без»). Careful — внимательный, осторожный, но по смыслу «не проверила работу» подходит именно careless. Care — забота, существительное."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "vocabulary",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "It's ___ to learn a whole language in one month.",
+      "options": ["impossible", "possible", "unpossible"],
+      "answer": 0,
+      "explanation": "Impossible = невозможный. Отрицательная приставка im- присоединяется к possible; слова unpossible в английском нет."
+    },
+    {
+      "kind": "choice",
+      "id": "ex9",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u4-l16-listen1",
+      "audioText": "My parents are very proud of my progress.",
+      "options": [
+        "My parents are worried about my progress.",
+        "My parents are very proud of my progress.",
+        "My parents don't pay attention to my progress."
+      ],
+      "answer": 1,
+      "explanation": "My parents are very proud of my progress. — Мои родители очень гордятся моими успехами. Proud of = гордиться; make progress = делать успехи. В аудио говорится именно о гордости, а не о беспокойстве или равнодушии."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["He", "has", "just", "got", "a", "message", "from", "his", "best", "friend"],
+      "answers": ["He has just got a message from his best friend", "He's just got a message from his best friend"],
+      "explanation": "He has just got a message from his best friend. — Он только что получил сообщение от своего лучшего друга. Present Perfect с just: has + got; get a message = получить сообщение."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Тебе следует принять решение до пятницы.",
+      "answers": [
+        "You should make a decision by Friday",
+        "You should make a decision before Friday"
+      ],
+      "explanation": "Правильно: You should make a decision by Friday. «Принять решение» = make a decision (не do и не take). «До какого-то момента» = by Friday; вариант before Friday тоже возможен."
+    },
+    {
+      "kind": "order",
+      "id": "ex12",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["My", "sister", "wants", "to", "take", "part", "in", "the", "singing", "competition"],
+      "answers": ["My sister wants to take part in the singing competition"],
+      "explanation": "My sister wants to take part in the singing competition. — Моя сестра хочет участвовать в песенном конкурсе. Take part in = участвовать в; после want используется инфинитив с to."
+    },
+    {
+      "kind": "translate",
+      "id": "ex13",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Моя сестра интересуется искусством, и она очень творческая.",
+      "answers": [
+        "My sister is interested in art and she is very creative",
+        "My sister is interested in art and is very creative",
+        "My sister is interested in art and very creative"
+      ],
+      "explanation": "Правильно: My sister is interested in art and she is very creative. Interested in = интересоваться чем-то; create → creative (творческий)."
+    }
+  ],
+  "reading": {
+    "title": "A New Career",
+    "audio": "b1-u4-l16-reading",
+    "paragraphs": [
+      "When Kate lost her job, she didn't know what to do. She got a message from an old friend who worked as a designer. Kate was always interested in art and was good at drawing, but she was afraid of big changes.",
+      "She decided to take part in a design course. It wasn't easy: Kate had to take care of her two children, so she had to get ready for classes late at night. However, she kept her promise and never gave up.",
+      "A year later, Kate made a decision: she started her own small studio. Now she is a successful designer and feels real happiness. 'If you pay attention to your dreams and don't give up, you can make progress,' she says."
+    ],
+    "glossary": [
+      { "en": "designer", "ru": "дизайнер" },
+      { "en": "drawing", "ru": "рисование" },
+      { "en": "course", "ru": "курс" },
+      { "en": "studio", "ru": "студия" },
+      { "en": "dreams", "ru": "мечты" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What was Kate good at?",
+        "options": ["Drawing", "Cooking", "Teaching"],
+        "answer": 0,
+        "explanation": "В тексте: Kate was always interested in art and was good at drawing."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Why did Kate have to get ready for classes late at night?",
+        "options": ["Because she worked in the evenings", "Because she had to take care of her children", "Because the course was online"],
+        "answer": 1,
+        "explanation": "В тексте: Kate had to take care of her two children, so she had to get ready for classes late at night."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What does Kate advise people to do?",
+        "options": ["To depend on luck", "To keep their dreams secret", "To pay attention to their dreams and never give up"],
+        "answer": 2,
+        "explanation": "В тексте: 'If you pay attention to your dreams and don't give up, you can make progress.'"
+      }
+    ]
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "id": "a2-u1-l3",
+  "level": "A2",
+  "unitId": "a2-u1",
+  "order": 3,
+  "title": "Past Continuous: действие в процессе",
+  "subtitle": "was / were + -ing: что происходило в определённый момент в прошлом",
+  "description": "Учимся описывать длительные действия в прошлом с помощью was/were + -ing, строить отрицания и вопросы, правильно писать -ing формы и отличать процесс от простого факта.",
+  "minutes": 13,
+  "goals": [
+    "Строить утверждения, отрицания и вопросы с was/were + -ing",
+    "Рассказывать, что происходило в определённый момент в прошлом",
+    "Правильно писать -ing формы глаголов: making, sitting, playing",
+    "Отличать длительный процесс (Past Continuous) от факта (Past Simple)"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Past Continuous образуется с помощью was или were и смыслового глагола с окончанием -ing. Was используется с I, he, she, it, а were — с you, we, they. Was и were — это формы глагола to be в прошедшем времени, поэтому отрицание строится без did: wasn't / weren't + V-ing, а в вопросе was/were выходит перед подлежащим. Типичные ошибки: *I were watching, *They was playing (путают was и were); *She was cook (забывают -ing); *Did you were reading? (смешивают did и were); *Were you read? (теряют -ing)."
+    },
+    {
+      "type": "table",
+      "title": "Past Continuous: все формы",
+      "columns": ["Форма", "Схема", "Пример"],
+      "rows": [
+        ["Утверждение", "was / were + V-ing", "I was working. They were playing football."],
+        ["Отрицание", "was / were + not (wasn't / weren't) + V-ing", "She wasn't sleeping. We weren't watching TV."],
+        ["Вопрос", "Was / Were + подлежащее + V-ing ...?", "Were you listening to music? Was he cooking dinner?"],
+        ["Краткий ответ", "Yes, I was. / No, they weren't.", "— Were you sleeping? — No, I wasn't."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Past Continuous описывает действие, которое длилось, было в процессе в определённый момент в прошлом. Этот момент можно назвать точно: at 5 p.m. yesterday, at midnight, at that moment, at this time last week. На процесс также указывают слова while («пока, в то время как»), all morning, all evening, all day: At 5 p.m. yesterday I was cooking dinner. — Вчера в 5 вечера я готовил ужин. We were playing football all morning. — Мы играли в футбол всё утро. While I was reading, my sister was drawing. — Пока я читал, сестра рисовала. Если спрашиваем о процессе в конкретный момент, используем вопрос What were you doing at 8 p.m. yesterday? — Что ты делал вчера в 8 вечера?"
+    },
+    {
+      "type": "table",
+      "title": "Правописание -ing",
+      "columns": ["Правило", "Что делаем", "Примеры"],
+      "rows": [
+        ["Обычные глаголы", "просто добавляем -ing", "work → working, read → reading, play → playing"],
+        ["Глаголы на немое -e", "-e отпадает", "make → making, write → writing, live → living"],
+        ["Короткие глаголы (гласный + согласный в конце)", "удваиваем последнюю согласную", "sit → sitting, run → running, swim → swimming"],
+        ["Глаголы на -ie", "-ie меняется на -y", "lie → lying, die → dying"]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Past Simple или Past Continuous?",
+      "ru": "Past Simple сообщает факт: что произошло, что сделали (обычно законченное действие). Past Continuous рисует процесс: что происходило в определённый момент или отрезок времени в прошлом. Сравните: She cooked dinner yesterday. — Она приготовила ужин вчера (факт, всё готово). She was cooking dinner at 7 p.m. yesterday. — Она готовила ужин вчера в 7 вечера (процесс, чем всё закончилось — неизвестно). Маркеры Past Continuous: at 5 p.m. yesterday, at that moment, while, all morning, all day. Маркеры Past Simple: yesterday, last week, ago, in 2020. Типичные ошибки: *I were watching ✗ → I was watching ✓; *They was playing ✗ → They were playing ✓; *She was cook ✗ → She was cooking ✓; *Did you were reading? ✗ → Were you reading? ✓. И помните: если важен процесс в конкретный момент, вопрос What did you do at 8 p.m.? не подходит — спросите What were you doing at 8 p.m.?"
+    }
+  ],
+  "examples": [
+    { "en": "At 6 p.m. yesterday Tom was cooking dinner.", "ru": "Вчера в 6 вечера Том готовил ужин.", "audio": "a2-u1-l3-ex1" },
+    { "en": "They were playing football all morning.", "ru": "Они играли в футбол всё утро.", "audio": "a2-u1-l3-ex2" },
+    { "en": "She wasn't sleeping at midnight.", "ru": "Она не спала в полночь.", "audio": "a2-u1-l3-ex3" },
+    { "en": "Were you listening to music at that moment?", "ru": "Ты слушал музыку в тот момент?", "audio": "a2-u1-l3-ex4" },
+    { "en": "My little sister was drawing all day.", "ru": "Моя младшая сестра весь день рисовала.", "audio": "a2-u1-l3-ex5" },
+    { "en": "We were waiting for the bus from 8 to 9.", "ru": "Мы ждали автобус с 8 до 9.", "audio": "a2-u1-l3-ex6" },
+    { "en": "What were you doing at 5 p.m. yesterday?", "ru": "Что ты делал вчера в 5 часов?", "audio": "a2-u1-l3-ex7" },
+    { "en": "While Mum was working, Dad was cleaning the flat.", "ru": "Пока мама работала, папа убирал квартиру.", "audio": "a2-u1-l3-ex8" }
+  ],
+  "vocab": [
+    { "id": "while", "en": "while", "ru": "пока, в то время как", "audio": "vocab-a2-u1-l3-while" },
+    { "id": "all_morning", "en": "all morning", "ru": "всё утро", "audio": "vocab-a2-u1-l3-all_morning" },
+    { "id": "all_day", "en": "all day", "ru": "весь день", "audio": "vocab-a2-u1-l3-all_day" },
+    { "id": "at_midnight", "en": "at midnight", "ru": "в полночь", "audio": "vocab-a2-u1-l3-at_midnight" },
+    { "id": "at_that_moment", "en": "at that moment", "ru": "в тот момент", "audio": "vocab-a2-u1-l3-at_that_moment" },
+    { "id": "cook", "en": "cook", "ru": "готовить (еду)", "audio": "vocab-a2-u1-l3-cook" },
+    { "id": "wait_for", "en": "wait for", "ru": "ждать", "audio": "vocab-a2-u1-l3-wait_for" },
+    { "id": "sleep", "en": "sleep", "ru": "спать", "audio": "vocab-a2-u1-l3-sleep" },
+    { "id": "draw", "en": "draw", "ru": "рисовать", "audio": "vocab-a2-u1-l3-draw" },
+    { "id": "play", "en": "play", "ru": "играть", "audio": "vocab-a2-u1-l3-play" },
+    { "id": "listen_to", "en": "listen to", "ru": "слушать", "audio": "vocab-a2-u1-l3-listen_to" },
+    { "id": "clean", "en": "clean", "ru": "убирать, чистить", "audio": "vocab-a2-u1-l3-clean" },
+    { "id": "work", "en": "work", "ru": "работать", "audio": "vocab-a2-u1-l3-work" },
+    { "id": "flat", "en": "flat", "ru": "квартира", "audio": "vocab-a2-u1-l3-flat" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "past_continuous",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "At that moment, she ___ talking on the phone.",
+      "options": ["was", "were", "did"],
+      "answer": 0,
+      "explanation": "At that moment — действие происходило в определённый момент в прошлом, значит, нужен Past Continuous: was + V-ing. She → was: At that moment, she was talking on the phone."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "past_continuous",
+      "instruction": "Вставь was или were.",
+      "prompt": "They ___ playing football at that moment.",
+      "answers": ["were"],
+      "explanation": "They → were. At that moment указывает на процесс в прошлом: They were playing football at that moment."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "past_continuous",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "I ___ my homework at 9 p.m. yesterday.",
+      "options": ["were doing", "was doing", "was do"],
+      "answer": 1,
+      "explanation": "С I используется was, а после was нужна форма -ing: I was doing my homework at 9 p.m. yesterday. — Я делал домашнюю работу вчера в 9 вечера."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "past_continuous",
+      "instruction": "Вставь форму -ing от глагола sit.",
+      "prompt": "My brother was ___ on the sofa all evening.",
+      "answers": ["sitting"],
+      "explanation": "Sit — короткий глагол с гласным и согласным на конце (s-i-t), поэтому t удваивается: sit → sitting. My brother was sitting on the sofa all evening."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "past_continuous",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "— Was your sister sleeping at midnight? — No, she ___.",
+      "options": ["wasn't", "weren't", "didn't"],
+      "answer": 0,
+      "explanation": "Вопрос задан о she с was, поэтому в кратком отрицательном ответе повторяем wasn't: — No, she wasn't. (Не *No, she didn't.) Полный ответ: She wasn't sleeping at midnight. — В полночь она не спала."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "past_continuous",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "___ you working at 10 a.m. yesterday?",
+      "options": ["Was", "Did", "Were"],
+      "answer": 2,
+      "explanation": "Вопрос в Past Continuous: was/were ставится перед подлежащим. С you используется were: Were you working at 10 a.m. yesterday? — Ты работал вчера в 10 утра?"
+    },
+    {
+      "kind": "gap",
+      "id": "ex7",
+      "topic": "past_continuous",
+      "instruction": "Вставь форму -ing от глагола make.",
+      "prompt": "They were ___ a new song in the studio.",
+      "answers": ["making"],
+      "explanation": "Глагол make заканчивается на немое -e, поэтому перед -ing оно отпадает: make → making. They were making a new song in the studio."
+    },
+    {
+      "kind": "order",
+      "id": "ex8",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["Mum", "was", "working", "all", "day"],
+      "answers": ["Mum was working all day"],
+      "explanation": "All day — маркер длительного действия в прошлом. Mum — это she, поэтому was + working: Mum was working all day. — Мама работала весь день."
+    },
+    {
+      "kind": "choice",
+      "id": "ex9",
+      "topic": "past_simple",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "What ___ you do last weekend?",
+      "options": ["were", "did", "was"],
+      "answer": 1,
+      "explanation": "Вопрос о факте («Что ты делал на выходных?») строится в Past Simple: What did you do last weekend? После did глагол стоит в первой форме do. Вопрос о процессе в конкретный момент звучал бы What were you doing at 8 p.m.?"
+    },
+    {
+      "kind": "translate",
+      "id": "ex10",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Вчера в пять часов я читал книгу.",
+      "answers": [
+        "I was reading a book at five o'clock yesterday",
+        "I was reading a book at 5 o'clock yesterday",
+        "I was reading a book at five yesterday",
+        "I was reading a book at 5 yesterday",
+        "Yesterday at five o'clock I was reading a book",
+        "Yesterday at 5 o'clock I was reading a book",
+        "Yesterday at five I was reading a book",
+        "Yesterday at 5 I was reading a book",
+        "I was reading a book yesterday at five o'clock",
+        "I was reading a book yesterday at 5 o'clock",
+        "I was reading a book yesterday at five",
+        "I was reading a book yesterday at 5",
+        "I was reading a book at 5 p.m. yesterday",
+        "I was reading a book at 5 pm yesterday",
+        "I was reading a book yesterday at 5 p.m.",
+        "I was reading a book yesterday at 5 pm",
+        "Yesterday at 5 p.m. I was reading a book",
+        "Yesterday at 5 pm I was reading a book",
+        "At five o'clock yesterday I was reading a book",
+        "At 5 o'clock yesterday I was reading a book",
+        "At five yesterday I was reading a book",
+        "At 5 yesterday I was reading a book",
+        "At 5 p.m. yesterday I was reading a book",
+        "At 5 pm yesterday I was reading a book"
+      ],
+      "explanation": "Действие длилось в определённый момент в прошлом (вчера в пять часов), поэтому Past Continuous: I was reading a book at five o'clock yesterday. С I — was, а read получает -ing (reading)."
+    },
+    {
+      "kind": "order",
+      "id": "ex11",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["not", "She", "sleeping", "was", "at", "midnight"],
+      "answers": ["She was not sleeping at midnight", "She wasn't sleeping at midnight"],
+      "explanation": "Отрицание в Past Continuous: was + not (wasn't) + V-ing. She was not sleeping at midnight. — Она не спала в полночь."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Мы играли в футбол всё утро.",
+      "answers": [
+        "We were playing football all morning",
+        "We were playing soccer all morning",
+        "We played football all morning",
+        "We played soccer all morning"
+      ],
+      "explanation": "Длительное действие в прошлом (all morning), поэтому Past Continuous: We were playing football all morning. С we — were, а play получает -ing."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a2-u1-l3-listen1",
+      "audioText": "They were playing football all morning.",
+      "options": ["They played football last Monday.", "They were playing volleyball all morning.", "They were playing football all morning."],
+      "answer": 2,
+      "explanation": "They were playing football all morning. — Они играли в футбол всё утро. В предложении есть were playing (Past Continuous) и all morning."
+    }
+  ],
+  "reading": {
+    "title": "A quiet evening at home",
+    "audio": "a2-u1-l3-reading",
+    "paragraphs": [
+      "It was 8 p.m. on Sunday. The Brown family was at home, and everyone was doing something different.",
+      "Mrs Brown was cooking dinner in the kitchen. Her husband was repairing a chair in the garage. Their son Ben was playing computer games in his room, and his little sister Emma was drawing a picture.",
+      "At half past eight, something strange happened. The lights in the house were not working, and the music stopped. It was a power cut!",
+      "Everyone was laughing in the dark. Emma was not afraid; she was telling funny stories. It was a very interesting evening."
+    ],
+    "glossary": [
+      { "en": "repair", "ru": "чинить, ремонтировать" },
+      { "en": "garage", "ru": "гараж" },
+      { "en": "strange", "ru": "странный" },
+      { "en": "power cut", "ru": "отключение электричества" },
+      { "en": "afraid", "ru": "испуганный (be afraid — бояться)" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What was Mrs Brown doing at 8 p.m.?",
+        "options": ["She was repairing a chair", "She was cooking dinner", "She was drawing a picture"],
+        "answer": 1,
+        "explanation": "В тексте: Mrs Brown was cooking dinner in the kitchen."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What happened at half past eight?",
+        "options": ["A power cut", "A birthday party", "A football match"],
+        "answer": 0,
+        "explanation": "В тексте: The lights in the house were not working, and the music stopped. It was a power cut!"
+      },
+      {
+        "id": "rq3",
+        "prompt": "Was Emma afraid in the dark?",
+        "options": ["Yes, she was", "No, she wasn't", "The text doesn't say"],
+        "answer": 1,
+        "explanation": "В тексте: Emma was not afraid; she was telling funny stories."
+      }
+    ]
+  }
+}

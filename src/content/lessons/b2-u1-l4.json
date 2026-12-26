@@ -1,0 +1,280 @@
+{
+  "id": "b2-u1-l4",
+  "level": "B2",
+  "unitId": "b2-u1",
+  "order": 4,
+  "title": "Future Continuous и Future Perfect",
+  "subtitle": "Что будет происходить в конкретный момент и что будет сделано к сроку",
+  "description": "Разбираем Future Continuous (will be + -ing), Future Perfect (will have + V3) и знакомимся с Future Perfect Continuous (will have been + -ing): процесс в будущем, результат к сроку, разница между by и until и типичные ошибки.",
+  "minutes": 16,
+  "goals": [
+    "Строить Future Continuous (will be + -ing) для процесса в конкретный момент будущего",
+    "Строить Future Perfect (will have + V3) для результата к определённому сроку",
+    "Понимать разницу между by и until и не ставить will после by the time, when, until",
+    "Узнавать Future Perfect Continuous (will have been + -ing) для длительности к моменту в будущем",
+    "Избегать типичных ошибок: will be finish, by the time you will arrive"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Future Continuous (will be + V-ing) описывает действие, которое будет происходить в определённый момент или период в будущем: This time tomorrow I will be lying on a beach. — Завтра в это время я буду лежать на пляже. Момент может быть назван прямо (at 8 o'clock tomorrow, this time next week, all day tomorrow) или подразумеваться: Don't call me at eight — I will be driving to the airport. Future Continuous также используют для вежливых вопросов о планах: Will you be using the car tonight? — Ты будешь пользоваться машиной сегодня вечером? и когда событие произойдёт «само собой», по плану или обыкновению: He will be coming to the meeting anyway. — Он всё равно придёт на встречу."
+    },
+    {
+      "type": "table",
+      "title": "Будущие формы: схемы и значение",
+      "columns": ["Форма", "Схема", "Значение и пример"],
+      "rows": [
+        ["Future Simple", "will + V1", "Решение, обещание, спонтанное действие, предсказание: I'll help you with that. / It will rain tomorrow."],
+        ["Future Continuous", "will be + V-ing", "Действие в процессе в конкретный момент будущего: At 8 p.m. tomorrow I will be flying to Berlin."],
+        ["Future Perfect", "will have + V3", "Действие завершится к определённому сроку в будущем: By Friday I will have finished the report."],
+        ["Future Perfect Continuous", "will have been + V-ing", "Как долго длится действие к моменту в будущем: By 2030 he will have been working here for twenty years."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Future Perfect (will have + V3) показывает, что действие завершится к определённому сроку в будущем: By 2030, scientists will have found a solution. — К 2030 году учёные найдут решение. Типичные маркеры — by + срок (by Friday, by 2030, by the end of the month) и by the time + Present Simple: By the time you arrive, I will have finished dinner. — К тому времени, как ты придёшь, я уже приготовлю ужин. Обратите внимание: после by the time, when, before, until, as soon as о будущем используется Present Simple, а не will: By the time you arrive (не will arrive). Предлог by и союз until — не одно и то же. By = «не позднее, к сроку» (действие завершено): I will have finished the report by Friday. Until (till) = «до тех пор, пока» (действие продолжается): I will be working until Friday. / Wait here until I come back. Future Perfect Continuous (will have been + V-ing) подчёркивает длительность к моменту в будущем и часто используется с for: By next June, she will have been working at the hospital for ten years. — К следующему июню она отработает в больнице десять лет. С глаголами состояния Future Perfect Continuous не употребляется: By Friday I will have known the result (не will have been knowing)."
+    },
+    {
+      "type": "table",
+      "title": "Маркеры и конструкции",
+      "columns": ["Маркер / союз", "Что использовать", "Пример"],
+      "rows": [
+        ["this time tomorrow, at 8 p.m. tomorrow, all day tomorrow", "Future Continuous", "This time tomorrow I will be taking my exam."],
+        ["by + срок (by Friday, by 2030)", "Future Perfect", "By 2030, we will have signed the contract."],
+        ["by the time / when / before / as soon as + Present Simple", "Future Perfect в главной части", "By the time you get home, I will have cooked dinner."],
+        ["for + период + by + срок", "Future Perfect Continuous", "By May, she will have been living in London for three years."],
+        ["until / till + Present Simple", "действие продолжается до этого момента; в главной части — Future Simple или Future Continuous", "I will be working until six. / Stay here until I come back."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) will be finish, will have finish → will have finished (Future Perfect) или will be finishing (Future Continuous): после will be нужен -ing, после will have — V3. 2) После by the time, when, until, before, as soon as не ставится will: By the time you will arrive → By the time you arrive. 3) Не путайте by и until: by Friday — «к пятнице, не позднее» (результат), until Friday — «до пятницы» (процесс продолжается). 4) С глаголами состояния не используйте Continuous: At eight tomorrow I will know the results (не will be knowing / will have been knowing). 5) В вопросах will выходит перед подлежащим: Will you be using the car tonight? 6) Сокращения: will → 'll (I'll be lying; I'll have finished), will not → won't (I won't be working). В беглой устной речи have после will часто звучит как [əv]."
+    }
+  ],
+  "examples": [
+    { "en": "This time tomorrow I will be lying on a beach in Greece.", "ru": "Завтра в это время я буду лежать на пляже в Греции.", "audio": "b2-u1-l4-ex1" },
+    { "en": "At ten o'clock tomorrow I will be taking my final exam.", "ru": "Завтра в десять часов я буду сдавать выпускной экзамен.", "audio": "b2-u1-l4-ex2" },
+    { "en": "By 2030, scientists will have found a solution to the problem.", "ru": "К 2030 году учёные найдут решение этой проблемы.", "audio": "b2-u1-l4-ex3" },
+    { "en": "By the time you arrive, I will have finished cooking dinner.", "ru": "К тому времени, как ты придёшь, я уже приготовлю ужин.", "audio": "b2-u1-l4-ex4" },
+    { "en": "Will you be using the car tonight?", "ru": "Ты будешь пользоваться машиной сегодня вечером?", "audio": "b2-u1-l4-ex5" },
+    { "en": "By next June, she will have been working at the hospital for ten years.", "ru": "К следующему июню она отработает в больнице десять лет.", "audio": "b2-u1-l4-ex6" },
+    { "en": "I will have sent all the invitations by the end of the week.", "ru": "Я разошлю все приглашения к концу недели.", "audio": "b2-u1-l4-ex7" },
+    { "en": "Don't call me at eight — I will be driving to the airport.", "ru": "Не звони мне в восемь — я буду ехать в аэропорт.", "audio": "b2-u1-l4-ex8" }
+  ],
+  "vocab": [
+    { "id": "this_time_tomorrow", "en": "this time tomorrow", "ru": "завтра в это время", "audio": "vocab-b2-u1-l4-this_time_tomorrow" },
+    { "id": "by_the_time", "en": "by the time", "ru": "к тому времени как", "audio": "vocab-b2-u1-l4-by_the_time" },
+    { "id": "by_the_end_of", "en": "by the end of", "ru": "к концу (чего-либо)", "audio": "vocab-b2-u1-l4-by_the_end_of" },
+    { "id": "deadline", "en": "deadline", "ru": "крайний срок", "audio": "vocab-b2-u1-l4-deadline" },
+    { "id": "solution", "en": "solution", "ru": "решение (проблемы)", "audio": "vocab-b2-u1-l4-solution" },
+    { "id": "until", "en": "until", "ru": "до тех пор, пока (не)", "audio": "vocab-b2-u1-l4-until" },
+    { "id": "invitation", "en": "invitation", "ru": "приглашение", "audio": "vocab-b2-u1-l4-invitation" },
+    { "id": "be_married", "en": "be married", "ru": "быть женатым / замужем", "audio": "vocab-b2-u1-l4-be_married" },
+    { "id": "contract", "en": "contract", "ru": "контракт, договор", "audio": "vocab-b2-u1-l4-contract" },
+    { "id": "take_off", "en": "take off", "ru": "взлетать (о самолёте)", "audio": "vocab-b2-u1-l4-take_off" },
+    { "id": "board", "en": "board", "ru": "садиться на борт (самолёта, поезда)", "audio": "vocab-b2-u1-l4-board" },
+    { "id": "inbox", "en": "inbox", "ru": "входящие письма (электронной почты)", "audio": "vocab-b2-u1-l4-inbox" },
+    { "id": "refuse", "en": "refuse", "ru": "отказываться", "audio": "vocab-b2-u1-l4-refuse" },
+    { "id": "celebrate", "en": "celebrate", "ru": "праздновать", "audio": "vocab-b2-u1-l4-celebrate" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "future_perfect",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "This time tomorrow I ___ on a beach in Greece.",
+      "options": ["will lie", "will be lying", "will have lain"],
+      "answer": 1,
+      "explanation": "This time tomorrow называет конкретный момент в будущем, в который действие будет в процессе. Для этого нужен Future Continuous: will be + V-ing → will be lying."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "future_perfect",
+      "instruction": "Вставь пропущенную форму глагола.",
+      "prompt": "By the time you arrive, I ___ dinner. (finish)",
+      "answers": ["will have finished", "'ll have finished"],
+      "explanation": "К моменту, когда ты придёшь (by the time you arrive), ужин уже будет готов — это результат к сроку в будущем → Future Perfect: will have finished. После by the time о будущем ставится Present Simple (arrive), а не will arrive."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "future_perfect",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "By 2030, scientists ___ a solution to the problem.",
+      "options": ["will have found", "will be finding", "will have been finding"],
+      "answer": 0,
+      "explanation": "By 2030 — срок в будущем, к которому действие завершится. Find — короткое действие, поэтому нужен Future Perfect: will have found. Находить решение как процесс (will be finding) здесь неуместно, а will have been finding — грамматически возможная длительная форма, но в этом предложении она не нужна: по смыслу важен завершённый результат."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["I", "will", "have", "finished", "the", "report", "by", "Friday"],
+      "answers": [
+        "I will have finished the report by Friday",
+        "I'll have finished the report by Friday"
+      ],
+      "explanation": "Результат к сроку (by Friday) передаёт Future Perfect: will have + V3. Порядок: подлежащее → will → have → V3 → остальное → by Friday. Сокращённо: I'll have finished..."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "future_perfect",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "I'll be working ___ six o'clock, so let's meet at seven.",
+      "answers": ["until", "till"],
+      "explanation": "Действие продолжается до шести и потом заканчивается → until (till) = «до тех пор, пока». By six означало бы «уже к шести, не позднее» (результат), а не длительный процесс."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "future_perfect",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "By next June, she ___ at the hospital for ten years.",
+      "options": ["will be working", "will work", "will have been working"],
+      "answer": 2,
+      "explanation": "К сроку в будущем (by next June) действие длится уже десять лет (for ten years). Длительность к моменту в будущем подчёркивает Future Perfect Continuous: will have been + V-ing → will have been working. Will be working и will work не передают завершённость к сроку."
+    },
+    {
+      "kind": "translate",
+      "id": "ex7",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "К 2030 году учёные найдут решение этой проблемы.",
+      "answers": [
+        "By 2030, scientists will have found a solution to this problem",
+        "By 2030 scientists will have found a solution to this problem",
+        "By the year 2030, scientists will have found a solution to this problem",
+        "By 2030, scientists will have found a solution to the problem"
+      ],
+      "explanation": "«К 2030 году» — срок в будущем, результат будет достигнут к нему → by + Future Perfect: By 2030, scientists will have found a solution to this problem."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "future_perfect",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "I ___ all the invitations by the end of the week.",
+      "options": ["will have been sending", "will be sent", "will have sent"],
+      "answer": 2,
+      "explanation": "By the end of the week — срок, к которому действие с all the invitations будет завершено → Future Perfect: will have sent. Will have been sending — длительный процесс (не для завершённого результата с all), а will be sent — пассив («мне пришлют все приглашения»): это меняет смысл, ведь речь о том, что приглашения разошлёт сам говорящий."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "future_perfect",
+      "instruction": "Вставь пропущенную форму глагола.",
+      "prompt": "By the time we ___ to the cinema, the film will have started. (get)",
+      "answers": ["get"],
+      "explanation": "После by the time в придаточной части о будущем используется Present Simple, а не will: By the time we get... В главной части — Future Perfect (will have started), потому что фильм начнётся раньше этого момента."
+    },
+    {
+      "kind": "translate",
+      "id": "ex10",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Ты будешь пользоваться машиной сегодня вечером?",
+      "answers": [
+        "Will you be using the car tonight?",
+        "Will you be using the car this evening?"
+      ],
+      "explanation": "Вежливый вопрос о планах на будущее (интересует, будет ли человек в процессе использования машины вечером) → Future Continuous: Will you be using the car tonight? В вопросе will выходит перед подлежащим."
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u1-l4-listen1",
+      "audioText": "By the time you arrive, I will have finished cooking dinner.",
+      "options": [
+        "By the time you arrive, I will be cooking dinner.",
+        "When you arrive, I will finish cooking dinner.",
+        "By the time you arrive, I will have finished cooking dinner."
+      ],
+      "answer": 2,
+      "explanation": "Правильный вариант: By the time you arrive, I will have finished cooking dinner. — К тому времени, как ты придёшь, я уже приготовлю ужин. Первый вариант значит, что в момент прихода я всё ещё буду готовить; второй описывает последовательность (сначала ты придёшь, потом я приготовлю), а не результат к приходу."
+    },
+    {
+      "kind": "order",
+      "id": "ex12",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["She", "will", "have", "been", "working", "here", "for", "ten", "years"],
+      "answers": [
+        "She will have been working here for ten years",
+        "She'll have been working here for ten years"
+      ],
+      "explanation": "Future Perfect Continuous: will have been + V-ing. She will have been working here for ten years. — Она проработает здесь десять лет (к определённому моменту в будущем). Сокращённо: She'll have been working..."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "vocabulary",
+      "instruction": "Выбери слово, которое лучше всего подходит по смыслу.",
+      "prompt": "The ___ for the project is Friday, so we need to finish everything by then.",
+      "options": ["deadline", "solution", "invitation"],
+      "answer": 0,
+      "explanation": "Deadline — «крайний срок»: The deadline for the project is Friday (крайний срок по проекту — пятница). Solution — «решение», invitation — «приглашение»; по смыслу не подходят."
+    }
+  ],
+  "reading": {
+    "title": "The Long Weekend",
+    "audio": "b2-u1-l4-reading",
+    "paragraphs": [
+      "Next Friday, my wife and I will have been married for ten years. By that evening, we will have celebrated in three cities with our friends. This time next week, however, we will be sitting on a quiet island, doing nothing.",
+      "People often ask where we see ourselves in ten years. Honestly, I have no idea. By 2036, I will have changed careers at least once, and my daughter will have started university. I will probably still be making silly jokes.",
+      "What I do know: by the time we board that plane on Friday, I will have answered every work email and signed every contract on my desk. I refuse to be one of those people who spend a holiday imagining their inbox.",
+      "Our flight takes off at midnight. By the time it lands, I will have been away from the office for nine hours — and I won't be thinking about work at all."
+    ],
+    "glossary": [
+      { "en": "celebrate", "ru": "праздновать" },
+      { "en": "board", "ru": "садиться на борт (самолёта, поезда)" },
+      { "en": "contract", "ru": "контракт, договор" },
+      { "en": "take off", "ru": "взлетать" },
+      { "en": "inbox", "ru": "входящие письма" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What will the couple be doing this time next week?",
+        "options": [
+          "They will be celebrating in three different cities.",
+          "They will be sitting on a quiet island.",
+          "They will be boarding a plane at midnight."
+        ],
+        "answer": 1,
+        "explanation": "В тексте: This time next week, however, we will be sitting on a quiet island, doing nothing."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What does the writer expect by 2036?",
+        "options": [
+          "He will still be working in the same career.",
+          "His daughter will have finished university.",
+          "He will have changed careers at least once."
+        ],
+        "answer": 2,
+        "explanation": "В тексте: By 2036, I will have changed careers at least once. Про дочь сказано только, что она поступит в университет (will have started university), а не закончит его."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Why does the writer want to clear his inbox before Friday?",
+        "options": [
+          "He wants to enjoy his holiday without thinking about work.",
+          "His boss will have asked him to stay in touch.",
+          "He will be working from the island."
+        ],
+        "answer": 0,
+        "explanation": "В тексте: I refuse to be one of those people who spend a holiday imagining their inbox. Он хочет закончить все дела до отъезда, чтобы на отдыхе не думать о работе."
+      }
+    ]
+  }
+}

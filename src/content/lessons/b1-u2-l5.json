@@ -1,0 +1,248 @@
+{
+  "id": "b1-u2-l5",
+  "level": "B1",
+  "unitId": "b1-u2",
+  "order": 1,
+  "title": "Условные предложения 1 и 2 типа",
+  "subtitle": "First Conditional и Second Conditional: реальное будущее и воображаемое настоящее",
+  "description": "Учимся говорить о реальных последствиях в будущем и о нереальных, воображаемых ситуациях с помощью if, unless и were.",
+  "minutes": 15,
+  "goals": [
+    "Строить First Conditional: If + Present Simple, will / can / may + инфинитив",
+    "Строить Second Conditional: If + Past Simple, would / could / might + инфинитив",
+    "Использовать unless = if not и were для всех лиц (If I were you...)",
+    "Различать реальные и воображаемые ситуации и не допускать типичных ошибок"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Условное предложение состоит из придаточной части с if (условие) и главной части (результат). First Conditional описывает реальное, осуществимое будущее: условие вполне может выполниться, и тогда результат произойдёт. В придаточной части после if используется Present Simple, а в главной — will (или can, may) + инфинитив без to: If it rains, we will stay at home. — Если пойдёт дождь, мы останемся дома. Обрати внимание: после if будущего времени нет, хотя речь идёт о будущем. Запятая ставится тогда, когда условие стоит первым: If you study, you will pass the exam. Если главная часть идёт первой, запятая не нужна: You will pass the exam if you study."
+    },
+    {
+      "type": "table",
+      "title": "First Conditional: реальное будущее",
+      "columns": ["Случай", "Придаточная часть (if)", "Главная часть"],
+      "rows": [
+        ["Реальное будущее", "If + Present Simple", "will + инфинитив: If you study, you will pass the exam."],
+        ["Возможность или разрешение", "If + Present Simple", "can / may + инфинитив: If you finish early, you can come with us."],
+        ["Отрицательное условие", "Unless + Present Simple (= if not)", "will + инфинитив: Unless you hurry, we will miss the train."],
+        ["Вопрос о будущем", "if + Present Simple", "Will + подлежащее + инфинитив: Will you help me if I ask?"]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Second Conditional описывает нереальную или воображаемую ситуацию в настоящем или будущем: то, чего нет на самом деле или что вряд ли произойдёт. После if ставим Past Simple, а в главной части — would (could, might) + инфинитив без to: If I had a car, I would drive to work. — Если бы у меня была машина, я бы ездил на работу (но машины нет). Глагол to be после if принимает форму were для всех лиц и чисел; в совете If I were you, I would... — «На твоём месте я бы...» форма were обязательна в литературной норме и на экзамене (was — разговорный вариант). Сравни: If I win the lottery, I will buy a house. — реальный план, я верю в победу; If I won the lottery, I would buy a house. — фантазия, шансов почти нет."
+    },
+    {
+      "type": "table",
+      "title": "Second Conditional: воображаемая ситуация",
+      "columns": ["Часть предложения", "Форма", "Пример"],
+      "rows": [
+        ["Условие (if)", "If + Past Simple", "If I knew his number, ..."],
+        ["Результат", "would + инфинитив", "... I would call him."],
+        ["Возможность", "could / might + инфинитив", "If I had more time, I could learn French."],
+        ["Совет", "If I were you, ...", "If I were you, I would apologise."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Нельзя ставить would в часть с if: ✗ If I would have time... ✓ If I had time, I would help you. 2) В Second Conditional с I, he, she, it используем were: ✓ If I were you, I would take the job (не was). 3) Unless уже содержит отрицание: Unless you hurry = If you don't hurry; не добавляй после него not. 4) После if не ставим will, даже если говорим о будущем: ✓ If it rains... ✗ If it will rain... 5) Would используется только в главной части, а после if — Past Simple. 6) Не забывай про запятую, когда придаточная часть стоит первой: If you study, you will pass. — You will pass if you study."
+    }
+  ],
+  "examples": [
+    { "en": "If it rains tomorrow, we will stay at home.", "ru": "Если завтра пойдёт дождь, мы останемся дома.", "audio": "b1-u2-l5-ex1" },
+    { "en": "If you finish your homework, you can go out.", "ru": "Если закончишь домашнее задание, можешь пойти гулять.", "audio": "b1-u2-l5-ex2" },
+    { "en": "Unless you hurry, we will miss the train.", "ru": "Если ты не поспешишь, мы опоздаем на поезд.", "audio": "b1-u2-l5-ex3" },
+    { "en": "If I had a car, I would drive to work.", "ru": "Если бы у меня была машина, я бы ездил на работу.", "audio": "b1-u2-l5-ex4" },
+    { "en": "If I won the lottery, I would buy a house.", "ru": "Если бы я выиграл в лотерею, я бы купил дом.", "audio": "b1-u2-l5-ex5" },
+    { "en": "If I were you, I would apologise.", "ru": "На твоём месте я бы извинился.", "audio": "b1-u2-l5-ex6" },
+    { "en": "If she had more free time, she could learn French.", "ru": "Если бы у неё было больше свободного времени, она могла бы выучить французский.", "audio": "b1-u2-l5-ex7" },
+    { "en": "If I knew his number, I would call him.", "ru": "Если бы я знал его номер, я бы позвонил ему.", "audio": "b1-u2-l5-ex8" }
+  ],
+  "vocab": [
+    { "id": "condition", "en": "condition", "ru": "условие", "audio": "vocab-b1-u2-l5-condition" },
+    { "id": "result", "en": "result", "ru": "результат", "audio": "vocab-b1-u2-l5-result" },
+    { "id": "rain", "en": "rain", "ru": "дождь", "audio": "vocab-b1-u2-l5-rain" },
+    { "id": "hurry", "en": "hurry", "ru": "торопиться, спешить", "audio": "vocab-b1-u2-l5-hurry" },
+    { "id": "miss", "en": "miss", "ru": "пропускать, опаздывать на", "audio": "vocab-b1-u2-l5-miss" },
+    { "id": "win", "en": "win", "ru": "выигрывать", "audio": "vocab-b1-u2-l5-win" },
+    { "id": "lottery", "en": "lottery", "ru": "лотерея", "audio": "vocab-b1-u2-l5-lottery" },
+    { "id": "drive", "en": "drive", "ru": "водить машину, ехать на машине", "audio": "vocab-b1-u2-l5-drive" },
+    { "id": "apologise", "en": "apologise", "ru": "извиняться", "audio": "vocab-b1-u2-l5-apologise" },
+    { "id": "free_time", "en": "free time", "ru": "свободное время", "audio": "vocab-b1-u2-l5-free_time" },
+    { "id": "homework", "en": "homework", "ru": "домашнее задание", "audio": "vocab-b1-u2-l5-homework" },
+    { "id": "go_out", "en": "go out", "ru": "выходить из дома, гулять", "audio": "vocab-b1-u2-l5-go_out" },
+    { "id": "unless", "en": "unless", "ru": "если не", "audio": "vocab-b1-u2-l5-unless" },
+    { "id": "would", "en": "would", "ru": "бы (частица сослагательного наклонения)", "audio": "vocab-b1-u2-l5-would" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "conditionals",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "If it ___ tomorrow, we will cancel the picnic.",
+      "options": ["will rain", "rains", "rained"],
+      "answer": 1,
+      "explanation": "В First Conditional после if вместо будущего времени используется Present Simple: If it rains... С подлежащим it глагол получает окончание -s. Вариант will rain — типичная ошибка, а rained потребовал бы would cancel во второй части."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "conditionals",
+      "instruction": "Вставь вспомогательный глагол будущего времени.",
+      "prompt": "If you don't hurry, you ___ miss the train.",
+      "answers": ["will"],
+      "explanation": "Реальное условие в будущем (First Conditional): в главной части will + инфинитив — you will miss the train. В придаточной части с if будущего времени нет."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "conditionals",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "If I ___ you, I would take the job.",
+      "options": ["was", "am", "were"],
+      "answer": 2,
+      "explanation": "В конструкции совета If I were you... («На твоём месте я бы...») глагол to be ставится в форму were для всех лиц. Was — разговорный вариант, но в литературной норме и на экзамене нужен were."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["I", "would", "If", "drive", "had", "a", "car", "to", "I", "work"],
+      "answers": ["If I had a car I would drive to work", "I would drive to work if I had a car"],
+      "explanation": "Second Conditional: If + Past Simple (If I had a car), в главной части would + инфинитив (I would drive to work). Придаточная часть может стоять и после главной."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "conditionals",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "Unless you ___, we will miss the bus.",
+      "options": ["hurry", "don't hurry", "will hurry"],
+      "answer": 0,
+      "explanation": "Unless = if not («если не»), поэтому отрицание уже заключено в самом союзе: Unless you hurry = If you don't hurry. После unless употребляется Present Simple без will, и дополнительное don't не нужно."
+    },
+    {
+      "kind": "translate",
+      "id": "ex6",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Если пойдёт дождь, мы останемся дома.",
+      "answers": ["If it rains, we will stay at home", "If it rains we will stay at home", "If it rains, we'll stay at home", "If it rains we'll stay at home", "If it rains, we will stay home", "If it rains we will stay home", "If it rains, we'll stay home", "If it rains we'll stay home"],
+      "explanation": "First Conditional: If it rains, we will stay at home. В придаточной части после if — Present Simple (it rains), в главной — will + инфинитив (will stay)."
+    },
+    {
+      "kind": "gap",
+      "id": "ex7",
+      "topic": "conditionals",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "If I ___ the lottery, I would buy a new house.",
+      "answers": ["won"],
+      "explanation": "Second Conditional: после if — Past Simple, поэтому win → won. В главной части would buy показывает нереальность: If I won the lottery, I would buy a new house."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "conditionals",
+      "instruction": "Выбери грамматически правильное предложение.",
+      "prompt": "Which sentence is correct?",
+      "options": ["If I would have time, I would help you.", "If I had time, I will help you.", "If I had time, I would help you."],
+      "answer": 2,
+      "explanation": "В Second Conditional в придаточной части после if стоит Past Simple (had), а would — только в главной части: If I had time, I would help you. Ставить would после if или will в главной части нельзя."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["were", "If", "I", "would", "you", "I", "apologise"],
+      "answers": ["If I were you I would apologise", "If I were you I would apologize", "I would apologise if I were you", "I would apologize if I were you"],
+      "explanation": "Совет с If I were you: после if — were для всех лиц, в главной части — would + инфинитив: If I were you, I would apologise. — На твоём месте я бы извинился."
+    },
+    {
+      "kind": "gap",
+      "id": "ex10",
+      "topic": "conditionals",
+      "instruction": "Вставь пропущенное слово (нереальная ситуация).",
+      "prompt": "If she ___ more free time, she could learn French.",
+      "answers": ["had"],
+      "explanation": "Нереальная ситуация в настоящем (Second Conditional): после if нужен Past Simple, поэтому have → had. В главной части could learn — «могла бы выучить»."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "На твоём месте я бы извинился.",
+      "answers": ["If I were you, I would apologise", "If I were you I would apologise", "If I were you, I'd apologise", "If I were you I'd apologise", "If I were you, I would apologize", "If I were you I would apologize", "If I were you, I'd apologize", "If I were you I'd apologize", "I would apologise if I were you", "I would apologize if I were you", "If I were you, I would say sorry", "If I were you I would say sorry", "I would say sorry if I were you", "I'd say sorry if I were you"],
+      "explanation": "Совет: If I were you, I would apologise. В конструкции If I were you используется were (не was), а после would — инфинитив без to. Возможен и обратный порядок частей: I would apologise if I were you."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u2-l5-listen1",
+      "audioText": "If I had a car, I would drive to work.",
+      "options": ["If I had more time, I would learn French.", "If I had a car, I would drive to work.", "If I won the lottery, I would buy a house."],
+      "answer": 1,
+      "explanation": "Ты услышал: If I had a car, I would drive to work. — Если бы у меня была машина, я бы ездил на работу. Это Second Conditional; остальные варианты — другие предложения о воображаемых ситуациях."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "conditionals",
+      "instruction": "Выбери правильный модальный глагол (мама разрешает).",
+      "prompt": "If you finish your homework, you ___ go out and play.",
+      "options": ["mustn't", "can", "would"],
+      "answer": 1,
+      "explanation": "В главной части First Conditional после Present Simple можно использовать can или may для разрешения: If you finish your homework, you can go out. Mustn't — запрет, он противоречит смыслу «Мама разрешает», а would употребляется в Second Conditional."
+    }
+  ],
+  "reading": {
+    "title": "If I Were a Millionaire",
+    "audio": "b1-u2-l5-reading",
+    "paragraphs": [
+      "Lena is a student from Kazan. She loves travelling, but she doesn't have much money. 'If I had a million roubles, I would travel around the world,' she often says. 'I would visit Italy first, and I would learn to cook Italian food.'",
+      "Her friend Max has a different plan. 'If the weather is nice tomorrow, we will go to the lake,' he says. 'If you come with us, you can swim and relax.'",
+      "Lena laughs. 'If I were you, I would not think about the weather. I would look at the tickets. The train leaves at seven.'",
+      "Max smiles. 'Then I will buy the tickets tonight unless I fall asleep. If I fall asleep, you will have to wake me up!'"
+    ],
+    "glossary": [
+      { "en": "travel around the world", "ru": "путешествовать по миру" },
+      { "en": "lake", "ru": "озеро" },
+      { "en": "ticket", "ru": "билет" },
+      { "en": "fall asleep", "ru": "заснуть" },
+      { "en": "wake up", "ru": "будить, разбудить" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What would Lena do if she had a million roubles?",
+        "options": ["She would travel around the world.", "She would buy a house in Italy.", "She would go to the lake with Max."],
+        "answer": 0,
+        "explanation": "В тексте: 'If I had a million roubles, I would travel around the world.'"
+      },
+      {
+        "id": "rq2",
+        "prompt": "What will Max and Lena do if the weather is nice tomorrow?",
+        "options": ["They will stay at home.", "They will go to the lake.", "They will buy train tickets to Italy."],
+        "answer": 1,
+        "explanation": "Макс говорит: 'If the weather is nice tomorrow, we will go to the lake.'"
+      },
+      {
+        "id": "rq3",
+        "prompt": "What does Max ask Lena to do if he falls asleep?",
+        "options": ["To buy the tickets for him", "To call him in the morning", "To wake him up"],
+        "answer": 2,
+        "explanation": "В тексте: 'If I fall asleep, you will have to wake me up!' — Макс просит разбудить его."
+      }
+    ]
+  }
+}

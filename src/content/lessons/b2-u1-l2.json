@@ -1,0 +1,295 @@
+{
+  "id": "b2-u1-l2",
+  "level": "B2",
+  "unitId": "b2-u1",
+  "order": 2,
+  "title": "Third Conditional",
+  "subtitle": "Нереальные условия в прошлом: сожаление, упрёк и воображаемые альтернативы",
+  "description": "Изучаем Third Conditional (If + had + V3, would have + V3): как говорить о нереальных событиях в прошлом, использовать could have и might have в главной части, строить отрицания и конструкцию If it hadn't been for, а также не допускать типичных ошибок.",
+  "minutes": 16,
+  "goals": [
+    "Строить Third Conditional по схемам If + had + V3, would have + V3",
+    "Использовать could have и might have в главной части для возможности и вероятности",
+    "Строить отрицания и конструкцию If it hadn't been for...",
+    "Избегать типичных ошибок: would после if, would без have, would have went",
+    "Узнавать формальную инверсию Had I known... (= If I had known...)"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Third Conditional описывает нереальную ситуацию в прошлом: условие уже не было выполнено, и результат тоже не произошёл. Поэтому это время часто выражает сожаление, упрёк или воображаемую альтернативу: If I had known the truth, I would have told you. — Если бы я знал правду, я бы тебе сказал (но я не знал и не сказал). Схема: If + had + V3, ... would have + V3. Past Perfect в придаточной части не случаен: условие относится к прошлому, то есть к моменту раньше того, о котором мы говорим."
+    },
+    {
+      "type": "table",
+      "title": "Схема Third Conditional",
+      "columns": ["Часть предложения", "Схема", "Пример"],
+      "rows": [
+        ["Придаточная (условие)", "If + had + V3", "If she had left earlier, ..."],
+        ["Главная (результат)", "... would have + V3", "... she would have caught the train."],
+        ["Could в главной части", "... could have + V3", "... she could have caught the train. — У неё была бы возможность."],
+        ["Might в главной части", "... might have + V3", "... she might have caught the train. — Возможно, она бы успела."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Порядок частей свободный. Если придаточное с if стоит первым, после него ставится запятая: If you had told me, I would have helped you. Если главная часть идёт первой, запятая не нужна: I would have helped you if you had told me. Отрицание в придаточной части образуется с помощью had not (hadn't): If we hadn't missed the bus, we wouldn't have been late. В главной части could have + V3 говорит о возможной, но не использованной возможности, а might have + V3 — о вероятном результате: I could have helped you if you had asked me. / If I had known about the traffic, I might have taken the train. Конструкция If it hadn't been for + существительное или местоимение значит «если бы не...»: If it hadn't been for your help, I would have failed the exam. В формальном стиле if можно опустить, а had поставить перед подлежащим: Had I known the truth, I would have told you. (= If I had known the truth...) Инверсия подробнее разбирается в отдельном уроке."
+    },
+    {
+      "type": "table",
+      "title": "Частые ошибки",
+      "columns": ["Ошибочно", "Правильно", "Объяснение"],
+      "rows": [
+        ["If I would have known, I would have told you.", "If I had known, I would have told you.", "В придаточной части после if не бывает would: только had + V3."],
+        ["If she had known, she would told you.", "If she had known, she would have told you.", "В главной части после would нужен have + V3; would без have — ошибка."],
+        ["If it hadn't been you, I would have failed.", "If it hadn't been for you, I would have failed.", "В конструкции «если бы не» после been нужен предлог for."],
+        ["I would have went there if I had had time.", "I would have gone there if I had had time.", "После would have нужна третья форма глагола: go → went → gone."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Second или Third Conditional?",
+      "ru": "Second Conditional (If + Past Simple, would + V1) — о воображаемом настоящем или будущем: If I had more time, I would learn Spanish. — Если бы у меня было больше времени, я бы учил испанский (времени нет сейчас). Third Conditional (If + had + V3, would have + V3) — об уже упущенном прошлом: If I had had more time, I would have learned Spanish. — Если бы тогда у меня было больше времени, я бы выучил испанский (времени не было, и я не выучил). В Third Conditional не ставится would в придаточной части, а в главной после would всегда идёт have + V3. В разговорной речи would have сокращается до would've (звучит примерно как «вудав»), отрицание — wouldn't have: If I hadn't been so nervous, I would've answered better."
+    }
+  ],
+  "examples": [
+    { "en": "If I had known about the meeting, I would have joined you.", "ru": "Если бы я знал о встрече, я бы присоединился к вам.", "audio": "b2-u1-l2-ex1" },
+    { "en": "She would have caught the train if she had left five minutes earlier.", "ru": "Она бы успела на поезд, если бы вышла на пять минут раньше.", "audio": "b2-u1-l2-ex2" },
+    { "en": "If we hadn't missed the bus, we wouldn't have been late for the interview.", "ru": "Если бы мы не пропустили автобус, мы бы не опоздали на собеседование.", "audio": "b2-u1-l2-ex3" },
+    { "en": "I could have helped you if you had asked me.", "ru": "Я мог бы помочь тебе, если бы ты попросил меня.", "audio": "b2-u1-l2-ex4" },
+    { "en": "If it hadn't been for your advice, I would have made a terrible mistake.", "ru": "Если бы не твой совет, я бы совершил ужасную ошибку.", "audio": "b2-u1-l2-ex5" },
+    { "en": "Had I known the truth, I would have told you immediately.", "ru": "Знал бы я правду, я бы сразу тебе сказал.", "audio": "b2-u1-l2-ex6" },
+    { "en": "He might have got the job if he had prepared for the interview.", "ru": "Он, возможно, получил бы работу, если бы подготовился к собеседованию.", "audio": "b2-u1-l2-ex7" },
+    { "en": "If she had taken the medicine, she would have recovered much faster.", "ru": "Если бы она приняла лекарство, она бы гораздо быстрее поправилась.", "audio": "b2-u1-l2-ex8" }
+  ],
+  "vocab": [
+    { "id": "regret", "en": "regret", "ru": "сожалеть; сожаление", "audio": "vocab-b2-u1-l2-regret" },
+    { "id": "make_a_mistake", "en": "make a mistake", "ru": "совершить ошибку", "audio": "vocab-b2-u1-l2-make_a_mistake" },
+    { "id": "advice", "en": "advice", "ru": "совет", "audio": "vocab-b2-u1-l2-advice" },
+    { "id": "recover", "en": "recover", "ru": "выздоравливать, восстанавливаться", "audio": "vocab-b2-u1-l2-recover" },
+    { "id": "interview", "en": "interview", "ru": "собеседование; интервью", "audio": "vocab-b2-u1-l2-interview" },
+    { "id": "apply_for", "en": "apply for", "ru": "подавать заявку на (вакансию и т. п.)", "audio": "vocab-b2-u1-l2-apply_for" },
+    { "id": "turn_down", "en": "turn down", "ru": "отклонять, отказывать(ся) от предложения", "audio": "vocab-b2-u1-l2-turn_down" },
+    { "id": "offer", "en": "offer", "ru": "предложение (сделать что-либо, о работе)", "audio": "vocab-b2-u1-l2-offer" },
+    { "id": "nerves", "en": "nerves", "ru": "нервы, волнение", "audio": "vocab-b2-u1-l2-nerves" },
+    { "id": "rejection", "en": "rejection", "ru": "отказ, отклонение", "audio": "vocab-b2-u1-l2-rejection" },
+    { "id": "point_out", "en": "point out", "ru": "указывать на, обращать внимание", "audio": "vocab-b2-u1-l2-point_out" },
+    { "id": "blame", "en": "blame", "ru": "винить, обвинять", "audio": "vocab-b2-u1-l2-blame" },
+    { "id": "rely_on", "en": "rely on", "ru": "полагаться на", "audio": "vocab-b2-u1-l2-rely_on" },
+    { "id": "attitude", "en": "attitude", "ru": "отношение (к жизни, к ситуации)", "audio": "vocab-b2-u1-l2-attitude" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "third_conditional",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "If I ___ about the meeting, I would have joined you.",
+      "options": ["knew", "had known", "would have known"],
+      "answer": 1,
+      "explanation": "Событие в прошлом не произошло (я не знал о встрече и не присоединился). В придаточной части Third Conditional ставится had + V3, без would: If I had known..."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "third_conditional",
+      "instruction": "Вставь пропущенную форму глагола.",
+      "prompt": "If we ___ the earlier train, we would have arrived before lunch. (take)",
+      "answers": ["had taken", "'d taken"],
+      "explanation": "Результат в прошлом нереальный (would have arrived), условие тоже относится к прошлому → had + V3: had taken. Сокращённо: If we'd taken..."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "third_conditional",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "We wouldn't have been late if we ___ the bus.",
+      "options": ["hadn't missed", "didn't miss", "wouldn't have missed"],
+      "answer": 0,
+      "explanation": "Условие в прошлом (мы пропустили автобус, поэтому опоздали) → в придаточной части had not + V3: if we hadn't missed. Did not и wouldn't после if здесь невозможны."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["I", "would", "have", "helped", "you", "if", "you", "had", "asked"],
+      "answers": [
+        "I would have helped you if you had asked",
+        "I'd have helped you if you had asked",
+        "I would have helped you if you'd asked",
+        "I'd have helped you if you'd asked"
+      ],
+      "explanation": "Главная часть с результатом идёт первой: I would have helped you, затем условие if you had asked. Порядок: подлежащее → would → have → V3 → if → подлежащее → had → V3."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "third_conditional",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "If it hadn't been ___ your advice, I would have made a terrible mistake.",
+      "answers": ["for"],
+      "explanation": "Конструкция «если бы не...» строится как If it hadn't been for + существительное: If it hadn't been for your advice... Предлог for обязателен."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "third_conditional",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "He might have got the job if he ___ for the interview.",
+      "options": ["prepared", "has prepared", "had prepared"],
+      "answer": 2,
+      "explanation": "Модальный might have + V3 в главной части показывает вероятный результат в прошлом, а условие передаётся через Past Perfect: if he had prepared. Present Perfect (has prepared) с нереальным прошлым не сочетается."
+    },
+    {
+      "kind": "translate",
+      "id": "ex7",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Если бы она приняла лекарство, она бы быстро поправилась.",
+      "answers": [
+        "If she had taken the medicine, she would have recovered quickly",
+        "If she had taken the medicine, she'd have recovered quickly",
+        "If she'd taken the medicine, she would have recovered quickly",
+        "If she'd taken the medicine, she'd have recovered quickly",
+        "If she had taken the medicine, she would have got better quickly",
+        "If she had taken the medicine, she would have gotten better quickly",
+        "If she had taken the medicine, she'd have got better quickly",
+        "If she had taken the medicine, she'd have gotten better quickly",
+        "If she'd taken the medicine, she would have got better quickly",
+        "If she'd taken the medicine, she would have gotten better quickly",
+        "If she'd taken the medicine, she'd have got better quickly",
+        "If she'd taken the medicine, she'd have gotten better quickly"
+      ],
+      "explanation": "Нереальное условие в прошлом (она не приняла лекарство) и его результат → If + had + V3, would have + V3: If she had taken the medicine, she would have recovered quickly."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "third_conditional",
+      "instruction": "Выбери грамматически правильное предложение.",
+      "prompt": "Какое предложение построено правильно?",
+      "options": [
+        "If I would have known, I would have told you.",
+        "If I had known, I would have told you.",
+        "If I had known, I would told you."
+      ],
+      "answer": 1,
+      "explanation": "После if в Third Conditional не ставится would: только had + V3 (If I had known). В главной части после would обязательно нужен have + V3 (would have told), поэтому третий вариант тоже неверен."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "third_conditional",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "___ I known the truth, I would have told you immediately.",
+      "answers": ["Had"],
+      "explanation": "В формальном стиле if опускается, а had ставится перед подлежащим: Had I known the truth = If I had known the truth. Предложение начинается с заглавной Had."
+    },
+    {
+      "kind": "translate",
+      "id": "ex10",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Если бы не твой совет, я бы совершил ужасную ошибку.",
+      "answers": [
+        "If it hadn't been for your advice, I would have made a terrible mistake",
+        "If it had not been for your advice, I would have made a terrible mistake",
+        "If it hadn't been for your advice, I'd have made a terrible mistake",
+        "If it had not been for your advice, I'd have made a terrible mistake"
+      ],
+      "explanation": "«Если бы не...» в прошлом → If it hadn't been for + существительное. Основной перевод: If it hadn't been for your advice, I would have made a terrible mistake."
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u1-l2-listen1",
+      "audioText": "If I had left five minutes earlier, I would have caught the train.",
+      "options": [
+        "I left five minutes earlier, so I caught the train.",
+        "If I left five minutes earlier, I would catch the train.",
+        "If I had left five minutes earlier, I would have caught the train."
+      ],
+      "answer": 2,
+      "explanation": "Правильный вариант: If I had left five minutes earlier, I would have caught the train. — Если бы я вышел на пять минут раньше, я бы успел на поезд. Первый вариант описывает реальное прошлое (я вышел и успел), второй — Second Conditional о настоящем/будущем; оба не соответствуют услышанному."
+    },
+    {
+      "kind": "order",
+      "id": "ex12",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["If", "we", "hadn't", "missed", "the", "bus", "we", "wouldn't", "have", "been", "late"],
+      "answers": [
+        "If we hadn't missed the bus we wouldn't have been late",
+        "If we had not missed the bus we would not have been late",
+        "If we'd not missed the bus we wouldn't have been late"
+      ],
+      "explanation": "Условие с If идёт первым: If we hadn't missed the bus, а результат — wouldn't have been late. Отрицания: hadn't missed (had not missed) и wouldn't have been (would not have been)."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "vocabulary",
+      "instruction": "Выбери слово, которое лучше всего подходит по смыслу.",
+      "prompt": "She decided to ___ for a management position at a larger company.",
+      "options": ["blame", "apply", "rely"],
+      "answer": 1,
+      "explanation": "Apply for a position — «подать заявку на должность». Blame — «винить» (blame somebody for something), rely — «полагаться» (rely on somebody)."
+    }
+  ],
+  "reading": {
+    "title": "The Job Interview",
+    "audio": "b2-u1-l2-reading",
+    "paragraphs": [
+      "Daniel had always believed he was unlucky in his career. Last year he applied for his dream job at a design studio, but didn't prepare properly for the interview. “If I hadn't been so nervous, I would have answered the questions much better,” he would tell his friends.",
+      "In fact, his nerves were not the main problem. He had not read anything about the company, and if he had spent one evening on its website, he would have understood what kind of designers they wanted. He also turned down a friend's offer to practise with him.",
+      "When the rejection email arrived, his sister pointed out something important. “If you had received that job, you would have been unhappy within a year.” He had never thought about it that way. Had he not heard those words, he would have continued blaming bad luck. Instead, he signed up for a course and applied for a new position."
+    ],
+    "glossary": [
+      { "en": "apply for", "ru": "подавать заявку на" },
+      { "en": "nerves", "ru": "нервы, волнение" },
+      { "en": "turn down", "ru": "отклонить, отказаться от" },
+      { "en": "rejection", "ru": "отказ" },
+      { "en": "point out", "ru": "указать на, обратить внимание" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What did Daniel use to blame for his failure at the interview?",
+        "options": [
+          "He had not prepared for the interview at all.",
+          "He believed his nerves had ruined his answers.",
+          "He had missed the interview because of traffic."
+        ],
+        "answer": 1,
+        "explanation": "В тексте: “If I hadn't been so nervous, I would have answered the questions much better,” he used to tell his friends."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What did Daniel do that made the result worse, according to the text?",
+        "options": [
+          "He refused his friend's offer to practise with him.",
+          "He forgot to send his application to the studio.",
+          "He argued with the interviewer."
+        ],
+        "answer": 0,
+        "explanation": "В тексте: He also turned down a friend's offer to practise with him."
+      },
+      {
+        "id": "rq3",
+        "prompt": "How did his sister's words affect Daniel?",
+        "options": [
+          "They made him angrier with the company.",
+          "They persuaded him to apply for the same job again.",
+          "They made him question his belief that bad luck was the problem."
+        ],
+        "answer": 2,
+        "explanation": "Сестра показала, что работа мечты вряд ли сделала бы его счастливым, и Даниэль впервые задумался: Daniel had never thought about it that way. Он перестал винить невезение и начал действовать."
+      }
+    ]
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "id": "b1-u1-l4",
+  "level": "B1",
+  "unitId": "b1-u1",
+  "order": 4,
+  "title": "Будущие времена: will, going to, Present Continuous и Future Perfect",
+  "subtitle": "Планы, договорённости, спонтанные решения и результат к сроку",
+  "description": "Сравниваем формы будущего: will для спонтанных решений, обещаний и мнений; be going to для планов и предсказаний по признакам; Present Continuous для договорённостей; Present Simple для расписаний; Future Perfect (will have + V3) для результата к сроку.",
+  "minutes": 15,
+  "goals": [
+    "Выбирать между will и be going to: спонтанное решение, обещание, мнение или план и предсказание по признакам",
+    "Использовать Present Continuous для договорённостей и Present Simple для расписаний и графиков",
+    "Образовывать Future Perfect (will have + V3) и говорить о результате к определённому сроку",
+    "Не ставить will после if и when в придаточных времени и не путать Future Perfect с Future Simple"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "title": "will: спонтанные решения, обещания и мнения",
+      "ru": "Will + начальная форма глагола (без to) нужен, когда решение принимается прямо в момент речи: The phone is ringing. I'll answer it! — Телефон звонит. Я отвечу! Также will используем для обещаний (I'll help you with the bags.) и предсказаний-мнений с I think, I'm sure, probably (I think people will live on Mars one day.). Отрицание: will not = won't. Вопрос: Will you come? В придаточных времени после if, when, as soon as, by the time will не ставится: If I have time, I will call you."
+    },
+    {
+      "type": "table",
+      "title": "will или be going to?",
+      "columns": ["Ситуация", "Форма", "Пример"],
+      "rows": [
+        ["Спонтанное решение в момент речи", "will + V1", "The phone is ringing. I'll answer it!"],
+        ["Обещание, просьба", "will + V1", "I'll help you with the bags."],
+        ["Предсказание-мнение (I think, I'm sure, probably)", "will + V1", "I think she will like the film."],
+        ["План или намерение, решение принято заранее", "be going to + V1", "We are going to move to a bigger flat next year."],
+        ["Предсказание по видимым признакам", "be going to + V1", "Look at those clouds! It's going to rain."]
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Present Continuous, Present Simple и Future Perfect",
+      "ru": "Present Continuous говорит о договорённости на конкретное время (встреча, билеты, визит к врачу): I am meeting Anna tomorrow at six. — Я встречаюсь с Анной завтра в шесть. Present Simple нужен для расписаний, графиков и программ: The train leaves at seven. The film starts at 8:30. Future Perfect образуется по схеме will have + V3 и показывает, что действие завершится к определённому моменту в будущем: By 2030, I will have finished the course. — К 2030 году я закончу курс. После by the time и before в придаточной части используем Present Simple: By the time you arrive, I will have cooked dinner."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) После if, when, as soon as и by the time в придаточном времени не используем will: If it rains tomorrow, we will stay at home (не If it will rain). When she arrives, we will start (не When she will arrive). 2) Не путай Future Perfect и Future Simple: Future Perfect (will have + V3) подчёркивает результат к сроку — By Friday, I will have finished the report. Future Simple (will + V1) просто сообщает о будущем действии — I will finish the report tomorrow. 3) Следи за формой: will have finished, а не will have finish или will finished. 4) Договорённость с точным временем — Present Continuous (I'm meeting Anna at six), а не will."
+    },
+    {
+      "type": "table",
+      "title": "Все формы будущего",
+      "columns": ["Форма", "Когда используем", "Пример"],
+      "rows": [
+        ["will + V1", "Спонтанное решение, обещание, мнение", "I'll call you tonight."],
+        ["be going to + V1", "План-намерение; предсказание по признакам", "Look! It's going to snow."],
+        ["Present Continuous", "Договорённость на конкретное время", "I'm seeing the dentist at five."],
+        ["Present Simple", "Расписание, график", "The train leaves at seven."],
+        ["Future Perfect: will have + V3", "Результат к определённому сроку в будущем", "By Friday, I will have finished the report."]
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "I think people will live on Mars one day.", "ru": "Я думаю, однажды люди будут жить на Марсе.", "audio": "b1-u1-l4-ex1" },
+    { "en": "The phone is ringing. I'll answer it.", "ru": "Телефон звонит. Я отвечу.", "audio": "b1-u1-l4-ex2" },
+    { "en": "We are going to visit our grandparents on Sunday.", "ru": "Мы собираемся навестить бабушку и дедушку в воскресенье.", "audio": "b1-u1-l4-ex3" },
+    { "en": "Look at those clouds! It is going to rain.", "ru": "Посмотри на эти тучи! Сейчас пойдёт дождь.", "audio": "b1-u1-l4-ex4" },
+    { "en": "I am meeting Anna tomorrow at six.", "ru": "Я встречаюсь с Анной завтра в шесть.", "audio": "b1-u1-l4-ex5" },
+    { "en": "The train leaves at seven o'clock.", "ru": "Поезд отправляется в семь часов.", "audio": "b1-u1-l4-ex6" },
+    { "en": "By 2030, I will have finished the course.", "ru": "К 2030 году я закончу курс.", "audio": "b1-u1-l4-ex7" },
+    { "en": "If I have time, I will call you.", "ru": "Если у меня будет время, я тебе позвоню.", "audio": "b1-u1-l4-ex8" }
+  ],
+  "vocab": [
+    { "id": "will", "en": "will", "ru": "вспомогательный глагол будущего (will + V1)", "audio": "vocab-b1-u1-l4-will" },
+    { "id": "be_going_to", "en": "be going to", "ru": "собираться (план; предсказание по признакам)", "audio": "vocab-b1-u1-l4-be_going_to" },
+    { "id": "promise", "en": "promise", "ru": "обещание; обещать", "audio": "vocab-b1-u1-l4-promise" },
+    { "id": "decide", "en": "decide", "ru": "решать, принимать решение", "audio": "vocab-b1-u1-l4-decide" },
+    { "id": "probably", "en": "probably", "ru": "вероятно, наверное", "audio": "vocab-b1-u1-l4-probably" },
+    { "id": "deadline", "en": "deadline", "ru": "крайний срок", "audio": "vocab-b1-u1-l4-deadline" },
+    { "id": "by", "en": "by", "ru": "к (какому-то сроку)", "audio": "vocab-b1-u1-l4-by" },
+    { "id": "by_the_time", "en": "by the time", "ru": "к тому времени как", "audio": "vocab-b1-u1-l4-by_the_time" },
+    { "id": "finish", "en": "finish", "ru": "заканчивать", "audio": "vocab-b1-u1-l4-finish" },
+    { "id": "course", "en": "course", "ru": "курс (обучения)", "audio": "vocab-b1-u1-l4-course" },
+    { "id": "arrangement", "en": "arrangement", "ru": "договорённость, встреча", "audio": "vocab-b1-u1-l4-arrangement" },
+    { "id": "timetable", "en": "timetable", "ru": "расписание", "audio": "vocab-b1-u1-l4-timetable" },
+    { "id": "cloud", "en": "cloud", "ru": "облако, туча", "audio": "vocab-b1-u1-l4-cloud" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "future_forms",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "The phone is ringing! Don't worry, I ___ it.",
+      "options": ["answer", "am answering", "will answer"],
+      "answer": 2,
+      "explanation": "Решение принято прямо в момент речи, телефон только что зазвонил → will + V1: I will answer it (I'll answer it). Present Simple и Present Continuous здесь не подходят."
+    },
+    {
+      "kind": "choice",
+      "id": "ex2",
+      "topic": "future_forms",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "Look at those dark clouds! It ___.",
+      "options": ["is going to rain", "will rain", "rains"],
+      "answer": 0,
+      "explanation": "Предсказание по видимому признаку (тёмные тучи) → be going to: It is going to rain."
+    },
+    {
+      "kind": "gap",
+      "id": "ex3",
+      "topic": "future_forms",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "By 2030, I will ___ finished the course.",
+      "answers": ["have"],
+      "explanation": "Future Perfect образуется по схеме will have + V3: will have finished. Действие завершится к 2030 году."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "future_forms",
+      "instruction": "Вставь глагол в скобках в правильной форме. Речь идёт о расписании поезда.",
+      "prompt": "The train ___ (leave) at seven o'clock tomorrow.",
+      "answers": ["leaves"],
+      "explanation": "Расписание поезда — это график, поэтому даже в разговоре о будущем используем Present Simple: The train leaves at seven o'clock."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "future_forms",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "If it ___ tomorrow, we will stay at home.",
+      "options": ["will rain", "rains", "would rain"],
+      "answer": 1,
+      "explanation": "После if в придаточном времени будущее выражается Present Simple: If it rains tomorrow, we will stay at home. Will после if не ставится."
+    },
+    {
+      "kind": "order",
+      "id": "ex6",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["Anna", "at", "I", "tomorrow", "meeting", "am", "six"],
+      "answers": ["I am meeting Anna tomorrow at six", "I'm meeting Anna tomorrow at six", "I am meeting Anna at six tomorrow", "I'm meeting Anna at six tomorrow", "Tomorrow I am meeting Anna at six", "Tomorrow I'm meeting Anna at six"],
+      "explanation": "Договорённость на конкретное время передаёт Present Continuous: I am meeting Anna tomorrow at six. — Я встречаюсь с Анной завтра в шесть."
+    },
+    {
+      "kind": "order",
+      "id": "ex7",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["arrive", "will", "By", "cooked", "the", "I", "time", "you", "have", "dinner"],
+      "answers": ["By the time you arrive, I will have cooked dinner", "By the time you arrive, I'll have cooked dinner", "I will have cooked dinner by the time you arrive", "I'll have cooked dinner by the time you arrive"],
+      "explanation": "Future Perfect: will have + V3 cooked — ужин будет готов к моменту твоего прихода. После by the time в придаточном — Present Simple arrive, без will."
+    },
+    {
+      "kind": "translate",
+      "id": "ex8",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я думаю, он будет хорошим врачом.",
+      "answers": ["I think he will be a good doctor", "I think he'll be a good doctor"],
+      "explanation": "Предсказание-мнение с I think → will + V1: I think he will be a good doctor. Не забудь артикль a перед профессией."
+    },
+    {
+      "kind": "choice",
+      "id": "ex9",
+      "topic": "future_forms",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "We ___ our grandparents on Sunday. We have already bought the presents.",
+      "options": ["will visit", "are going to visit", "visit"],
+      "answer": 1,
+      "explanation": "Есть заранее принятый план, подарки уже куплены, поэтому be going to: We are going to visit our grandparents on Sunday."
+    },
+    {
+      "kind": "gap",
+      "id": "ex10",
+      "topic": "future_forms",
+      "instruction": "Вставь глагол в скобках в правильной форме.",
+      "prompt": "By Friday, she will have ___ (finish) the report.",
+      "answers": ["finished"],
+      "explanation": "Future Perfect: will have + третья форма глагола. Finish — правильный глагол, V3 = finished: By Friday, she will have finished the report."
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "future_forms",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "We have already bought the tickets. We ___ to Rome on Friday.",
+      "options": ["are flying", "will fly", "fly"],
+      "answer": 0,
+      "explanation": "Билеты уже куплены, день известен — это договорённость, поэтому Present Continuous: We are flying to Rome on Friday."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u1-l4-listen1",
+      "audioText": "I am meeting Anna tomorrow at six.",
+      "options": ["I am going to meet Anna next week.", "I met Anna at six yesterday.", "I am meeting Anna tomorrow at six."],
+      "answer": 2,
+      "explanation": "Прозвучало: I am meeting Anna tomorrow at six. — Я встречаюсь с Анной завтра в шесть."
+    },
+    {
+      "kind": "translate",
+      "id": "ex13",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "К тому времени, как ты придёшь, я уже закончу отчёт.",
+      "answers": ["By the time you arrive, I will have finished the report", "By the time you arrive, I'll have finished the report", "By the time you get here, I will have finished the report", "By the time you get here, I'll have finished the report", "By the time you come, I will have finished the report", "By the time you come, I'll have finished the report", "I will have finished the report by the time you arrive", "I'll have finished the report by the time you arrive", "I will have finished the report by the time you get here", "I'll have finished the report by the time you get here", "I will have finished the report by the time you come", "I'll have finished the report by the time you come"],
+      "explanation": "Отчёт будет закончен к моменту твоего прихода → Future Perfect: By the time you arrive, I will have finished the report. После by the time — Present Simple arrive, без will."
+    }
+  ],
+  "reading": {
+    "title": "Plans for the Summer",
+    "audio": "b1-u1-l4-reading",
+    "paragraphs": [
+      "Next month is going to be very busy for Lucy. On Friday she is flying to Edinburgh for her cousin's wedding. The ceremony starts at three o'clock, and the whole family is going to stay in a small hotel near the castle.",
+      "After the wedding, Lucy is meeting her old school friends in Glasgow. They have already booked a table at a restaurant for Saturday evening.",
+      "Lucy is saving money, so by the end of the summer she will have saved enough for a new car. She is also thinking about her English: 'I think I will take a course in autumn,' she says. 'And if I have time, I will start a blog about my travels.'"
+    ],
+    "glossary": [
+      { "en": "wedding", "ru": "свадьба" },
+      { "en": "ceremony", "ru": "церемония" },
+      { "en": "cousin", "ru": "двоюродный брат или сестра" },
+      { "en": "castle", "ru": "замок" },
+      { "en": "book a table", "ru": "забронировать столик" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Where is Lucy flying on Friday?",
+        "options": ["To Glasgow", "To Edinburgh", "To London"],
+        "answer": 1,
+        "explanation": "В тексте: On Friday she is flying to Edinburgh for her cousin's wedding. Это договорённость, поэтому Present Continuous."
+      },
+      {
+        "id": "rq2",
+        "prompt": "When does the wedding ceremony start?",
+        "options": ["At three o'clock", "At seven o'clock", "On Saturday evening"],
+        "answer": 0,
+        "explanation": "В тексте: The ceremony starts at three o'clock. Расписание — Present Simple."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What will Lucy have done by the end of the summer?",
+        "options": ["She will have booked a table at a restaurant", "She will have taken an English course", "She will have saved enough for a new car"],
+        "answer": 2,
+        "explanation": "В тексте: by the end of the summer she will have saved enough for a new car."
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "id": "b2-u3-l12",
+  "level": "B2",
+  "unitId": "b2-u3",
+  "order": 4,
+  "title": "Связки и союзы",
+  "subtitle": "Уступка, контраст, цель, причина и следствие",
+  "description": "Учимся связывать идеи в сложные предложения: despite / in spite of против although / even though, however и nevertheless с правильной пунктуацией, whereas и while, цель с so as (not) to / in order to / so that, причина с due to / owing to / because of и потому что because, следствие с consequently, therefore и as a result.",
+  "minutes": 16,
+  "goals": [
+    "Правильно выбирать между despite / in spite of + существительное или -ing и although / even though + подлежащее и глагол",
+    "Ставить знаки препинания с however, nevertheless, consequently, therefore и as a result и использовать whereas / while для контраста",
+    "Выражать цель с помощью so as (not) to, in order (not) to и so that + предложение",
+    "Различать due to / owing to / because of + существительное и because + предложение и не допускать ошибок despite of, so as to not, although the rain"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Уступка отвечает на вопрос «несмотря на что?». Если после связки стоит существительное, местоимение или герундий (-ing), нужны despite или in spite of: Despite the rain, we went out. — Несмотря на дождь, мы вышли. In spite of feeling tired, she finished the race. — Несмотря на то что она чувствовала усталость, она закончила забег. Если же после связки идёт предложение с подлежащим и глаголом, используются союзы although, even though или though: Although it was raining, we went out. — Хотя шёл дождь, мы вышли. Even though the tickets were expensive, we bought them. — Даже несмотря на то что билеты были дорогими, мы их купили. Even though звучит сильнее, чем although, и подчёркивает удивление или контраст. Запомните: после despite не ставится of (despite of — ошибка), а после although не может стоять просто существительное (although the rain — ошибка). Вместо этого скажите despite the rain или although it was raining. Выражение despite the fact that + подлежащее + глагол тоже возможно: Despite the fact that the tickets were expensive, we bought them."
+    },
+    {
+      "type": "table",
+      "title": "Уступка: что идёт после связки",
+      "columns": ["Связка", "Что после неё", "Пример"],
+      "rows": [
+        ["despite", "существительное, местоимение или -ing (без of!)", "Despite the heavy rain, the match continued. — Несмотря на сильный дождь, матч продолжился."],
+        ["in spite of", "существительное, местоимение или -ing", "In spite of feeling tired, she finished the marathon. — Несмотря на усталость, она закончила марафон."],
+        ["although / even though / though", "подлежащее + глагол", "Although the tickets were expensive, we bought them. — Хотя билеты были дорогими, мы их купили."],
+        ["despite the fact that", "подлежащее + глагол", "Despite the fact that he apologised, she was still upset. — Несмотря на то что он извинился, она всё ещё была расстроена."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Для противопоставления двух фактов используется союз whereas (более формальный) или while: While my older brother loves horror films, I can't stand them. — В то время как мой старший брат обожает фильмы ужасов, я их терпеть не могу. Whereas выражает только контраст, а while может также означать «в тот момент, когда»: While I was cooking, the phone rang. — Пока я готовил, зазвонил телефон. Наречия however и nevertheless («однако», «тем не менее») не соединяют части предложения, как союзы: перед ними ставят точку или точку с запятой, а после них — запятую. The plan looked perfect. However, nobody had checked the cost. The plan looked perfect; nevertheless, nobody had checked the cost. Запятая вместо точки с запятой (The plan looked perfect, however nobody...) — типичная ошибка. Для выражения следствия служат consequently, therefore и as a result («следовательно», «поэтому», «в результате»). Пунктуация та же: новое предложение или точка с запятой, после связки — запятая. The road was flooded. As a result, the race was cancelled. He missed the deadline; therefore, the whole project was delayed. После as a result of ставится существительное: As a result of the strike, all trains were cancelled."
+    },
+    {
+      "type": "table",
+      "title": "Цель и причина",
+      "columns": ["Связка", "Что после неё", "Пример"],
+      "rows": [
+        ["so as to / so as not to", "инфинитив (не в начале предложения)", "I left early so as not to miss the train. — Я вышел рано, чтобы не опоздать на поезд."],
+        ["in order to / in order not to", "инфинитив", "She spoke slowly in order to be understood. — Она говорила медленно, чтобы её поняли."],
+        ["so that", "подлежащее + can / could / will / would + инфинитив", "She spoke quietly so that nobody could hear her. — Она говорила тихо, чтобы никто её не слышал."],
+        ["due to / owing to / because of", "существительное или -ing", "The flight was cancelled due to the storm. — Рейс отменили из-за шторма. Owing to the strike, the station was closed. — Из-за забастовки станцию закрыли."],
+        ["because", "подлежащее + глагол", "We stayed inside because it was raining heavily. — Мы остались дома, потому что шёл сильный дождь."],
+        ["as a result of", "существительное или -ing", "As a result of the heavy rain, the match was cancelled. — В результате сильного дождя матч отменили."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) После despite не ставится of: Despite the rain (не Despite of the rain). 2) После although и even though нужно подлежащее и глагол: Although it was raining (не Although the rain). С существительным используйте despite / in spite of: Despite the rain. 3) Отрицательный инфинитив цели: so as not to do и in order not to do (не so as to not do). 4) Не путайте because of + существительное и because + предложение: because of the traffic (не because the traffic), но because the traffic was terrible. 5) После so that глагол обычно стоит с can / could / will / would: I left early so that I could catch the bus (не so that I catch). 6) however, nevertheless, therefore, consequently, as a result — наречия, а не союзы: перед ними точка или точка с запятой, после них запятая. The tickets were expensive; however, we bought them. 7) so as to не ставится в начало предложения: To save time, she took a taxi. / In order to save time, she took a taxi. (не So as to save time...) 8) После owing to, due to и because of нельзя ставить предложение с подлежащим и глаголом, а если нужен глагол, он берётся в форме -ing: He was late owing to missing the bus. (не owing to he missed the bus)."
+    }
+  ],
+  "examples": [
+    { "en": "Despite the heavy rain, the street market was full of people.", "ru": "Несмотря на сильный дождь, уличный рынок был полон людей.", "audio": "b2-u3-l12-ex1" },
+    { "en": "Even though he was exhausted, he stayed late to finish the report.", "ru": "Хотя он был совершенно вымотан, он остался допоздна, чтобы закончить отчёт.", "audio": "b2-u3-l12-ex2" },
+    { "en": "My flat is small, whereas my sister's house has four bedrooms.", "ru": "Моя квартира маленькая, тогда как в доме моей сестры четыре спальни.", "audio": "b2-u3-l12-ex3" },
+    { "en": "The first draft was full of mistakes; nevertheless, the editor loved the idea.", "ru": "В первом черновике было полно ошибок; тем не менее редактору понравилась идея.", "audio": "b2-u3-l12-ex4" },
+    { "en": "She left a note on the table so as not to wake her parents.", "ru": "Она оставила записку на столе, чтобы не разбудить родителей.", "audio": "b2-u3-l12-ex5" },
+    { "en": "The road was closed due to the storm, so we had to take a long detour.", "ru": "Дорогу закрыли из-за шторма, поэтому нам пришлось сделать большой крюк.", "audio": "b2-u3-l12-ex6" },
+    { "en": "He didn't study for the exam; consequently, he failed it.", "ru": "Он не готовился к экзамену; в результате он его провалил.", "audio": "b2-u3-l12-ex7" },
+    { "en": "I booked the tickets in advance so that we could sit together.", "ru": "Я забронировал билеты заранее, чтобы мы могли сидеть вместе.", "audio": "b2-u3-l12-ex8" }
+  ],
+  "vocab": [
+    { "id": "despite", "en": "despite", "ru": "несмотря на", "audio": "vocab-b2-u3-l12-despite" },
+    { "id": "in_spite_of", "en": "in spite of", "ru": "несмотря на (то же, что despite)", "audio": "vocab-b2-u3-l12-in_spite_of" },
+    { "id": "although", "en": "although", "ru": "хотя, несмотря на то что", "audio": "vocab-b2-u3-l12-although" },
+    { "id": "whereas", "en": "whereas", "ru": "тогда как, в то время как (контраст)", "audio": "vocab-b2-u3-l12-whereas" },
+    { "id": "nevertheless", "en": "nevertheless", "ru": "тем не менее, однако", "audio": "vocab-b2-u3-l12-nevertheless" },
+    { "id": "however", "en": "however", "ru": "однако, тем не менее", "audio": "vocab-b2-u3-l12-however" },
+    { "id": "so_as_not_to", "en": "so as not to", "ru": "чтобы не", "audio": "vocab-b2-u3-l12-so_as_not_to" },
+    { "id": "so_that", "en": "so that", "ru": "чтобы (с придаточным предложением)", "audio": "vocab-b2-u3-l12-so_that" },
+    { "id": "due_to", "en": "due to", "ru": "из-за, вследствие", "audio": "vocab-b2-u3-l12-due_to" },
+    { "id": "owing_to", "en": "owing to", "ru": "из-за, благодаря (о причине)", "audio": "vocab-b2-u3-l12-owing_to" },
+    { "id": "because_of", "en": "because of", "ru": "из-за, вследствие", "audio": "vocab-b2-u3-l12-because_of" },
+    { "id": "consequently", "en": "consequently", "ru": "следовательно, в результате", "audio": "vocab-b2-u3-l12-consequently" },
+    { "id": "therefore", "en": "therefore", "ru": "поэтому, следовательно", "audio": "vocab-b2-u3-l12-therefore" },
+    { "id": "as_a_result", "en": "as a result", "ru": "в результате", "audio": "vocab-b2-u3-l12-as_a_result" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "connectors",
+      "instruction": "Выбери правильную связку.",
+      "prompt": "___ the bad weather, the outdoor concert went ahead as planned.",
+      "options": ["Although", "However", "Despite"],
+      "answer": 2,
+      "explanation": "После пропуска стоит существительное the bad weather, поэтому нужен предлог despite: Despite the bad weather... — Несмотря на плохую погоду... Although требует подлежащего и глагола (Although the weather was bad...), а however — наречие, которое ставится после точки или точки с запятой и выделяется запятой."
+    },
+    {
+      "kind": "choice",
+      "id": "ex2",
+      "topic": "connectors",
+      "instruction": "Выбери правильную связку.",
+      "prompt": "___ it was raining heavily, we decided to walk home.",
+      "options": ["Despite", "Although", "In spite of"],
+      "answer": 1,
+      "explanation": "После пропуска — предложение с подлежащим it и глаголом was raining, поэтому нужен союз although: Although it was raining heavily... — Хотя шёл сильный дождь... Despite и in spite of ставятся перед существительным или -ing: Despite the heavy rain / In spite of the heavy rain."
+    },
+    {
+      "kind": "gap",
+      "id": "ex3",
+      "topic": "connectors",
+      "instruction": "Вставь «несмотря на» по-английски (одно слово или короткая фраза).",
+      "prompt": "We arrived at the airport on time ___ the heavy traffic.",
+      "answers": ["despite", "in spite of"],
+      "explanation": "Перед существительным the heavy traffic используется despite или in spite of. После despite предлог of не нужен: despite the heavy traffic (не despite of the traffic). We arrived at the airport on time despite the heavy traffic. — Мы приехали в аэропорт вовремя, несмотря на сильные пробки."
+    },
+    {
+      "kind": "choice",
+      "id": "ex4",
+      "topic": "connectors",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "She spoke very quietly ___ wake the baby.",
+      "options": ["so as to not", "not so as to", "so as not to"],
+      "answer": 2,
+      "explanation": "Отрицательный инфинитив цели: so as not to + глагол (или in order not to). Частица not ставится перед to, а не после: so as not to wake the baby. — ...чтобы не разбудить ребёнка."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "connectors",
+      "instruction": "Вставь «однако» по-английски (одно слово).",
+      "prompt": "The hotel was expensive; ___, the service was excellent.",
+      "answers": ["however", "nevertheless"],
+      "explanation": "However и nevertheless — наречия-связки со значением «однако, тем не менее». Они стоят после точки с запятой (или начинают новое предложение), а после них ставится запятая: The hotel was expensive; however, the service was excellent. — Отель был дорогим; однако сервис был превосходным."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "connectors",
+      "instruction": "Выбери правильную связку.",
+      "prompt": "Some people prefer to travel by train, ___ others would never give up their cars.",
+      "options": ["despite", "whereas", "however"],
+      "answer": 1,
+      "explanation": "Для противопоставления двух фактов внутри одного предложения используется союз whereas (или while): ...whereas others would never give up their cars. — ...тогда как другие никогда не откажутся от своих машин. Despite требует существительного или -ing, а however — наречие: перед ним ставится точка или точка с запятой, и оно не соединяет части предложения запятой."
+    },
+    {
+      "kind": "order",
+      "id": "ex7",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["Despite", "feeling", "tired,", "she", "stayed", "until", "the", "end", "of", "the", "meeting"],
+      "answers": ["Despite feeling tired, she stayed until the end of the meeting"],
+      "explanation": "Despite + -ing (feeling tired), без of; запятая отделяет обстоятельство в начале предложения. Despite feeling tired, she stayed until the end of the meeting. — Несмотря на усталость, она осталась до конца собрания."
+    },
+    {
+      "kind": "order",
+      "id": "ex8",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["She", "spoke", "slowly", "so", "that", "everyone", "could", "understand", "her"],
+      "answers": ["She spoke slowly so that everyone could understand her"],
+      "explanation": "Цель с придаточным: so that + подлежащее + could + инфинитив. She spoke slowly so that everyone could understand her. — Она говорила медленно, чтобы все могли её понять. После so that не ставится to, а глагол часто идёт с can / could / will / would."
+    },
+    {
+      "kind": "translate",
+      "id": "ex9",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Несмотря на дождь, мы пошли гулять.",
+      "answers": ["Despite the rain, we went for a walk", "In spite of the rain, we went for a walk", "Despite the rain we went for a walk", "In spite of the rain we went for a walk", "Despite the rain, we went out for a walk", "In spite of the rain, we went out for a walk"],
+      "explanation": "«Несмотря на» + существительное: despite или in spite of (без of после despite): Despite the rain, we went for a walk. — Несмотря на дождь, мы пошли гулять."
+    },
+    {
+      "kind": "translate",
+      "id": "ex10",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она говорила тихо, чтобы не разбудить ребёнка.",
+      "answers": ["She spoke quietly so as not to wake the baby", "She spoke quietly in order not to wake the baby", "She spoke quietly so as not to wake up the baby", "She spoke quietly in order not to wake up the baby", "She spoke quietly so as not to wake the child", "She spoke quietly in order not to wake the child", "She spoke quietly not to wake the baby", "She spoke quietly so as not to wake up the child", "She spoke quietly in order not to wake up the child", "She spoke quietly so that she wouldn't wake the baby", "She spoke quietly so that she wouldn't wake up the baby", "She spoke softly so as not to wake the baby", "She spoke in a low voice so as not to wake the baby"],
+      "explanation": "Цель с отрицанием: so as not to + инфинитив или in order not to + инфинитив (not ставится перед to): She spoke quietly so as not to wake the baby. — Она говорила тихо, чтобы не разбудить ребёнка."
+    },
+    {
+      "kind": "gap",
+      "id": "ex11",
+      "topic": "connectors",
+      "instruction": "Вставь подходящую связку причины (одно слово или короткая фраза).",
+      "prompt": "The flight was delayed ___ a technical problem.",
+      "answers": ["due to", "because of", "owing to", "as a result of"],
+      "explanation": "Перед существительным a technical problem нужна связка причины со значением «из-за»: due to, owing to, because of (а также as a result of). The flight was delayed due to a technical problem. — Рейс задержали из-за технической проблемы. Союз because потребовал бы подлежащего и глагола: ...because there was a technical problem."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "connectors",
+      "instruction": "Выбери правильную связку.",
+      "prompt": "The company invested heavily in new equipment; ___, productivity rose by twenty percent.",
+      "options": ["as a result", "however", "whereas"],
+      "answer": 0,
+      "explanation": "Вторая часть — следствие первой, поэтому нужно as a result: ...; as a result, productivity rose by twenty percent. — ...в результате производительность выросла на двадцать процентов. However выражает контраст («однако»), а whereas — союз, который не ставится после точки с запятой и не выделяется запятой."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u3-l12-listen1",
+      "audioText": "She left early so as not to miss her train.",
+      "options": ["She left early so as not to miss her train.", "She left early, so she missed her train.", "She missed her train because she left too early."],
+      "answer": 0,
+      "explanation": "She left early so as not to miss her train. — Она вышла пораньше, чтобы не опоздать на поезд (so as not to + инфинитив). В остальных вариантах говорится, что она всё-таки опоздала на поезд."
+    }
+  ],
+  "reading": {
+    "title": "A difficult decision",
+    "audio": "b2-u3-l12-reading",
+    "paragraphs": [
+      "When our company announced that it would close the local office, most of the employees were shocked. Although the decision was made abroad, it affected everyone in our town. Despite the long commute, some colleagues wanted to keep their jobs, whereas others were ready to leave immediately.",
+      "At first, nobody knew what to do. However, our manager suggested that we write an open letter to the directors. We spent two evenings collecting signatures so that our voices could be heard. In spite of the tight deadline, we managed to send the letter in time.",
+      "The answer arrived a week later. The office will still close, but owing to our letter, the company has agreed to pay for retraining courses for every employee. We didn't win everything; nevertheless, we proved that speaking up can make a difference."
+    ],
+    "glossary": [
+      { "en": "commute", "ru": "ежедневная дорога на работу и обратно" },
+      { "en": "shocked", "ru": "потрясённый, в шоке" },
+      { "en": "signature", "ru": "подпись" },
+      { "en": "deadline", "ru": "крайний срок" },
+      { "en": "retraining", "ru": "переподготовка, переобучение" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Why were the employees shocked?",
+        "options": ["Because the company announced plans to close the local office", "Because their salaries were cut", "Because the manager resigned"],
+        "answer": 0,
+        "explanation": "В тексте: ...our company announced that it would close the local office, most of the employees were shocked."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What did the employees do to try to change the decision?",
+        "options": ["They went on strike.", "They wrote an open letter to the directors and collected signatures.", "They moved to another office abroad."],
+        "answer": 1,
+        "explanation": "В тексте: ...our manager suggested that we write an open letter to the directors. We spent two evenings collecting signatures..."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What happened as a result of the letter?",
+        "options": ["The office stayed open.", "The company cancelled all retraining courses.", "The company agreed to pay for retraining courses for every employee."],
+        "answer": 2,
+        "explanation": "В тексте: ...owing to our letter, the company has agreed to pay for retraining courses for every employee."
+      }
+    ]
+  }
+}

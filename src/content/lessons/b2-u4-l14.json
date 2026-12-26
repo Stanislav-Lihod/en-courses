@@ -1,0 +1,254 @@
+{
+  "id": "b2-u4-l14",
+  "level": "B2",
+  "unitId": "b2-u4",
+  "order": 2,
+  "title": "Фразовые глаголы B2",
+  "subtitle": "put off, look into, put up with и другие в живой речи",
+  "description": "Систематизируем 15 фразовых глаголов уровня B2: put off, call off, look up, look into, turn down, carry out, come up with, get over, take over, bring up, break down, set up, put up with, make up, stand for. Учимся различать разделяемые и неразделяемые глаголы и понимать значение из контекста.",
+  "minutes": 16,
+  "goals": [
+    "Понимать значения 15 частотных фразовых глаголов уровня B2 и выбирать нужный по контексту",
+    "Различать разделяемые и неразделяемые фразовые глаголы и правильно ставить местоимение",
+    "Правильно употреблять трёхчастные глаголы put up with и look forward to",
+    "Использовать фразовые глаголы в речи, избегая типичных ошибок"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Фразовый глагол (phrasal verb) — это сочетание глагола с наречием или предлогом (частицей), которое часто имеет собственное, идиоматическое значение: put off — не «положить вниз», а «перенести на более поздний срок». На уровне B2 такие глаголы встречаются повсюду — в разговорах, новостях, деловой переписке, поэтому учите их целыми словосочетаниями и запоминайте типичный контекст. Один и тот же глагол с разными частицами может значить совершенно разное: look up — искать информацию, look into — расследовать, look forward to — ждать с нетерпением. Поэтому значение фразового глагола всегда определяйте по контексту и по тому, какая частица за ним следует."
+    },
+    {
+      "type": "table",
+      "title": "Фразовые глаголы B2: значение и пример",
+      "columns": ["Фразовый глагол", "Значение", "Пример"],
+      "rows": [
+        ["put off", "переносить на более поздний срок", "The match was put off because of heavy rain. — Матч перенесли из-за сильного дождя."],
+        ["call off", "отменять (совсем, а не переносить)", "The trip was called off at the last minute. — Поездку отменили в последний момент."],
+        ["look up", "искать информацию (в словаре, справочнике, интернете)", "Look up the word if you are not sure how to spell it. — Посмотри слово в словаре, если не уверен, как оно пишется."],
+        ["look into", "расследовать, изучать, разбираться в чём-либо", "The bank promised to look into the matter immediately. — Банк пообещал немедленно разобраться в этом вопросе."],
+        ["turn down", "отклонять; убавлять (звук, громкость, жар)", "She turned down the offer of a permanent contract. — Она отклонила предложение о постоянном контракте."],
+        ["carry out", "выполнять, проводить (исследование, опрос, план, приказ)", "The survey was carried out among 2,000 teenagers. — Опрос был проведён среди 2000 подростков."],
+        ["come up with", "придумывать (идею, план, решение, оправдание)", "Who came up with this idea? — Кто это придумал?"],
+        ["get over", "оправиться от чего-либо, пережить (болезнь, шок, разочарование)", "It took her a week to get over the flu. — Ей понадобилась неделя, чтобы оправиться от гриппа."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Продолжение: take over, bring up, break down и другие",
+      "columns": ["Фразовый глагол", "Значение", "Пример"],
+      "rows": [
+        ["take over", "перенимать, брать под контроль; принимать дела", "When the founder retired, his daughter took over the company. — Когда основатель вышел на пенсию, его дочь взяла компанию под контроль."],
+        ["bring up", "воспитывать (ребёнка); поднимать тему, вопрос", "She was brought up by her grandparents. — Её воспитывали бабушка с дедушкой. He brought up the problem of low pay at the meeting. — Он поднял на собрании проблему низких зарплат."],
+        ["break down", "ломаться (о машине, механизме); потерять самообладание", "Our car broke down on the motorway. — Наша машина сломалась на трассе. She broke down in tears. — Она расплакалась, не выдержала."],
+        ["set up", "основывать, открывать (дело, компанию); настраивать", "He set up his own design studio after leaving college. — Он открыл собственную дизайн-студию после колледжа."],
+        ["put up with", "мириться, терпеть что-либо неприятное", "I can't put up with this noise any longer. — Я больше не могу терпеть этот шум."],
+        ["make up", "придумывать (историю, оправдание); мириться после ссоры", "He made up an excuse for being late. — Он придумал оправдание своему опозданию. After the argument, they made up. — После ссоры они помирились."],
+        ["stand for", "означать, обозначать; терпеть (в отрицаниях)", "What does SOS stand for? — Что означает SOS? I won't stand for such rudeness. — Я не потерплю такой грубости."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Разделяемые и неразделяемые глаголы. Многие двусоставные фразовые глаголы разделяемые (separable): дополнение можно поставить как после частицы, так и между глаголом и частицей — put off the meeting = put the meeting off, turn down the offer = turn the offer down, look up a word = look a word up. Если дополнение выражено местоимением it, them, him, her, me, us, его место строго между глаголом и частицей: put it off, turn it down, look it up (нельзя put off it, turn down it, look up it). Другие глаголы неразделяемые (inseparable): дополнение всегда идёт после частицы — look into the case / look into it, come up with a plan / come up with it, get over the shock / get over it, stand for freedom / stand for it. Трёхчастные глаголы (three-part verbs) тоже неразделяемые: put up with the noise = put up with it (нельзя put it up with). В глаголах put up with, look forward to, come up with, get over частица — это предлог, поэтому после неё ставится существительное или герундий (-ing): I'm looking forward to the weekend / I'm looking forward to seeing you (не to see you)."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Местоимение должно стоять между глаголом и частицей: put off it, turn down it, look up it → put it off, turn it down, look it up. 2) Лишняя часть в трёхчастном глаголе: I can't put up it → I can't put up with it. 3) После look forward to — герундий: I look forward to see you → I look forward to seeing you (to здесь предлог). 4) Путают look up (искать информацию) и look into (расследовать, изучать): Look up this word in a dictionary. The police are looking into the crime. 5) В значении «оправиться, пережить» после get over не нужен with: get over with the illness → get over the illness. (Отдельный оборот get something over with значит «покончить с чем-то неприятным».) 6) Не путайте значения: put off — перенести, call off — отменить совсем; turn down — отклонить или убавить звук; make up — придумать или помириться (They argued, then made up); bring up — воспитать ребёнка или поднять вопрос; break down — сломаться или не выдержать эмоционально (She broke down in tears). 7) Оборот stand for означает «означать» (What does it stand for?) и «терпеть» в отрицаниях (I won't stand for it)."
+    }
+  ],
+  "examples": [
+    { "en": "The meeting has been put off until next Monday.", "ru": "Встречу перенесли на следующий понедельник.", "audio": "b2-u4-l14-ex1" },
+    { "en": "If you don't know the word, look it up in a dictionary.", "ru": "Если не знаешь слово, посмотри его в словаре.", "audio": "b2-u4-l14-ex2" },
+    { "en": "The police are looking into the complaint.", "ru": "Полиция рассматривает жалобу.", "audio": "b2-u4-l14-ex3" },
+    { "en": "He turned down the job offer because the salary was too low.", "ru": "Он отклонил предложение о работе, потому что зарплата была слишком низкой.", "audio": "b2-u4-l14-ex4" },
+    { "en": "The scientists carried out a series of experiments.", "ru": "Учёные провели серию экспериментов.", "audio": "b2-u4-l14-ex5" },
+    { "en": "She came up with a brilliant solution to the problem.", "ru": "Она придумала блестящее решение проблемы.", "audio": "b2-u4-l14-ex6" },
+    { "en": "It took him months to get over the break-up.", "ru": "Ему понадобились месяцы, чтобы оправиться от разрыва отношений.", "audio": "b2-u4-l14-ex7" },
+    { "en": "I don't know how she puts up with her noisy neighbours.", "ru": "Не понимаю, как она терпит своих шумных соседей.", "audio": "b2-u4-l14-ex8" }
+  ],
+  "vocab": [
+    { "id": "put_off", "en": "put off", "ru": "откладывать, переносить на более поздний срок", "audio": "vocab-b2-u4-l14-put_off" },
+    { "id": "call_off", "en": "call off", "ru": "отменять", "audio": "vocab-b2-u4-l14-call_off" },
+    { "id": "look_up", "en": "look up", "ru": "искать (информацию в словаре, справочнике)", "audio": "vocab-b2-u4-l14-look_up" },
+    { "id": "look_into", "en": "look into", "ru": "расследовать, изучать, разбираться в чём-либо", "audio": "vocab-b2-u4-l14-look_into" },
+    { "id": "turn_down", "en": "turn down", "ru": "отклонять; убавлять (звук, громкость)", "audio": "vocab-b2-u4-l14-turn_down" },
+    { "id": "carry_out", "en": "carry out", "ru": "выполнять, проводить (исследование, план)", "audio": "vocab-b2-u4-l14-carry_out" },
+    { "id": "come_up_with", "en": "come up with", "ru": "придумывать (идею, план, решение)", "audio": "vocab-b2-u4-l14-come_up_with" },
+    { "id": "get_over", "en": "get over", "ru": "оправиться от чего-либо, пережить", "audio": "vocab-b2-u4-l14-get_over" },
+    { "id": "take_over", "en": "take over", "ru": "перенимать, брать под контроль; принимать дела", "audio": "vocab-b2-u4-l14-take_over" },
+    { "id": "bring_up", "en": "bring up", "ru": "воспитывать; поднимать тему, вопрос", "audio": "vocab-b2-u4-l14-bring_up" },
+    { "id": "break_down", "en": "break down", "ru": "ломаться; потерять самообладание", "audio": "vocab-b2-u4-l14-break_down" },
+    { "id": "set_up", "en": "set up", "ru": "основывать, открывать (дело); настраивать", "audio": "vocab-b2-u4-l14-set_up" },
+    { "id": "put_up_with", "en": "put up with", "ru": "мириться, терпеть", "audio": "vocab-b2-u4-l14-put_up_with" },
+    { "id": "make_up", "en": "make up", "ru": "придумывать (историю, оправдание); мириться", "audio": "vocab-b2-u4-l14-make_up" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "phrasal_verbs",
+      "instruction": "Выбери подходящий фразовый глагол.",
+      "prompt": "Because the manager was ill, the meeting was ___ until Friday.",
+      "options": ["called off", "put off", "turned down"],
+      "answer": 1,
+      "explanation": "Put off означает «перенести на более поздний срок», поэтому сочетание с until Friday естественно: The meeting was put off until Friday. Call off — «отменить совсем» (с until Friday не употребляется), turn down — «отклонить» или «убавить»."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "phrasal_verbs",
+      "instruction": "Вставь пропущенную частицу фразового глагола.",
+      "prompt": "I don't know how she can put ___ with such rude behaviour.",
+      "answers": ["up"],
+      "explanation": "Трёхчастный фразовый глагол put up with означает «мириться, терпеть»: put up with rude behaviour. I don't know how she can put up with such rude behaviour. — Не понимаю, как она может терпеть такое грубое поведение."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "phrasal_verbs",
+      "instruction": "Выбери подходящий фразовый глагол.",
+      "prompt": "The company had to ___ the launch after the product failed its safety tests.",
+      "options": ["call off", "look up", "carry out"],
+      "answer": 0,
+      "explanation": "Call off — «отменить»: The company had to call off the launch. — Компании пришлось отменить запуск. Look up — «искать информацию», carry out — «выполнять, проводить»; по смыслу они не подходят."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["She", "came", "up", "with", "a", "brilliant", "idea", "for", "the", "project"],
+      "answers": ["She came up with a brilliant idea for the project"],
+      "explanation": "Come up with — неразделяемый фразовый глагол: дополнение ставится после with. She came up with a brilliant idea for the project. — Она придумала блестящую идею для проекта."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "phrasal_verbs",
+      "instruction": "Вставь пропущенную частицу фразового глагола.",
+      "prompt": "I will never understand what the letters VIP stand ___.",
+      "answers": ["for"],
+      "explanation": "Stand for — «означать, обозначать»: What do the letters VIP stand for? — Что означают буквы VIP? В отрицаниях stand for также значит «терпеть»: I won't stand for it."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "phrasal_verbs",
+      "instruction": "Выбери подходящий фразовый глагол.",
+      "prompt": "The police are ___ the complaint and will question everyone involved.",
+      "options": ["looking up", "looking forward to", "looking into"],
+      "answer": 2,
+      "explanation": "Look into — «расследовать, изучать»: The police are looking into the complaint. — Полиция рассматривает жалобу. Look up — «искать информацию», look forward to — «ждать с нетерпением»."
+    },
+    {
+      "kind": "translate",
+      "id": "ex7",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя фразовый глагол come up with.",
+      "promptRu": "Она придумала блестящее решение проблемы.",
+      "answers": ["She came up with a brilliant solution to the problem", "She came up with a brilliant solution to this problem"],
+      "explanation": "Правильный ответ: She came up with a brilliant solution to the problem. Come up with — «придумать»; дополнение ставится после with, а после solution используется предлог to."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "phrasal_verbs",
+      "instruction": "Выбери подходящий фразовый глагол.",
+      "prompt": "It took her a long time to ___ the shock of losing her job.",
+      "options": ["get over with", "get over", "take over"],
+      "answer": 1,
+      "explanation": "Get over — «оправиться от чего-либо, пережить»: to get over the shock. Предлог with после get over не нужен, а take over («перенять, взять под контроль») здесь не подходит по смыслу."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "phrasal_verbs",
+      "instruction": "Вставь пропущенное слово (третью форму глагола take).",
+      "prompt": "The small family company was ___ over by a much larger rival last year.",
+      "answers": ["taken"],
+      "explanation": "Take over — «взять под контроль, поглотить (о компании)». В пассиве Past Simple: was taken over by. The small family company was taken over by a much larger rival. — Небольшую семейную компанию поглотил гораздо более крупный конкурент."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["Please", "turn", "it", "down", "because", "the", "music", "is", "too", "loud"],
+      "answers": ["Please turn it down because the music is too loud"],
+      "explanation": "Turn down — разделяемый фразовый глагол, и местоимение it обязательно ставится между глаголом и частицей: turn it down (не turn down it). Please turn it down because the music is too loud. — Пожалуйста, убавь звук, потому что музыка слишком громкая."
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u4-l14-listen1",
+      "audioText": "The manager turned down my application because I had no experience.",
+      "options": ["The manager accepted my application despite my lack of experience.", "The manager put off my application until I gained some experience.", "The manager turned down my application because I had no experience."],
+      "answer": 2,
+      "explanation": "The manager turned down my application because I had no experience. — Менеджер отклонил мою заявку, потому что у меня не было опыта. Turned down = отклонил; первый вариант называет противоположное действие (accepted), а второй — put off («отложил»), чего в предложении не говорится."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя фразовый глагол turn down.",
+      "promptRu": "Он отклонил предложение о работе, потому что зарплата была слишком низкой.",
+      "answers": ["He turned down the job offer because the salary was too low", "He turned the job offer down because the salary was too low", "He turned down the job offer because the pay was too low", "He turned the job offer down because the pay was too low"],
+      "explanation": "Правильный ответ: He turned down the job offer because the salary was too low. Turn down — «отклонить»; поскольку глагол разделяемый, дополнение the job offer может стоять и после down, и перед ним."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "phrasal_verbs",
+      "instruction": "Выбери подходящий фразовый глагол.",
+      "prompt": "At the meeting, the director ___ the issue of remote work.",
+      "options": ["brought up", "broke down", "turned down"],
+      "answer": 0,
+      "explanation": "Bring up — «поднимать тему, вопрос» (а также «воспитывать»): The director brought up the issue of remote work. — Директор поднял вопрос об удалённой работе. Break down — «сломаться, не выдержать», turn down — «отклонить, убавить»."
+    }
+  ],
+  "reading": {
+    "title": "The Repair Shop",
+    "audio": "b2-u4-l14-reading",
+    "paragraphs": [
+      "When my grandfather retired, he refused to slow down. Instead, he decided to set up a small repair shop in his garage. Nobody believed it would work, but he carried out every repair with such care that customers soon came from all over town.",
+      "The biggest challenge came when a large chain offered to buy his business. He turned down the offer without a second thought. “I didn't build this to hand it over to strangers,” he explained. When his knees began to give him trouble, he didn't break down; he simply trained his young assistant to take over.",
+      "Looking back, I often wonder how he managed to put up with all the stress. Perhaps the answer is simple: he never put off the things that mattered, and he always had a reason to get up in the morning."
+    ],
+    "glossary": [
+      { "en": "retire", "ru": "выходить на пенсию" },
+      { "en": "set up", "ru": "открывать, основывать (дело)" },
+      { "en": "carry out", "ru": "выполнять, проводить" },
+      { "en": "turn down", "ru": "отклонять" },
+      { "en": "put up with", "ru": "мириться, терпеть" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What did the author's grandfather do after he retired?",
+        "options": ["He opened a small repair shop in his garage", "He sold his garage to a large chain", "He moved to another town to find work"],
+        "answer": 0,
+        "explanation": "В тексте: he decided to set up a small repair shop in his garage (set up = открыть, основать)."
+      },
+      {
+        "id": "rq2",
+        "prompt": "How did the grandfather react to the chain's offer?",
+        "options": ["He accepted it after a long discussion", "He asked for more time to think it over", "He rejected it without hesitation"],
+        "answer": 2,
+        "explanation": "В тексте: He turned down the offer without a second thought (turned down = отклонил, without a second thought = не раздумывая)."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What happened when his knees began to give him trouble?",
+        "options": ["He closed the shop and retired for good", "He trained his assistant to take over", "He broke down and asked his customers for help"],
+        "answer": 1,
+        "explanation": "В тексте: he didn't break down; he simply trained his young assistant to take over (take over = принять дела, перенять)."
+      }
+    ]
+  }
+}

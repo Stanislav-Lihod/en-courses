@@ -1,0 +1,251 @@
+{
+  "id": "b2-u2-l6",
+  "level": "B2",
+  "unitId": "b2-u2",
+  "order": 2,
+  "title": "Косвенная речь: reporting verbs",
+  "subtitle": "Передаём чужие слова точно и естественно: сдвиг времён и глаголы с разными конструкциями",
+  "description": "Учимся передавать прямую речь в косвенной: повторяем сдвиг времён и указателей времени, разбираем вопросы и просьбы, а главное — осваиваем глаголы promise, admit, suggest, accuse, apologise, insist, advise и их конструкции.",
+  "minutes": 16,
+  "goals": [
+    "Правильно сдвигать времена и указатели времени при переводе прямой речи в косвенную",
+    "Передавать вопросы, просьбы и приказания без ошибок в порядке слов",
+    "Выбирать нужную конструкцию после reporting verbs: to + инфинитив, -ing, somebody of / for + -ing, that + (should) + инфинитив",
+    "Не допускать ошибок suggest me to do, explain me, say me"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Косвенная речь (reported speech) передаёт смысл чужой реплики, поэтому в ней меняются местоимения, указатели времени и места, а также время глагола. Если вводящий глагол стоит в прошедшем времени (said, told, asked), время обычно сдвигается на шаг назад: Present Simple → Past Simple, Present Continuous → Past Continuous, Past Simple и Present Perfect → Past Perfect, will → would, can → could, may → might, must → had to. Если вводящий глагол стоит в настоящем времени или сообщаемый факт до сих пор верен, сдвига можно не делать: He says he lives in London. She said she lives in London (до сих пор живёт). Также помните разницу: say something (to somebody) — tell somebody something. Глагол tell всегда требует адресата без предлога: He told me that... / He said that... / He said to me that..."
+    },
+    {
+      "type": "table",
+      "title": "Сдвиг времён и указателей времени",
+      "columns": ["Прямая речь", "Косвенная речь", "Пример"],
+      "rows": [
+        ["Present Simple", "Past Simple", "“I live in Moscow.” → He said that he lived in Moscow."],
+        ["Present Continuous", "Past Continuous", "“I’m working late.” → She said that she was working late."],
+        ["Past Simple", "Past Perfect", "“I saw him yesterday.” → He said that he had seen him the day before."],
+        ["Present Perfect", "Past Perfect", "“I have lost my keys.” → She said that she had lost her keys."],
+        ["will / can / may", "would / could / might", "“I will call you.” → He said that he would call me."],
+        ["must", "had to", "“You must wait here.” → She said that I had to wait there."],
+        ["now / today / yesterday", "then / that day / the day before (the previous day)", "“I saw her yesterday.” → He said that he had seen her the day before."],
+        ["tomorrow / last night / here", "the next (following) day / the night before / there", "“I’ll send it tomorrow.” → She said that she would send it the next day."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Вопросы в косвенной речи перестают быть вопросами: в них прямой порядок слов и нет вспомогательных do/does/did. Общий вопрос передаётся через ask + if/whether: “Do you like jazz?” → She asked me if I liked jazz. Специальный вопрос — через ask + вопросительное слово + подлежащее + глагол: “Where did you go last night?” → She asked me where I had gone the night before. Просьбы и приказания передаются через ask/tell (или advise, warn, remind) + somebody + to + инфинитив; отрицательные — not to + инфинитив: “Please close the window.” → She asked me to close the window. “Don’t touch that button!” → The man warned the children not to touch the button. В косвенной речи можно использовать и глаголы offer, invite, refuse: “Would you like me to help?” → He offered to help."
+    },
+    {
+      "type": "table",
+      "title": "Reporting verbs: конструкции",
+      "columns": ["Конструкция", "Глаголы", "Пример"],
+      "rows": [
+        ["глагол + to + инфинитив", "promise, offer, agree, refuse, threaten, decide, hope", "He agreed to help us. / She refused to lend him her car. / He threatened to tell everyone."],
+        ["глагол + somebody + to + инфинитив", "tell, ask, advise, warn, remind, encourage, persuade", "She advised me to see a doctor. / He warned us not to be late. / She reminded me to call her."],
+        ["глагол + -ing", "admit, deny, suggest, recommend, apologise for, insist on, complain about", "He denied taking the money. / She suggested going by train. / She apologised for being late."],
+        ["глагол + somebody + of / for + -ing", "accuse sb of, thank sb for, apologise to sb for", "They accused him of lying. / She thanked me for helping her."],
+        ["suggest / recommend / insist / demand + that + (should) + инфинитив", "suggest, recommend, insist, demand", "She suggested that we (should) leave early. / He insisted that I (should) pay for the damage."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Suggest me to go ✗ → She suggested that I (should) go ✓ или She suggested going ✓: после suggest не бывает «объект + to-инфинитив». 2) Explain me the rule ✗ → Explain the rule to me ✓: глагол explain требует предлога to перед адресатом. 3) Say me ✗ → Tell me ✓ или Say to me ✓: say не принимает адресата напрямую. 4) Tell to me ✗ → Tell me ✓ (без to). 5) He said me that... ✗ → He told me that... ✓ / He said that... ✓. 6) He denied to steal ✗ → He denied stealing / having stolen ✓; admit, deny, suggest, recommend, apologise for употребляются с -ing, а не с to-инфинитивом. 7) She asked me where did I live ✗ → She asked me where I lived ✓: в косвенном вопросе прямой порядок слов и нет did. 8) После warn, advise, remind, tell перед инфинитивом обязательно стоит объект: She advised me not to wait (не She advised not to wait). 9) После accuse нужен предлог of, после apologise — for (и to перед человеком): accuse me of lying, apologise to me for being late. 10) В отрицательном инфинитиве not ставится перед to: asked me not to go (не asked me to not go)."
+    }
+  ],
+  "examples": [
+    { "en": "Tom said that he would call me the next day.", "ru": "Том сказал, что позвонит мне на следующий день.", "audio": "b2-u2-l6-ex1" },
+    { "en": "She asked me where I had gone the night before.", "ru": "Она спросила, куда я уходил(а) накануне вечером.", "audio": "b2-u2-l6-ex2" },
+    { "en": "He denied taking the money.", "ru": "Он отрицал, что взял деньги.", "audio": "b2-u2-l6-ex3" },
+    { "en": "She suggested that we should leave early.", "ru": "Она предложила, чтобы мы ушли пораньше.", "audio": "b2-u2-l6-ex4" },
+    { "en": "He advised me to see a doctor.", "ru": "Он посоветовал мне обратиться к врачу.", "audio": "b2-u2-l6-ex5" },
+    { "en": "The man warned the children not to touch the button.", "ru": "Мужчина предупредил детей, чтобы они не трогали кнопку.", "audio": "b2-u2-l6-ex6" },
+    { "en": "Tom apologised for breaking my cup.", "ru": "Том извинился за то, что разбил мою чашку.", "audio": "b2-u2-l6-ex7" },
+    { "en": "They accused him of stealing the money.", "ru": "Они обвинили его в краже денег.", "audio": "b2-u2-l6-ex8" }
+  ],
+  "vocab": [
+    { "id": "announce", "en": "announce", "ru": "объявлять, сообщать официально", "audio": "vocab-b2-u2-l6-announce" },
+    { "id": "promise", "en": "promise", "ru": "обещать (promise to do something)", "audio": "vocab-b2-u2-l6-promise" },
+    { "id": "refuse", "en": "refuse", "ru": "отказываться (refuse to do something)", "audio": "vocab-b2-u2-l6-refuse" },
+    { "id": "agree", "en": "agree", "ru": "соглашаться (agree to do something)", "audio": "vocab-b2-u2-l6-agree" },
+    { "id": "threaten", "en": "threaten", "ru": "угрожать (threaten to do something)", "audio": "vocab-b2-u2-l6-threaten" },
+    { "id": "admit", "en": "admit", "ru": "признавать(ся) (admit doing something / that...)", "audio": "vocab-b2-u2-l6-admit" },
+    { "id": "deny", "en": "deny", "ru": "отрицать (deny doing something)", "audio": "vocab-b2-u2-l6-deny" },
+    { "id": "suggest", "en": "suggest", "ru": "предлагать (suggest doing / that + should)", "audio": "vocab-b2-u2-l6-suggest" },
+    { "id": "accuse", "en": "accuse", "ru": "обвинять (accuse somebody of doing something)", "audio": "vocab-b2-u2-l6-accuse" },
+    { "id": "apologise", "en": "apologise", "ru": "извиняться (apologise for doing something)", "audio": "vocab-b2-u2-l6-apologise" },
+    { "id": "warn", "en": "warn", "ru": "предупреждать (warn somebody not to do something)", "audio": "vocab-b2-u2-l6-warn" },
+    { "id": "remind", "en": "remind", "ru": "напоминать (remind somebody to do something)", "audio": "vocab-b2-u2-l6-remind" },
+    { "id": "advise", "en": "advise", "ru": "советовать (advise somebody to do something)", "audio": "vocab-b2-u2-l6-advise" },
+    { "id": "insist", "en": "insist", "ru": "настаивать (insist on doing / that + should)", "audio": "vocab-b2-u2-l6-insist" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "reported_speech",
+      "instruction": "Выбери правильный вариант. Обрати внимание на исходную реплику.",
+      "prompt": "Том: “I will call you tomorrow.” → Tom said that he ___ call me the next day.",
+      "options": ["will", "would", "can"],
+      "answer": 1,
+      "explanation": "Вводящий глагол said стоит в прошедшем времени, поэтому will сдвигается в would, а tomorrow — в the next day: Tom said that he would call me the next day."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "reported_speech",
+      "instruction": "Вставь пропущенную форму глагола go.",
+      "prompt": "“Where did you go last night?” she asked me. → She asked me where I ___ the night before.",
+      "answers": ["had gone"],
+      "explanation": "Это косвенный специальный вопрос: прямой порядок слов, без did, а Past Simple сдвигается в Past Perfect. Поэтому: She asked me where I had gone the night before."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "reported_speech",
+      "instruction": "Выбери правильный вариант. Обрати внимание на исходную реплику.",
+      "prompt": "“I won’t lend you my car,” he said. → He refused ___ me his car.",
+      "options": ["lending", "lend", "to lend"],
+      "answer": 2,
+      "explanation": "После refuse всегда используется to + инфинитив: He refused to lend me his car. — Он отказался одолжить мне машину. Смысл «won’t lend» передаётся самим глаголом refuse."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "reported_speech",
+      "instruction": "Вставь пропущенное выражение времени (два слова).",
+      "prompt": "“I’ll send you the file tomorrow,” she said. → She said she would send me the file ___.",
+      "answers": ["the next day", "the following day"],
+      "explanation": "При сдвиге времён tomorrow превращается в the next day или the following day, а will — в would: She said she would send me the file the next day."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "reported_speech",
+      "instruction": "Выбери правильный вариант. Обрати внимание на исходную реплику.",
+      "prompt": "Мужчина: “Don’t touch the button!” → The man warned the children ___ the button.",
+      "options": ["not to touch", "don’t touch", "not touching"],
+      "answer": 0,
+      "explanation": "После warn somebody нужен to-инфинитив, а в отрицании not ставится перед to: The man warned the children not to touch the button. — Мужчина предупредил детей, чтобы они не трогали кнопку. Исходное приказание don’t touch перестраивается в not to touch."
+    },
+    {
+      "kind": "gap",
+      "id": "ex6",
+      "topic": "reported_speech",
+      "instruction": "Вставь пропущенное слово (глагол со значением «взять, украсть» в нужной форме).",
+      "prompt": "“I didn’t take your phone,” he said. → He denied ___ the phone.",
+      "answers": ["taking", "stealing"],
+      "explanation": "Глагол deny требует -ing: deny doing something. Отрицание уже заключено в самом deny, поэтому: He denied taking the phone. — Он отрицал, что взял телефон. Вариант to take был бы ошибкой."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "reported_speech",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "Could you ___? I still don’t understand this rule.",
+      "options": ["explain me the rule", "explain the rule to me", "explain me to the rule"],
+      "answer": 1,
+      "explanation": "После explain адресат вводится предлогом to: explain something to somebody → Could you explain the rule to me? Вариант explain me the rule — типичная ошибка. Сравните: tell me the rule, say the rule to me."
+    },
+    {
+      "kind": "gap",
+      "id": "ex8",
+      "topic": "reported_speech",
+      "instruction": "Вставь пропущенный предлог.",
+      "prompt": "Том: “I’m sorry I broke your cup.” → Tom apologised ___ breaking my cup.",
+      "answers": ["for"],
+      "explanation": "Конструкция: apologise (to somebody) for (doing) something. Tom apologised for breaking my cup. — Том извинился за то, что разбил мою чашку. Извинение I’m sorry передаётся глаголом apologise с предлогом for."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["should", "She", "early", "suggested", "we", "leave", "that"],
+      "answers": ["She suggested that we should leave early"],
+      "explanation": "После suggest возможна конструкция suggest that + подлежащее + (should) + инфинитив без to: She suggested that we should leave early. — Она предложила, чтобы мы ушли пораньше. Нельзя сказать She suggested us to leave early."
+    },
+    {
+      "kind": "translate",
+      "id": "ex10",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя глагол admit.",
+      "promptRu": "Он признался, что разбил окно.",
+      "answers": ["He admitted breaking the window", "He admitted having broken the window", "He admitted that he had broken the window", "He admitted that he broke the window", "He admitted he had broken the window", "He admitted he broke the window", "He admitted to breaking the window", "He admitted to having broken the window"],
+      "explanation": "Admit сочетается с -ing (admit breaking / having broken the window), с предлогом to + -ing (admit to breaking) и с придаточным that + Past Perfect (admit that he had broken the window). Вариант admit to break неверен."
+    },
+    {
+      "kind": "order",
+      "id": "ex11",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["the", "They", "of", "him", "stealing", "accused", "money"],
+      "answers": ["They accused him of stealing the money"],
+      "explanation": "Конструкция accuse somebody of doing something: They accused him of stealing the money. — Они обвинили его в краже денег. После accuse всегда стоит предлог of и -ing."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя глагол suggest.",
+      "promptRu": "Она предложила, чтобы мы ушли пораньше.",
+      "answers": ["She suggested that we leave early", "She suggested that we should leave early", "She suggested we leave early", "She suggested we should leave early", "She suggested leaving early"],
+      "explanation": "Suggest не употребляется с «объект + to-инфинитив». Возможны варианты: She suggested that we (should) leave early или She suggested leaving early."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u2-l6-listen1",
+      "audioText": "She advised me not to tell anyone.",
+      "options": ["She promised not to tell anyone.", "She denied telling anyone.", "She advised me not to tell anyone."],
+      "answer": 2,
+      "explanation": "She advised me not to tell anyone. — Она посоветовала мне никому не рассказывать (advise somebody not to do something). В первом варианте она сама обещает не рассказывать, во втором — отрицает, что кому-то рассказала."
+    }
+  ],
+  "reading": {
+    "title": "What he actually said",
+    "audio": "b2-u2-l6-reading",
+    "paragraphs": [
+      "On Monday our manager announced that the office would move to a new building in September. By lunchtime, someone had told the whole department that the move had been cancelled, and by the evening people were accusing each other of spreading rumours.",
+      "The trouble was that nobody had repeated the message accurately. One colleague admitted saying that the move might be delayed, but she denied claiming that it had been cancelled. Another apologised for panicking everyone, yet insisted that she had only been quoting an email.",
+      "In the end, the manager reminded us to check information before passing it on and advised us not to rely on second-hand reports. He suggested that we should ask him directly if anything sounded unclear. The move, he promised, would go ahead as planned."
+    ],
+    "glossary": [
+      { "en": "rumour", "ru": "слух" },
+      { "en": "accurately", "ru": "точно, без искажений" },
+      { "en": "quote", "ru": "цитировать" },
+      { "en": "second-hand", "ru": "из вторых рук" },
+      { "en": "go ahead", "ru": "состояться, пройти по плану" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What did the manager announce on Monday?",
+        "options": ["That the move had been cancelled", "That emails should be checked by managers", "That the office would move to a new building in September"],
+        "answer": 2,
+        "explanation": "В тексте: On Monday our manager announced that the office would move to a new building in September. Новость об отмене была лишь слухом."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Why was there so much confusion in the department?",
+        "options": ["Nobody had repeated the manager’s message accurately.", "The manager had refused to answer any questions.", "The colleagues had not received the email at all."],
+        "answer": 0,
+        "explanation": "В тексте: The trouble was that nobody had repeated the message accurately. Каждый пересказывал новость по-своему."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What did the manager suggest the staff do when something sounded unclear?",
+        "options": ["To pass information on as quickly as possible", "To ask him directly when something sounded unclear", "To avoid talking to each other about the move"],
+        "answer": 1,
+        "explanation": "В тексте: He suggested that we should ask him directly if anything sounded unclear, а также advised us not to rely on second-hand reports."
+      }
+    ]
+  }
+}

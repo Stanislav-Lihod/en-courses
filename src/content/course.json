@@ -1,0 +1,130 @@
+{
+  "levels": [
+    {
+      "id": "A1",
+      "title": "A1 — Начальный",
+      "subtitle": "Основы языка: to be, артикли, простые фразы, знакомство, Present Simple, Past Simple и can",
+      "available": true,
+      "examId": "exam-a1",
+      "units": [
+        {
+          "id": "a1-u1",
+          "title": "Unit 1. About me",
+          "description": "Рассказываем о себе: кто я, откуда я, что у меня есть.",
+          "lessonIds": ["a1-u1-l1", "a1-u1-l2", "a1-u1-l3", "a1-u1-l4"]
+        },
+        {
+          "id": "a1-u2",
+          "title": "Unit 2. Every day",
+          "description": "Present Simple, Present Continuous и can: рассказываем о привычках, действиях сейчас и умениях.",
+          "lessonIds": ["a1-u2-l5", "a1-u2-l6", "a1-u2-l7", "a1-u2-l8"]
+        },
+        {
+          "id": "a1-u3",
+          "title": "Unit 3. Yesterday and around me",
+          "description": "Past Simple, there is / there are, предлоги места и итоговое повторение A1.",
+          "lessonIds": ["a1-u3-l9", "a1-u3-l10", "a1-u3-l11", "a1-u3-l12"]
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "title": "A2 — Базовый",
+      "subtitle": "Present Perfect, сравнения, планы, прошлое, пассив и условные предложения",
+      "available": true,
+      "examId": "exam-a2",
+      "units": [
+        {
+          "id": "a2-u1",
+          "title": "Unit 1. Experience and stories",
+          "description": "Present Perfect, Past Simple и Past Continuous: опыт, истории и действия в прошлом.",
+          "lessonIds": ["a2-u1-l1", "a2-u1-l2", "a2-u1-l3", "a2-u1-l4"]
+        },
+        {
+          "id": "a2-u2",
+          "title": "Unit 2. Plans, rules and comparisons",
+          "description": "Будущее, степени сравнения, must / have to / should и условные предложения 0–1 типа.",
+          "lessonIds": ["a2-u2-l5", "a2-u2-l6", "a2-u2-l7", "a2-u2-l8"]
+        },
+        {
+          "id": "a2-u3",
+          "title": "Unit 3. People, things and actions",
+          "description": "Пассив, relative clauses, quantifiers и gerund / infinitive.",
+          "lessonIds": ["a2-u3-l9", "a2-u3-l10", "a2-u3-l11", "a2-u3-l12"]
+        },
+        {
+          "id": "a2-u4",
+          "title": "Unit 4. Habits and details",
+          "description": "Used to, предлоги, лексика A2 и итоговое повторение.",
+          "lessonIds": ["a2-u4-l13", "a2-u4-l14", "a2-u4-l15", "a2-u4-l16"]
+        }
+      ]
+    },
+    {
+      "id": "B1",
+      "title": "B1 — Средний",
+      "subtitle": "Времена в деталях, условные предложения, пассив, косвенная речь, артикли и связки",
+      "available": true,
+      "examId": "exam-b1",
+      "units": [
+        {
+          "id": "b1-u1",
+          "title": "Unit 1. Tenses in depth",
+          "description": "Present Perfect vs Past Simple, Present Perfect Continuous, Past Perfect и будущие времена.",
+          "lessonIds": ["b1-u1-l1", "b1-u1-l2", "b1-u1-l3", "b1-u1-l4"]
+        },
+        {
+          "id": "b1-u2",
+          "title": "Unit 2. Hypotheses and reported speech",
+          "description": "Условные предложения 1–2 типа, пассив, косвенная речь и модальные глаголы предположения.",
+          "lessonIds": ["b1-u2-l5", "b1-u2-l6", "b1-u2-l7", "b1-u2-l8"]
+        },
+        {
+          "id": "b1-u3",
+          "title": "Unit 3. People, things and articles",
+          "description": "Relative clauses, gerund / infinitive, used to / be used to и артикли.",
+          "lessonIds": ["b1-u3-l9", "b1-u3-l10", "b1-u3-l11", "b1-u3-l12"]
+        },
+        {
+          "id": "b1-u4",
+          "title": "Unit 4. Fluent communication",
+          "description": "So / such, союзы и связки, фразовые глаголы и лексика B1.",
+          "lessonIds": ["b1-u4-l13", "b1-u4-l14", "b1-u4-l15", "b1-u4-l16"]
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "title": "B2 — Выше среднего",
+      "subtitle": "Сложные времена, условные предложения 3 типа, пассив и каузатив, инверсия и беглая речь",
+      "available": true,
+      "examId": "exam-b2",
+      "units": [
+        {
+          "id": "b2-u1",
+          "title": "Unit 1. Past and future",
+          "description": "Past Perfect (Continuous), Third Conditional, Mixed Conditionals, wish и будущие совершённые времена.",
+          "lessonIds": ["b2-u1-l1", "b2-u1-l2", "b2-u1-l3", "b2-u1-l4"]
+        },
+        {
+          "id": "b2-u2",
+          "title": "Unit 2. Advanced structures",
+          "description": "Пассив и каузатив, косвенная речь, модальные глаголы в прошлом, relative и participle clauses.",
+          "lessonIds": ["b2-u2-l5", "b2-u2-l6", "b2-u2-l7", "b2-u2-l8"]
+        },
+        {
+          "id": "b2-u3",
+          "title": "Unit 3. Precision and style",
+          "description": "Тонкости gerund / infinitive, артикли и детерминативы, сложные сравнения и связки.",
+          "lessonIds": ["b2-u3-l9", "b2-u3-l10", "b2-u3-l11", "b2-u3-l12"]
+        },
+        {
+          "id": "b2-u4",
+          "title": "Unit 4. Vocabulary and fluency",
+          "description": "Инверсия, фразовые глаголы, словообразование и коллокации B2.",
+          "lessonIds": ["b2-u4-l13", "b2-u4-l14", "b2-u4-l15", "b2-u4-l16"]
+        }
+      ]
+    }
+  ]
+}

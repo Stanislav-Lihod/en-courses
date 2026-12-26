@@ -1,0 +1,971 @@
+{
+  "id": "exam-b2",
+  "level": "B2",
+  "title": "Экзамен B2",
+  "description": "Проверяем уровень выше среднего: сложные времена, условные предложения 3 типа, пассив и каузатив, косвенная речь, инверсия и понимание длинных текстов.",
+  "rules": [
+    "45 минут на весь экзамен",
+    "41 вопрос: 25 грамматика и лексика, 6 чтение, 10 аудирование",
+    "Зачёт: не меньше 80% за весь экзамен и не меньше 60% за каждый раздел",
+    "Когда время выйдет, экзамен завершится автоматически"
+  ],
+  "timeLimitSec": 2700,
+  "passPercent": 80,
+  "sectionMinPercent": 60,
+  "topics": {
+    "past_tenses": "Past Perfect и Past Perfect Continuous",
+    "third_conditional": "Third Conditional",
+    "mixed_conditionals": "Mixed Conditionals и wish",
+    "future_perfect": "Future Continuous и Future Perfect",
+    "passive_advanced": "Пассив и каузатив",
+    "reported_speech": "Косвенная речь",
+    "modals_deduction": "Модальные глаголы в прошлом",
+    "relative_clauses": "Relative и participle clauses",
+    "gerund_infinitive": "Gerund и infinitive",
+    "articles_determiners": "Артикли и детерминативы",
+    "comparatives_advanced": "Сложные сравнения",
+    "connectors": "Связки и союзы",
+    "inversion": "Инверсия",
+    "phrasal_verbs": "Фразовые глаголы",
+    "word_formation": "Словообразование",
+    "vocabulary": "Лексика B2",
+    "reading": "Чтение",
+    "listening": "Аудирование"
+  },
+  "recommendations": {
+    "past_tenses": {
+      "text": "Повтори урок «Past Perfect и Past Perfect Continuous»: had done — результат раньше другого действия, had been doing — длительность и процесс.",
+      "lessonId": "b2-u1-l1"
+    },
+    "third_conditional": {
+      "text": "Повтори урок «Third Conditional»: If + had + V3, would have + V3; в условии не бывает would have.",
+      "lessonId": "b2-u1-l2"
+    },
+    "mixed_conditionals": {
+      "text": "Повтори урок «Mixed Conditionals и wish»: смешанные типы условий и I wish + Past Simple / Past Perfect / would.",
+      "lessonId": "b2-u1-l3"
+    },
+    "future_perfect": {
+      "text": "Повтори урок «Future Continuous и Future Perfect»: will be doing — процесс в будущем, will have done — результат к сроку.",
+      "lessonId": "b2-u1-l4"
+    },
+    "passive_advanced": {
+      "text": "Повтори урок «Пассив и каузатив»: he is said to..., have something done, have somebody do / get somebody to do.",
+      "lessonId": "b2-u2-l5"
+    },
+    "reported_speech": {
+      "text": "Повтори урок «Косвенная речь: reporting verbs»: admit / deny / suggest + -ing, promise / offer + to, accuse somebody of -ing.",
+      "lessonId": "b2-u2-l6"
+    },
+    "modals_deduction": {
+      "text": "Повтори урок «Модальные глаголы в прошлом»: must have done, can't have done, might have done, should have done, needn't have done.",
+      "lessonId": "b2-u2-l7"
+    },
+    "relative_clauses": {
+      "text": "Повтори урок «Relative и participle clauses»: Having finished..., V3 для пассива, reduced relatives и логическое подлежащее причастного оборота.",
+      "lessonId": "b2-u2-l8"
+    },
+    "gerund_infinitive": {
+      "text": "Повтори урок «Gerund и infinitive: тонкости»: remember / forget / regret / stop / try + doing vs to do, need washing.",
+      "lessonId": "b2-u3-l9"
+    },
+    "articles_determiners": {
+      "text": "Повтори урок «Артикли и детерминативы»: the с группами людей и уникальными объектами, нулевой артикль с устойчивыми выражениями, most people без of.",
+      "lessonId": "b2-u3-l10"
+    },
+    "comparatives_advanced": {
+      "text": "Повтори урок «Сложные сравнения»: the sooner..., the earlier..., much / far / slightly + сравнительная степень, would rather.",
+      "lessonId": "b2-u3-l11"
+    },
+    "connectors": {
+      "text": "Повтори урок «Связки и союзы»: despite / in spite of + существительное или -ing, so as not to, due to, however.",
+      "lessonId": "b2-u3-l12"
+    },
+    "inversion": {
+      "text": "Повтори урок «Инверсия»: Never have I..., No sooner had he... than..., Not only did she..., Only when... did I...",
+      "lessonId": "b2-u4-l13"
+    },
+    "phrasal_verbs": {
+      "text": "Повтори урок «Фразовые глаголы B2»: put off, call off, look into, turn down, carry out, put up with, come up with.",
+      "lessonId": "b2-u4-l14"
+    },
+    "word_formation": {
+      "text": "Повтори урок «Словообразование»: приставки un- / im- / dis- / over- / re- и суффиксы -able, -ive, -tion, -ment, -ness.",
+      "lessonId": "b2-u4-l15"
+    },
+    "vocabulary": {
+      "text": "Повтори урок «Лексика B2: коллокации»: find a solution, launch a product, be satisfied with, meet a deadline, raise awareness.",
+      "lessonId": "b2-u4-l16"
+    },
+    "reading": {
+      "text": "Чтение: следи за позицией автора и связками между абзацами, а не только за отдельными словами."
+    },
+    "listening": {
+      "text": "Аудирование: перефразирование и косвенная речь — сравни смысл услышанного с вариантами, а не дословное совпадение."
+    }
+  },
+  "sections": {
+    "grammar": {
+      "title": "Грамматика и лексика",
+      "pick": 25,
+      "items": [
+        {
+          "id": "g1",
+          "kind": "choice",
+          "topic": "past_tenses",
+          "prompt": "By the time the police arrived, the thieves ___.",
+          "options": [
+            "escaped",
+            "had escaped",
+            "have escaped"
+          ],
+          "answer": 1,
+          "explanation": "Воры сбежали раньше приезда полиции: had escaped."
+        },
+        {
+          "id": "g2",
+          "kind": "choice",
+          "topic": "past_tenses",
+          "prompt": "She was tired because she ___ all day.",
+          "options": [
+            "worked",
+            "has worked",
+            "had been working"
+          ],
+          "answer": 2,
+          "explanation": "Длительное действие до момента в прошлом: had been working."
+        },
+        {
+          "id": "g3",
+          "kind": "gap",
+          "topic": "past_tenses",
+          "prompt": "When I got to the station, the train ___ already left.",
+          "answers": [
+            "had"
+          ],
+          "explanation": "Поезд ушёл до прихода на станцию: had already left."
+        },
+        {
+          "id": "g4",
+          "kind": "choice",
+          "topic": "third_conditional",
+          "prompt": "If you had told me earlier, I ___ you.",
+          "options": [
+            "would help",
+            "would have helped",
+            "had helped"
+          ],
+          "answer": 1,
+          "explanation": "3-й тип условного: If + had done, would have done."
+        },
+        {
+          "id": "g5",
+          "kind": "choice",
+          "topic": "third_conditional",
+          "prompt": "She wouldn't have missed the flight if she ___ on time.",
+          "options": [
+            "left",
+            "had left",
+            "would leave"
+          ],
+          "answer": 1,
+          "explanation": "Условие в прошлом: if she had left on time."
+        },
+        {
+          "id": "g6",
+          "kind": "gap",
+          "topic": "third_conditional",
+          "prompt": "If he hadn't forgotten his wallet, he ___ have paid for lunch.",
+          "answers": [
+            "would"
+          ],
+          "explanation": "Результат в прошлом: would have paid."
+        },
+        {
+          "id": "g7",
+          "kind": "choice",
+          "topic": "mixed_conditionals",
+          "prompt": "If I had studied medicine, I ___ a doctor now.",
+          "options": [
+            "would be",
+            "would have been",
+            "will be"
+          ],
+          "answer": 0,
+          "explanation": "Смешанный тип: прошлое условие влияет на настоящее — would be now."
+        },
+        {
+          "id": "g8",
+          "kind": "choice",
+          "topic": "mixed_conditionals",
+          "prompt": "I wish I ___ more free time.",
+          "options": [
+            "have",
+            "had",
+            "would have had"
+          ],
+          "answer": 1,
+          "explanation": "I wish + Past Simple о настоящем: I wish I had more time."
+        },
+        {
+          "id": "g9",
+          "kind": "gap",
+          "topic": "mixed_conditionals",
+          "prompt": "I wish you ___ stop interrupting me!",
+          "answers": [
+            "would"
+          ],
+          "explanation": "I wish + would, когда жалуемся на чужое поведение."
+        },
+        {
+          "id": "g10",
+          "kind": "choice",
+          "topic": "future_perfect",
+          "prompt": "By 2030, scientists ___ a cure for many diseases.",
+          "options": [
+            "will find",
+            "will have found",
+            "will be finding"
+          ],
+          "answer": 1,
+          "explanation": "Результат к сроку в будущем: Future Perfect — will have found."
+        },
+        {
+          "id": "g11",
+          "kind": "choice",
+          "topic": "future_perfect",
+          "prompt": "This time tomorrow I ___ on a beach in Spain.",
+          "options": [
+            "will be lying",
+            "will have lain",
+            "am lying"
+          ],
+          "answer": 0,
+          "explanation": "Действие в процессе в конкретный момент будущего: will be lying."
+        },
+        {
+          "id": "g12",
+          "kind": "gap",
+          "topic": "future_perfect",
+          "prompt": "Don't call me at nine — I ___ have left for the airport by then.",
+          "answers": [
+            "will"
+          ],
+          "explanation": "Future Perfect: will have left by then."
+        },
+        {
+          "id": "g13",
+          "kind": "choice",
+          "topic": "passive_advanced",
+          "prompt": "I need to have my hair ___ tomorrow.",
+          "options": [
+            "cut",
+            "cutted",
+            "cutting"
+          ],
+          "answer": 0,
+          "explanation": "Каузатив have something done: have my hair cut."
+        },
+        {
+          "id": "g14",
+          "kind": "choice",
+          "topic": "passive_advanced",
+          "prompt": "The report is believed ___ last week.",
+          "options": [
+            "to publish",
+            "to have been published",
+            "was published"
+          ],
+          "answer": 1,
+          "explanation": "Пассивный инфинитив в прошлом: is believed to have been published."
+        },
+        {
+          "id": "g15",
+          "kind": "gap",
+          "topic": "passive_advanced",
+          "prompt": "The painting was stolen, but it is thought to ___ been found.",
+          "answers": [
+            "have"
+          ],
+          "explanation": "Конструкция is thought to have been found."
+        },
+        {
+          "id": "g16",
+          "kind": "choice",
+          "topic": "reported_speech",
+          "prompt": "She whispered that she ___ the news the day before.",
+          "options": [
+            "heard",
+            "had heard",
+            "has heard"
+          ],
+          "answer": 1,
+          "explanation": "Past Simple сдвигается в Past Perfect: had heard."
+        },
+        {
+          "id": "g17",
+          "kind": "choice",
+          "topic": "reported_speech",
+          "prompt": "He promised he ___ arrive on time.",
+          "options": [
+            "will",
+            "would",
+            "did"
+          ],
+          "answer": 1,
+          "explanation": "Will в косвенной речи становится would."
+        },
+        {
+          "id": "g18",
+          "kind": "choice",
+          "topic": "modals_deduction",
+          "prompt": "The ground is wet. It ___ last night.",
+          "options": [
+            "must rain",
+            "must have rained",
+            "should have rained"
+          ],
+          "answer": 1,
+          "explanation": "Уверенное предположение о прошлом: must have rained."
+        },
+        {
+          "id": "g19",
+          "kind": "choice",
+          "topic": "modals_deduction",
+          "prompt": "You ___ have seen him at the party — he was in Paris that night.",
+          "options": [
+            "mustn't",
+            "can't",
+            "shouldn't"
+          ],
+          "answer": 1,
+          "explanation": "Уверенность, что этого не могло быть: can't have seen."
+        },
+        {
+          "id": "g20",
+          "kind": "gap",
+          "topic": "modals_deduction",
+          "prompt": "She might ___ forgotten our appointment.",
+          "answers": [
+            "have"
+          ],
+          "explanation": "Возможность в прошлом: might have forgotten."
+        },
+        {
+          "id": "g21",
+          "kind": "choice",
+          "topic": "relative_clauses",
+          "prompt": "The book ___ was written by my friend is on sale.",
+          "options": [
+            "which",
+            "who",
+            "where"
+          ],
+          "answer": 0,
+          "explanation": "О предмете — which / that."
+        },
+        {
+          "id": "g22",
+          "kind": "choice",
+          "topic": "relative_clauses",
+          "prompt": "Having finished the report, ___.",
+          "options": [
+            "she sent it to the manager",
+            "the manager received it",
+            "it was sent to the manager"
+          ],
+          "answer": 0,
+          "explanation": "Причастный оборот относится к подлежащему she: Having finished..., she sent..."
+        },
+        {
+          "id": "g23",
+          "kind": "gap",
+          "topic": "relative_clauses",
+          "prompt": "My sister, ___ lives in Canada, is visiting us next month.",
+          "answers": [
+            "who"
+          ],
+          "explanation": "В неопределительном придаточном о человеке — who."
+        },
+        {
+          "id": "g24",
+          "kind": "choice",
+          "topic": "gerund_infinitive",
+          "prompt": "I'm used to ___ up early.",
+          "options": [
+            "get",
+            "getting",
+            "got"
+          ],
+          "answer": 1,
+          "explanation": "Be used to + -ing: used to getting up early."
+        },
+        {
+          "id": "g25",
+          "kind": "choice",
+          "topic": "gerund_infinitive",
+          "prompt": "Remember ___ the door when you leave.",
+          "options": [
+            "locking",
+            "to lock",
+            "lock"
+          ],
+          "answer": 1,
+          "explanation": "Remember to do — не забыть сделать что-то в будущем."
+        },
+        {
+          "id": "g26",
+          "kind": "gap",
+          "topic": "gerund_infinitive",
+          "prompt": "She stopped ___ last year. (smoke)",
+          "answers": [
+            "smoking"
+          ],
+          "explanation": "Stop + -ing = перестать делать: stopped smoking."
+        },
+        {
+          "id": "g27",
+          "kind": "choice",
+          "topic": "articles_determiners",
+          "prompt": "I have ___ information about the event, sorry.",
+          "options": [
+            "no",
+            "none",
+            "not"
+          ],
+          "answer": 0,
+          "explanation": "No ставится перед существительным: no information."
+        },
+        {
+          "id": "g28",
+          "kind": "choice",
+          "topic": "articles_determiners",
+          "prompt": "He went to ___ bed late last night.",
+          "options": [
+            "the",
+            "a",
+            "—"
+          ],
+          "answer": 2,
+          "explanation": "Устойчивое выражение go to bed — без артикля."
+        },
+        {
+          "id": "g29",
+          "kind": "choice",
+          "topic": "comparatives_advanced",
+          "prompt": "The sooner you start, ___ you'll finish.",
+          "options": [
+            "the earlier",
+            "earlier",
+            "the earliest"
+          ],
+          "answer": 0,
+          "explanation": "Конструкция the sooner..., the earlier..."
+        },
+        {
+          "id": "g30",
+          "kind": "choice",
+          "topic": "comparatives_advanced",
+          "prompt": "This problem is ___ harder than I expected.",
+          "options": [
+            "much",
+            "very",
+            "too"
+          ],
+          "answer": 0,
+          "explanation": "Сравнительная степень усиливается словами much / far / slightly."
+        },
+        {
+          "id": "g31",
+          "kind": "choice",
+          "topic": "connectors",
+          "prompt": "___ his lack of experience, he got the job.",
+          "options": [
+            "Despite",
+            "Although",
+            "However"
+          ],
+          "answer": 0,
+          "explanation": "Despite + существительное: Despite his lack of experience."
+        },
+        {
+          "id": "g32",
+          "kind": "choice",
+          "topic": "connectors",
+          "prompt": "She spoke quietly ___ not to wake the baby.",
+          "options": [
+            "so as",
+            "such as",
+            "as if"
+          ],
+          "answer": 0,
+          "explanation": "Цель: so as (not) to + глагол."
+        },
+        {
+          "id": "g33",
+          "kind": "choice",
+          "topic": "inversion",
+          "prompt": "Never ___ such a beautiful sunset.",
+          "options": [
+            "I have seen",
+            "have I seen",
+            "I saw"
+          ],
+          "answer": 1,
+          "explanation": "После Never в начале предложения — инверсия: have I seen."
+        },
+        {
+          "id": "g34",
+          "kind": "choice",
+          "topic": "inversion",
+          "prompt": "No sooner ___ home than it started to rain.",
+          "options": [
+            "he had got",
+            "had he got",
+            "did he get"
+          ],
+          "answer": 1,
+          "explanation": "No sooner had he got home than... — инверсия после No sooner."
+        },
+        {
+          "id": "g35",
+          "kind": "choice",
+          "topic": "phrasal_verbs",
+          "prompt": "The meeting was ___ until next week.",
+          "options": [
+            "put off",
+            "put on",
+            "put up"
+          ],
+          "answer": 0,
+          "explanation": "Put off — отложить."
+        },
+        {
+          "id": "g36",
+          "kind": "choice",
+          "topic": "phrasal_verbs",
+          "prompt": "I need to ___ the meaning of this word.",
+          "options": [
+            "look after",
+            "look up",
+            "look into"
+          ],
+          "answer": 1,
+          "explanation": "Look up — посмотреть в словаре."
+        },
+        {
+          "id": "g37",
+          "kind": "choice",
+          "topic": "word_formation",
+          "prompt": "The film was really ___.",
+          "options": [
+            "enjoy",
+            "enjoyable",
+            "enjoyment"
+          ],
+          "answer": 1,
+          "explanation": "После was нужно прилагательное enjoyable — приятный, увлекательный."
+        },
+        {
+          "id": "g38",
+          "kind": "choice",
+          "topic": "word_formation",
+          "prompt": "He is very ___; he never shows his feelings.",
+          "options": [
+            "reserved",
+            "reserving",
+            "reservation"
+          ],
+          "answer": 0,
+          "explanation": "Reserved — сдержанный."
+        },
+        {
+          "id": "g39",
+          "kind": "choice",
+          "topic": "vocabulary",
+          "prompt": "We need to ___ a solution to this problem.",
+          "options": [
+            "find",
+            "make",
+            "take"
+          ],
+          "answer": 0,
+          "explanation": "Устойчивое сочетание: find a solution."
+        },
+        {
+          "id": "g40",
+          "kind": "choice",
+          "topic": "vocabulary",
+          "prompt": "I'm not ___ with the results; we can do better.",
+          "options": [
+            "satisfied",
+            "satisfying",
+            "satisfaction"
+          ],
+          "answer": 0,
+          "explanation": "Be satisfied with — быть удовлетворённым чем-то."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Чтение",
+      "pick": 1,
+      "passages": [
+        {
+          "id": "exam-b2-passage-1",
+          "title": "The cost of convenience",
+          "audio": "exam-b2-reading-1",
+          "paragraphs": [
+            "Few inventions have changed everyday life as quickly as the smartphone. In less than two decades, it has replaced cameras, maps, alarm clocks and even wallets for millions of people. Yet its convenience comes at a price.",
+            "Studies suggest that the average user checks their phone more than eighty times a day, often without thinking. Every glance interrupts concentration, and it can take several minutes to return to a demanding task. Some psychologists compare the effect to losing a few hours of sleep: you may not notice it immediately, but over time it affects your mood and memory.",
+            "The solution, they argue, is not to abandon technology but to create clear boundaries — for example, keeping phones out of the bedroom and turning off notifications while working."
+          ],
+          "questions": [
+            {
+              "id": "r1-q1",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What does the writer say the smartphone has replaced?",
+              "options": [
+                "Cameras, maps, alarm clocks and wallets",
+                "Books and newspapers",
+                "Computers and televisions"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: it has replaced cameras, maps, alarm clocks and even wallets."
+            },
+            {
+              "id": "r1-q2",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "How often does the average user check their phone?",
+              "options": [
+                "More than eighty times a day",
+                "Several times a week",
+                "Once an hour"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: the average user checks their phone more than eighty times a day."
+            },
+            {
+              "id": "r1-q3",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What happens after a glance at the phone according to the text?",
+              "options": [
+                "It can take several minutes to refocus on a task",
+                "People become more productive",
+                "People feel happier immediately"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: it can take several minutes to return to a demanding task."
+            },
+            {
+              "id": "r1-q4",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What do some psychologists compare the effect of phone use to?",
+              "options": [
+                "Losing a few hours of sleep",
+                "Drinking coffee",
+                "Watching too much television"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: Some psychologists compare the effect to losing a few hours of sleep."
+            },
+            {
+              "id": "r1-q5",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What do psychologists suggest as a solution?",
+              "options": [
+                "Creating clear boundaries around phone use",
+                "Giving up smartphones completely",
+                "Buying cheaper phones"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: the solution is not to abandon technology but to create clear boundaries."
+            },
+            {
+              "id": "r1-q6",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "Which example of a boundary is mentioned?",
+              "options": [
+                "Keeping phones out of the bedroom",
+                "Checking messages only at lunch",
+                "Using the phone only for work"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: keeping phones out of the bedroom and turning off notifications while working."
+            }
+          ]
+        },
+        {
+          "id": "exam-b2-passage-2",
+          "title": "Why cities are getting quieter",
+          "audio": "exam-b2-reading-2",
+          "paragraphs": [
+            "For decades, cities were proud of their noise. A busy street was a sign of a healthy economy, and residents accepted traffic and construction as the price of progress. Recently, however, something has changed.",
+            "Many city governments have started treating noise as a public health problem rather than an unavoidable nuisance. Barcelona, for instance, has redesigned several streets to reduce traffic and created 'superblocks' where residents can walk and socialise in peace. Studies in Europe have linked long-term exposure to traffic noise to sleep problems, heart disease and poor performance at school. Reducing noise is not only about comfort: it can also save money on healthcare.",
+            "Critics point out that such changes can push cars into poorer neighbourhoods, which is why planners now try to combine low-noise zones with better public transport and affordable housing."
+          ],
+          "questions": [
+            {
+              "id": "r2-q1",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "How did cities traditionally view a busy street?",
+              "options": [
+                "As a sign of a healthy economy",
+                "As a dangerous place",
+                "As a sign of failure"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: A busy street was a sign of a healthy economy."
+            },
+            {
+              "id": "r2-q2",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "How do many city governments now treat noise?",
+              "options": [
+                "As a public health problem",
+                "As an unavoidable nuisance",
+                "As a tourist attraction"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: treating noise as a public health problem rather than an unavoidable nuisance."
+            },
+            {
+              "id": "r2-q3",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What is one example of an urban change mentioned?",
+              "options": [
+                "Superblocks where residents can walk and socialise",
+                "Building more car parks",
+                "Closing public transport"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: Barcelona has created 'superblocks' where residents can walk and socialise in peace."
+            },
+            {
+              "id": "r2-q4",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What health problems have studies linked to traffic noise?",
+              "options": [
+                "Sleep problems, heart disease and poor school performance",
+                "Only headaches",
+                "Skin diseases"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: sleep problems, heart disease and poor performance at school."
+            },
+            {
+              "id": "r2-q5",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "Why do critics worry about low-noise zones?",
+              "options": [
+                "They can push cars into poorer neighbourhoods",
+                "They are too expensive for the city",
+                "They make streets too crowded"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: such changes can push cars into poorer neighbourhoods."
+            },
+            {
+              "id": "r2-q6",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What do planners try to combine with low-noise zones?",
+              "options": [
+                "Better public transport and affordable housing",
+                "More parking spaces",
+                "Bigger shopping centres"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: combine low-noise zones with better public transport and affordable housing."
+            }
+          ]
+        }
+      ]
+    },
+    "listening": {
+      "title": "Аудирование",
+      "pick": 10,
+      "items": [
+        {
+          "id": "l1",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b2-listen-1",
+          "audioText": "Had I known the traffic was so bad, I would have taken the train.",
+          "options": [
+            "The speaker took the train.",
+            "The speaker didn't know about the traffic and regretted it.",
+            "The traffic was better than expected."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l2",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b2-listen-2",
+          "audioText": "She's been working here for five years, so she's used to dealing with difficult customers.",
+          "options": [
+            "She deals with difficult customers regularly.",
+            "She used to work with difficult customers, but not now.",
+            "She finds difficult customers impossible to handle."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l3",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b2-listen-3",
+          "audioText": "The project is said to be over budget.",
+          "options": [
+            "The project is already finished.",
+            "People say the project has cost more than planned.",
+            "The project hasn't started yet."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l4",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b2-listen-4",
+          "audioText": "By the time you read this letter, I will have left the country.",
+          "options": [
+            "The speaker is leaving before the letter is read.",
+            "The speaker is already abroad now.",
+            "The speaker will read the letter first."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l5",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b2-listen-5",
+          "audioText": "It can't have been easy for him to move abroad alone.",
+          "options": [
+            "Moving abroad alone was difficult for him.",
+            "He found moving abroad too easy.",
+            "He didn't move abroad alone."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l6",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b2-listen-6",
+          "audioText": "The restaurant we chose wasn't as good as the one you recommended.",
+          "options": [
+            "The recommended restaurant was better.",
+            "The restaurant they chose was better.",
+            "Both restaurants were equally good."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l7",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b2-listen-7",
+          "audioText": "Despite being the youngest, she was promoted to manager.",
+          "options": [
+            "She wasn't promoted because of her age.",
+            "She was promoted even though she was the youngest.",
+            "She is now the youngest manager."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l8",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b2-listen-8",
+          "audioText": "The more we practise, the more confident we become.",
+          "options": [
+            "Confidence depends on practice.",
+            "We practise only when we feel confident.",
+            "Practising too much makes us tired."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l9",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b2-listen-9",
+          "audioText": "He denied having taken the money.",
+          "options": [
+            "He said he hadn't taken the money.",
+            "He admitted taking the money.",
+            "He refused to take the money."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l10",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b2-listen-10",
+          "audioText": "Never before have we seen such a response.",
+          "options": [
+            "They had seen such a response before.",
+            "This is the first time they have seen such a response.",
+            "They expect a response soon."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l11",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b2-listen-11",
+          "audioText": "The meeting has been called off because of the strike.",
+          "options": [
+            "The meeting was cancelled.",
+            "The meeting was moved to a new date.",
+            "The meeting took place despite the strike."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l12",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b2-listen-12",
+          "audioText": "The film was nowhere near as impressive as I had hoped.",
+          "options": [
+            "The film was better than expected.",
+            "The film was much less impressive than expected.",
+            "The film was exactly as expected."
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

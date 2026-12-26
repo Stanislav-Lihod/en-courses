@@ -1,0 +1,258 @@
+{
+  "id": "a2-u3-l10",
+  "level": "A2",
+  "unitId": "a2-u3",
+  "order": 2,
+  "title": "Relative clauses: who, which, that, whose, where",
+  "subtitle": "Соединяем предложения с помощью who, which, that, whose и where",
+  "description": "Научимся описывать людей, предметы и места с помощью определительных придаточных предложений: who, which, that, whose и where.",
+  "minutes": 13,
+  "goals": [
+    "Различать who, which, that, whose и where",
+    "Ставить придаточное предложение сразу после существительного, к которому оно относится",
+    "Использовать who, which и that в роли подлежащего и дополнения и опускать союз-дополнение",
+    "Избегать типичных ошибок: лишнего местоимения и неверного союза"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Определительное придаточное предложение (relative clause) отвечает на вопрос «какой?» и уточняет существительное. Вместо двух коротких предложений — «I met a girl. She lives next door.» — мы можем сказать одно: «I met a girl who lives next door.» Слова who, which, that, whose и where соединяют придаточное с главным предложением и заменяют местоимения he, she, it, they или слова there, here. Придаточное всегда стоит сразу после существительного, к которому относится."
+    },
+    {
+      "type": "table",
+      "title": "Кого или что мы описываем?",
+      "columns": ["Слово", "Когда используем", "Пример"],
+      "rows": [
+        ["who", "люди", "The woman who lives next door is a doctor."],
+        ["which", "предметы и животные", "This is the book which I bought yesterday."],
+        ["that", "люди и предметы (в определяющих придаточных)", "The man that helped me was very kind."],
+        ["whose", "принадлежность — чей", "That's the boy whose bike is red."],
+        ["where", "место — где, в котором", "This is the café where we had lunch."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "who, which и that могут быть в придаточном подлежащим или дополнением. Если после союза сразу идёт глагол — союз является подлежащим: The man who lives here is my uncle (who + lives). В этой роли союз опустить нельзя: «The man lives here is my uncle» — неверно. Если после союза стоит подлежащее (I, we, he, they…), союз является дополнением: The film which I saw was great (which + I + saw). Такой союз можно опустить: The film I saw was great. Это работает с who, which и that, но не с whose и where."
+    },
+    {
+      "type": "tip",
+      "title": "whose и where",
+      "ru": "whose переводится как «чей» и показывает принадлежность. После whose всегда стоит существительное без артикля: That's the girl whose mother is a teacher. — Вон та девочка, чья мама учительница. Не путай whose (чей) с who's (= who is). where = «где / в котором» и заменяет there: This is the house where I was born. — Это дом, где я родился. После where не нужно повторять there или it: «the house where I was born there» — неверно."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Лишнее местоимение: «The book which I bought it» — неверно, правильно The book which I bought (it — лишнее, союз уже заменяет его). 2) Неверный союз для места: «the city which I live» — неверно, правильно the city where I live. 3) Придаточное стоит не на своём месте: «The woman is my aunt who lives next door» — так получается, что тётя живёт по соседству; правильно The woman who lives next door is my aunt. 4) who не используют для предметов, а which — для людей: «the film who I saw» — неверно, правильно the film which/that I saw."
+    }
+  ],
+  "examples": [
+    { "en": "The woman who lives next door is a doctor.", "ru": "Женщина, которая живёт по соседству, — врач.", "audio": "a2-u3-l10-ex1" },
+    { "en": "This is the book which I bought yesterday.", "ru": "Это книга, которую я купил вчера.", "audio": "a2-u3-l10-ex2" },
+    { "en": "The man that helped me was very kind.", "ru": "Мужчина, который мне помог, был очень добрым.", "audio": "a2-u3-l10-ex3" },
+    { "en": "That's the boy whose bike is red.", "ru": "Вон тот мальчик, чей велосипед красный.", "audio": "a2-u3-l10-ex4" },
+    { "en": "This is the café where we had lunch.", "ru": "Это кафе, где мы обедали.", "audio": "a2-u3-l10-ex5" },
+    { "en": "The film I saw last night was great.", "ru": "Фильм, который я посмотрел вчера вечером, был отличным.", "audio": "a2-u3-l10-ex6" },
+    { "en": "I have a friend who works in London.", "ru": "У меня есть друг, который работает в Лондоне.", "audio": "a2-u3-l10-ex7" },
+    { "en": "Where is the shop that sells fresh bread?", "ru": "Где магазин, который продаёт свежий хлеб?", "audio": "a2-u3-l10-ex8" }
+  ],
+  "vocab": [
+    { "id": "neighbour", "en": "neighbour", "ru": "сосед / соседка", "audio": "vocab-a2-u3-l10-neighbour" },
+    { "id": "kind", "en": "kind", "ru": "добрый", "audio": "vocab-a2-u3-l10-kind" },
+    { "id": "bike", "en": "bike", "ru": "велосипед", "audio": "vocab-a2-u3-l10-bike" },
+    { "id": "cafe", "en": "café", "ru": "кафе", "audio": "vocab-a2-u3-l10-cafe" },
+    { "id": "lunch", "en": "lunch", "ru": "обед", "audio": "vocab-a2-u3-l10-lunch" },
+    { "id": "fresh", "en": "fresh", "ru": "свежий", "audio": "vocab-a2-u3-l10-fresh" },
+    { "id": "bread", "en": "bread", "ru": "хлеб", "audio": "vocab-a2-u3-l10-bread" },
+    { "id": "sell", "en": "sell", "ru": "продавать", "audio": "vocab-a2-u3-l10-sell" },
+    { "id": "born", "en": "born", "ru": "рождённый (be born — родиться)", "audio": "vocab-a2-u3-l10-born" },
+    { "id": "aunt", "en": "aunt", "ru": "тётя", "audio": "vocab-a2-u3-l10-aunt" },
+    { "id": "uncle", "en": "uncle", "ru": "дядя", "audio": "vocab-a2-u3-l10-uncle" },
+    { "id": "village", "en": "village", "ru": "деревня", "audio": "vocab-a2-u3-l10-village" },
+    { "id": "market", "en": "market", "ru": "рынок", "audio": "vocab-a2-u3-l10-market" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "relative_clauses",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "The man ___ lives next door is a doctor.",
+      "options": ["which", "who", "where"],
+      "answer": 1,
+      "explanation": "Речь о человеке (the man), а who в придаточном является подлежащим (who lives). Слово which с людьми не используется, where — для мест."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "relative_clauses",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "This is the café ___ we had lunch.",
+      "answers": ["where"],
+      "explanation": "Café — это место, поэтому нужно where = «где, в котором»: This is the café where we had lunch."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "relative_clauses",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "That's the girl ___ mother is a teacher.",
+      "options": ["whose", "who", "which"],
+      "answer": 0,
+      "explanation": "Речь о принадлежности (чья мама), поэтому используем whose + существительное без артикля: whose mother."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["which", "yesterday", "this", "bought", "book", "is", "the", "I"],
+      "answers": [
+        "This is the book which I bought yesterday",
+        "This is the book that I bought yesterday",
+        "This is the book I bought yesterday"
+      ],
+      "explanation": "This is the book which I bought yesterday. Придаточное идёт сразу после book; в роли дополнения which можно заменить на that или опустить: the book I bought yesterday."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "relative_clauses",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "This is the town ___ I was born.",
+      "options": ["which", "who", "where"],
+      "answer": 2,
+      "explanation": "Town — это место, поэтому нужно where (= в котором): This is the town where I was born. После which понадобился бы предлог in."
+    },
+    {
+      "kind": "gap",
+      "id": "ex6",
+      "topic": "relative_clauses",
+      "instruction": "Вставь пропущенное слово (which или that).",
+      "prompt": "The film ___ we watched last night was great.",
+      "answers": ["which", "that"],
+      "explanation": "Фильм — предмет, поэтому используем which или that. В определяющих придаточных that может заменять which."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a2-u3-l10-listen1",
+      "audioText": "The woman who lives next door is a doctor.",
+      "options": [
+        "The woman which lives next door is a doctor.",
+        "The woman who lives next door is a doctor.",
+        "The woman who lives next door is a teacher."
+      ],
+      "answer": 1,
+      "explanation": "The woman who lives next door is a doctor. — Женщина, которая живёт по соседству, — врач. В записи звучит who (не which) и doctor (не teacher)."
+    },
+    {
+      "kind": "translate",
+      "id": "ex8",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Это книга, которую я купил вчера.",
+      "answers": [
+        "This is the book which I bought yesterday",
+        "This is the book that I bought yesterday",
+        "This is the book I bought yesterday"
+      ],
+      "explanation": "This is the book which I bought yesterday. В роли дополнения which можно заменить на that или опустить: This is the book I bought yesterday."
+    },
+    {
+      "kind": "choice",
+      "id": "ex9",
+      "topic": "relative_clauses",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "I have a friend ___ works in London.",
+      "options": ["which", "where", "that"],
+      "answer": 2,
+      "explanation": "В определяющем придаточном that (как и who) может относиться к человеку: a friend that works in London. Which с человеком не используется, where — для мест."
+    },
+    {
+      "kind": "gap",
+      "id": "ex10",
+      "topic": "relative_clauses",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "That's the boy ___ bike is red.",
+      "answers": ["whose"],
+      "explanation": "Принадлежность (чей велосипед) выражается словом whose, после которого сразу идёт существительное bike без артикля."
+    },
+    {
+      "kind": "order",
+      "id": "ex11",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["lives", "my", "who", "the", "door", "aunt", "next", "woman", "is"],
+      "answers": ["The woman who lives next door is my aunt", "My aunt is the woman who lives next door"],
+      "explanation": "The woman who lives next door is my aunt. Придаточное who lives next door стоит сразу после woman; в роли подлежащего who опустить нельзя."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Это кафе, где мы обедали.",
+      "answers": ["This is the café where we had lunch", "This is the cafe where we had lunch"],
+      "explanation": "This is the café where we had lunch. Для места используем where; слово café можно писать и без значка ударения: cafe."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "relative_clauses",
+      "instruction": "Выбери грамматически правильное предложение.",
+      "prompt": "Какое предложение составлено правильно?",
+      "options": [
+        "The book which I bought was expensive.",
+        "The book which I bought it was expensive.",
+        "The book which bought was expensive."
+      ],
+      "answer": 0,
+      "explanation": "Правильно: The book which I bought was expensive. В придаточном не нужно лишнее it (союз which уже заменяет слово «книга»), а после which должно стоять подлежащее I."
+    }
+  ],
+  "reading": {
+    "title": "Kate's Favourite Place",
+    "audio": "a2-u3-l10-reading",
+    "paragraphs": [
+      "My name is Kate, and I live in a small town which is famous for its old market.",
+      "The market is a place where you can buy fresh fruit and vegetables. My favourite person in the town is Mr Brown, a retired teacher who knows everything about its history.",
+      "He often tells me interesting stories about the town. He has a daughter whose books are sold in many countries. She lives in London, but every summer she visits the café where my mother works.",
+      "I love listening to her stories! Maybe I will become a writer too."
+    ],
+    "glossary": [
+      { "en": "market", "ru": "рынок" },
+      { "en": "retired", "ru": "на пенсии" },
+      { "en": "history", "ru": "история" },
+      { "en": "daughter", "ru": "дочь" },
+      { "en": "vegetable", "ru": "овощ" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What is the town famous for?",
+        "options": ["Its old market", "Its new bridge", "Its big museum"],
+        "answer": 0,
+        "explanation": "В тексте: ...a small town which is famous for its old market."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Who is Mr Brown?",
+        "options": ["A young engineer", "A retired teacher", "A famous writer"],
+        "answer": 1,
+        "explanation": "В тексте: ...Mr Brown, a retired teacher who knows everything about its history."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Where does Mr Brown's daughter live?",
+        "options": ["In London", "In Kate's town", "In a small village"],
+        "answer": 0,
+        "explanation": "В тексте: She lives in London, but every summer she visits the café where my mother works."
+      }
+    ]
+  }
+}

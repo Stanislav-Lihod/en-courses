@@ -1,0 +1,247 @@
+{
+  "id": "a1-u2-l6",
+  "level": "A1",
+  "unitId": "a1-u2",
+  "order": 2,
+  "title": "Present Simple: вопросы и отрицания",
+  "subtitle": "Спрашиваем и отрицаем: Do you...? Does she...? I don't..., she doesn't...",
+  "description": "Учимся задавать вопросы с do и does, строить отрицания с don't и doesn't, давать краткие ответы и использовать вопросительные слова what, where, what time и how often.",
+  "minutes": 11,
+  "goals": [
+    "Задавать вопросы с do и does и кратко отвечать на них",
+    "Строить отрицания с don't и doesn't",
+    "Задавать вопросы со словами what, where, what time и how often",
+    "Не путать do/does с am/is/are и не добавлять -s после does, don't, doesn't"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "В Present Simple вопросы и отрицания строятся с помощью вспомогательного глагола do или does. Do используется с I, you, we, they, а does — с he, she, it. Смысловой глагол при этом ставится в начальную форму, без -s/-es: Do you like coffee? Does she speak English? I don't like tea. He doesn't watch TV in the morning."
+    },
+    {
+      "type": "table",
+      "title": "do / does и don't / doesn't",
+      "columns": ["Форма", "С кем используется", "Пример"],
+      "rows": [
+        ["Do ...?", "I / you / we / they", "Do you like coffee? — Ты любишь кофе?"],
+        ["Does ...?", "he / she / it", "Does she like coffee? — Она любит кофе?"],
+        ["don't (= do not)", "I / you / we / they", "I don't like coffee. — Я не люблю кофе."],
+        ["doesn't (= does not)", "he / she / it", "She doesn't like coffee. — Она не любит кофе."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Краткий ответ состоит из Yes или No, местоимения и того же вспомогательного глагола: Do you like coffee? — Yes, I do. / No, I don't. Does he play football? — Yes, he does. / No, he doesn't. Вопросительные слова what (что, какой), where (где, куда), what time (во сколько, в какое время) и how often (как часто) ставятся в самом начале, перед do/does: Where does your friend live? What time do you get up? How often does she read English books? Во фразе What do you do in the evening? первый do — вспомогательный, а второй do — смысловой глагол «делать»."
+    },
+    {
+      "type": "table",
+      "title": "Правильно и неправильно",
+      "columns": ["Правильно", "Неправильно", "Почему"],
+      "rows": [
+        ["Does she speak English?", "Does she speaks English?", "После does смысловой глагол стоит без -s."],
+        ["He doesn't watch TV.", "He doesn't watches TV.", "После doesn't смысловой глагол стоит без -s."],
+        ["Are you a student?", "Do you be a student?", "Глагол to be сам строит вопрос: am / is / are."],
+        ["Do you have a bike?", "Are you have a bike?", "С глаголом have в Present Simple нужен do, а не are."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Не путайте do/does и am/is/are",
+      "ru": "Есть две группы глаголов. Глагол to be (am, is, are) сам образует вопрос и отрицание: Are you from London? — No, I'm not. С другими глаголами (like, live, work, speak, play...) нужны do / does и don't / doesn't: Do you like tea? I don't work on Sundays. Проверьте себя: если в вопросе есть does, смысловой глагол теряет -s (Does he speak...?, а не Does he speaks...?); если есть don't или doesn't, у глагола тоже нет -s (She doesn't watch TV). И ещё: в утверждениях с never, always, usually вспомогательный do/does не нужен — I never drink coffee."
+    }
+  ],
+  "examples": [
+    { "en": "Do you get up early?", "ru": "Ты рано встаёшь?", "audio": "a1-u2-l6-ex1" },
+    { "en": "Yes, I do.", "ru": "Да (встаю).", "audio": "a1-u2-l6-ex2" },
+    { "en": "Does she work in a bank?", "ru": "Она работает в банке?", "audio": "a1-u2-l6-ex3" },
+    { "en": "No, she doesn't.", "ru": "Нет (не работает).", "audio": "a1-u2-l6-ex4" },
+    { "en": "My brother doesn't watch TV in the morning.", "ru": "Мой брат не смотрит телевизор утром.", "audio": "a1-u2-l6-ex5" },
+    { "en": "Where does your friend live?", "ru": "Где живёт твой друг?", "audio": "a1-u2-l6-ex6" },
+    { "en": "What time do you have lunch?", "ru": "Во сколько ты обедаешь?", "audio": "a1-u2-l6-ex7" },
+    { "en": "How often does she read English books?", "ru": "Как часто она читает английские книги?", "audio": "a1-u2-l6-ex8" }
+  ],
+  "vocab": [
+    { "id": "what", "en": "what", "ru": "что / какой", "audio": "vocab-a1-u2-l6-what" },
+    { "id": "where", "en": "where", "ru": "где / куда", "audio": "vocab-a1-u2-l6-where" },
+    { "id": "what_time", "en": "what time", "ru": "во сколько / в какое время", "audio": "vocab-a1-u2-l6-what_time" },
+    { "id": "how_often", "en": "how often", "ru": "как часто", "audio": "vocab-a1-u2-l6-how_often" },
+    { "id": "live", "en": "live", "ru": "жить", "audio": "vocab-a1-u2-l6-live" },
+    { "id": "work", "en": "work", "ru": "работать", "audio": "vocab-a1-u2-l6-work" },
+    { "id": "speak", "en": "speak", "ru": "говорить (на языке)", "audio": "vocab-a1-u2-l6-speak" },
+    { "id": "like", "en": "like", "ru": "любить / нравиться", "audio": "vocab-a1-u2-l6-like" },
+    { "id": "play", "en": "play", "ru": "играть", "audio": "vocab-a1-u2-l6-play" },
+    { "id": "read", "en": "read", "ru": "читать", "audio": "vocab-a1-u2-l6-read" },
+    { "id": "watch", "en": "watch", "ru": "смотреть", "audio": "vocab-a1-u2-l6-watch" },
+    { "id": "every_day", "en": "every day", "ru": "каждый день", "audio": "vocab-a1-u2-l6-every_day" },
+    { "id": "on_sundays", "en": "on Sundays", "ru": "по воскресеньям", "audio": "vocab-a1-u2-l6-on_sundays" },
+    { "id": "early", "en": "early", "ru": "рано", "audio": "vocab-a1-u2-l6-early" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "present_simple",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "___ you like coffee?",
+      "options": ["Do", "Does", "Are"],
+      "answer": 0,
+      "explanation": "С you используется do: Do you like coffee? Like — смысловой глагол, поэтому are здесь не нужен."
+    },
+    {
+      "kind": "choice",
+      "id": "ex2",
+      "topic": "present_simple",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "___ she speak English?",
+      "options": ["Do", "Is", "Does"],
+      "answer": 2,
+      "explanation": "С she используется does, а смысловой глагол speak стоит без -s: Does she speak English?"
+    },
+    {
+      "kind": "gap",
+      "id": "ex3",
+      "topic": "present_simple",
+      "instruction": "Вставь пропущенное слово. (Отрицание, Present Simple.)",
+      "prompt": "My brother ___ watch TV in the morning.",
+      "answers": ["doesn't", "does not"],
+      "explanation": "My brother — это he, поэтому отрицание с doesn't (does not). После doesn't глагол watch стоит без -s."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "present_simple",
+      "instruction": "Вставь пропущенное слово. (Отрицание, Present Simple.)",
+      "prompt": "They ___ live in London.",
+      "answers": ["don't", "do not"],
+      "explanation": "С they отрицание строится с don't (do not): They don't live in London."
+    },
+    {
+      "kind": "order",
+      "id": "ex5",
+      "topic": "word_order",
+      "instruction": "Составь вопрос из слов.",
+      "prompt": "Составь вопрос.",
+      "tokens": ["does", "What time", "get up", "she"],
+      "answers": ["What time does she get up"],
+      "explanation": "Вопросительное слово → does → подлежащее → смысловой глагол без -s: What time does she get up? — Во сколько она встаёт?"
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "present_simple",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "What ___ you do in the evening?",
+      "options": ["does", "are", "do"],
+      "answer": 2,
+      "explanation": "С you используется do. Первый do — вспомогательный, второй do — смысловой глагол «делать»: What do you do in the evening? — Что ты делаешь вечером?"
+    },
+    {
+      "kind": "gap",
+      "id": "ex7",
+      "topic": "present_simple",
+      "instruction": "Вставь вспомогательный глагол в Present Simple.",
+      "prompt": "How often ___ you read English books?",
+      "answers": ["do"],
+      "explanation": "How often — «как часто». С you нужен вспомогательный глагол do: How often do you read English books?"
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "present_simple",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "He doesn't ___ TV in the morning.",
+      "options": ["watches", "watch", "watching"],
+      "answer": 1,
+      "explanation": "После doesn't смысловой глагол стоит в начальной форме, без -s и без -ing: He doesn't watch TV in the morning."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["doesn't", "My sister", "eat", "meat"],
+      "answers": ["My sister doesn't eat meat", "My sister does not eat meat"],
+      "explanation": "Подлежащее → doesn't → глагол без -s → остальное: My sister doesn't eat meat. — Моя сестра не ест мясо."
+    },
+    {
+      "kind": "translate",
+      "id": "ex10",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Ты играешь в футбол?",
+      "answers": ["Do you play football"],
+      "explanation": "Do you play football? Вопрос с do: do ставится перед подлежащим you, а play — без -s."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она не смотрит телевизор вечером.",
+      "answers": ["She doesn't watch TV in the evening", "She does not watch TV in the evening", "She doesn't watch television in the evening", "She does not watch television in the evening"],
+      "explanation": "She doesn't watch TV in the evening. С she используем doesn't, а глагол watch стоит без -s."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a1-u2-l6-listen1",
+      "audioText": "Where does your friend live?",
+      "options": ["Where does your friend work?", "What time does your friend get up?", "Where does your friend live?"],
+      "answer": 2,
+      "explanation": "Where does your friend live? — Где живёт твой друг? После does глагол live стоит без -s."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "present_simple",
+      "instruction": "Выбери правильный короткий ответ.",
+      "prompt": "— Does he play football? — Yes, he ___.",
+      "options": ["does", "do", "is"],
+      "answer": 0,
+      "explanation": "В кратком ответе повторяем вспомогательный глагол из вопроса: Does he...? — Yes, he does."
+    }
+  ],
+  "reading": {
+    "title": "Tom's Family",
+    "audio": "a1-u2-l6-reading",
+    "paragraphs": [
+      "Tom is a student. He lives in London. He gets up at seven and goes to school by bus.",
+      "His sister Anna is a doctor. She works in a big hospital. She doesn't watch TV in the morning.",
+      "His parents don't work on Sundays. They usually walk in the park. How often do they go to the cinema? Sometimes!"
+    ],
+    "glossary": [
+      { "en": "hospital", "ru": "больница" },
+      { "en": "parents", "ru": "родители" },
+      { "en": "walk", "ru": "гулять" },
+      { "en": "park", "ru": "парк" },
+      { "en": "cinema", "ru": "кинотеатр" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Where does Tom live?",
+        "options": ["In London", "In Paris", "In New York"],
+        "answer": 0,
+        "explanation": "В тексте: He lives in London."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What is Anna?",
+        "options": ["A student", "A teacher", "A doctor"],
+        "answer": 2,
+        "explanation": "В тексте: His sister Anna is a doctor."
+      },
+      {
+        "id": "rq3",
+        "prompt": "How often do Tom's parents go to the cinema?",
+        "options": ["Often", "Never", "Sometimes"],
+        "answer": 2,
+        "explanation": "В тексте: How often do they go to the cinema? — Sometimes!"
+      }
+    ]
+  }
+}

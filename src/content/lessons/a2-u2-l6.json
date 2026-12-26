@@ -1,0 +1,249 @@
+{
+  "id": "a2-u2-l6",
+  "level": "A2",
+  "unitId": "a2-u2",
+  "order": 2,
+  "title": "Степени сравнения: comparatives и superlatives",
+  "subtitle": "Сравниваем предметы и людей: bigger, more interesting, the best",
+  "description": "Учимся сравнивать предметы и людей с помощью сравнительной и превосходной степени прилагательных.",
+  "minutes": 13,
+  "goals": [
+    "Образовывать сравнительную степень коротких и длинных прилагательных (-er, more)",
+    "Образовывать превосходную степень (-est, the most) и запомнить исключения good, bad, far",
+    "Сравнивать с помощью than, as...as и not as...as",
+    "Не допускать типичных ошибок: more better, the most best"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Степени сравнения нужны, когда мы сравниваем предметы или людей. Сравнительная степень (comparative) говорит, что один предмет «больше», «лучше» или «интереснее» другого: This box is bigger than that one. Превосходная степень (superlative) показывает, что предмет самый-самый среди всех: This is the biggest box in the shop. У коротких прилагательных (один слог) добавляем -er и -est: small → smaller → the smallest. Важно помнить о правописании: если короткий слог заканчивается на одну согласную, а перед ней стоит одна гласная, согласная удваивается: big → bigger → the biggest, hot → hotter → the hottest. Если слово заканчивается на -y после согласной, -y меняется на -i: easy → easier → the easiest, heavy → heavier → the heaviest. Длинные и многие двусложные прилагательные (modern, beautiful, interesting) не меняются — перед ними ставим more и the most: modern → more modern → the most modern."
+    },
+    {
+      "type": "table",
+      "title": "Сравнительная и превосходная степень",
+      "columns": ["Прилагательное", "Сравнительная (er / more)", "Превосходная (est / the most)"],
+      "rows": [
+        ["small", "smaller", "the smallest"],
+        ["big", "bigger", "the biggest"],
+        ["easy", "easier", "the easiest"],
+        ["modern", "more modern", "the most modern"],
+        ["good / well", "better", "the best"],
+        ["bad", "worse", "the worst"],
+        ["far", "farther / further", "the farthest / the furthest"]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Обратите внимание на исключения: good (и well) → better → the best; bad → worse → the worst; far → farther / further → the farthest / the furthest. В превосходной степени всегда нужен артикль the: the best, the most beautiful. После сравнительной степени ставим than (чем): Moscow is bigger than Tula. Если предметы одинаковые по качеству, используем as + прилагательное в положительной степени + as: My room is as big as yours. — «Моя комната такая же большая, как твоя». Отрицание: not as ... as: This film is not as interesting as the book. — «Этот фильм не такой интересный, как книга». После превосходной степени ставим in (in the world, in the class, in our city) или of (of all, of the year, of my life): She is the best singer in our class. This is the hottest day of the year."
+    },
+    {
+      "type": "table",
+      "title": "Конструкции для сравнения",
+      "columns": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["A + -er / more ... + than + B", "A больше / лучше, чем B", "A car is faster than a bike."],
+        ["A + as + прилагательное + as + B", "A такой же ..., как B", "My flat is as big as yours."],
+        ["A + not as + прилагательное + as + B", "A не такой ..., как B", "The book is not as interesting as the film."],
+        ["A + the + -est / the most ... + in / of ...", "A самый-самый среди всех", "It is the best café in our city."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Нельзя говорить more better или more taller: слова better и taller уже являются сравнительной степенью. Правильно: better, taller. 2) Нельзя говорить the most best: правильно the best. 3) После сравнительной степени используем than, а не then: She is taller than me. 4) В конструкции равенства — as ... as, а не as ... than: He is as tall as his father. 5) Не забывайте артикль the с превосходной степенью: the biggest, the most interesting. 6) У прилагательных на -y после согласной: easy → easier, а не easyer."
+    }
+  ],
+  "examples": [
+    { "en": "My brother is taller than me.", "ru": "Мой брат выше меня.", "audio": "a2-u2-l6-ex1" },
+    { "en": "This bag is heavier than that one.", "ru": "Эта сумка тяжелее той.", "audio": "a2-u2-l6-ex2" },
+    { "en": "This is the most beautiful park in our city.", "ru": "Это самый красивый парк в нашем городе.", "audio": "a2-u2-l6-ex3" },
+    { "en": "She is the best singer in our class.", "ru": "Она лучшая певица в нашем классе.", "audio": "a2-u2-l6-ex4" },
+    { "en": "This film is worse than the book.", "ru": "Этот фильм хуже книги.", "audio": "a2-u2-l6-ex5" },
+    { "en": "My room is as big as yours.", "ru": "Моя комната такая же большая, как твоя.", "audio": "a2-u2-l6-ex6" },
+    { "en": "The new film is not as interesting as the old one.", "ru": "Новый фильм не такой интересный, как старый.", "audio": "a2-u2-l6-ex7" },
+    { "en": "This is the hottest day of the year.", "ru": "Это самый жаркий день в году.", "audio": "a2-u2-l6-ex8" }
+  ],
+  "vocab": [
+    { "id": "tall", "en": "tall", "ru": "высокий", "audio": "vocab-a2-u2-l6-tall" },
+    { "id": "heavy", "en": "heavy", "ru": "тяжёлый", "audio": "vocab-a2-u2-l6-heavy" },
+    { "id": "cheap", "en": "cheap", "ru": "дешёвый", "audio": "vocab-a2-u2-l6-cheap" },
+    { "id": "expensive", "en": "expensive", "ru": "дорогой", "audio": "vocab-a2-u2-l6-expensive" },
+    { "id": "easy", "en": "easy", "ru": "лёгкий, простой", "audio": "vocab-a2-u2-l6-easy" },
+    { "id": "difficult", "en": "difficult", "ru": "трудный", "audio": "vocab-a2-u2-l6-difficult" },
+    { "id": "strong", "en": "strong", "ru": "сильный", "audio": "vocab-a2-u2-l6-strong" },
+    { "id": "beautiful", "en": "beautiful", "ru": "красивый", "audio": "vocab-a2-u2-l6-beautiful" },
+    { "id": "interesting", "en": "interesting", "ru": "интересный", "audio": "vocab-a2-u2-l6-interesting" },
+    { "id": "modern", "en": "modern", "ru": "современный", "audio": "vocab-a2-u2-l6-modern" },
+    { "id": "better", "en": "better", "ru": "лучше", "audio": "vocab-a2-u2-l6-better" },
+    { "id": "worse", "en": "worse", "ru": "хуже", "audio": "vocab-a2-u2-l6-worse" },
+    { "id": "far", "en": "far", "ru": "далёкий; далеко", "audio": "vocab-a2-u2-l6-far" },
+    { "id": "than", "en": "than", "ru": "чем (при сравнении)", "audio": "vocab-a2-u2-l6-than" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "comparatives",
+      "instruction": "Выбери правильную форму прилагательного.",
+      "prompt": "This box is ___ than that one.",
+      "options": ["more heavy", "heavier", "heavy"],
+      "answer": 1,
+      "explanation": "Heavy заканчивается на -y после согласной, поэтому y → i и добавляем -er: heavy → heavier. More heavy — типичная ошибка."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "comparatives",
+      "instruction": "Вставь прилагательное в правильной форме.",
+      "prompt": "My sister is ___ than me. (tall)",
+      "answers": ["taller"],
+      "explanation": "Tall — короткое прилагательное, сравнительная степень с -er: taller. После сравнительной степени ставим than."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "comparatives",
+      "instruction": "Выбери правильную форму прилагательного.",
+      "prompt": "This is ___ building in our city.",
+      "options": ["the most tall", "taller", "the tallest"],
+      "answer": 2,
+      "explanation": "Превосходная степень короткого прилагательного tall: the tallest (с артиклем the, так как здание самое высокое в городе). Вариант the most tall неверен."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["is", "This", "than", "book", "interesting", "more", "that", "one"],
+      "answers": ["This book is more interesting than that one"],
+      "explanation": "Длинное прилагательное interesting образует сравнительную степень с помощью more: more interesting than. This book is more interesting than that one. — Эта книга интереснее той."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "comparatives",
+      "instruction": "Вставь прилагательное в правильной форме.",
+      "prompt": "It is ___ today than yesterday. (hot)",
+      "answers": ["hotter"],
+      "explanation": "Hot — короткое прилагательное с одной гласной перед согласной, поэтому согласная удваивается: hot → hotter. It is hotter today than yesterday."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "comparatives",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "My new phone is not as ___ as my old one.",
+      "options": ["good", "better", "best"],
+      "answer": 0,
+      "explanation": "В конструкции not as ... as между as стоит прилагательное в положительной (начальной) степени: not as good as — «не такой хороший, как»."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a2-u2-l6-listen1",
+      "audioText": "My room is bigger than my brother's room.",
+      "options": ["My room is smaller than my brother's room.", "My room is bigger than my sister's room.", "My room is bigger than my brother's room."],
+      "answer": 2,
+      "explanation": "Прозвучало: My room is bigger than my brother's room. — Моя комната больше комнаты моего брата. Big → bigger (согласная удваивается), в конце — my brother's room."
+    },
+    {
+      "kind": "gap",
+      "id": "ex8",
+      "topic": "comparatives",
+      "instruction": "Вставь прилагательное в правильной форме с нужным артиклем.",
+      "prompt": "This is ___ building in our city. (modern)",
+      "answers": ["the most modern"],
+      "explanation": "Modern — двусложное прилагательное, превосходная степень образуется с помощью the most: the most modern. This is the most modern building in our city."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["as", "is", "My", "as", "flat", "yours", "big"],
+      "answers": ["My flat is as big as yours"],
+      "explanation": "Равенство выражается конструкцией as + прилагательное + as: My flat is as big as yours. — Моя квартира такая же большая, как твоя."
+    },
+    {
+      "kind": "choice",
+      "id": "ex10",
+      "topic": "comparatives",
+      "instruction": "Выбери правильную форму прилагательного.",
+      "prompt": "The weather today is ___ than yesterday.",
+      "options": ["bad", "worst", "worse"],
+      "answer": 2,
+      "explanation": "Bad — исключение: сравнительная степень worse, превосходная — the worst. С than используем сравнительную степень: worse than yesterday."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Этот фильм хуже книги.",
+      "answers": ["This film is worse than the book", "This movie is worse than the book"],
+      "explanation": "Bad → worse (исключение), после сравнительной степени — than: This film is worse than the book."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она лучшая студентка в классе.",
+      "answers": ["She is the best student in the class", "She's the best student in the class", "She is the best student in her class", "She's the best student in her class"],
+      "explanation": "Good → best (исключение), в превосходной степени нужен артикль the, а с группой людей используем in: She is the best student in the class."
+    },
+    {
+      "kind": "gap",
+      "id": "ex13",
+      "topic": "comparatives",
+      "instruction": "Вставь прилагательное far в правильной форме.",
+      "prompt": "The station is ___ from the centre than the airport. (far)",
+      "answers": ["farther", "further"],
+      "explanation": "Far — исключение: farther / further (оба варианта верны в значении «дальше»). The station is farther (further) from the centre than the airport."
+    }
+  ],
+  "reading": {
+    "title": "A New Bike",
+    "audio": "a2-u2-l6-reading",
+    "paragraphs": [
+      "Tom has an old bike, but he wants a new one. Yesterday he and his dad went to the bike shop. There were two bikes: a red one and a blue one.",
+      "The red bike is faster than the blue one, but it is more expensive. The blue bike is cheaper and lighter. 'The blue bike is as good as the red one,' Tom's dad said.",
+      "Tom thought for a minute. 'You are right. The blue bike is better for me because I'm not as strong as the other boys.' He bought the blue bike and rode home happily."
+    ],
+    "glossary": [
+      { "en": "bike", "ru": "велосипед" },
+      { "en": "light", "ru": "лёгкий" },
+      { "en": "strong", "ru": "сильный" },
+      { "en": "ride (rode)", "ru": "кататься, ехать верхом (прош. вр. rode)" },
+      { "en": "happily", "ru": "радостно, счастливо" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Where did Tom and his dad go yesterday?",
+        "options": ["To the park", "To the bike shop", "To the cinema"],
+        "answer": 1,
+        "explanation": "В тексте: Yesterday he and his dad went to the bike shop."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Which bike is more expensive?",
+        "options": ["The red bike", "The blue bike", "They are the same price"],
+        "answer": 0,
+        "explanation": "В тексте: The red bike is faster than the blue one, but it is more expensive."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Why is the blue bike better for Tom?",
+        "options": ["It is faster than the red bike", "It is more expensive", "It is cheaper and Tom is not as strong as the other boys"],
+        "answer": 2,
+        "explanation": "В тексте: The blue bike is better for me because I'm not as strong as the other boys."
+      }
+    ]
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "id": "b2-u2-l5",
+  "level": "B2",
+  "unitId": "b2-u2",
+  "order": 1,
+  "title": "Пассив и каузатив",
+  "subtitle": "Страдательный залог во всех временах и конструкции have / get something done",
+  "description": "На уроке повторяем пассив во всех основных временах, разбираем безличные конструкции It is said that... / He is said to have..., пассивный герундий и каузатив have / get something done, а также учимся не путать «мне подстригли» и «я подстригся сам».",
+  "minutes": 16,
+  "goals": [
+    "Строить пассив во всех основных временах, с модальными глаголами, герундием и перфектным инфинитивом",
+    "Использовать безличные конструкции It is said that... и He is said to have...",
+    "Правильно употреблять каузатив have / get something done и обороты have somebody do / get somebody to do",
+    "Избегать типичных ошибок вроде I had cut my hair вместо I had my hair cut"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Пассивный залог (passive voice) нужен, когда в центре внимания действие или его результат, а не исполнитель. Формула пассива универсальна: be в нужном времени + V3 (причастие прошедшего времени). Время меняется только у глагола be, а V3 остаётся неизменным: The letter is written every day. The letter was written yesterday. The letter has been written. The letter will be written tomorrow. Исполнителя действия вводят предлогом by (The novel was written by Orwell), а инструмент — предлогом with (The lock was opened with a knife). Если исполнитель неизвестен, неважен или очевиден из контекста, его не называют: My bike was stolen yesterday."
+    },
+    {
+      "type": "table",
+      "title": "Пассив во всех основных временах и конструкциях",
+      "columns": ["Время / конструкция", "Актив", "Пассив"],
+      "rows": [
+        ["Present Simple", "They clean the office every evening.", "The office is cleaned every evening."],
+        ["Past Simple", "They built the bridge in 1890.", "The bridge was built in 1890."],
+        ["Present Perfect", "They have already sent the report.", "The report has already been sent."],
+        ["Past Perfect", "They had sold all the tickets before we arrived.", "All the tickets had been sold before we arrived."],
+        ["Future Simple", "They will sign the contract tomorrow.", "The contract will be signed tomorrow."],
+        ["Модальные глаголы", "You must pay the bill today.", "The bill must be paid today."],
+        ["Пассивный герундий и инфинитив", "I hate it when people interrupt me. / It seems that they have forgotten him.", "I hate being interrupted. / He seems to have been forgotten."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "С глаголами say, believe, know, think, report, expect, consider, suppose пассив часто используется в двух безличных моделях. Первая: It is said that + предложение — It is said that he lives abroad. Вторая, более формальная: подлежащее + is said to + инфинитив — He is said to live abroad. Форма инфинитива зависит от времени: если действие происходит одновременно с моментом речи, берём простой инфинитив (He is said to be rich — говорят, он богат); если действие было раньше — перфектный инфинитив to have + V3 (He is said to have left the country — говорят, он уехал из страны); если действие было пассивным — to have been + V3 (The painting is believed to have been stolen — считают, что картина была украдена). Пассивный герундий being + V3 встречается после предлогов и глаголов hate, mind, remember, deny: She hates being told what to do. He remembers being taken to the zoo as a child. Он также возможен в перфектной форме having been + V3: He denied having been informed about the changes."
+    },
+    {
+      "type": "table",
+      "title": "Каузатив: действие выполняет кто-то другой",
+      "columns": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["have + something + V3", "услуга, которую за нас выполняет кто-то другой (чуть формальнее)", "I had my hair cut yesterday. — Вчера меня подстригли."],
+        ["get + something + V3", "то же самое, разговорнее; часто подчёркивает, что мы договорились, приложили усилия", "We got the roof repaired before winter. — Нам починили крышу до зимы."],
+        ["have + somebody + глагол без to", "попросить, поручить кому-то (кто делает это по работе или в силу обязанности)", "I had the plumber fix the tap. — Я вызвал сантехника, и он починил кран."],
+        ["get + somebody + to + глагол", "уговорить, добиться, чтобы кто-то что-то сделал (часто с усилием)", "I got my brother to help me. — Я уговорил брата помочь."],
+        ["have / get + something + V3 (неприятность)", "что-то случилось с нами, часто плохое", "He had his bike stolen. — У него украли велосипед."],
+        ["do something yourself", "сделать самому, без чужой помощи", "I painted the house myself. — Я сам покрасил дом."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки и нюансы",
+      "ru": "1) I had cut my hair ✗ — это значит «я сам себя подстриг». «Меня подстригли» — I had my hair cut ✓: между have и V3 обязательно стоит дополнение (my hair, the roof, the car). 2) I had the plumber to fix it ✗ → I had the plumber fix it ✓ (без to), но I got the plumber to fix it ✓ (с to). Make тоже требует голого инфинитива: She made me wait. 3) I got my car repair ✗ → I got my car repaired ✓: после get в каузативе нужен V3, а не инфинитив. 4) Have звучит немного формальнее, get — разговорнее; в значении «потерпеть неприятность» чаще говорят get/had something stolen. 5) Если вы делаете что-то сами, каузатив не нужен: I repaired the bike myself (не I had my bike repaired, если вы чинили её сами). 6) В вопросах и отрицаниях с have/get используется do: Did you have your hair cut? I didn't get the window fixed. 7) В пассиве не забывайте про be: The report has sent ✗ → The report has been sent ✓. 8) He is said to left ✗ → He is said to have left ✓: после to нужен инфинитив, а для прошлого — to have + V3."
+    }
+  ],
+  "examples": [
+    { "en": "The bridge was built in 1890.", "ru": "Мост был построен в 1890 году.", "audio": "b2-u2-l5-ex1" },
+    { "en": "The report has already been sent to the client.", "ru": "Отчёт уже отправлен клиенту.", "audio": "b2-u2-l5-ex2" },
+    { "en": "The new law will be signed tomorrow.", "ru": "Новый закон будет подписан завтра.", "audio": "b2-u2-l5-ex3" },
+    { "en": "He is said to have left the country.", "ru": "Говорят, что он уехал из страны.", "audio": "b2-u2-l5-ex4" },
+    { "en": "She hates being told what to do.", "ru": "Она ненавидит, когда ей указывают, что делать.", "audio": "b2-u2-l5-ex5" },
+    { "en": "I had my hair cut at that little salon near the station.", "ru": "Я подстригся в той маленькой парикмахерской у вокзала.", "audio": "b2-u2-l5-ex6" },
+    { "en": "We got the roof repaired before winter.", "ru": "Нам починили крышу до зимы.", "audio": "b2-u2-l5-ex7" },
+    { "en": "I got the plumber to fix the leak.", "ru": "Я уговорил сантехника починить течь.", "audio": "b2-u2-l5-ex8" }
+  ],
+  "vocab": [
+    { "id": "it_is_said_that", "en": "it is said that", "ru": "говорят, что", "audio": "vocab-b2-u2-l5-it_is_said_that" },
+    { "id": "be_believed_to", "en": "be believed to", "ru": "считаться, как считается", "audio": "vocab-b2-u2-l5-be_believed_to" },
+    { "id": "be_expected_to", "en": "be expected to", "ru": "ожидается, что; как ожидается", "audio": "vocab-b2-u2-l5-be_expected_to" },
+    { "id": "have_something_done", "en": "have something done", "ru": "сделать что-либо чужими руками (have + дополнение + V3)", "audio": "vocab-b2-u2-l5-have_something_done" },
+    { "id": "get_something_done", "en": "get something done", "ru": "сделать что-либо чужими руками (разговорный вариант)", "audio": "vocab-b2-u2-l5-get_something_done" },
+    { "id": "have_somebody_do", "en": "have somebody do", "ru": "попросить или поручить кому-то что-то сделать", "audio": "vocab-b2-u2-l5-have_somebody_do" },
+    { "id": "get_somebody_to_do", "en": "get somebody to do", "ru": "уговорить, добиться, чтобы кто-то сделал", "audio": "vocab-b2-u2-l5-get_somebody_to_do" },
+    { "id": "have_something_stolen", "en": "have something stolen", "ru": "лишиться чего-либо (у кого-то что-то украли)", "audio": "vocab-b2-u2-l5-have_something_stolen" },
+    { "id": "plumber", "en": "plumber", "ru": "сантехник", "audio": "vocab-b2-u2-l5-plumber" },
+    { "id": "mechanic", "en": "mechanic", "ru": "автомеханик", "audio": "vocab-b2-u2-l5-mechanic" },
+    { "id": "hairdresser", "en": "hairdresser", "ru": "парикмахер", "audio": "vocab-b2-u2-l5-hairdresser" },
+    { "id": "repair", "en": "repair", "ru": "ремонтировать; ремонт", "audio": "vocab-b2-u2-l5-repair" },
+    { "id": "deliver", "en": "deliver", "ru": "доставлять", "audio": "vocab-b2-u2-l5-deliver" },
+    { "id": "renovate", "en": "renovate", "ru": "ремонтировать, обновлять (помещение)", "audio": "vocab-b2-u2-l5-renovate" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "passive_advanced",
+      "instruction": "Выбери правильный вариант (пассив в Future Simple).",
+      "prompt": "The new hospital ___ by the mayor next month.",
+      "options": ["will open", "will be opened", "is opened"],
+      "answer": 1,
+      "explanation": "Действие произойдёт в будущем, а исполнитель указан (by the mayor), значит нужен Future Simple Passive: will be + V3 → will be opened. Вариант will open — актив, а is opened — настоящее время."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "passive_advanced",
+      "instruction": "Вставь пропущенное слово (вспомогательный глагол в нужной форме).",
+      "prompt": "The report ___ already been sent to the client.",
+      "answers": ["has"],
+      "explanation": "Перед нами Present Perfect Passive: has/have + been + V3. Подлежащее The report — единственное число, поэтому has: The report has already been sent to the client."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "passive_advanced",
+      "instruction": "Выбери правильную форму инфинитива.",
+      "prompt": "He is believed ___ the country last week.",
+      "options": ["to leave", "to be leaving", "to have left"],
+      "answer": 2,
+      "explanation": "Конструкция he is believed to... требует инфинитива. Действие (уехал) произошло раньше момента речи, а last week это подчёркивает, поэтому нужен перфектный инфинитив to have + V3: He is believed to have left the country. — Считается, что он уехал из страны."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "passive_advanced",
+      "instruction": "Вставь пропущенное слово (пассив с модальным глаголом).",
+      "prompt": "This form must ___ signed by both parents.",
+      "answers": ["be"],
+      "explanation": "После модального глагола пассив строится по схеме must + be + V3: This form must be signed by both parents. — Эта форма должна быть подписана обоими родителями."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "passive_advanced",
+      "instruction": "Выбери правильный вариант (пассив в Past Perfect).",
+      "prompt": "When we arrived at the box office, all the tickets ___.",
+      "options": ["had already been sold", "have already been sold", "were already selling"],
+      "answer": 0,
+      "explanation": "Билеты были проданы раньше, чем мы пришли, то есть действие предшествует другому действию в прошлом. Это Past Perfect Passive: had been + V3 → had already been sold. Have already been sold — Present Perfect, не подходит к прошедшему контексту; were selling — актив."
+    },
+    {
+      "kind": "gap",
+      "id": "ex6",
+      "topic": "passive_advanced",
+      "instruction": "Вставь пропущенное слово (пассивный герундий).",
+      "prompt": "She hates ___ told what to do.",
+      "answers": ["being"],
+      "explanation": "После hate в значении «не нравится, когда с ней делают что-то» нужен пассивный герундий being + V3: She hates being told what to do. — Она ненавидит, когда ей указывают, что делать."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "passive_advanced",
+      "instruction": "Выбери правильный вариант (have somebody do).",
+      "prompt": "We had the mechanic ___ the brakes before the long trip.",
+      "options": ["to check", "check", "checked"],
+      "answer": 1,
+      "explanation": "Конструкция have somebody do something использует голый инфинитив без to: We had the mechanic check the brakes. — Мы попросили механика проверить тормоза. Частица to появилась бы только с get: We got the mechanic to check the brakes."
+    },
+    {
+      "kind": "gap",
+      "id": "ex8",
+      "topic": "passive_advanced",
+      "instruction": "Вставь пропущенное слово (каузатив get something done).",
+      "prompt": "We got the roof ___ before winter.",
+      "answers": ["repaired"],
+      "explanation": "Конструкция get something done: get + дополнение + V3. Крышу чинили не мы сами, значит нужен V3 repaired: We got the roof repaired before winter. — Нам починили крышу до зимы."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["built", "The", "in", "was", "bridge", "1890"],
+      "answers": ["The bridge was built in 1890"],
+      "explanation": "Порядок слов в пассиве: подлежащее → be в нужном времени → V3 → остальное. The bridge was built in 1890. — Мост был построен в 1890 году."
+    },
+    {
+      "kind": "translate",
+      "id": "ex10",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя конструкцию he is said to... или it is said that...",
+      "promptRu": "Говорят, что он уехал из страны.",
+      "answers": ["He is said to have left the country", "It is said that he has left the country", "It is said that he left the country"],
+      "explanation": "Здесь две нормативные конструкции: личная He is said to have left the country (действие раньше момента речи → перфектный инфинитив to have + V3) и безличная It is said that he has left / left the country."
+    },
+    {
+      "kind": "order",
+      "id": "ex11",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["to", "I", "the", "plumber", "got", "fix", "it"],
+      "answers": ["I got the plumber to fix it"],
+      "explanation": "Конструкция get somebody to do something требует частицы to: I got the plumber to fix it. — Я уговорил сантехника починить это. С глаголом have было бы без to: I had the plumber fix it."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский (используй каузатив have или get).",
+      "promptRu": "Нам покрасили дом на прошлой неделе.",
+      "answers": ["We had our house painted last week", "We got our house painted last week", "We had the house painted last week", "We got the house painted last week"],
+      "explanation": "Дом красили не мы сами, значит нужен каузатив have/get + object + V3: We had our house painted last week. / We got our house painted last week. Нельзя сказать We painted our house, если красили не вы: это значило бы, что вы красили сами."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u2-l5-listen1",
+      "audioText": "She had her hair cut before the interview.",
+      "options": ["She cut her hair herself before the interview.", "She got her hair cut after the interview.", "She had her hair cut before the interview."],
+      "answer": 2,
+      "explanation": "She had her hair cut = её подстригли (в парикмахерской), а не она сама. В первом варианте She cut her hair herself — «сама», во втором after — «после» собеседования, а в записи before — «до»."
+    }
+  ],
+  "reading": {
+    "title": "A lesson in letting go",
+    "audio": "b2-u2-l5-reading",
+    "paragraphs": [
+      "For years I insisted on doing everything myself. I painted the walls, fixed the shelves and even repaired the car, although I had no idea what I was doing. Friends said the house would never be finished, and they were right.",
+      "Then last spring the roof started leaking. It could not be ignored any longer, so I had it repaired by a local company. While the workers were on the roof, I realised that most of the previous jobs had been done badly by me.",
+      "Now I get things done by people who actually know how. My hair is cut by a professional, the garden is looked after by my neighbour, and I have my brother do the heavy lifting. The house is finally being finished — and I am said to be much easier to live with."
+    ],
+    "glossary": [
+      { "en": "leak", "ru": "протекать, давать течь" },
+      { "en": "insist on", "ru": "настаивать на" },
+      { "en": "ignore", "ru": "игнорировать, не обращать внимания" },
+      { "en": "heavy lifting", "ru": "тяжёлая физическая работа" },
+      { "en": "look after", "ru": "присматривать, ухаживать" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Why did the author do all the repairs herself for years?",
+        "options": ["She enjoyed paying professionals.", "She could not afford any tools.", "She believed she had to do everything on her own."],
+        "answer": 2,
+        "explanation": "В тексте: For years I insisted on doing everything myself. — «Годами я настаивала на том, чтобы всё делать сама»."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What does the author mean by «I had it repaired by a local company»?",
+        "options": ["A local company repaired the roof for her.", "She repaired the roof herself for a local company.", "She asked a local company to sell the roof."],
+        "answer": 0,
+        "explanation": "Конструкция have something done значит, что работу выполнил кто-то другой: местная компания починила крышу для неё."
+      },
+      {
+        "id": "rq3",
+        "prompt": "How has the author's attitude changed?",
+        "options": ["She has stopped caring about the house.", "She now lets other people do the jobs she cannot do well.", "She has become much harder to live with."],
+        "answer": 1,
+        "explanation": "В тексте: Now I get things done by people who actually know how. И она «сама стала легче в общении» (much easier to live with), а не тяжелее."
+      }
+    ]
+  }
+}

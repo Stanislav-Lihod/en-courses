@@ -1,0 +1,241 @@
+{
+  "id": "b1-u2-l6",
+  "level": "B1",
+  "unitId": "b1-u2",
+  "order": 2,
+  "title": "Passive Voice во всех временах",
+  "subtitle": "Страдательный залог: be + V3, когда действие важнее исполнителя",
+  "description": "Разбираем, как образуется пассив в Present Simple, Past Simple, Present Perfect, Future Simple и с модальными глаголами, а также когда он звучит естественнее активного.",
+  "minutes": 15,
+  "goals": [
+    "Понимать, зачем нужен пассив и как он строится: be + V3",
+    "Образовывать Passive Voice в Present Simple, Past Simple, Present Perfect, Future Simple и с модальными глаголами",
+    "Строить отрицания, вопросы и пассив с двумя дополнениями",
+    "Выбирать между активом и пассивом и не делать пассив от непереходных глаголов"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "В активном залоге подлежащее само выполняет действие: The builders built the house. — Строители построили дом. В страдательном (пассивном) залоге действие происходит с подлежащим: The house was built. — Дом был построен. Пассив образуется по формуле be + V3 (третья форма глагола, Past Participle): be показывает время, число и лицо, а V3 передаёт само действие. Исполнителя действия вводим с помощью by: The book was written by a famous writer. Если исполнитель неизвестен, неважен или очевиден, его опускают: The hospital was opened last year."
+    },
+    {
+      "type": "table",
+      "title": "Passive Voice: формы во временах",
+      "columns": ["Время", "Форма", "Пример"],
+      "rows": [
+        ["Present Simple", "is / are + V3", "English is spoken in many countries."],
+        ["Past Simple", "was / were + V3", "This bridge was built in 1990."],
+        ["Present Perfect", "has / have been + V3", "The letter has already been sent."],
+        ["Future Simple", "will be + V3", "The results will be announced tomorrow."],
+        ["Модальные глаголы", "can / must + be + V3", "The rules must be followed."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Отрицание в пассиве строим с помощью not после первой части глагольной формы (be, have / has или will): The room is not cleaned. — Комнату не убирают. The letter has not been sent. — Письмо не отправлено. The results will not be announced. — Результаты не объявят. В вопросе be, have / has или will выносим перед подлежащим: Was this bridge built in 1990? Has the letter been sent? Will the results be announced? С модальными глаголами порядок такой: модальный + be + V3; отрицание — can't be seen, mustn't be done; вопрос — Can it be seen from here? Некоторые глаголы (give, offer, send, show, tell, pay) принимают два дополнения, поэтому пассив возможен двумя способами: Somebody gave him a prize. → He was given a prize. (чаще, если речь о человеке) или A prize was given to him. Обрати внимание на предлог to перед тем, что было прямым дополнением."
+    },
+    {
+      "type": "text",
+      "ru": "Пассив звучит естественно и предпочтителен, когда: 1) исполнитель неизвестен: My bike was stolen last night. — Вчера вечером у меня украли велосипед; 2) исполнитель неважен, а важен результат: The road will be repaired next week. — Дорогу отремонтируют на следующей неделе; 3) речь идёт о правилах, процессах или общеизвестных фактах: Butter is made from milk. English is spoken in many countries. 4) мы пишем новости или официальные объявления: A new hospital will be opened next month. Если же исполнитель важен, лучше актив: Shakespeare wrote Hamlet. — Шекспир написал «Гамлета»."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Не забывай be: ✗ The house built in 1990. ✓ The house was built in 1990. В Present Perfect и с модальными глаголами be тоже обязательно: has been done, must be done. 2) Нельзя образовать пассив от непереходных глаголов (happen, arrive, sleep, go, come): у них нет прямого дополнения. ✗ The accident was happened. ✓ The accident happened. 3) В пассиве используется третья форма глагола, а не вторая: ✗ The book was wrote. ✓ The book was written. 4) Present Perfect Passive: has / have + been + V3: The letter has been sent (не ✗ The letter has sent). 5) В вопросе с модальным глаголом модальный глагол стоит перед be: Can this dish be cooked in ten minutes?"
+    }
+  ],
+  "examples": [
+    { "en": "English is spoken in many countries.", "ru": "На английском говорят во многих странах.", "audio": "b1-u2-l6-ex1" },
+    { "en": "This bridge was built in 1990.", "ru": "Этот мост был построен в 1990 году.", "audio": "b1-u2-l6-ex2" },
+    { "en": "The letter has already been sent.", "ru": "Письмо уже отправлено.", "audio": "b1-u2-l6-ex3" },
+    { "en": "The results will be announced tomorrow.", "ru": "Результаты объявят завтра.", "audio": "b1-u2-l6-ex4" },
+    { "en": "The rules must be followed.", "ru": "Правила должны соблюдаться.", "audio": "b1-u2-l6-ex5" },
+    { "en": "Can this dish be cooked in ten minutes?", "ru": "Это блюдо можно приготовить за десять минут?", "audio": "b1-u2-l6-ex6" },
+    { "en": "He was given a prize.", "ru": "Ему вручили приз.", "audio": "b1-u2-l6-ex7" },
+    { "en": "My bike was stolen last night.", "ru": "Вчера вечером у меня украли велосипед.", "audio": "b1-u2-l6-ex8" }
+  ],
+  "vocab": [
+    { "id": "build", "en": "build", "ru": "строить", "audio": "vocab-b1-u2-l6-build" },
+    { "id": "bridge", "en": "bridge", "ru": "мост", "audio": "vocab-b1-u2-l6-bridge" },
+    { "id": "speak", "en": "speak", "ru": "говорить (на языке)", "audio": "vocab-b1-u2-l6-speak" },
+    { "id": "send", "en": "send", "ru": "отправлять", "audio": "vocab-b1-u2-l6-send" },
+    { "id": "letter", "en": "letter", "ru": "письмо", "audio": "vocab-b1-u2-l6-letter" },
+    { "id": "announce", "en": "announce", "ru": "объявлять", "audio": "vocab-b1-u2-l6-announce" },
+    { "id": "result", "en": "result", "ru": "результат", "audio": "vocab-b1-u2-l6-result" },
+    { "id": "rule", "en": "rule", "ru": "правило", "audio": "vocab-b1-u2-l6-rule" },
+    { "id": "follow", "en": "follow", "ru": "следовать, соблюдать", "audio": "vocab-b1-u2-l6-follow" },
+    { "id": "cook", "en": "cook", "ru": "готовить (еду)", "audio": "vocab-b1-u2-l6-cook" },
+    { "id": "prize", "en": "prize", "ru": "приз", "audio": "vocab-b1-u2-l6-prize" },
+    { "id": "steal", "en": "steal", "ru": "воровать, красть", "audio": "vocab-b1-u2-l6-steal" },
+    { "id": "by", "en": "by", "ru": "указывает на исполнителя действия: кем-то, чем-то", "audio": "vocab-b1-u2-l6-by" },
+    { "id": "last_night", "en": "last night", "ru": "вчера вечером", "audio": "vocab-b1-u2-l6-last_night" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "passive",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "This bridge ___ in 1990.",
+      "options": ["built", "is built", "was built"],
+      "answer": 2,
+      "explanation": "Мост построили в 1990 году — Past Simple Passive: was built. Is built — Present Simple Passive (не подходит к 1990), а built без be — активный глагол в Past Simple."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "passive",
+      "instruction": "Вставь форму глагола be в Present Simple.",
+      "prompt": "English ___ spoken in many countries.",
+      "answers": ["is"],
+      "explanation": "Present Simple Passive: is + V3 spoken. English — единственное число, поэтому is: English is spoken in many countries."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "passive",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "The letter has already ___ sent.",
+      "options": ["been", "be", "was"],
+      "answer": 0,
+      "explanation": "Present Perfect Passive: has + been + V3 (sent). Слово already ставится между has и been: has already been sent."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["announced", "will", "The", "tomorrow", "be", "results"],
+      "answers": ["The results will be announced tomorrow", "Tomorrow the results will be announced"],
+      "explanation": "Future Simple Passive: will + be + V3. Получаем: The results will be announced tomorrow. — Результаты объявят завтра."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "passive",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "The rules must ___ followed.",
+      "answers": ["be"],
+      "explanation": "С модальным глаголом пассив строится по схеме must + be + V3: The rules must be followed. — Правила должны соблюдаться."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "passive",
+      "instruction": "Выбери грамматически правильное предложение.",
+      "prompt": "Which sentence is correct?",
+      "options": ["The accident was happened last night.", "The accident happened last night.", "The accident was happen last night."],
+      "answer": 1,
+      "explanation": "Happen — непереходный глагол, у него нет прямого дополнения, поэтому пассив с ним невозможен. Правильно только в активном залоге: The accident happened last night."
+    },
+    {
+      "kind": "translate",
+      "id": "ex7",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Этот мост был построен в 1990 году.",
+      "answers": ["This bridge was built in 1990"],
+      "explanation": "Past Simple Passive: was + V3 built. Этот мост был построен в 1990 году. → This bridge was built in 1990."
+    },
+    {
+      "kind": "gap",
+      "id": "ex8",
+      "topic": "passive",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "The letter ___ not been sent yet.",
+      "answers": ["has"],
+      "explanation": "Present Perfect Passive: has / have + not + been + V3. Подлежащее the letter (it) требует has: The letter has not been sent yet."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["given", "a", "was", "prize", "He"],
+      "answers": ["He was given a prize"],
+      "explanation": "Пассив с двумя дополнениями: человек может стать подлежащим. He was given a prize. — Ему вручили приз. Тот же смысл: A prize was given to him."
+    },
+    {
+      "kind": "choice",
+      "id": "ex10",
+      "topic": "passive",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "___ this dish be cooked in ten minutes?",
+      "options": ["Does", "Is", "Can"],
+      "answer": 2,
+      "explanation": "Это вопрос в пассиве с модальным глаголом can: Can + подлежащее + be + V3? Can this dish be cooked in ten minutes? — Это блюдо можно приготовить за десять минут? Варианты Does и Is не сочетаются с формой be cooked."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Письмо уже отправлено.",
+      "answers": ["The letter has already been sent", "The letter has been sent already"],
+      "explanation": "Present Perfect Passive: has + already + been + V3 sent. Письмо уже отправлено. → The letter has already been sent."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u2-l6-listen1",
+      "audioText": "The results will be announced tomorrow.",
+      "options": ["The results were announced yesterday.", "The results are announced tomorrow.", "The results will be announced tomorrow."],
+      "answer": 2,
+      "explanation": "Ты услышал: The results will be announced tomorrow. — Результаты объявят завтра. Это Future Simple Passive: will be + V3. В остальных вариантах другое время и другое значение."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "passive",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "The book ___ by a famous writer.",
+      "options": ["was wrote", "was written", "wrote"],
+      "answer": 1,
+      "explanation": "Past Simple Passive: was + V3. Третья форма от write — written, а не wrote: The book was written by a famous writer. Исполнитель вводится с помощью by."
+    }
+  ],
+  "reading": {
+    "title": "A New Library",
+    "audio": "b1-u2-l6-reading",
+    "paragraphs": [
+      "Our town has a new library now. The old building was closed last year because it was too small. The new library was built in just ten months, and it was opened by the mayor last Friday.",
+      "Many things have been done inside. The walls have been painted, and new computers have been installed. Visitors can use them for free, and books can be borrowed for two weeks. There is also a small café where visitors can relax.",
+      "On the first day, the library was visited by more than five hundred people. 'I am sure this place will be loved by everyone,' the mayor said."
+    ],
+    "glossary": [
+      { "en": "mayor", "ru": "мэр" },
+      { "en": "borrow", "ru": "брать на время (в библиотеке)" },
+      { "en": "visitor", "ru": "посетитель" },
+      { "en": "install", "ru": "устанавливать" },
+      { "en": "paint", "ru": "красить" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Why was the old library closed?",
+        "options": ["Because the building was too small.", "Because nobody visited it.", "Because it was too old."],
+        "answer": 0,
+        "explanation": "В тексте: The old building was closed last year because it was too small."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What can visitors do with the new computers?",
+        "options": ["They can buy them.", "They can use them for free.", "They must pay for an hour."],
+        "answer": 1,
+        "explanation": "В тексте: Visitors can use them for free."
+      },
+      {
+        "id": "rq3",
+        "prompt": "How long can books be borrowed?",
+        "options": ["For one week", "For ten months", "For two weeks"],
+        "answer": 2,
+        "explanation": "В тексте: ...books can be borrowed for two weeks."
+      }
+    ]
+  }
+}

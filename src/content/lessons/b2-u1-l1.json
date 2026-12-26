@@ -1,0 +1,281 @@
+{
+  "id": "b2-u1-l1",
+  "level": "B2",
+  "unitId": "b2-u1",
+  "order": 1,
+  "title": "Past Perfect и Past Perfect Continuous",
+  "subtitle": "Что случилось раньше другого в прошлом и как долго это длилось",
+  "description": "Разбираем Past Perfect (had + V3) и Past Perfect Continuous (had been + -ing): как показать, что одно действие произошло раньше другого в прошлом, как отличить завершённый результат от процесса и почему глаголы состояния не употребляются в Continuous.",
+  "minutes": 16,
+  "goals": [
+    "Строить Past Perfect (had + V3) и Past Perfect Continuous (had been + -ing)",
+    "Показывать, что одно действие в прошлом произошло раньше другого: by the time, before, when, already",
+    "Различать завершённый результат (had painted) и процесс до момента в прошлом (had been painting)",
+    "Не ставить глаголы состояния в Continuous и избегать типичных ошибок"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Past Perfect образуется с помощью had + третья форма глагола (V3): had finished, had gone, had seen. Он нужен, когда к определённому моменту в прошлом одно действие уже завершилось или произошло раньше другого прошлого действия. Сравните: When she arrived, we started dinner — она пришла, и мы сели ужинать (последовательность). When she arrived, we had already started dinner — она пришла, а мы уже начали ужинать (ужин начался раньше). Частые сигналы: by the time, before, already, never ... before, by 8 o'clock, by then. Если же в предложении есть точное время в прошлом (yesterday, last week, in 2020), Past Perfect обычно не нужен: I saw him yesterday."
+    },
+    {
+      "type": "table",
+      "title": "Четыре прошедших времени: что выбрать",
+      "columns": ["Время", "Схема", "Когда используем"],
+      "rows": [
+        ["Past Perfect", "had + V3 (had left, had seen)", "Действие завершилось раньше другого момента или действия в прошлом: The film had already started when we arrived."],
+        ["Past Perfect Continuous", "had been + V-ing (had been waiting)", "Процесс длился до определённого момента в прошлом: She had been waiting for an hour when the bus finally came."],
+        ["Past Simple", "V2 (left, saw)", "Последовательные действия в прошлом или действие с точным указанием времени: We arrived, bought tickets and found our seats. I saw him yesterday."],
+        ["Past Continuous", "was / were + V-ing", "Процесс в конкретный момент в прошлом: At 8 p.m. I was still working."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Past Perfect Continuous (had been + -ing) показывает, как долго длилось действие до определённого момента в прошлом, и часто объясняет видимый результат: She was out of breath because she had been running. В отличие от Past Perfect, он говорит о процессе, а не о завершённом результате. Сравните: She had painted the whole room by noon — комната готова, результат налицо. She had been painting the room all morning — она занималась покраской всё утро, важен процесс, и работа могла быть ещё не закончена (руки в краске). Если назван выполненный объём или итог, обычно нужен Past Perfect: I had read three chapters by midnight. Глаголы состояния (know, be, have в значении «иметь», like, believe, belong) в Continuous не употребляются: I had known him for years (не had been knowing)."
+    },
+    {
+      "type": "table",
+      "title": "Маркеры и контекст",
+      "columns": ["Маркер", "Что показывает", "Пример"],
+      "rows": [
+        ["by the time + Past Simple", "к моменту, когда случилось второе действие", "By the time we got to the station, the train had already left."],
+        ["before + Past Simple", "одно действие произошло раньше другого", "He had sent the email before he left the office."],
+        ["already / just / never ... before", "результат уже был к моменту в прошлом", "When I got home, they had already finished dinner."],
+        ["for / since / all day + had been + -ing", "как долго длился процесс до момента в прошлом", "They had been dating for two years before they got married."],
+        ["It was the first time ...", "первый опыт к тому моменту", "It was the first time he had had to work late."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) had + V2: had saw, had went → had seen, had gone (нужна третья форма). 2) Не используйте Past Perfect, если есть точное время в прошлом: I had seen him yesterday → I saw him yesterday. Past Perfect нужен, когда есть «точка отсчёта» в прошлом: When I saw him, I realised I had met him before. 3) Глаголы состояния не ставятся в Continuous: I had known her for years, а не had been knowing. 4) Отрицание ставится после had: had not painted / hadn't painted (не had painted not). 5) В вопросе had выходит перед подлежащим: Had you finished the report before the meeting? 6) Сочетание had had выглядит странно, но оно правильное: I had had breakfast before I left — я позавтракал перед уходом (первое had — вспомогательный, второе — V3 от have)."
+    }
+  ],
+  "examples": [
+    { "en": "By the time we reached the station, the train had already left.", "ru": "К тому времени, как мы добрались до вокзала, поезд уже ушёл.", "audio": "b2-u1-l1-ex1" },
+    { "en": "She was out of breath because she had been running for twenty minutes.", "ru": "Она задыхалась, потому что бежала двадцать минут.", "audio": "b2-u1-l1-ex2" },
+    { "en": "I had never seen such a beautiful sunset before that evening.", "ru": "Я никогда раньше не видел такого красивого заката до того вечера.", "audio": "b2-u1-l1-ex3" },
+    { "en": "When I got home, my flatmates had already cooked dinner.", "ru": "Когда я пришёл домой, соседи по квартире уже приготовили ужин.", "audio": "b2-u1-l1-ex4" },
+    { "en": "He had been working at the company for five years before he was promoted.", "ru": "Он проработал в компании пять лет, прежде чем его повысили.", "audio": "b2-u1-l1-ex5" },
+    { "en": "By the time the guests arrived, she had painted the whole living room.", "ru": "К приходу гостей она уже покрасила всю гостиную.", "audio": "b2-u1-l1-ex6" },
+    { "en": "They had been painting the living room all morning, so their hands were covered in paint.", "ru": "Они всё утро красили гостиную, поэтому руки были в краске.", "audio": "b2-u1-l1-ex7" },
+    { "en": "I had known her for years before we finally met in person.", "ru": "Я был знаком с ней много лет, прежде чем мы наконец встретились лично.", "audio": "b2-u1-l1-ex8" }
+  ],
+  "vocab": [
+    { "id": "by_the_time", "en": "by the time", "ru": "к тому времени как", "audio": "vocab-b2-u1-l1-by_the_time" },
+    { "id": "already", "en": "already", "ru": "уже", "audio": "vocab-b2-u1-l1-already" },
+    { "id": "out_of_breath", "en": "out of breath", "ru": "запыхавшийся, задыхающийся", "audio": "vocab-b2-u1-l1-out_of_breath" },
+    { "id": "exhausted", "en": "exhausted", "ru": "измотанный, совершенно без сил", "audio": "vocab-b2-u1-l1-exhausted" },
+    { "id": "realise", "en": "realise", "ru": "осознавать, понимать", "audio": "vocab-b2-u1-l1-realise" },
+    { "id": "reach", "en": "reach", "ru": "добираться до, достигать", "audio": "vocab-b2-u1-l1-reach" },
+    { "id": "in_person", "en": "in person", "ru": "лично, при встрече", "audio": "vocab-b2-u1-l1-in_person" },
+    { "id": "be_promoted", "en": "be promoted", "ru": "получить повышение", "audio": "vocab-b2-u1-l1-be_promoted" },
+    { "id": "delay", "en": "delay", "ru": "задерживать; задержка", "audio": "vocab-b2-u1-l1-delay" },
+    { "id": "ashamed", "en": "ashamed", "ru": "пристыженный, испытывающий стыд", "audio": "vocab-b2-u1-l1-ashamed" },
+    { "id": "forgive", "en": "forgive", "ru": "прощать", "audio": "vocab-b2-u1-l1-forgive" },
+    { "id": "silence", "en": "silence", "ru": "молчание, тишина", "audio": "vocab-b2-u1-l1-silence" },
+    { "id": "survive", "en": "survive", "ru": "выживать; сохраняться", "audio": "vocab-b2-u1-l1-survive" },
+    { "id": "get_off", "en": "get off", "ru": "выйти (из транспорта)", "audio": "vocab-b2-u1-l1-get_off" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "past_tenses",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "By the time we arrived at the theatre, the play ___.",
+      "options": ["has already started", "had already started", "had already been starting"],
+      "answer": 1,
+      "explanation": "Мы пришли в театр в прошлом (arrived), а пьеса началась ещё раньше. Действие, которое завершилось до другого момента в прошлом, передаёт Past Perfect: had already started. Present Perfect (has started) здесь невозможен, а had been starting не употребляется с коротким действием start."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "past_tenses",
+      "instruction": "Вставь пропущенную форму глагола.",
+      "prompt": "When I got to the office, I realised that I ___ my laptop at home. (leave)",
+      "answers": ["had left", "'d left"],
+      "explanation": "Я понял это в прошлом (realised), а ноутбук остался дома ещё раньше → Past Perfect: had left. Сокращённая форма: I'd left."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "past_tenses",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "She was exhausted because she ___ for the marathon since six o'clock.",
+      "options": ["had trained", "was training", "had been training"],
+      "answer": 2,
+      "explanation": "Since six o'clock и состояние exhausted показывают, как долго длился процесс до момента в прошлом. Для длительности нужен Past Perfect Continuous: had been training."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["She", "had", "already", "left", "before", "we", "arrived"],
+      "answers": ["She had already left before we arrived", "She'd already left before we arrived"],
+      "explanation": "Она ушла раньше, чем мы приехали: had already left (Past Perfect) + before we arrived (Past Simple). Порядок: подлежащее → had → already → V3 → before → придаточное."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "past_tenses",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "I ___ him for years before we finally met in person.",
+      "options": ["had been knowing", "had known", "was knowing"],
+      "answer": 1,
+      "explanation": "Know — глагол состояния, он не употребляется в Continuous. Поэтому только Past Perfect: had known. Слова for years указывают на длительность, но с глаголами состояния она передаётся через had + V3."
+    },
+    {
+      "kind": "gap",
+      "id": "ex6",
+      "topic": "past_tenses",
+      "instruction": "Вставь пропущенную форму глагола.",
+      "prompt": "When the doctor finally called my name, I ___ for over an hour. (wait)",
+      "answers": ["had been waiting", "'d been waiting"],
+      "explanation": "Ожидание длилось больше часа до момента в прошлом (called my name), важны процесс и его продолжительность → Past Perfect Continuous: had been waiting."
+    },
+    {
+      "kind": "translate",
+      "id": "ex7",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она задыхалась, потому что бежала двадцать минут.",
+      "answers": [
+        "She was out of breath because she had been running for twenty minutes",
+        "She was out of breath because she'd been running for twenty minutes"
+      ],
+      "explanation": "Видимый результат в прошлом (was out of breath) объясняется длительным процессом до этого момента → Past Perfect Continuous: She was out of breath because she had been running for twenty minutes."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "past_tenses",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "The walls looked fantastic. They ___ the whole house by Friday.",
+      "options": ["had been painting", "were painting", "had painted"],
+      "answer": 2,
+      "explanation": "Есть объём (the whole house) и срок (by Friday), а результат завершён — дом покрашен. Для завершённого результата нужен Past Perfect: had painted, а не Continuous."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "past_tenses",
+      "instruction": "Вставь пропущенную форму глагола.",
+      "prompt": "I realised I ___ such a beautiful sunset before. (never / see)",
+      "answers": ["had never seen", "'d never seen"],
+      "explanation": "Речь о том, что не случалось до определённого момента в прошлом (I realised) → Past Perfect с never: had never seen. Сокращённо: I'd never seen."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["She", "had", "been", "waiting", "for", "two", "hours"],
+      "answers": ["She had been waiting for two hours", "She'd been waiting for two hours"],
+      "explanation": "Длительность до момента в прошлом передаёт Past Perfect Continuous: had been + V-ing. She had been waiting for two hours. — Она ждала уже два часа."
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u1-l1-listen1",
+      "audioText": "By the time we reached the station, the train had already left.",
+      "options": [
+        "We reached the station before the train left.",
+        "By the time we reached the station, the train had already left.",
+        "The train left because we arrived late at the station."
+      ],
+      "answer": 1,
+      "explanation": "Правильный вариант: By the time we reached the station, the train had already left. — К тому времени, как мы добрались до вокзала, поезд уже ушёл. Первый вариант означает обратное (мы успели до отправления), третий неверно передаёт смысл и придумывает причину."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Он проработал в компании пять лет, прежде чем его повысили.",
+      "answers": [
+        "He had been working at the company for five years before he was promoted",
+        "He had been working for the company for five years before he was promoted",
+        "He'd been working at the company for five years before he was promoted",
+        "He'd been working for the company for five years before he was promoted",
+        "He had been working at the company for five years before he got promoted",
+        "He had been working for the company for five years before he got promoted",
+        "He'd been working at the company for five years before he got promoted",
+        "He'd been working for the company for five years before he got promoted",
+        "He had worked at the company for five years before he was promoted",
+        "He had worked for the company for five years before he was promoted",
+        "He had worked at the company for five years before he got promoted",
+        "He had worked for the company for five years before he got promoted",
+        "He'd worked at the company for five years before he was promoted",
+        "He'd worked for the company for five years before he was promoted",
+        "He'd worked at the company for five years before he got promoted",
+        "He'd worked for the company for five years before he got promoted"
+      ],
+      "explanation": "Длительный процесс (пять лет) до другого события в прошлом (его повысили) → Past Perfect Continuous: He had been working at the company for five years before he was promoted. Вариант с had worked тоже возможен, но меньше подчёркивает длительность процесса."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "vocabulary",
+      "instruction": "Выбери слово, которое лучше всего подходит по смыслу.",
+      "prompt": "She was completely ___ after the long flight, so she went straight to bed.",
+      "options": ["out of breath", "exhausted", "ashamed"],
+      "answer": 1,
+      "explanation": "Exhausted — «совершенно без сил, измотанный»: после долгого перелёта она сразу легла спать. Out of breath — «запыхавшийся» (обычно после бега), ashamed — «пристыженный»; по смыслу не подходят."
+    }
+  ],
+  "reading": {
+    "title": "The Reunion",
+    "audio": "b2-u1-l1-reading",
+    "paragraphs": [
+      "When Maya arrived at the café, her oldest friend Julia had already been waiting for half an hour. Maya apologised and explained that she had been running late since morning: her train had been delayed, and then she had got off at the wrong station.",
+      "They had not seen each other for nearly ten years. Maya had been living in another country and had often thought about the summer they had spent together after school. Julia had been writing letters for a while, but Maya had never answered them.",
+      "“I had been waiting for the right moment to call,” Maya admitted. “By the time I felt ready, so much time had passed that I was ashamed.”",
+      "Julia laughed. “I had been angry at first, but I had already forgiven you before you even sat down. Some friendships survive silence.” They ordered coffee, and by the time the café closed, they had planned to meet again."
+    ],
+    "glossary": [
+      { "en": "apologise", "ru": "извиняться" },
+      { "en": "be delayed", "ru": "быть задержанным (о транспорте)" },
+      { "en": "ashamed", "ru": "пристыженный, испытывающий стыд" },
+      { "en": "forgive", "ru": "прощать" },
+      { "en": "survive", "ru": "выживать; сохраняться" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Why was Maya late for the meeting?",
+        "options": [
+          "She had forgotten about the meeting.",
+          "Her train had been delayed and she had got off at the wrong station.",
+          "She had been working late at the office."
+        ],
+        "answer": 1,
+        "explanation": "В тексте: her train had been delayed, and then she had got off at the wrong station."
+      },
+      {
+        "id": "rq2",
+        "prompt": "How long had Maya and Julia not seen each other?",
+        "options": ["Since morning", "Half an hour", "Nearly ten years"],
+        "answer": 2,
+        "explanation": "В тексте: They had not seen each other for nearly ten years."
+      },
+      {
+        "id": "rq3",
+        "prompt": "How did Julia feel when Maya finally arrived?",
+        "options": [
+          "She had already forgiven Maya before she sat down.",
+          "She was still furious with Maya.",
+          "She had never been angry with Maya."
+        ],
+        "answer": 0,
+        "explanation": "В тексте: I had been angry at first, but I had already forgiven you before you even sat down."
+      }
+    ]
+  }
+}

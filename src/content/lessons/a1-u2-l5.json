@@ -1,0 +1,245 @@
+{
+  "id": "a1-u2-l5",
+  "level": "A1",
+  "unitId": "a1-u2",
+  "order": 1,
+  "title": "Present Simple: утверждения",
+  "subtitle": "Рассказываем о привычках и фактах: I get up at seven",
+  "description": "В этом уроке учимся говорить о том, что мы делаем обычно и регулярно: разбираем формы Present Simple, окончания -s/-es/-ies и наречия частотности.",
+  "minutes": 11,
+  "goals": [
+    "Понимать, когда нужен Present Simple: привычки, распорядок дня и факты",
+    "Правильно выбирать форму глагола с I/you/we/they и he/she/it",
+    "Помнить окончания -s/-es/-ies и форму has",
+    "Ставить наречия частотности always, usually, often, sometimes, never на нужное место"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Present Simple (простое настоящее время) нужен, когда мы говорим о привычках, распорядке дня и фактах, которые верны всегда: I get up at seven. We go to school by bus. Water boils at 100 degrees. С местоимениями I, you, we, they глагол не меняется, а с he, she, it к нему добавляется окончание -s или -es: I work — she works."
+    },
+    {
+      "type": "table",
+      "title": "Формы глагола в Present Simple",
+      "columns": ["Местоимение", "Форма глагола", "Пример"],
+      "rows": [
+        ["I / you / we / they", "глагол без -s", "They work in an office. — Они работают в офисе."],
+        ["he / she / it", "глагол + -s / -es", "She works in a bank. — Она работает в банке."],
+        ["he / she / it (исключение)", "have → has", "He has a dog. — У него есть собака."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Окончания -s / -es / -ies",
+      "columns": ["Правило", "Когда используется", "Примеры"],
+      "rows": [
+        ["+ -s", "обычно", "get up → gets up, read → reads, like → likes"],
+        ["+ -es", "после -s, -ss, -sh, -ch, -x, -o", "watch → watches, go → goes, do → does"],
+        ["-y → -ies", "после согласной + y", "study → studies, try → tries, fly → flies"],
+        ["have → has", "исключение", "I have a cat. — She has a cat."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Наречия частотности показывают, как часто происходит действие: always (всегда), usually (обычно), often (часто), sometimes (иногда), never (никогда). В предложении они обычно стоят перед смысловым глаголом: I always get up at seven. She usually goes to school by bus. They sometimes watch TV in the evening. С глаголом to be наречие ставится после am / is / are: He is never late. She is often tired. Запомните: never — уже отрицание, поэтому not в предложении не нужен: I never drink coffee at night."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Неправильно: He work in a bank. Правильно: He works in a bank. С he, she, it глагол всегда получает -s или -es. 2) Неправильно: She gos to school. Правильно: She goes to school. 3) Неправильно: She studys English. Правильно: She studies English (согласная + y → -ies). 4) Неправильно: He haves a dog. Правильно: He has a dog. 5) Неправильно: I never not drink coffee. Правильно: I never drink coffee (never уже отрицание). 6) Неправильно: He always is late. Правильно: He is always late (с to be наречие ставится после is / am / are)."
+    }
+  ],
+  "examples": [
+    { "en": "I get up at seven o'clock.", "ru": "Я встаю в семь часов.", "audio": "a1-u2-l5-ex1" },
+    { "en": "She goes to work by bus.", "ru": "Она ездит на работу на автобусе.", "audio": "a1-u2-l5-ex2" },
+    { "en": "My brother watches TV in the evening.", "ru": "Мой брат смотрит телевизор вечером.", "audio": "a1-u2-l5-ex3" },
+    { "en": "We usually have lunch at twelve.", "ru": "Мы обычно обедаем в двенадцать.", "audio": "a1-u2-l5-ex4" },
+    { "en": "He studies English every day.", "ru": "Он изучает английский каждый день.", "audio": "a1-u2-l5-ex5" },
+    { "en": "They never drink coffee at night.", "ru": "Они никогда не пьют кофе по ночам.", "audio": "a1-u2-l5-ex6" },
+    { "en": "Water boils at 100 degrees.", "ru": "Вода кипит при 100 градусах.", "audio": "a1-u2-l5-ex7" },
+    { "en": "My sister has a cat.", "ru": "У моей сестры есть кошка.", "audio": "a1-u2-l5-ex8" }
+  ],
+  "vocab": [
+    { "id": "get_up", "en": "get up", "ru": "вставать (с постели)", "audio": "vocab-a1-u2-l5-get_up" },
+    { "id": "have_breakfast", "en": "have breakfast", "ru": "завтракать", "audio": "vocab-a1-u2-l5-have_breakfast" },
+    { "id": "go_to_work", "en": "go to work", "ru": "ходить / ездить на работу", "audio": "vocab-a1-u2-l5-go_to_work" },
+    { "id": "have_lunch", "en": "have lunch", "ru": "обедать", "audio": "vocab-a1-u2-l5-have_lunch" },
+    { "id": "go_home", "en": "go home", "ru": "идти домой", "audio": "vocab-a1-u2-l5-go_home" },
+    { "id": "watch_tv", "en": "watch TV", "ru": "смотреть телевизор", "audio": "vocab-a1-u2-l5-watch_tv" },
+    { "id": "read", "en": "read", "ru": "читать", "audio": "vocab-a1-u2-l5-read" },
+    { "id": "go_to_bed", "en": "go to bed", "ru": "ложиться спать", "audio": "vocab-a1-u2-l5-go_to_bed" },
+    { "id": "every_day", "en": "every day", "ru": "каждый день", "audio": "vocab-a1-u2-l5-every_day" },
+    { "id": "always", "en": "always", "ru": "всегда", "audio": "vocab-a1-u2-l5-always" },
+    { "id": "usually", "en": "usually", "ru": "обычно", "audio": "vocab-a1-u2-l5-usually" },
+    { "id": "often", "en": "often", "ru": "часто", "audio": "vocab-a1-u2-l5-often" },
+    { "id": "sometimes", "en": "sometimes", "ru": "иногда", "audio": "vocab-a1-u2-l5-sometimes" },
+    { "id": "never", "en": "never", "ru": "никогда", "audio": "vocab-a1-u2-l5-never" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "present_simple",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "She ___ to work by bus.",
+      "options": ["go", "goes", "gos"],
+      "answer": 1,
+      "explanation": "С she (he, it) глагол получает окончание -es: go → goes. She goes to work by bus."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "present_simple",
+      "instruction": "Вставь глагол watch в Present Simple.",
+      "prompt": "My father ___ TV in the evening.",
+      "answers": ["watches"],
+      "explanation": "Watch заканчивается на -ch, поэтому с he получаем watches: My father watches TV in the evening."
+    },
+    {
+      "kind": "translate",
+      "id": "ex3",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я встаю в семь часов.",
+      "answers": ["I get up at seven", "I get up at seven o'clock", "I get up at 7 o'clock", "I get up at 7"],
+      "explanation": "I get up at seven o'clock. С I глагол не получает -s, а время ставится с предлогом at: get up at seven."
+    },
+    {
+      "kind": "choice",
+      "id": "ex4",
+      "topic": "present_simple",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "Anna ___ English every day.",
+      "options": ["study", "studys", "studies"],
+      "answer": 2,
+      "explanation": "Study заканчивается на согласную + y: с she y меняется на -ies. Anna studies English every day."
+    },
+    {
+      "kind": "order",
+      "id": "ex5",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["always", "I", "coffee", "drink", "in", "the", "morning"],
+      "answers": ["I always drink coffee in the morning"],
+      "explanation": "Наречие always ставится перед смысловым глаголом: I always drink coffee in the morning. — Я всегда пью кофе утром."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "present_simple",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "He ___ a big dog.",
+      "options": ["has", "have", "haves"],
+      "answer": 0,
+      "explanation": "С he, she, it глагол have превращается в has: He has a big dog."
+    },
+    {
+      "kind": "gap",
+      "id": "ex7",
+      "topic": "present_simple",
+      "instruction": "Вставь глагол get в Present Simple.",
+      "prompt": "Tom ___ up at six o'clock.",
+      "answers": ["gets"],
+      "explanation": "Tom — это he, поэтому get получает -s: gets up. Tom gets up at six o'clock."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a1-u2-l5-listen1",
+      "audioText": "She usually has lunch at twelve.",
+      "options": ["She usually has breakfast at twelve.", "She usually has lunch at twelve.", "She never has lunch at twelve."],
+      "answer": 1,
+      "explanation": "She usually has lunch at twelve. — Она обычно обедает в двенадцать. Usually стоит перед глаголом has."
+    },
+    {
+      "kind": "choice",
+      "id": "ex9",
+      "topic": "present_simple",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "They ___ in London.",
+      "options": ["live", "lives", "living"],
+      "answer": 0,
+      "explanation": "С they глагол не получает -s: They live in London."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["often", "Tom", "is", "late"],
+      "answers": ["Tom is often late"],
+      "explanation": "С глаголом to be наречие частотности ставится после него: Tom is often late. — Том часто опаздывает."
+    },
+    {
+      "kind": "gap",
+      "id": "ex11",
+      "topic": "present_simple",
+      "instruction": "Вставь наречие частотности: «обычно».",
+      "prompt": "I ___ go to bed at eleven.",
+      "answers": ["usually"],
+      "explanation": "Usually — «обычно». Оно ставится перед смысловым глаголом: I usually go to bed at eleven."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она никогда не пьёт кофе.",
+      "answers": ["She never drinks coffee"],
+      "explanation": "She never drinks coffee. Never уже означает «никогда не», поэтому not не нужен; с she глагол drink получает -s: drinks."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "vocabulary",
+      "instruction": "Выбери правильный перевод слова.",
+      "prompt": "always",
+      "options": ["всегда", "иногда", "никогда"],
+      "answer": 0,
+      "explanation": "Always — «всегда». Usually — «обычно», sometimes — «иногда», never — «никогда»."
+    }
+  ],
+  "reading": {
+    "title": "My Day",
+    "audio": "a1-u2-l5-reading",
+    "paragraphs": [
+      "My name is Kate. I am a student. I get up at seven o'clock every day.",
+      "I have breakfast and go to school by bus. I usually have lunch at twelve.",
+      "In the evening I watch TV or read. I go to bed at ten. I never drink coffee at night."
+    ],
+    "glossary": [
+      { "en": "by bus", "ru": "на автобусе" },
+      { "en": "or", "ru": "или" },
+      { "en": "in the evening", "ru": "вечером" },
+      { "en": "at night", "ru": "ночью" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What is Kate?",
+        "options": ["A student", "A teacher", "A doctor"],
+        "answer": 0,
+        "explanation": "В тексте: I am a student."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Kate usually has lunch at ___.",
+        "options": ["seven o'clock", "twelve o'clock", "ten o'clock"],
+        "answer": 1,
+        "explanation": "В тексте: I usually have lunch at twelve."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Kate never drinks ___ at night.",
+        "options": ["tea", "milk", "coffee"],
+        "answer": 2,
+        "explanation": "В тексте: I never drink coffee at night."
+      }
+    ]
+  }
+}

@@ -1,0 +1,479 @@
+{
+  "id": "a2-u4-l14",
+  "level": "A2",
+  "unitId": "a2-u4",
+  "order": 2,
+  "title": "Предлоги: время, место и устойчивые сочетания",
+  "subtitle": "At, in, on, by, for, since и полезные фразы с предлогами",
+  "description": "Разбираем предлоги времени и места, предлоги by, for и since, а также устойчивые сочетания interested in, good at, afraid of, look for, listen to, wait for и arrive in/at.",
+  "minutes": 13,
+  "goals": [
+    "Правильно выбирать at, in и on для времени и места",
+    "Использовать by, for и since в повседневной речи",
+    "Запоминать устойчивые сочетания с предлогами: interested in, good at, afraid of, look for, listen to, wait for, arrive in/at",
+    "Избегать типичных ошибок: in Monday, good in, arrive to"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Предлоги at, in и on в английском часто не совпадают с русскими «в» и «на», поэтому их лучше запоминать вместе с ситуацией. Для времени: at — с часами и некоторыми словами (at 7 o'clock, at night, at the weekend), on — с днями и датами (on Monday, on 5 May, on my birthday), in — с месяцами, годами, временами года и частями дня (in July, in 2022, in winter, in the morning)."
+    },
+    {
+      "type": "table",
+      "title": "Предлоги времени: at, on, in",
+      "columns": [
+        "Предлог",
+        "Когда используем",
+        "Примеры"
+      ],
+      "rows": [
+        [
+          "at",
+          "часы, время суток (night), выходные",
+          "at 7 o'clock, at night, at the weekend"
+        ],
+        [
+          "on",
+          "дни недели, даты, дни рождения",
+          "on Monday, on 5 May, on my birthday"
+        ],
+        [
+          "in",
+          "месяцы, годы, времена года, части дня",
+          "in July, in 2022, in winter, in the morning"
+        ],
+        [
+          "без предлога",
+          "со словами next, last, this",
+          "next week, last summer, this morning"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Место, транспорт, длительность и начало отсчёта",
+      "columns": [
+        "Предлог",
+        "Случаи и примеры",
+        "Перевод"
+      ],
+      "rows": [
+        [
+          "at",
+          "at home, at work, at school, at the station",
+          "дома, на работе, в школе, на станции"
+        ],
+        [
+          "in",
+          "in the box, in the room, in London, in Russia",
+          "в коробке, в комнате, в Лондоне, в России"
+        ],
+        [
+          "on",
+          "on the table, on the wall, on the bus",
+          "на столе, на стене, в автобусе"
+        ],
+        [
+          "by",
+          "by bus, by car, by train, by plane",
+          "на автобусе, на машине, на поезде, на самолёте"
+        ],
+        [
+          "for",
+          "for two hours, for a week, for a long time",
+          "в течение двух часов, недели, долго"
+        ],
+        [
+          "since",
+          "since Monday, since 2020",
+          "с понедельника, с 2020 года (и до сих пор)"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Устойчивые сочетания с предлогами нужно запоминать целиком. Прилагательные: interested in (интересоваться чем-то), good at (хорошо уметь что-то делать), afraid of (бояться). Глаголы: look for (искать), listen to (слушать что-то), wait for (ждать кого-то или что-то). С глаголом arrive: arrive in — с городом или страной (arrive in London, arrive in Russia), arrive at — с местом (arrive at the station, arrive at the airport)."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Не говорите in Monday, in 5 May — с днями и датами нужен on: on Monday, on 5 May. 2) Не говорите good in maths — правильно good at maths; также interested in, а не interested on. 3) После listen, wait и look всегда нужен предлог: listen to music, wait for the bus, look for my keys. 4) Не говорите arrive to London — правильно arrive in London или arrive at the station. 5) For говорит о длительности (for two hours), а since — о точке отсчёта в прошлом (since Monday); с since используем Present Perfect: I have lived here since Monday. 6) На транспорте — by bus, by car (без артикля), а «пешком» — on foot."
+    }
+  ],
+  "examples": [
+    {
+      "en": "I get up at seven o'clock.",
+      "ru": "Я встаю в семь часов.",
+      "audio": "a2-u4-l14-ex1"
+    },
+    {
+      "en": "We have English on Monday.",
+      "ru": "В понедельник у нас английский.",
+      "audio": "a2-u4-l14-ex2"
+    },
+    {
+      "en": "My birthday is on 5 May.",
+      "ru": "Мой день рождения пятого мая.",
+      "audio": "a2-u4-l14-ex3"
+    },
+    {
+      "en": "It is very hot in July.",
+      "ru": "В июле очень жарко.",
+      "audio": "a2-u4-l14-ex4"
+    },
+    {
+      "en": "She is at home now.",
+      "ru": "Она сейчас дома.",
+      "audio": "a2-u4-l14-ex5"
+    },
+    {
+      "en": "My keys are on the table.",
+      "ru": "Мои ключи на столе.",
+      "audio": "a2-u4-l14-ex6"
+    },
+    {
+      "en": "I go to work by bus.",
+      "ru": "Я езжу на работу на автобусе.",
+      "audio": "a2-u4-l14-ex7"
+    },
+    {
+      "en": "I have lived here since Monday.",
+      "ru": "Я живу здесь с понедельника.",
+      "audio": "a2-u4-l14-ex8"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "at_home",
+      "en": "at home",
+      "ru": "дома",
+      "audio": "vocab-a2-u4-l14-at_home"
+    },
+    {
+      "id": "at_work",
+      "en": "at work",
+      "ru": "на работе",
+      "audio": "vocab-a2-u4-l14-at_work"
+    },
+    {
+      "id": "at_school",
+      "en": "at school",
+      "ru": "в школе",
+      "audio": "vocab-a2-u4-l14-at_school"
+    },
+    {
+      "id": "at_night",
+      "en": "at night",
+      "ru": "ночью",
+      "audio": "vocab-a2-u4-l14-at_night"
+    },
+    {
+      "id": "on_monday",
+      "en": "on Monday",
+      "ru": "в понедельник",
+      "audio": "vocab-a2-u4-l14-on_monday"
+    },
+    {
+      "id": "in_july",
+      "en": "in July",
+      "ru": "в июле",
+      "audio": "vocab-a2-u4-l14-in_july"
+    },
+    {
+      "id": "by_bus",
+      "en": "by bus",
+      "ru": "на автобусе",
+      "audio": "vocab-a2-u4-l14-by_bus"
+    },
+    {
+      "id": "interested_in",
+      "en": "interested in",
+      "ru": "интересующийся чем-либо",
+      "audio": "vocab-a2-u4-l14-interested_in"
+    },
+    {
+      "id": "good_at",
+      "en": "good at",
+      "ru": "хорошо умеющий что-либо",
+      "audio": "vocab-a2-u4-l14-good_at"
+    },
+    {
+      "id": "afraid_of",
+      "en": "afraid of",
+      "ru": "боящийся чего-либо",
+      "audio": "vocab-a2-u4-l14-afraid_of"
+    },
+    {
+      "id": "look_for",
+      "en": "look for",
+      "ru": "искать",
+      "audio": "vocab-a2-u4-l14-look_for"
+    },
+    {
+      "id": "listen_to",
+      "en": "listen to",
+      "ru": "слушать (что-либо)",
+      "audio": "vocab-a2-u4-l14-listen_to"
+    },
+    {
+      "id": "wait_for",
+      "en": "wait for",
+      "ru": "ждать (кого-либо / что-либо)",
+      "audio": "vocab-a2-u4-l14-wait_for"
+    },
+    {
+      "id": "arrive_at",
+      "en": "arrive in, arrive at",
+      "ru": "прибывать в (город) / в (здание, место)",
+      "audio": "vocab-a2-u4-l14-arrive_at"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "prepositions",
+      "instruction": "Выбери правильный предлог.",
+      "prompt": "I get up ___ seven o'clock every day.",
+      "options": [
+        "on",
+        "at",
+        "in"
+      ],
+      "answer": 1,
+      "explanation": "С часами (seven o'clock) используется at: I get up at seven o'clock every day."
+    },
+    {
+      "kind": "choice",
+      "id": "ex2",
+      "topic": "prepositions",
+      "instruction": "Выбери правильный предлог.",
+      "prompt": "We have English ___ Monday.",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "answer": 2,
+      "explanation": "С днями недели используется on: We have English on Monday. — В понедельник у нас английский."
+    },
+    {
+      "kind": "gap",
+      "id": "ex3",
+      "topic": "prepositions",
+      "instruction": "Вставь пропущенный предлог.",
+      "prompt": "My birthday is ___ 5 May.",
+      "answers": [
+        "on"
+      ],
+      "explanation": "С датой (5 May) используется on: My birthday is on 5 May. — Мой день рождения пятого мая."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "prepositions",
+      "instruction": "Вставь пропущенный предлог.",
+      "prompt": "It is often very cold ___ winter.",
+      "answers": [
+        "in"
+      ],
+      "explanation": "Со временами года используется in: It is often very cold in winter. — Зимой часто очень холодно."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "prepositions",
+      "instruction": "Выбери правильный предлог.",
+      "prompt": "She is ___ home now.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "answer": 0,
+      "explanation": "Устойчивое сочетание at home означает «дома»: She is at home now. Предлоги in и on с home в этом значении не используются."
+    },
+    {
+      "kind": "gap",
+      "id": "ex6",
+      "topic": "prepositions",
+      "instruction": "Вставь пропущенный предлог.",
+      "prompt": "We waited ___ the bus for twenty minutes.",
+      "answers": [
+        "for"
+      ],
+      "explanation": "Глагол wait требует предлога for: wait for the bus — ждать автобус. We waited for the bus for twenty minutes."
+    },
+    {
+      "kind": "gap",
+      "id": "ex7",
+      "topic": "prepositions",
+      "instruction": "Вставь пропущенный предлог.",
+      "prompt": "My sister is very good ___ maths.",
+      "answers": [
+        "at"
+      ],
+      "explanation": "Устойчивое сочетание good at означает «хорошо умеющий что-то делать»: My sister is very good at maths."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "prepositions",
+      "instruction": "Выбери правильный предлог.",
+      "prompt": "My little brother is afraid ___ dogs.",
+      "options": [
+        "of",
+        "from",
+        "at"
+      ],
+      "answer": 0,
+      "explanation": "После afraid всегда стоит of: afraid of dogs — бояться собак. My little brother is afraid of dogs."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": [
+        "to",
+        "by",
+        "I",
+        "work",
+        "bus",
+        "go"
+      ],
+      "answers": [
+        "I go to work by bus"
+      ],
+      "explanation": "I go to work by bus. — Я езжу на работу на автобусе. Перед названием транспорта с предлогом by артикль не нужен."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": [
+        "waiting",
+        "the",
+        "We",
+        "for",
+        "are",
+        "train"
+      ],
+      "answers": [
+        "We are waiting for the train"
+      ],
+      "explanation": "We are waiting for the train. — Мы ждём поезд. После wait нужен предлог for, а после for — объект ожидания."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я живу здесь с понедельника.",
+      "answers": [
+        "I have lived here since Monday",
+        "I've lived here since Monday"
+      ],
+      "explanation": "С понедельника и до сих пор — Present Perfect + since: I have lived here since Monday. Для длительности («в течение») нужен for: for two days."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Мы ждали автобус два часа.",
+      "answers": [
+        "We waited for the bus for two hours",
+        "We were waiting for the bus for two hours",
+        "We waited two hours for the bus",
+        "We were waiting two hours for the bus",
+        "We waited for the bus for 2 hours",
+        "We were waiting for the bus for 2 hours",
+        "We waited 2 hours for the bus",
+        "We were waiting 2 hours for the bus"
+      ],
+      "explanation": "Ждать что-то — wait for; длительность — for two hours: We waited for the bus for two hours."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a2-u4-l14-listen1",
+      "audioText": "My keys are on the table.",
+      "options": [
+        "My keys are in the table.",
+        "My keys are under the table.",
+        "My keys are on the table."
+      ],
+      "answer": 2,
+      "explanation": "My keys are on the table. — Мои ключи на столе. Предлог on значит «на поверхности», поэтому вариант с in не подходит."
+    }
+  ],
+  "reading": {
+    "title": "My busy week",
+    "audio": "a2-u4-l14-reading",
+    "paragraphs": [
+      "My name is Kate, and I am a student. On Monday I get up at seven o'clock. I go to school by bus. I usually have four or five lessons.",
+      "At the weekend I am at home. In the morning I help my mother, and in the evening I listen to music. I am good at Maths, but I am afraid of exams.",
+      "In July my family and I go to the sea by train. We stay there for two weeks. It is a happy time for me."
+    ],
+    "glossary": [
+      {
+        "en": "at the weekend",
+        "ru": "на выходных"
+      },
+      {
+        "en": "by train",
+        "ru": "на поезде"
+      },
+      {
+        "en": "stay",
+        "ru": "оставаться, жить (где-то)"
+      },
+      {
+        "en": "for two weeks",
+        "ru": "две недели"
+      }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "How does Kate go to school?",
+        "options": [
+          "By bus",
+          "By car",
+          "By train"
+        ],
+        "answer": 0,
+        "explanation": "В тексте: I go to school by bus."
+      },
+      {
+        "id": "rq2",
+        "prompt": "When does Kate listen to music?",
+        "options": [
+          "In the morning",
+          "In the evening",
+          "At school"
+        ],
+        "answer": 1,
+        "explanation": "В тексте: …and in the evening I listen to music."
+      },
+      {
+        "id": "rq3",
+        "prompt": "How long do Kate and her family stay at the sea?",
+        "options": [
+          "For two days",
+          "For two months",
+          "For two weeks"
+        ],
+        "answer": 2,
+        "explanation": "В тексте: We stay there for two weeks."
+      }
+    ]
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "id": "b1-u3-l12",
+  "level": "B1",
+  "unitId": "b1-u3",
+  "order": 4,
+  "title": "Артикли: a, an, the и нулевой артикль",
+  "subtitle": "a/an, the или «—»: когда артикль нужен, а когда нет",
+  "description": "Систематизируем артикли: неопределённый a/an, определённый the и нулевой артикль в устойчивых выражениях, с приёмами пищи, языками, спортом, транспортом и географическими названиями.",
+  "minutes": 15,
+  "goals": [
+    "Правильно выбирать a/an, the или нулевой артикль",
+    "Ставить the с уникальными объектами, превосходной степенью, музыкальными инструментами и географическими названиями",
+    "Не ставить артикль с приёмами пищи, языками, видами спорта, транспортом by car и устойчивыми go to bed / school / hospital",
+    "Замечать и исправлять типичные ошибки: I like the cats, She is doctor, play the football"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Перед существительным в английском обычно стоит артикль: неопределённый a/an, определённый the — или не стоит ничего, то есть используется нулевой артикль, который мы обозначаем «—». A/an ставится только с исчисляемым существительным в единственном числе, когда предмет упоминается впервые или речь идёт о любом из таких предметов: I saw a dog in the park. Выбор a или an зависит от первого звука следующего слова: an apple, an hour (h не читается), но a university, a European country (звук [j]). С профессиями и в значении «один» артикль обязателен: She is a doctor. I have a sister. The ставится, когда собеседник понимает, о каком именно предмете идёт речь: при повторном упоминании (I saw a dog. The dog was friendly.), с уникальными объектами (the sun, the moon, the sky, the internet, the world), с превосходной степенью (the best film, the tallest building) и с музыкальными инструментами (play the piano, play the guitar)."
+    },
+    {
+      "type": "table",
+      "title": "Географические названия: the или нулевой артикль",
+      "columns": ["Случай", "Примеры", "Артикль"],
+      "rows": [
+        ["Страны во множественном числе и названия с republic, kingdom, states", "the Netherlands, the USA, the UK", "the"],
+        ["Реки, моря, океаны", "the Volga, the Thames, the Black Sea, the Pacific Ocean", "the"],
+        ["Страны и города в единственном числе", "Russia, France, London, Paris", "— (без артикля)"],
+        ["Континенты", "Europe, Asia, Africa", "— (без артикля)"]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Нулевой артикль («—») ставится, когда артикль не нужен вообще: с приёмами пищи (have breakfast, have lunch, have dinner), языками (speak English, learn Chinese), видами спорта (play football, go swimming), транспортом (by car, by bus, by train, on foot), устойчивыми выражениями go to bed, go to school, go to hospital (когда речь о деятельности или статусе: ложиться спать, учиться, лечиться) и с общими множественными и неисчисляемыми существительными (I love cats. Music helps me relax.). Сравните: go to school — «учиться в школе» и go to the school — «идти в здание школы» (например, на родительское собрание); play football — «играть в футбол» и play the piano — «играть на пианино»; by bus — «на автобусе (способ передвижения)» и on the bus — «в конкретном автобусе»."
+    },
+    {
+      "type": "table",
+      "title": "Нулевой артикль («—»): когда артикль не нужен",
+      "columns": ["Случай", "Примеры", "Комментарий"],
+      "rows": [
+        ["Приёмы пищи", "have breakfast, have lunch, have dinner", "We have breakfast at seven. — Мы завтракаем в семь."],
+        ["Языки", "speak English, learn French", "She speaks English and French. Но: the English language."],
+        ["Виды спорта и игры", "play football, play tennis, play chess, go swimming", "Без the; сравни: play the piano."],
+        ["Транспорт", "by car, by bus, by train, by plane, on foot", "Но: in my car, on the bus, take a taxi."],
+        ["Устойчивые выражения", "go to bed, go to school, go to university, go to hospital", "О деятельности или статусе; но: go to the school — идти в здание школы."],
+        ["Общие множественные и неисчисляемые", "I like cats. Water is important. Money can't buy happiness.", "Когда говорим о классе предметов или явлениях вообще."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Лишний the с общими понятиями: I like the cats → I like cats; I play the football → I play football; I speak the English → I speak English; I have the breakfast → I have breakfast. 2) Пропущенный a/an с профессией: She is doctor → She is a doctor. Помни: an hour (h не читается), но a university, a European country (звук [j]). 3) Пропущенный the: the sun, the internet, the best film, play the piano, the UK, the USA, the Netherlands, the Thames. 4) go to bed / go to school (без артикля) — о деятельности; go to the school — о здании школы."
+    }
+  ],
+  "examples": [
+    { "en": "I saw a dog in the park. The dog was very friendly.", "ru": "Я увидел собаку в парке. Собака была очень дружелюбной.", "audio": "b1-u3-l12-ex1" },
+    { "en": "My sister is an engineer.", "ru": "Моя сестра инженер.", "audio": "b1-u3-l12-ex2" },
+    { "en": "The sun gives us light and heat.", "ru": "Солнце даёт нам свет и тепло.", "audio": "b1-u3-l12-ex3" },
+    { "en": "It's the best film I've ever seen.", "ru": "Это лучший фильм, который я когда-либо видел.", "audio": "b1-u3-l12-ex4" },
+    { "en": "She plays the piano very well.", "ru": "Она очень хорошо играет на пианино.", "audio": "b1-u3-l12-ex5" },
+    { "en": "I usually go to work by bus.", "ru": "Я обычно езжу на работу на автобусе.", "audio": "b1-u3-l12-ex6" },
+    { "en": "We are going to the Netherlands next summer.", "ru": "Мы едем в Нидерланды следующим летом.", "audio": "b1-u3-l12-ex7" },
+    { "en": "I found this information on the internet.", "ru": "Я нашёл эту информацию в интернете.", "audio": "b1-u3-l12-ex8" }
+  ],
+  "vocab": [
+    { "id": "article", "en": "article", "ru": "артикль", "audio": "vocab-b1-u3-l12-article" },
+    { "id": "zero_article", "en": "zero article", "ru": "нулевой артикль", "audio": "vocab-b1-u3-l12-zero_article" },
+    { "id": "the_sun", "en": "the sun", "ru": "солнце", "audio": "vocab-b1-u3-l12-the_sun" },
+    { "id": "the_internet", "en": "the internet", "ru": "интернет", "audio": "vocab-b1-u3-l12-the_internet" },
+    { "id": "the_piano", "en": "the piano", "ru": "пианино (play the piano — играть на пианино)", "audio": "vocab-b1-u3-l12-the_piano" },
+    { "id": "by_bus", "en": "by bus", "ru": "на автобусе, автобусом", "audio": "vocab-b1-u3-l12-by_bus" },
+    { "id": "on_foot", "en": "on foot", "ru": "пешком", "audio": "vocab-b1-u3-l12-on_foot" },
+    { "id": "go_to_bed", "en": "go to bed", "ru": "ложиться спать", "audio": "vocab-b1-u3-l12-go_to_bed" },
+    { "id": "go_to_school", "en": "go to school", "ru": "ходить в школу (учиться)", "audio": "vocab-b1-u3-l12-go_to_school" },
+    { "id": "have_breakfast", "en": "have breakfast", "ru": "завтракать", "audio": "vocab-b1-u3-l12-have_breakfast" },
+    { "id": "the_netherlands", "en": "the Netherlands", "ru": "Нидерланды", "audio": "vocab-b1-u3-l12-the_netherlands" },
+    { "id": "the_thames", "en": "the Thames", "ru": "Темза", "audio": "vocab-b1-u3-l12-the_thames" },
+    { "id": "play_football", "en": "play football", "ru": "играть в футбол", "audio": "vocab-b1-u3-l12-play_football" },
+    { "id": "the_best", "en": "the best", "ru": "лучший, лучше всех", "audio": "vocab-b1-u3-l12-the_best" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "articles",
+      "instruction": "Выбери правильный артикль. «—» означает, что артикль не нужен.",
+      "prompt": "I saw ___ cat under the table. The cat was black and white.",
+      "options": ["the", "a", "—"],
+      "answer": 1,
+      "explanation": "Кошка упоминается впервые, поэтому a cat. Второе упоминание — уже конкретная кошка, поэтому the cat. «—» означает, что артикль не нужен."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "articles",
+      "instruction": "Впиши артикль a, an или the.",
+      "prompt": "Turn off the light and look at ___ moon.",
+      "answers": ["the"],
+      "explanation": "Луна — единственный в своём роде объект, поэтому с ней всегда the: look at the moon. Так же: the sun, the sky, the internet."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "articles",
+      "instruction": "Выбери правильный артикль. «—» означает, что артикль не нужен.",
+      "prompt": "His father is ___ architect.",
+      "options": ["a", "the", "an"],
+      "answer": 2,
+      "explanation": "С профессиями в единственном числе ставим a/an. Слово architect начинается с гласного звука, поэтому an architect."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "articles",
+      "instruction": "Впиши артикль a, an или the.",
+      "prompt": "My brother plays ___ guitar in a rock band.",
+      "answers": ["the"],
+      "explanation": "С музыкальными инструментами используется the: play the guitar, play the piano. Сравни: play football (без артикля)."
+    },
+    {
+      "kind": "order",
+      "id": "ex5",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["She", "goes", "to", "school", "by", "bus", "every", "day"],
+      "answers": ["She goes to school by bus every day", "Every day she goes to school by bus"],
+      "explanation": "She goes to school by bus every day. — Она каждый день ездит в школу на автобусе. Go to school (учиться) и by bus (транспорт) употребляются без артикля."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "articles",
+      "instruction": "Выбери правильный артикль. «—» означает, что артикль не нужен.",
+      "prompt": "It was ___ best day of my life.",
+      "options": ["the", "a", "—"],
+      "answer": 0,
+      "explanation": "С превосходной степенью прилагательных используется the: the best day of my life. «—» означал бы отсутствие артикля, но здесь он обязателен."
+    },
+    {
+      "kind": "gap",
+      "id": "ex7",
+      "topic": "articles",
+      "instruction": "Впиши артикль (a, an, the) или «—», если артикль не нужен.",
+      "prompt": "We usually have ___ lunch at one o'clock.",
+      "answers": ["—", "-", "–"],
+      "explanation": "С названиями приёмов пищи артикль не ставится: have breakfast, have lunch, have dinner. «—» означает нулевой артикль."
+    },
+    {
+      "kind": "translate",
+      "id": "ex8",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я ложусь спать в одиннадцать часов.",
+      "answers": [
+        "I go to bed at eleven o'clock",
+        "I go to bed at eleven",
+        "I go to bed at 11 o'clock",
+        "I go to bed at 11"
+      ],
+      "explanation": "I go to bed at eleven o'clock. В устойчивом выражении go to bed («ложиться спать») артикль не нужен."
+    },
+    {
+      "kind": "choice",
+      "id": "ex9",
+      "topic": "articles",
+      "instruction": "Выбери грамматически правильное предложение.",
+      "prompt": "Какое предложение составлено правильно?",
+      "options": [
+        "I like a cats because they are funny.",
+        "I like the cats because they are funny.",
+        "I like cats because they are funny."
+      ],
+      "answer": 2,
+      "explanation": "Когда мы говорим о кошках вообще, используется нулевой артикль: I like cats. Лишний the (I like the cats) означал бы конкретных кошек, а «a cats» невозможно: a/an ставится только с единственным числом."
+    },
+    {
+      "kind": "gap",
+      "id": "ex10",
+      "topic": "articles",
+      "instruction": "Впиши артикль a, an или the.",
+      "prompt": "Many people in ___ Netherlands travel by bike.",
+      "answers": ["the"],
+      "explanation": "Названия стран во множественном числе и названия с republic, kingdom, states употребляются с the: the Netherlands, the USA, the UK."
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u3-l12-listen1",
+      "audioText": "He plays football every weekend.",
+      "options": [
+        "He plays the piano every weekend.",
+        "He plays football every weekend.",
+        "He played football last weekend."
+      ],
+      "answer": 1,
+      "explanation": "Ты услышал: He plays football every weekend. — Он играет в футбол каждые выходные. В первом варианте — the piano, в третьем — played last weekend (играл в прошлые выходные)."
+    },
+    {
+      "kind": "order",
+      "id": "ex12",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["The", "Thames", "is", "the", "longest", "river", "in", "England"],
+      "answers": ["The Thames is the longest river in England"],
+      "explanation": "The Thames is the longest river in England. — Темза — самая длинная река в Англии. С названиями рек ставим the, с превосходной степенью — the longest, а название страны в единственном числе (England) употребляется без артикля."
+    },
+    {
+      "kind": "translate",
+      "id": "ex13",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Моя сестра говорит по-английски и по-французски.",
+      "answers": [
+        "My sister speaks English and French",
+        "My sister can speak English and French"
+      ],
+      "explanation": "My sister speaks English and French. С названиями языков артикль не ставится: speak English, speak French."
+    }
+  ],
+  "reading": {
+    "title": "A trip to London",
+    "audio": "b1-u3-l12-reading",
+    "paragraphs": [
+      "Last summer my family and I went to the UK. We flew to London by plane and stayed in a small hotel near the Thames.",
+      "In the morning we had breakfast at the hotel and then walked around the city. I took a lot of photos of the river and the old bridges. In the evening we went to a concert. A young pianist played the piano, and the music was wonderful.",
+      "On the last day, I bought a book about the history of England. I read it on the plane home and learned a lot of interesting facts. I'd love to go back to the UK again!"
+    ],
+    "glossary": [
+      { "en": "fly", "ru": "лететь (flew — летели)" },
+      { "en": "bridge", "ru": "мост" },
+      { "en": "pianist", "ru": "пианист" },
+      { "en": "wonderful", "ru": "замечательный, прекрасный" },
+      { "en": "fact", "ru": "факт" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "How did the family get to London?",
+        "options": ["By plane", "By train", "By bus"],
+        "answer": 0,
+        "explanation": "В тексте: We flew to London by plane... — Мы полетели в Лондон на самолёте."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What did the young pianist do?",
+        "options": ["He sang a song about the Thames", "He played the piano", "He took photos of the old bridges"],
+        "answer": 1,
+        "explanation": "В тексте: A young pianist played the piano, and the music was wonderful."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What did the writer buy on the last day?",
+        "options": ["A concert ticket", "A small hotel near the Thames", "A book about the history of England"],
+        "answer": 2,
+        "explanation": "В тексте: On the last day, I bought a book about the history of England."
+      }
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "id": "b2-u2-l7",
+  "level": "B2",
+  "unitId": "b2-u2",
+  "order": 3,
+  "title": "Модальные глаголы в прошлом",
+  "subtitle": "must / can't / might / should / could / needn't + have + V3: догадки, упрёки и сожаления о прошлом",
+  "description": "Учимся говорить о прошлом с помощью модальных глаголов в перфектной форме: строим уверенные и осторожные догадки (must have, can't have, might have), критикуем и сожалеем (should have, shouldn't have), говорим о неиспользованных возможностях (could have) и различаем needn't have done и didn't need to do.",
+  "minutes": 16,
+  "goals": [
+    "Строить догадки о прошлом с must have + V3, can't have + V3 и might / may / could have + V3",
+    "Выражать критику, сожаление и неиспользованную возможность через should (shouldn't) have + V3 и could have + V3",
+    "Различать needn't have + V3 («сделал зря») и didn't need to + инфинитив («не было необходимости»)",
+    "Не использовать mustn't have для отрицательной догадки и не путать модальный перфект с простым прошедшим"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Чтобы выразить отношение к прошлому — догадку, упрёк, сожаление или сомнение, — в английском используется формула модальный глагол + have + V3 (причастие прошедшего времени). Модальный глагол не меняется по лицам и временам, а have всегда остаётся в начальной форме: He must have forgotten (не musts have, не has have). V3 тоже неизменен: She should have gone (не should have went). У этой формулы две большие функции. Первая — дедукция, то есть вывод о прошлом на основе фактов: must have (почти уверены, что так было), can't have (уверены, что этого быть не могло), might / may / could have (возможно, так было). Вторая — оценка прошлых действий: should have и shouldn't have (упрёк, сожаление), could have (неиспользованная возможность), needn't have (сделали напрасно)."
+    },
+    {
+      "type": "table",
+      "title": "Модальные глаголы в прошлом: значение и форма",
+      "columns": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["must have + V3", "почти уверены: логический вывод из фактов", "The ground is wet. It must have rained. — Земля мокрая. Должно быть, прошёл дождь."],
+        ["can't have + V3", "уверены, что этого не было (невозможно)", "You can't have seen him — he was in Paris. — Ты не мог его видеть — он был в Париже."],
+        ["might / may / could have + V3", "возможно, так и было (мы не уверены)", "She may have missed the bus. — Возможно, она пропустила автобус."],
+        ["should / ought to have + V3", "должен был сделать, но не сделал: упрёк, сожаление; также ожидание", "I should have studied harder. — Мне следовало учиться усерднее."],
+        ["shouldn't have + V3", "зря сделал, не надо было", "You shouldn't have told her. — Ты зря ей рассказал."],
+        ["could have + V3", "могли сделать, но не сделали (неиспользованная возможность); также предположение", "We could have won the game. — Мы могли выиграть (но не выиграли)."],
+        ["needn't have + V3", "сделали, но необходимости не было, зря", "You needn't have bought milk. — Ты зря купил молоко."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Сравните needn't have + V3 и didn't need to + инфинитив. You needn't have bought milk — ты купил молоко, но этого не требовалось (действие произошло). I didn't need to buy milk, so I didn't — необходимости не было, и я не купил. Если неизвестно, сделал ли человек что-то, обычно используют didn't need to / didn't have to: I didn't need to get up early (возможно, я всё равно встал, но это неважно). В настоящем времени отсутствие необходимости выражают через needn't + глагол или don't need to: You needn't come / You don't need to come. Важно не путать must и needn't: must — обязанность, mustn't — запрет (You mustn't park here — здесь нельзя парковаться), needn't — можно не делать (You needn't pay now — можно не платить сейчас). В прошлом обязанность выражается через had to: I had to leave early (нельзя сказать I musted)."
+    },
+    {
+      "type": "text",
+      "ru": "Несколько нюансов, которые делают речь естественной. Must have — это уверенный вывод из фактов: She must have forgotten about the meeting (судя по всему, у неё вылетело из головы). Для мягкого, неуверенного предположения используйте might / may / could: He might have taken the wrong bus. Could have + V3 имеет два значения: неиспользованная возможность (We could have won — но не выиграли) и неуверенное предположение (She could have forgotten — может быть, и забыла); смысл подсказывает контекст. Should have + V3 может выражать не только упрёк, но и ожидание: The parcel should have arrived by now — посылка уже должна была прийти (но её всё нет). Форма might / must / could have been + -ing подчёркивает длительное действие: He might have been waiting for hours. Вместо can't have в значении «не может быть» можно услышать couldn't have: She couldn't have gone home yet. Наконец, не путайте could have done («мог, но не сделал») с was able to do / managed to do («смог и сделал»): He was able to finish the report on time."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Mustn't have + V3 для отрицательной догадки — ошибка. «Не может быть, чтобы он это сделал» → He can't have done it ✓ (не He mustn't have done it). Mustn't — это запрет (You mustn't tell anyone), а не отрицательный вывод. 2) После модального всегда have + V3, а не просто V3 или V1: She must have forgotten ✓ (✗ must have forgot, ✗ must forgot). 3) Модальный глагол и have не изменяются: he must have, she should have (✗ he musts have, ✗ she has have). 4) Should have + V3 говорит о прошлом; для настоящего и будущего нужен простой should + глагол: You should call her now. 5) Needn't have + V3 ≠ didn't need to + инфинитив: You needn't have paid — ты заплатил, а зря; You didn't need to pay — не было необходимости (возможно, ты и не платил). Нельзя сказать needn't have to pay ✗. 6) Could have + V3 — не «смог»: «Он смог закончить» (и закончил) → He managed to finish / He was able to finish. 7) В отрицательной догадке не используйте простое прошедшее с модальным: She can't saw him ✗ → She can't have seen him ✓."
+    }
+  ],
+  "examples": [
+    { "en": "The ground is wet. It must have rained.", "ru": "Земля мокрая. Должно быть, прошёл дождь.", "audio": "b2-u2-l7-ex1" },
+    { "en": "You can't have seen him — he was in Paris.", "ru": "Ты не мог его видеть — он был в Париже.", "audio": "b2-u2-l7-ex2" },
+    { "en": "She may have missed the bus.", "ru": "Возможно, она пропустила автобус.", "audio": "b2-u2-l7-ex3" },
+    { "en": "I should have studied harder.", "ru": "Мне следовало учиться усерднее (но я не учился).", "audio": "b2-u2-l7-ex4" },
+    { "en": "You shouldn't have told her.", "ru": "Ты зря ей рассказал.", "audio": "b2-u2-l7-ex5" },
+    { "en": "We could have won the game.", "ru": "Мы могли выиграть игру (но не выиграли).", "audio": "b2-u2-l7-ex6" },
+    { "en": "You needn't have bought milk — we have plenty.", "ru": "Ты зря купил молоко — у нас его полно.", "audio": "b2-u2-l7-ex7" },
+    { "en": "I didn't need to get up early, so I stayed in bed.", "ru": "Мне не нужно было вставать рано, поэтому я остался в постели.", "audio": "b2-u2-l7-ex8" }
+  ],
+  "vocab": [
+    { "id": "ground", "en": "ground", "ru": "земля, почва", "audio": "vocab-b2-u2-l7-ground" },
+    { "id": "wet", "en": "wet", "ru": "мокрый", "audio": "vocab-b2-u2-l7-wet" },
+    { "id": "rain", "en": "rain", "ru": "идти (о дожде); дождь", "audio": "vocab-b2-u2-l7-rain" },
+    { "id": "miss_the_bus", "en": "miss the bus", "ru": "опоздать на автобус, пропустить автобус", "audio": "vocab-b2-u2-l7-miss_the_bus" },
+    { "id": "plenty", "en": "plenty", "ru": "вдоволь, полно", "audio": "vocab-b2-u2-l7-plenty" },
+    { "id": "regret", "en": "regret", "ru": "сожалеть; сожаление", "audio": "vocab-b2-u2-l7-regret" },
+    { "id": "criticise", "en": "criticise", "ru": "критиковать", "audio": "vocab-b2-u2-l7-criticise" },
+    { "id": "opportunity", "en": "opportunity", "ru": "возможность", "audio": "vocab-b2-u2-l7-opportunity" },
+    { "id": "waste", "en": "waste", "ru": "тратить впустую; напрасная трата", "audio": "vocab-b2-u2-l7-waste" },
+    { "id": "deduce", "en": "deduce", "ru": "делать вывод, заключать", "audio": "vocab-b2-u2-l7-deduce" },
+    { "id": "certain", "en": "certain", "ru": "уверенный; несомненный", "audio": "vocab-b2-u2-l7-certain" },
+    { "id": "probably", "en": "probably", "ru": "вероятно", "audio": "vocab-b2-u2-l7-probably" },
+    { "id": "necessary", "en": "necessary", "ru": "необходимый", "audio": "vocab-b2-u2-l7-necessary" },
+    { "id": "run_out_of", "en": "run out of", "ru": "заканчиваться, иссякать (у кого-то)", "audio": "vocab-b2-u2-l7-run_out_of" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "modals_deduction",
+      "instruction": "Выбери правильный вариант (уверенная догадка о прошлом).",
+      "prompt": "The ground is wet. It ___ last night.",
+      "options": ["must rained", "must have rained", "must have rain"],
+      "answer": 1,
+      "explanation": "Уверенный вывод о прошлом строится по схеме must + have + V3: The ground is wet. It must have rained last night. — Земля мокрая. Должно быть, ночью прошёл дождь. Варианты без have или с начальной формой глагола неверны."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "modals_deduction",
+      "instruction": "Вставь пропущенный модальный глагол (сокращённо или полностью).",
+      "prompt": "You ___ have seen him — he was in Paris.",
+      "answers": ["can't", "cannot", "couldn't"],
+      "explanation": "Отрицательная уверенная догадка о прошлом выражается через can't have + V3 (или couldn't have + V3): You can't have seen him — he was in Paris. — Ты не мог его видеть — он был в Париже. Форма mustn't have здесь была бы ошибкой: mustn't выражает запрет."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "modals_deduction",
+      "instruction": "Выбери правильный вариант (неуверенное предположение о прошлом).",
+      "prompt": "She might ___ her keys at home — she can’t find them anywhere.",
+      "options": ["have left", "left", "have leaving"],
+      "answer": 0,
+      "explanation": "Неуверенное предположение о прошлом: might / may / could + have + V3. She might have left her keys at home. — Возможно, она оставила ключи дома. Простое left не сочетается с might в значении прошлого, а have leaving — неверная форма."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "modals_deduction",
+      "instruction": "Вставь пропущенный модальный глагол (сожаление о прошлом).",
+      "prompt": "I ___ have studied harder for the exam.",
+      "answers": ["should", "ought to"],
+      "explanation": "Упрёк или сожаление о том, что не было сделано: should have + V3 (или ought to have + V3). I should have studied harder for the exam. — Мне следовало учиться усерднее (но я не учился)."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "modals_deduction",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "You ___ her the secret — now everyone knows it.",
+      "options": ["mustn't have told", "shouldn't tell", "shouldn't have told"],
+      "answer": 2,
+      "explanation": "«Ты зря ей рассказал» — это критика уже совершённого поступка, поэтому нужно shouldn't have + V3: You shouldn't have told her the secret. Mustn't have — неверная форма для догадки о прошлом, а shouldn't tell говорило бы о настоящем или будущем."
+    },
+    {
+      "kind": "gap",
+      "id": "ex6",
+      "topic": "modals_deduction",
+      "instruction": "Вставь пропущенный модальный глагол (неиспользованная возможность).",
+      "prompt": "We ___ have won the match, but we made too many mistakes.",
+      "answers": ["could"],
+      "explanation": "Неиспользованная возможность в прошлом: could have + V3. We could have won the match, but we made too many mistakes. — Мы могли выиграть матч, но сделали слишком много ошибок (и не выиграли)."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "modals_deduction",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "I ___ buy any milk because we already had plenty.",
+      "options": ["didn’t need to", "needn’t have", "didn’t need"],
+      "answer": 0,
+      "explanation": "После пропуска стоит глагол в начальной форме buy, поэтому нужна конструкция didn't need to + инфинитив: I didn't need to buy any milk. — Мне не нужно было покупать молоко. Needn't have требует V3 (needn't have bought), а didn't need — без to."
+    },
+    {
+      "kind": "gap",
+      "id": "ex8",
+      "topic": "modals_deduction",
+      "instruction": "Вставь пропущенный модальный глагол (действие сделано, но зря).",
+      "prompt": "You ___ have bought any milk — there was already plenty in the fridge.",
+      "answers": ["needn't"],
+      "explanation": "Молоко купили, но необходимости не было: needn't have + V3. You needn't have bought any milk — there was already plenty in the fridge. — Ты зря купил молоко, в холодильнике его и так было полно."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["about", "She", "forgotten", "must", "the", "have", "meeting"],
+      "answers": ["She must have forgotten about the meeting"],
+      "explanation": "Порядок слов: подлежащее → must → have → V3 → остальное. She must have forgotten about the meeting. — Должно быть, она забыла о встрече."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["told", "You", "have", "her", "shouldn't", "the", "secret"],
+      "answers": ["You shouldn't have told her the secret", "You should not have told her the secret"],
+      "explanation": "Отрицание ставится сразу после модального глагола: You shouldn't have told her the secret. — Ты зря рассказал ей секрет."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Должно быть, они опоздали на поезд.",
+      "answers": ["They must have missed the train", "They must have missed their train", "They must have been late for the train", "They must have been late for their train"],
+      "explanation": "Уверенная догадка о прошлом: must have + V3. They must have missed the train. (или They must have been late for the train.) — Должно быть, они опоздали на поезд."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя didn’t need to.",
+      "promptRu": "Мне не нужно было вставать рано, поэтому я остался в постели.",
+      "answers": ["I didn't need to get up early, so I stayed in bed", "I did not need to get up early, so I stayed in bed", "I didn't need to get up early, so I remained in bed", "I did not need to get up early, so I remained in bed"],
+      "explanation": "Когда необходимости не было и действие не совершалось, используется didn't need to + инфинитив: I didn't need to get up early, so I stayed in bed. Вариант I needn't have got up значил бы, что вы всё-таки встали, — это противоречит второй части предложения."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u2-l7-listen1",
+      "audioText": "He must have missed the train.",
+      "options": ["He had to miss the train.", "He might have missed the train.", "He must have missed the train."],
+      "answer": 2,
+      "explanation": "He must have missed the train. — Должно быть, он опоздал на поезд: говорящий уверен, это вывод из фактов. Had to miss — «пришлось пропустить» (обязанность), might have missed — «возможно, пропустил» (неуверенность)."
+    }
+  ],
+  "reading": {
+    "title": "Who ate the chocolate cake?",
+    "audio": "b2-u2-l7-reading",
+    "paragraphs": [
+      "When I came down for breakfast, the chocolate cake had disappeared. Only a few crumbs were left on the plate. My son, who was visiting for the weekend, was still fast asleep, so he can’t have eaten it — or so I thought.",
+      "I must have looked puzzled, because my wife laughed. “You should have checked the garden,” she said. We had left the back door open all night, and our dog must have wandered in. It might have been waiting for hours for the right moment.",
+      "I needn’t have blamed my son, and I certainly shouldn’t have shouted at him. He could have been completely innocent, and he was. Next time I’ll investigate before I accuse anyone. On the bright side, the dog must have slept well, and nobody had to bake another cake."
+    ],
+    "glossary": [
+      { "en": "crumb", "ru": "крошка" },
+      { "en": "puzzled", "ru": "озадаченный" },
+      { "en": "wander in", "ru": "забрести, зайти" },
+      { "en": "blame", "ru": "винить" },
+      { "en": "innocent", "ru": "невиновный" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Why couldn’t the son have eaten the cake?",
+        "options": ["He was visiting friends for the weekend.", "He had already gone out for breakfast.", "He was still fast asleep."],
+        "answer": 2,
+        "explanation": "В тексте: My son … was still fast asleep, so he can’t have eaten it. Сын ещё крепко спал, поэтому он не мог съесть торт."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What did the author’s wife suggest?",
+        "options": ["That the son had taken the cake to his room", "That the dog might have eaten the cake", "That somebody should have baked another cake"],
+        "answer": 1,
+        "explanation": "Жена сказала: “You should have checked the garden,” а в тексте дальше: our dog must have wandered in. Получается, что торт, скорее всего, съела собака."
+      },
+      {
+        "id": "rq3",
+        "prompt": "How does the author feel about his reaction?",
+        "options": ["He thinks he was too quick to blame his son.", "He is sure his son is hiding something.", "He regrets leaving the dog in the garden."],
+        "answer": 0,
+        "explanation": "В тексте: I needn’t have blamed my son, and I certainly shouldn’t have shouted at him. Автор сожалеет, что поспешил обвинить сына."
+      }
+    ]
+  }
+}

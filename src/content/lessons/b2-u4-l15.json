@@ -1,0 +1,259 @@
+{
+  "id": "b2-u4-l15",
+  "level": "B2",
+  "unitId": "b2-u4",
+  "order": 3,
+  "title": "Словообразование",
+  "subtitle": "Приставки, суффиксы и чередования в корне",
+  "description": "Учимся образовывать новые слова с помощью приставок (un-, im-/in-/ir-/il-, dis-, mis-, over-, under-, re-) и суффиксов прилагательных, существительных и глаголов, а также учитывать изменение корня и ударения: decide → decision, explain → explanation, able → ability.",
+  "minutes": 16,
+  "goals": [
+    "Образовывать новые слова с помощью приставок un-, im-/in-/ir-/il-, dis-, mis-, over-, under-, re-",
+    "Образовывать прилагательные, существительные и глаголы с помощью основных суффиксов",
+    "Учитывать изменение корня и ударения (decide → decision, explain → explanation, able → ability)",
+    "Выполнять задания на словообразование без типичных орфографических ошибок"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Словообразование (word formation) помогает не зубрить каждое слово отдельно, а понимать, как оно устроено: корень + приставка + суффикс. Зная значение приставки, вы легко догадаетесь о смысле нового слова: un- и dis- отрицают (unfair — несправедливый, disagree — не соглашаться), mis- означает «неправильно» (misunderstand — неправильно понять), over- — «слишком много» (overwork — перерабатывать), under- — «слишком мало» (underpaid — низкооплачиваемый), re- — «снова, заново» (rewrite — переписать). Приставка не меняет часть речи: possible (прил.) → impossible (прил.), happy → unhappy. Отрицательная приставка выбирается по традиции, и её нужно запоминать вместе со словом: un- самая частая (unusual, uncomfortable, unemployed), im- используется перед p, b, m (impossible, impatient, impolite), il- перед l (illegal), ir- перед r (irregular, irresponsible), in- в остальных случаях (invisible, incorrect, independent). Приставка dis- встречается в целом ряде слов: dishonest, disagree, disappear, disadvantage."
+    },
+    {
+      "type": "table",
+      "title": "Приставки: значение и примеры",
+      "columns": ["Приставка", "Значение", "Примеры"],
+      "rows": [
+        ["un-", "не-, без- (отрицание)", "unfair (несправедливый), uncomfortable (неудобный), unemployed (безработный)"],
+        ["im- / in- / ir- / il-", "не- (отрицание)", "impossible (невозможный), incorrect (неверный), irregular (нерегулярный), illegal (незаконный)"],
+        ["dis-", "не-, раз- (отрицание, противоположное действие)", "dishonest (нечестный), disagree (не соглашаться), disappear (исчезать)"],
+        ["mis-", "неправильно, ошибочно", "misunderstand (неправильно понять), misspell (сделать орфографическую ошибку), mistake (ошибка)"],
+        ["over-", "слишком, чересчур", "overcooked (переваренный), overwork (перерабатывать), overestimate (переоценить)"],
+        ["under-", "недостаточно, ниже нормы", "undercooked (недоваренный), underpaid (низкооплачиваемый), underestimate (недооценить)"],
+        ["re-", "снова, заново", "rewrite (переписать), rebuild (отстроить заново), reopen (снова открыть)"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Суффиксы: что они образуют",
+      "columns": ["Суффикс", "Что образует", "Примеры"],
+      "rows": [
+        ["-able / -ible", "прилагательное: «способный к чему-либо, поддающийся»", "comfortable, reliable, flexible, responsible"],
+        ["-ive", "прилагательное", "creative, effective, sensitive, expensive"],
+        ["-ous", "прилагательное", "dangerous, famous, generous, curious"],
+        ["-ful / -less", "прилагательное: «с чем-то» / «без чего-то»", "useful, careful, successful / useless, careless, endless"],
+        ["-al / -ic", "прилагательное", "natural, personal, cultural / scientific, economic, realistic"],
+        ["-tion / -sion", "существительное (действие, процесс, результат)", "explanation, information, decision, impression"],
+        ["-ment", "существительное (действие, результат)", "development, agreement, improvement, government"],
+        ["-ness", "существительное (качество, состояние)", "happiness, kindness, weakness, laziness"],
+        ["-ance / -ence", "существительное", "importance, performance, difference, patience"],
+        ["-ity", "существительное (качество, свойство)", "ability, possibility, responsibility, reality"],
+        ["-ship", "существительное (отношение, статус)", "friendship, relationship, membership"],
+        ["-ise / -ize", "глагол", "organise / organize, realise / realize, apologise / apologize"],
+        ["-en", "глагол: «делать каким-либо»", "strengthen, widen, shorten, deepen"]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Чередования в корне и ударение. Многие слова при словообразовании меняют не только суффикс, но и корень, а иногда и ударение — такие пары нужно запоминать: decide [dɪˈsaɪd] → decision [dɪˈsɪʒn] (решение), explain [ɪkˈspleɪn] → explanation [ˌekspləˈneɪʃn] (объяснение), succeed [səkˈsiːd] → success [səkˈses] (успех), happy → happiness (y после согласной меняется на i), able → ability (способность), produce → production (производство), describe → description (описание). Обратите внимание на орфографию: в слове successful удваиваются c и s (success + ful), а в useful, careful, beautiful на конце суффикса -ful пишется одна l; decision пишется через -sion, а не -tion; explanation — не explaination. Написание -able/-ible, -ance/-ence, -tion/-sion правилом не проверить, поэтому учите слова сразу целыми семьями: responsible → responsibility, patient → patience, possible → possibility, decide → decision."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Неверная отрицательная приставка: unpossible, unlegal, unregular, inpolite → impossible, illegal, irregular, impolite. 2) Смешение mis- и dis-: disagree (не соглашаться) пишется с dis-, а misunderstand (неправильно понять) — с mis-. 3) Пропуск или удвоение согласных: usefull, carefull, succesful → useful, careful, successful. 4) Неверный суффикс: explaination, decition, responsable → explanation, decision, responsible. 5) Забыли, что -ity часто меняет корень: able → ability (не ableity), possible → possibility, responsible → responsibility. 6) Путают части речи: success (сущ.) / successful (прил.) / successfully (нареч.) / succeed (глагол): Her success was obvious. She is a successful lawyer. He succeeded in passing the exam. 7) Оба варианта — с -ise и -ize — правильны: organise / organize, realise / realize, apologise / apologize (в британском варианте чаще -ise, в американском — -ize). 8) В глаголах на -en возможны изменения корня: strong → strengthen, long → lengthen, wide → widen, deep → deepen."
+    }
+  ],
+  "examples": [
+    { "en": "It is impossible to finish this report before Friday.", "ru": "Невозможно закончить этот отчёт до пятницы.", "audio": "b2-u4-l15-ex1" },
+    { "en": "Her explanation was so clear that everyone understood the task immediately.", "ru": "Её объяснение было таким ясным, что все сразу поняли задание.", "audio": "b2-u4-l15-ex2" },
+    { "en": "The company decided to rebuild the factory after the fire.", "ru": "Компания решила отстроить завод заново после пожара.", "audio": "b2-u4-l15-ex3" },
+    { "en": "I think you have misunderstood my question.", "ru": "Думаю, ты неправильно понял мой вопрос.", "audio": "b2-u4-l15-ex4" },
+    { "en": "The instructions were completely useless, so I called customer service.", "ru": "Инструкции были совершенно бесполезны, поэтому я позвонил в службу поддержки.", "audio": "b2-u4-l15-ex5" },
+    { "en": "Her success was the result of years of hard work.", "ru": "Её успех был результатом многих лет упорного труда.", "audio": "b2-u4-l15-ex6" },
+    { "en": "Regular exercise can strengthen your immune system.", "ru": "Регулярные физические упражнения могут укрепить иммунную систему.", "audio": "b2-u4-l15-ex7" },
+    { "en": "Who is responsible for organising the conference?", "ru": "Кто отвечает за организацию конференции?", "audio": "b2-u4-l15-ex8" }
+  ],
+  "vocab": [
+    { "id": "impossible", "en": "impossible", "ru": "невозможный", "audio": "vocab-b2-u4-l15-impossible" },
+    { "id": "impolite", "en": "impolite", "ru": "невежливый", "audio": "vocab-b2-u4-l15-impolite" },
+    { "id": "illegal", "en": "illegal", "ru": "незаконный", "audio": "vocab-b2-u4-l15-illegal" },
+    { "id": "irresponsible", "en": "irresponsible", "ru": "безответственный", "audio": "vocab-b2-u4-l15-irresponsible" },
+    { "id": "misunderstand", "en": "misunderstand", "ru": "неправильно понять", "audio": "vocab-b2-u4-l15-misunderstand" },
+    { "id": "underestimate", "en": "underestimate", "ru": "недооценивать", "audio": "vocab-b2-u4-l15-underestimate" },
+    { "id": "rebuild", "en": "rebuild", "ru": "отстраивать заново, перестраивать", "audio": "vocab-b2-u4-l15-rebuild" },
+    { "id": "explanation", "en": "explanation", "ru": "объяснение", "audio": "vocab-b2-u4-l15-explanation" },
+    { "id": "decision", "en": "decision", "ru": "решение", "audio": "vocab-b2-u4-l15-decision" },
+    { "id": "success", "en": "success", "ru": "успех", "audio": "vocab-b2-u4-l15-success" },
+    { "id": "happiness", "en": "happiness", "ru": "счастье", "audio": "vocab-b2-u4-l15-happiness" },
+    { "id": "ability", "en": "ability", "ru": "способность, умение", "audio": "vocab-b2-u4-l15-ability" },
+    { "id": "strengthen", "en": "strengthen", "ru": "укреплять", "audio": "vocab-b2-u4-l15-strengthen" },
+    { "id": "useless", "en": "useless", "ru": "бесполезный", "audio": "vocab-b2-u4-l15-useless" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "word_formation",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "It is ___ to enter this building without a pass.",
+      "options": ["unlegal", "illegal", "inlegal"],
+      "answer": 1,
+      "explanation": "Слово legal начинается с l, поэтому отрицательная приставка имеет форму il-: illegal — «незаконный». It is illegal to enter this building without a pass. — Входить в это здание без пропуска незаконно."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "word_formation",
+      "instruction": "Образуй от слова в скобках подходящее существительное и впиши его.",
+      "prompt": "The teacher's ___ (EXPLAIN) was so clear that nobody had any questions.",
+      "answers": ["explanation"],
+      "explanation": "От глагола explain образуется существительное explanation: корень меняется (explain → explan-), ударение переходит на -a-. The teacher's explanation was so clear... — Объяснение учителя было таким ясным..."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "word_formation",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "I think you have ___ me — I asked for a refund, not a replacement.",
+      "options": ["misunderstood", "understood", "misunderstanding"],
+      "answer": 0,
+      "explanation": "Mis- означает «неправильно»: misunderstand — «неправильно понять». После have нужна третья форма misunderstood: I think you have misunderstood me. — Думаю, ты меня неправильно понял. Understood («понял») противоречит смыслу фразы, а misunderstanding — форма на -ing, которая после have здесь грамматически не подходит."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["It", "is", "impossible", "to", "finish", "this", "report", "before", "Friday"],
+      "answers": ["It is impossible to finish this report before Friday"],
+      "explanation": "Impossible образовано от possible с помощью приставки im- (перед p). It is impossible to finish this report before Friday. — Невозможно закончить этот отчёт до пятницы. Конструкция it is + прилагательное + to + инфинитив."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "word_formation",
+      "instruction": "Образуй от слова в скобках подходящее прилагательное и впиши его.",
+      "prompt": "Nobody trusts him because he is completely ___ (RESPONSIBLE) when it comes to money.",
+      "answers": ["irresponsible"],
+      "explanation": "Responsible начинается с r, поэтому отрицание образуется с помощью ir-: irresponsible — «безответственный». Nobody trusts him because he is completely irresponsible... — Ему никто не доверяет, потому что он совершенно безответственен в вопросах денег."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "word_formation",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "Her ___ was the result of years of hard work.",
+      "options": ["succeed", "successful", "success"],
+      "answer": 2,
+      "explanation": "После притяжательного местоимения her нужно существительное: success — «успех». Succeed — глагол, successful — прилагательное. Her success was the result of years of hard work. — Её успех был результатом многих лет упорного труда."
+    },
+    {
+      "kind": "translate",
+      "id": "ex7",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя слова explanation, clear, task и immediately.",
+      "promptRu": "Её объяснение было таким ясным, что все сразу поняли задание.",
+      "answers": ["Her explanation was so clear that everyone understood the task immediately", "Her explanation was so clear that everybody understood the task immediately", "Her explanation was so clear that everyone understood the task at once", "Her explanation was so clear that everybody understood the task at once", "She gave such a clear explanation that everyone understood the task immediately", "She gave such a clear explanation that everybody understood the task immediately", "She gave such a clear explanation that everyone understood the task at once", "She gave such a clear explanation that everybody understood the task at once"],
+      "explanation": "Правильный ответ: Her explanation was so clear that everyone understood the task immediately. Существительное explanation образовано от explain с изменением корня и ударения; конструкция so + прилагательное + that переводится «настолько… что»."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "word_formation",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "The instructions were so ___ that I had to ask a colleague for help.",
+      "options": ["useless", "usefull", "useful"],
+      "answer": 0,
+      "explanation": "Суффикс -less означает «без чего-либо»: useless — «бесполезный». Usefull — орфографическая ошибка (нужна одна l), а useful («полезный») противоречит второй части предложения: пришлось просить о помощи. The instructions were so useless that I had to ask a colleague for help. — Инструкции были настолько бесполезны, что мне пришлось обратиться за помощью к коллеге."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "word_formation",
+      "instruction": "Образуй от слова в скобках глагол и впиши его.",
+      "prompt": "Regular exercise can ___ (STRONG) your immune system.",
+      "answers": ["strengthen"],
+      "explanation": "Суффикс -en образует глагол со значением «делать каким-либо»: strong → strengthen (укреплять). После модального can частица to не нужна: Regular exercise can strengthen your immune system. — Регулярные упражнения могут укрепить иммунную систему."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["Who", "is", "responsible", "for", "organising", "the", "conference"],
+      "answers": ["Who is responsible for organising the conference", "Who is responsible for organizing the conference"],
+      "explanation": "Responsible — прилагательное с суффиксом -ible, organising — глагол с суффиксом -ise (в американском варианте -ize: organizing). После предлога for ставится герундий. Who is responsible for organising the conference? — Кто отвечает за организацию конференции?"
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u4-l15-listen1",
+      "audioText": "I think you have misunderstood my question.",
+      "options": ["I think you have misunderstood my question.", "I think you have answered my question correctly.", "I think you have asked me a difficult question."],
+      "answer": 0,
+      "explanation": "I think you have misunderstood my question. — Думаю, ты неправильно понял мой вопрос. Misunderstood образовано от understood с помощью приставки mis- («неправильно»); второй и третий варианты противоречат смыслу услышанного."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя глагол rebuild.",
+      "promptRu": "Компания решила восстановить завод после пожара.",
+      "answers": ["The company decided to rebuild the factory after the fire", "The company decided to rebuild the plant after the fire"],
+      "explanation": "Правильный ответ: The company decided to rebuild the factory after the fire. Rebuild = re- («заново») + build («строить»); после decide используется инфинитив с to."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "word_formation",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "Her ___ to stay calm under pressure impressed everyone.",
+      "options": ["able", "ableness", "ability"],
+      "answer": 2,
+      "explanation": "После притяжательного местоимения her нужно существительное: ability — «способность» (able → ability, суффикс -ity и изменение корня). Able — прилагательное, а ableness — устаревшее и нетипичное образование; в современном языке ему соответствует ability. Her ability to stay calm under pressure impressed everyone. — Её способность сохранять спокойствие под давлением впечатлила всех."
+    }
+  ],
+  "reading": {
+    "title": "The Price of Perfection",
+    "audio": "b2-u4-l15-reading",
+    "paragraphs": [
+      "When Lucy started her own business, she was convinced that success depended on doing everything herself. She refused to delegate, worked late every night, and rarely took a day off. Her friends admired her determination, but they also worried about her.",
+      "The first sign of trouble came when she began to make careless mistakes. She had underestimated how much time each order would take, and her customers grew impatient. Instead of asking for help, she tried to work even harder, which only made things worse.",
+      "Then one evening she broke down and admitted that she could not cope alone. It was a difficult decision, but she hired an assistant and learnt to trust him. Now she says that the ability to share responsibility is what saved her business — and her health."
+    ],
+    "glossary": [
+      { "en": "own", "ru": "собственный" },
+      { "en": "delegate", "ru": "делегировать, передавать полномочия" },
+      { "en": "determination", "ru": "решимость, целеустремлённость" },
+      { "en": "underestimate", "ru": "недооценивать" },
+      { "en": "cope", "ru": "справляться" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What did Lucy believe when she started her business?",
+        "options": ["That success depended on doing everything herself", "That she needed an experienced business partner", "That customers cared only about low prices"],
+        "answer": 0,
+        "explanation": "В тексте: she was convinced that success depended on doing everything herself."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Why did her customers grow impatient?",
+        "options": ["Because she raised her prices without warning", "Because she had underestimated how long each order would take", "Because she refused to hire an assistant"],
+        "answer": 1,
+        "explanation": "В тексте: She had underestimated how much time each order would take, and her customers grew impatient."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What does Lucy now consider the key to saving her business?",
+        "options": ["Working even harder than before", "Never taking a day off", "The ability to share responsibility with someone she trusted"],
+        "answer": 2,
+        "explanation": "В тексте: the ability to share responsibility is what saved her business — and her health."
+      }
+    ]
+  }
+}

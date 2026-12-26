@@ -1,0 +1,415 @@
+{
+  "id": "a1-u1-l1",
+  "level": "A1",
+  "unitId": "a1-u1",
+  "order": 1,
+  "title": "Глагол to be: am / is / are",
+  "subtitle": "Учимся говорить, кто мы и откуда",
+  "description": "В первом уроке разберём главный глагол английского языка: am, is и are, а также личные местоимения.",
+  "minutes": 12,
+  "goals": [
+    "Понимать, зачем в английском нужен глагол-связка to be",
+    "Правильно выбирать am, is или are",
+    "Рассказать о себе: имя, профессия, откуда вы"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "В английском предложении почти всегда есть подлежащее и глагол-связка. Там, где по-русски мы говорим «Я студент», по-английски нужно сказать буквально «Я есть студент»: I am a student."
+    },
+    {
+      "type": "table",
+      "title": "Глагол to be в настоящем времени",
+      "columns": [
+        "Местоимение",
+        "to be",
+        "Пример"
+      ],
+      "rows": [
+        [
+          "I",
+          "am",
+          "I am Anna. — Я Анна."
+        ],
+        [
+          "He / She / It",
+          "is",
+          "She is a teacher. — Она учительница."
+        ],
+        [
+          "You / We / They",
+          "are",
+          "We are friends. — Мы друзья."
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Сокращения",
+      "ru": "В речи и на письме to be обычно сокращают: I am → I'm, he is → he's, she is → she's, it is → it's, you are → you're, we are → we're, they are → they're."
+    }
+  ],
+  "examples": [
+    {
+      "en": "I am from Russia.",
+      "ru": "Я из России.",
+      "audio": "a1-u1-l1-ex1"
+    },
+    {
+      "en": "You are my friend.",
+      "ru": "Ты мой друг.",
+      "audio": "a1-u1-l1-ex2"
+    },
+    {
+      "en": "He is a doctor.",
+      "ru": "Он врач.",
+      "audio": "a1-u1-l1-ex3"
+    },
+    {
+      "en": "She is at home.",
+      "ru": "Она дома.",
+      "audio": "a1-u1-l1-ex4"
+    },
+    {
+      "en": "It is a cat.",
+      "ru": "Это кошка.",
+      "audio": "a1-u1-l1-ex5"
+    },
+    {
+      "en": "We are students.",
+      "ru": "Мы студенты.",
+      "audio": "a1-u1-l1-ex6"
+    },
+    {
+      "en": "They are from London.",
+      "ru": "Они из Лондона.",
+      "audio": "a1-u1-l1-ex7"
+    },
+    {
+      "en": "My name is Alex.",
+      "ru": "Меня зовут Алекс.",
+      "audio": "a1-u1-l1-ex8"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "i",
+      "en": "I",
+      "ru": "я",
+      "audio": "vocab-a1-u1-l1-i"
+    },
+    {
+      "id": "you",
+      "en": "you",
+      "ru": "ты / вы",
+      "audio": "vocab-a1-u1-l1-you"
+    },
+    {
+      "id": "he",
+      "en": "he",
+      "ru": "он",
+      "audio": "vocab-a1-u1-l1-he"
+    },
+    {
+      "id": "she",
+      "en": "she",
+      "ru": "она",
+      "audio": "vocab-a1-u1-l1-she"
+    },
+    {
+      "id": "it",
+      "en": "it",
+      "ru": "оно / это",
+      "audio": "vocab-a1-u1-l1-it"
+    },
+    {
+      "id": "we",
+      "en": "we",
+      "ru": "мы",
+      "audio": "vocab-a1-u1-l1-we"
+    },
+    {
+      "id": "they",
+      "en": "they",
+      "ru": "они",
+      "audio": "vocab-a1-u1-l1-they"
+    },
+    {
+      "id": "name",
+      "en": "name",
+      "ru": "имя",
+      "audio": "vocab-a1-u1-l1-name"
+    },
+    {
+      "id": "friend",
+      "en": "friend",
+      "ru": "друг",
+      "audio": "vocab-a1-u1-l1-friend"
+    },
+    {
+      "id": "student",
+      "en": "student",
+      "ru": "студент",
+      "audio": "vocab-a1-u1-l1-student"
+    },
+    {
+      "id": "teacher",
+      "en": "teacher",
+      "ru": "учитель / учительница",
+      "audio": "vocab-a1-u1-l1-teacher"
+    },
+    {
+      "id": "doctor",
+      "en": "doctor",
+      "ru": "врач",
+      "audio": "vocab-a1-u1-l1-doctor"
+    },
+    {
+      "id": "from",
+      "en": "from",
+      "ru": "из (откуда)",
+      "audio": "vocab-a1-u1-l1-from"
+    },
+    {
+      "id": "home",
+      "en": "home",
+      "ru": "дом (дома)",
+      "audio": "vocab-a1-u1-l1-home"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "to_be",
+      "instruction": "Выбери правильную форму глагола to be.",
+      "prompt": "I ___ a student.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "С местоимением I всегда используется am: I am a student."
+    },
+    {
+      "kind": "choice",
+      "id": "ex2",
+      "topic": "to_be",
+      "instruction": "Выбери правильную форму глагола to be.",
+      "prompt": "She ___ my friend.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 0,
+      "explanation": "С he, she и it используется is: She is my friend."
+    },
+    {
+      "kind": "gap",
+      "id": "ex3",
+      "topic": "to_be",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "We ___ from Russia.",
+      "answers": [
+        "are"
+      ],
+      "explanation": "С we, you и they используется are: We are from Russia."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "to_be",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "He ___ a doctor.",
+      "answers": [
+        "is"
+      ],
+      "explanation": "He → is. С местоимением he используется форма is: He is a doctor."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "to_be",
+      "instruction": "Выбери правильную форму глагола to be.",
+      "prompt": "They ___ at home.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": 2,
+      "explanation": "They → are."
+    },
+    {
+      "kind": "order",
+      "id": "ex6",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": [
+        "is",
+        "She",
+        "a",
+        "teacher"
+      ],
+      "answers": [
+        "She is a teacher"
+      ],
+      "explanation": "Порядок слов в утвердительном предложении: подлежащее → глагол → остальное. She is a teacher."
+    },
+    {
+      "kind": "order",
+      "id": "ex7",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": [
+        "am",
+        "I",
+        "from",
+        "London"
+      ],
+      "answers": [
+        "I am from London",
+        "I'm from London"
+      ],
+      "explanation": "I am from London. — Я из Лондона."
+    },
+    {
+      "kind": "translate",
+      "id": "ex8",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я студент.",
+      "answers": [
+        "I am a student",
+        "I'm a student"
+      ],
+      "explanation": "Буквально «Я есть студент»: I am a student. Артикль a обязателен перед профессией или ролью в единственном числе."
+    },
+    {
+      "kind": "translate",
+      "id": "ex9",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она врач.",
+      "answers": [
+        "She is a doctor",
+        "She's a doctor"
+      ],
+      "explanation": "She is a doctor. Не забудь артикль a."
+    },
+    {
+      "kind": "gap",
+      "id": "ex10",
+      "topic": "to_be",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "My name ___ Alex.",
+      "answers": [
+        "is"
+      ],
+      "explanation": "My name — это it, поэтому is: My name is Alex."
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a1-u1-l1-listen1",
+      "audioText": "We are friends.",
+      "options": [
+        "We are friends.",
+        "They are friends.",
+        "We are from London."
+      ],
+      "answer": 0,
+      "explanation": "We are friends. — Мы друзья."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Мы друзья.",
+      "answers": [
+        "We are friends"
+      ],
+      "explanation": "We are friends."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "to_be",
+      "instruction": "Выбери правильную форму глагола to be.",
+      "prompt": "It ___ a cat.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 0,
+      "explanation": "It → is: It is a cat. — Это кошка."
+    }
+  ],
+  "reading": {
+    "title": "Anna and Tom",
+    "audio": "a1-u1-l1-reading",
+    "paragraphs": [
+      "Hi! My name is Anna. I am from Russia. I am a student.",
+      "My friend is Tom. He is from London. He is a student too.",
+      "We are at home now. Tom is a good friend."
+    ],
+    "glossary": [
+      {
+        "en": "too",
+        "ru": "тоже"
+      },
+      {
+        "en": "now",
+        "ru": "сейчас"
+      },
+      {
+        "en": "good",
+        "ru": "хороший"
+      }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Where is Anna from?",
+        "options": [
+          "Russia",
+          "London",
+          "Canada"
+        ],
+        "answer": 0,
+        "explanation": "В тексте: I am from Russia."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What is Tom?",
+        "options": [
+          "A student",
+          "A doctor",
+          "A teacher"
+        ],
+        "answer": 0,
+        "explanation": "В тексте: He is a student too."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Where are they now?",
+        "options": [
+          "At home",
+          "At school",
+          "In London"
+        ],
+        "answer": 0,
+        "explanation": "В тексте: We are at home now."
+      }
+    ]
+  }
+}

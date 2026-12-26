@@ -1,0 +1,251 @@
+{
+  "id": "a1-u3-l12",
+  "level": "A1",
+  "unitId": "a1-u3",
+  "order": 4,
+  "title": "A1: повторяем и рассказываем о себе",
+  "subtitle": "Собираем всё вместе: рассказ о себе, своём дне, городе и прошлом",
+  "description": "Обзорный урок по всей программе A1: повторяем to be, Present Simple и Present Continuous, Past Simple, can, there is / there are, артикли и предлоги и учимся связно рассказывать о себе.",
+  "minutes": 12,
+  "goals": [
+    "Повторить главные конструкции уровня A1 и не путать времена",
+    "Связно рассказать о себе, своём обычном дне, городе и прошлом",
+    "Замечать и исправлять типичные ошибки: пропущенный am / is / are, -s, -ed, артикли",
+    "Выполнять задания в формате экзамена A1"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Мы закончили большую часть программы A1, и теперь у нас есть всё, чтобы связно рассказать о себе. Хороший рассказ строится по простому плану: сначала кто ты и откуда (I am... I am from...), потом где ты живёшь и что делаешь обычно (I live in... I usually...), затем что происходит прямо сейчас (Now I am...), что ты умеешь (I can...), что находится вокруг (There is / There are...) и что было в прошлом (Yesterday... Last weekend...)."
+    },
+    {
+      "type": "table",
+      "title": "Грамматика A1: шпаргалка",
+      "columns": ["Конструкция", "Когда используем", "Пример"],
+      "rows": [
+        ["am / is / are", "кто человек, какой предмет, где он сейчас; постоянные факты", "I am a student. She is at home."],
+        ["Present Simple", "привычки и регулярные действия", "I usually get up at seven."],
+        ["Present Continuous", "действие происходит прямо сейчас", "I am reading a book now."],
+        ["Past Simple: was / were", "состояние или место в прошлом", "We were at the park yesterday."],
+        ["Past Simple: действия", "законченное действие в прошлом", "I went to school yesterday."],
+        ["can / can't", "умение и возможность", "I can swim, but I can't drive."],
+        ["there is / there are", "наличие предмета или людей", "There are two parks in my city."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Полезные фразы для рассказа о себе",
+      "columns": ["Часть рассказа", "Полезные фразы", "Пример"],
+      "rows": [
+        ["Кто я", "I am... I am from...", "I am from Russia. I am a student."],
+        ["Где я живу", "I live in...", "I live in a small city."],
+        ["Мой обычный день", "I usually... Every day I...", "I usually get up at seven."],
+        ["Что происходит сейчас", "Now I am...", "Now I am reading a book."],
+        ["Что я умею", "I can... I can't...", "I can cook, but I can't drive."],
+        ["Что меня окружает", "There is... There are...", "There are two parks in my city."],
+        ["Что было в прошлом", "Yesterday I... Last weekend I...", "Last weekend I was at home."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Чтобы рассказ звучал связно, используйте небольшие слова-связки: and (и), but (но), because (потому что), then (потом, затем), usually (обычно), now (сейчас), every day (каждый день). Сравните: I live in a small city. Every day I get up at seven. Now I am at home because I am tired. Last weekend I was at the park with my friends. Такие короткие предложения, соединённые словами-связками, уже звучат как настоящий рассказ."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "Проверьте себя перед экзаменом. Пропущен глагол-связка: I a student ✗ → I am a student ✓. Забыли -s с he / she / it: She go to school ✗ → She goes to school ✓. Present Continuous без am / is / are: I reading now ✗ → I am reading now ✓. Неправильный глагол с -ed: I goed ✗ → I went ✓. После didn't глагол в начальной форме: I didn't went ✗ → I didn't go ✓. После can нет to: I can to swim ✗ → I can swim ✓. There is с множественным числом: There is two parks ✗ → There are two parks ✓. Пропущен артикль перед профессией: She is doctor ✗ → She is a doctor ✓."
+    }
+  ],
+  "examples": [
+    { "en": "I live in a small city.", "ru": "Я живу в небольшом городе.", "audio": "a1-u3-l12-ex1" },
+    { "en": "I usually get up at seven.", "ru": "Я обычно встаю в семь.", "audio": "a1-u3-l12-ex2" },
+    { "en": "Now I am reading a book.", "ru": "Сейчас я читаю книгу.", "audio": "a1-u3-l12-ex3" },
+    { "en": "My sister is a doctor.", "ru": "Моя сестра — врач.", "audio": "a1-u3-l12-ex4" },
+    { "en": "I can swim, but I can't drive.", "ru": "Я умею плавать, но не умею водить машину.", "audio": "a1-u3-l12-ex5" },
+    { "en": "There are two parks in my city.", "ru": "В моём городе есть два парка.", "audio": "a1-u3-l12-ex6" },
+    { "en": "Last weekend I was at home.", "ru": "На прошлых выходных я был дома.", "audio": "a1-u3-l12-ex7" },
+    { "en": "Yesterday I went to the park with my friends.", "ru": "Вчера я ходил в парк с друзьями.", "audio": "a1-u3-l12-ex8" }
+  ],
+  "vocab": [
+    { "id": "live_in", "en": "live in", "ru": "жить в (городе, стране)", "audio": "vocab-a1-u3-l12-live_in" },
+    { "id": "usually", "en": "usually", "ru": "обычно", "audio": "vocab-a1-u3-l12-usually" },
+    { "id": "every_day", "en": "every day", "ru": "каждый день", "audio": "vocab-a1-u3-l12-every_day" },
+    { "id": "get_up", "en": "get up", "ru": "вставать (с постели)", "audio": "vocab-a1-u3-l12-get_up" },
+    { "id": "now", "en": "now", "ru": "сейчас", "audio": "vocab-a1-u3-l12-now" },
+    { "id": "last_weekend", "en": "last weekend", "ru": "на прошлых выходных", "audio": "vocab-a1-u3-l12-last_weekend" },
+    { "id": "yesterday", "en": "yesterday", "ru": "вчера", "audio": "vocab-a1-u3-l12-yesterday" },
+    { "id": "there_are", "en": "there are", "ru": "есть, находятся (мн. ч.)", "audio": "vocab-a1-u3-l12-there_are" },
+    { "id": "small", "en": "small", "ru": "маленький, небольшой", "audio": "vocab-a1-u3-l12-small" },
+    { "id": "city", "en": "city", "ru": "город", "audio": "vocab-a1-u3-l12-city" },
+    { "id": "park", "en": "park", "ru": "парк", "audio": "vocab-a1-u3-l12-park" },
+    { "id": "swim", "en": "swim", "ru": "плавать", "audio": "vocab-a1-u3-l12-swim" },
+    { "id": "drive", "en": "drive", "ru": "водить машину", "audio": "vocab-a1-u3-l12-drive" },
+    { "id": "cook", "en": "cook", "ru": "готовить", "audio": "vocab-a1-u3-l12-cook" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "to_be",
+      "instruction": "Выбери правильную форму глагола to be.",
+      "prompt": "My sister ___ a doctor.",
+      "options": ["am", "are", "is"],
+      "answer": 2,
+      "explanation": "My sister — это she, поэтому is: My sister is a doctor. Не забудьте артикль a перед названием профессии."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "present_simple",
+      "instruction": "Вставь глагол go в Present Simple.",
+      "prompt": "He ___ to school every day.",
+      "answers": ["goes"],
+      "explanation": "Every day — привычное действие, Present Simple. С he / she / it к глаголу добавляется -s: He goes to school every day. — Он каждый день ходит в школу."
+    },
+    {
+      "kind": "order",
+      "id": "ex3",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["I", "usually", "get", "up", "at", "seven", "o'clock"],
+      "answers": ["I usually get up at seven o'clock"],
+      "explanation": "Наречие usually ставится перед смысловым глаголом: I usually get up at seven o'clock. — Я обычно встаю в семь часов."
+    },
+    {
+      "kind": "choice",
+      "id": "ex4",
+      "topic": "present_continuous",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "Look! The children ___ in the park.",
+      "options": ["play", "are playing", "is playing"],
+      "answer": 1,
+      "explanation": "Слово Look! подсказывает, что действие происходит сейчас, — это Present Continuous. The children — множественное число, поэтому are playing: Look! The children are playing in the park."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "there_is_are",
+      "instruction": "Вставь глагол to be в Present Simple. (Утверждение.)",
+      "prompt": "There ___ two parks in my city.",
+      "answers": ["are"],
+      "explanation": "Two parks — множественное число, поэтому There are: There are two parks in my city. — В моём городе есть два парка."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "past_simple",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "Last night we ___ pizza at home.",
+      "options": ["ate", "eat", "eaten"],
+      "answer": 0,
+      "explanation": "Last night — указатель Past Simple. Eat — неправильный глагол, вторая форма — ate: Last night we ate pizza at home."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a1-u3-l12-listen1",
+      "audioText": "Last weekend we were at home.",
+      "options": ["Now we are at home.", "Last weekend they were at home.", "Last weekend we were at home."],
+      "answer": 2,
+      "explanation": "Прозвучало: Last weekend we were at home. — На прошлых выходных мы были дома. Now we are at home — «сейчас мы дома» (настоящее время), а they — другое местоимение."
+    },
+    {
+      "kind": "gap",
+      "id": "ex8",
+      "topic": "can",
+      "instruction": "Вставь пропущенный глагол по-английски. (готовить)",
+      "prompt": "I can ___ very well, but I can't drive.",
+      "answers": ["cook"],
+      "explanation": "После can глагол ставится в начальной форме, без to и без окончаний: can cook. I can cook very well, but I can't drive. — Я умею хорошо готовить, но не умею водить машину."
+    },
+    {
+      "kind": "translate",
+      "id": "ex9",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Вчера вечером я был дома.",
+      "answers": ["I was at home last night", "Last night I was at home", "Yesterday evening I was at home", "I was at home yesterday evening"],
+      "explanation": "«Вчера вечером» — last night (или yesterday evening), «я был дома» — I was at home: I was at home last night. С местоимением I используем was."
+    },
+    {
+      "kind": "choice",
+      "id": "ex10",
+      "topic": "articles_plurals",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "There is ___ apple on the table.",
+      "options": ["a", "an", "two"],
+      "answer": 1,
+      "explanation": "Apple начинается с гласного звука, поэтому ставим an: There is an apple on the table. Слово two потребовало бы There are и множественного числа apples."
+    },
+    {
+      "kind": "gap",
+      "id": "ex11",
+      "topic": "prepositions",
+      "instruction": "Вставь пропущенный предлог. (между)",
+      "prompt": "The bank is ___ the school and the shop.",
+      "answers": ["between"],
+      "explanation": "«Между двумя объектами» — between ... and ...: The bank is between the school and the shop. — Банк находится между школой и магазином."
+    },
+    {
+      "kind": "order",
+      "id": "ex12",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["Now", "I", "am", "reading", "a", "book"],
+      "answers": ["Now I am reading a book", "Now I'm reading a book"],
+      "explanation": "Now — сигнал Present Continuous: am + глагол с -ing. Now I am reading a book. — Сейчас я читаю книгу."
+    },
+    {
+      "kind": "translate",
+      "id": "ex13",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я умею плавать, но не умею водить машину.",
+      "answers": ["I can swim, but I can't drive", "I can swim but I can't drive", "I can swim, but I cannot drive", "I can swim but I cannot drive", "I can swim, but I can't drive a car", "I can swim but I can't drive a car", "I can swim, but I cannot drive a car", "I can swim but I cannot drive a car"],
+      "explanation": "После can и can't глагол ставится без to: I can swim, but I can't drive. Can't — сокращённая форма от cannot."
+    }
+  ],
+  "reading": {
+    "title": "About me",
+    "audio": "a1-u3-l12-reading",
+    "paragraphs": [
+      "Hi! I am Nina. I am a student. I live in a small city.",
+      "Every day I get up at seven. I go to school by bus. Now I am at home and I am reading a book.",
+      "I can cook but I can't drive. There are two parks in my city. Last weekend I was at the park with friends."
+    ],
+    "glossary": [
+      { "en": "get up", "ru": "вставать (с постели)" },
+      { "en": "by bus", "ru": "на автобусе" },
+      { "en": "weekend", "ru": "выходные" },
+      { "en": "friend", "ru": "друг, подруга" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Where does Nina live?",
+        "options": ["In a big city", "In a small city", "In a village"],
+        "answer": 1,
+        "explanation": "В тексте: I live in a small city. — Нина живёт в небольшом городе."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What is Nina doing now?",
+        "options": ["She is going to school.", "She is cooking dinner.", "She is reading a book."],
+        "answer": 2,
+        "explanation": "В тексте: Now I am at home and I am reading a book. — Сейчас Нина читает книгу."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Where was Nina last weekend?",
+        "options": ["At the park", "At school", "At work"],
+        "answer": 0,
+        "explanation": "В тексте: Last weekend I was at the park with my friends. — В прошлые выходные Нина была в парке."
+      }
+    ]
+  }
+}

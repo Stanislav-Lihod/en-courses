@@ -1,0 +1,254 @@
+{
+  "id": "a2-u3-l12",
+  "level": "A2",
+  "unitId": "a2-u3",
+  "order": 4,
+  "title": "Gerund и infinitive",
+  "subtitle": "Когда глагол получает -ing, а когда частицу to",
+  "description": "Научимся выбирать между -ing и инфинитивом после разных глаголов: enjoy doing, want to do, like doing и would like to do, а также освоим конструкции «глагол + объект + to» и «make/let + глагол без to».",
+  "minutes": 13,
+  "goals": [
+    "Использовать -ing после enjoy, like, love, hate, finish, stop, mind, suggest, go",
+    "Использовать to + инфинитив после want, need, decide, hope, plan, would like, learn",
+    "Различать like doing и would like to do",
+    "Строить конструкции «глагол + объект + to do» и «make/let + глагол без to»"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "После некоторых английских глаголов следующий за ними глагол ставится в форме -ing (герундий): I enjoy reading. После других — в форме to + инфинитив: I want to read. Форма -ing не меняется по лицам и временам, а частица to не зависит от времени. Выбор между -ing и to + инфинитив зависит от первого глагола, поэтому глаголы нужно запоминать группами."
+    },
+    {
+      "type": "table",
+      "title": "Глаголы + -ing (герундий)",
+      "columns": ["Глагол", "Значение", "Пример"],
+      "rows": [
+        ["enjoy", "получать удовольствие, наслаждаться", "I enjoy reading detective stories."],
+        ["like / love / hate", "нравиться / любить / ненавидеть", "She loves cooking. He hates waiting."],
+        ["finish / stop", "заканчивать / прекращать", "He finished working at six. Stop talking!"],
+        ["mind", "возражать, быть против (чаще в вопросах и отрицаниях)", "I don't mind waiting. Do you mind opening the window?"],
+        ["suggest", "предлагать", "She suggested going to the cinema."],
+        ["go", "идти заниматься чем-то (go swimming, go shopping)", "We go swimming every Sunday."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Глаголы + to + инфинитив",
+      "columns": ["Глагол", "Значение", "Пример"],
+      "rows": [
+        ["want / would like", "хотеть / хотел бы", "I want to learn Spanish. I would like to order a coffee."],
+        ["need", "нужно, необходимо", "You need to see a doctor."],
+        ["decide", "решить", "They decided to stay at home."],
+        ["hope / plan / learn", "надеяться / планировать / учиться", "We hope to see you soon. She plans to move. He is learning to drive."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Сравни like doing и would like to do. Like + -ing (или like + to) говорит о том, что тебе нравится вообще, как привычка или увлечение: I like dancing. — Мне нравится танцевать. Would like + to + инфинитив выражает конкретное желание или вежливую просьбу сейчас или в будущем: I would like to dance. — Я хотел бы потанцевать (сейчас). I would like to order a coffee. — Я бы хотел заказать кофе. В значении «хочу сделать» после would like нельзя ставить -ing: «I would like dancing» — неверно."
+    },
+    {
+      "type": "tip",
+      "title": "Глагол + объект + to; make и let; типичные ошибки",
+      "ru": "После ask, tell и want перед вторым глаголом ставится объект (me, him, us…) и to + инфинитив: She asked me to help her. My parents want me to study harder. He told us to wait. Глаголы make и let работают по-другому: после них инфинитив стоит БЕЗ to: The joke made me laugh. (не «made me to laugh»), Let me help you. (не «let me to help»). Типичные ошибки: «enjoy to read» → enjoy reading; «want going» → want to go; «suggest to go» → suggest going; «I would like going» → I would like to go; «She asked me help» → She asked me to help; «He made me to wait» → He made me wait."
+    }
+  ],
+  "examples": [
+    { "en": "I enjoy reading detective stories.", "ru": "Я с удовольствием читаю детективы.", "audio": "a2-u3-l12-ex1" },
+    { "en": "She finished cleaning the kitchen.", "ru": "Она закончила убирать кухню.", "audio": "a2-u3-l12-ex2" },
+    { "en": "We go swimming every Sunday.", "ru": "Мы ходим плавать каждое воскресенье.", "audio": "a2-u3-l12-ex3" },
+    { "en": "I would like to order a coffee, please.", "ru": "Я бы хотел заказать кофе, пожалуйста.", "audio": "a2-u3-l12-ex4" },
+    { "en": "They decided to move to a new flat.", "ru": "Они решили переехать в новую квартиру.", "audio": "a2-u3-l12-ex5" },
+    { "en": "My parents want me to study harder.", "ru": "Родители хотят, чтобы я учился усерднее.", "audio": "a2-u3-l12-ex6" },
+    { "en": "The joke made everyone laugh.", "ru": "Шутка заставила всех рассмеяться.", "audio": "a2-u3-l12-ex7" },
+    { "en": "Let me help you with your bags.", "ru": "Позволь мне помочь тебе с сумками.", "audio": "a2-u3-l12-ex8" }
+  ],
+  "vocab": [
+    { "id": "enjoy", "en": "enjoy", "ru": "получать удовольствие, наслаждаться", "audio": "vocab-a2-u3-l12-enjoy" },
+    { "id": "finish", "en": "finish", "ru": "заканчивать", "audio": "vocab-a2-u3-l12-finish" },
+    { "id": "stop", "en": "stop", "ru": "останавливаться, прекращать", "audio": "vocab-a2-u3-l12-stop" },
+    { "id": "mind", "en": "mind", "ru": "возражать, быть против", "audio": "vocab-a2-u3-l12-mind" },
+    { "id": "suggest", "en": "suggest", "ru": "предлагать", "audio": "vocab-a2-u3-l12-suggest" },
+    { "id": "decide", "en": "decide", "ru": "решать", "audio": "vocab-a2-u3-l12-decide" },
+    { "id": "hope", "en": "hope", "ru": "надеяться", "audio": "vocab-a2-u3-l12-hope" },
+    { "id": "plan", "en": "plan", "ru": "планировать", "audio": "vocab-a2-u3-l12-plan" },
+    { "id": "learn", "en": "learn", "ru": "учиться, учить", "audio": "vocab-a2-u3-l12-learn" },
+    { "id": "would_like", "en": "would like", "ru": "хотел бы", "audio": "vocab-a2-u3-l12-would_like" },
+    { "id": "order", "en": "order", "ru": "заказывать", "audio": "vocab-a2-u3-l12-order" },
+    { "id": "swimming", "en": "swimming", "ru": "плавание", "audio": "vocab-a2-u3-l12-swimming" },
+    { "id": "laugh", "en": "laugh", "ru": "смеяться", "audio": "vocab-a2-u3-l12-laugh" },
+    { "id": "wait", "en": "wait", "ru": "ждать", "audio": "vocab-a2-u3-l12-wait" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "I enjoy ___ books before bed.",
+      "options": ["to read", "reading", "read"],
+      "answer": 1,
+      "explanation": "После enjoy всегда ставится глагол с -ing: enjoy reading. Инфинитив с to или без to после enjoy невозможен."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "gerund_infinitive",
+      "instruction": "Вставь глагол в правильной форме.",
+      "prompt": "You need ___ a doctor. (see)",
+      "answers": ["to see"],
+      "explanation": "После need ставим to + инфинитив: You need to see a doctor. — Тебе нужно показаться врачу."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "Please stop ___ so loudly! The baby is sleeping.",
+      "options": ["talking", "to talk", "talk"],
+      "answer": 0,
+      "explanation": "Stop + -ing значит «прекратить делать что-то»: Stop talking! — Перестань разговаривать! После stop нужен герундий."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["Sunday", "swimming", "we", "every", "go"],
+      "answers": ["We go swimming every Sunday", "Every Sunday we go swimming"],
+      "explanation": "We go swimming every Sunday. После go в значении «ходить заниматься чем-то» используем -ing: go swimming, go shopping."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "gerund_infinitive",
+      "instruction": "Вставь глагол в правильной форме.",
+      "prompt": "He finished ___ the letter. (write)",
+      "answers": ["writing"],
+      "explanation": "После finish ставим глагол с -ing: finished writing. При написании конечная -e исчезает: write → writing."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "My parents want me ___ harder.",
+      "options": ["study", "studying", "to study"],
+      "answer": 2,
+      "explanation": "Конструкция want + объект (me) + to + инфинитив: My parents want me to study harder. — Родители хотят, чтобы я учился усерднее."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a2-u3-l12-listen1",
+      "audioText": "Let me help you with your bags.",
+      "options": [
+        "Let me to help you with your bags.",
+        "Let me help you with your boxes.",
+        "Let me help you with your bags."
+      ],
+      "answer": 2,
+      "explanation": "Let me help you with your bags. — Позволь мне помочь тебе с сумками. После let инфинитив стоит без to (не «let me to help»), а boxes — это «коробки», а не «сумки»."
+    },
+    {
+      "kind": "translate",
+      "id": "ex8",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я люблю готовить.",
+      "answers": ["I like cooking", "I like to cook", "I love cooking", "I love to cook"],
+      "explanation": "I like cooking. (или I like to cook.) После like в значении «нравится вообще» используем -ing или to + инфинитив: I like cooking."
+    },
+    {
+      "kind": "choice",
+      "id": "ex9",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "The film was sad. It made me ___.",
+      "options": ["to cry", "cry", "crying"],
+      "answer": 1,
+      "explanation": "После make + объект (me) инфинитив употребляется без to: It made me cry. — Фильм заставил меня заплакать."
+    },
+    {
+      "kind": "gap",
+      "id": "ex10",
+      "topic": "gerund_infinitive",
+      "instruction": "Вставь глагол в правильной форме.",
+      "prompt": "She suggested ___ to the cinema. (go)",
+      "answers": ["going"],
+      "explanation": "После suggest нужен герундий: suggested going. Конструкция «suggested to go» — типичная ошибка."
+    },
+    {
+      "kind": "order",
+      "id": "ex11",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["us", "the", "to", "teacher", "wait", "asked"],
+      "answers": ["The teacher asked us to wait"],
+      "explanation": "The teacher asked us to wait. — Учитель попросил нас подождать. После ask ставим объект (us) и to + инфинитив."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "gerund_infinitive",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "Would you like ___ to the cinema tonight?",
+      "options": ["going", "go", "to go"],
+      "answer": 2,
+      "explanation": "Would like + to + инфинитив: Would you like to go to the cinema tonight? — Хочешь пойти в кино сегодня вечером? После would like форма -ing не используется."
+    },
+    {
+      "kind": "translate",
+      "id": "ex13",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Ты не против подождать?",
+      "answers": ["Do you mind waiting", "Would you mind waiting"],
+      "explanation": "Do you mind waiting? После mind используем глагол с -ing: mind waiting. Вежливый вариант с would: Would you mind waiting?"
+    }
+  ],
+  "reading": {
+    "title": "Maria's Big Plans",
+    "audio": "a2-u3-l12-reading",
+    "paragraphs": [
+      "Maria is twenty-two. She lives in a small town, but she plans to move to a big city next year.",
+      "She wants to become a doctor, so she hopes to enter a good university. Maria enjoys learning English and loves watching American films. \"I would like to speak English fluently,\" she says.",
+      "Her parents don't mind helping her with money, but they ask her to call every week. They also tell her not to forget her family.",
+      "Every evening Maria finishes her homework and then goes running. Her friends say she never stops smiling. Last week her mum let her use the old car, and that made her very happy!"
+    ],
+    "glossary": [
+      { "en": "university", "ru": "университет" },
+      { "en": "fluently", "ru": "бегло" },
+      { "en": "finish", "ru": "заканчивать" },
+      { "en": "forget", "ru": "забывать" },
+      { "en": "smile", "ru": "улыбаться" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What does Maria want to become?",
+        "options": ["A doctor", "A teacher", "An engineer"],
+        "answer": 0,
+        "explanation": "В тексте: She wants to become a doctor."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What do her parents ask her to do?",
+        "options": ["To work harder", "To call every week", "To move to a small town"],
+        "answer": 1,
+        "explanation": "В тексте: ...they ask her to call every week. После ask + объект + to + инфинитив."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What did her mum let her do last week?",
+        "options": ["Use the old car", "Go to London", "Buy a new phone"],
+        "answer": 0,
+        "explanation": "В тексте: Last week her mum let her use the old car. После let инфинитив употребляется без to."
+      }
+    ]
+  }
+}

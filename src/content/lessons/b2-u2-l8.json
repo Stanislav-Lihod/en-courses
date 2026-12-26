@@ -1,0 +1,238 @@
+{
+  "id": "b2-u2-l8",
+  "level": "B2",
+  "unitId": "b2-u2",
+  "order": 4,
+  "title": "Relative и participle clauses",
+  "subtitle": "Non-defining relative clauses, причастные обороты и сокращённые придаточные",
+  "description": "Учимся добавлять информацию с помощью non-defining relative clauses с запятыми, использовать whose и предлог + which/whom, заменять придаточные причастными оборотами (-ing, V3, having + V3) и сокращёнными relative clauses, а также следим за логическим подлежащим и не допускаем dangling modifiers.",
+  "minutes": 16,
+  "goals": [
+    "Строить non-defining relative clauses с запятыми, использовать whose и предлог + which / whom",
+    "Заменять придаточные предложения причастными оборотами с -ing, V3 и having + V3",
+    "Сокращать relative clauses: the man standing at the door, the book written in 1990",
+    "Следить за тем, чтобы причастный оборот относился к подлежащему главного предложения"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Определительные придаточные бывают двух типов. Defining (без запятых) уточняют, о ком или о чём именно идёт речь, и без них смысл разваливается: The man who lives next door is a teacher. Non-defining (с запятыми) добавляют дополнительную информацию, которую можно убрать без потери основного смысла: My sister, who lives in Paris, is a doctor (у меня одна сестра, и она живёт в Париже). Сравните: My sister who lives in Paris is a doctor — «та моя сестра, что живёт в Париже» (значит, сестёр несколько). В non-defining нельзя использовать that и нельзя опускать союз: Mr Brown, who works in our office, is retiring (✗ Mr Brown, that works...; ✗ Mr Brown, works...). Местоимение whose («чей») выражает принадлежность и используется и для людей, и для вещей: the woman whose car was stolen. В формальном стиле предлог ставится перед which/whom: the city in which I grew up (= the city I grew up in), the colleague to whom I spoke (= the colleague I spoke to)."
+    },
+    {
+      "type": "table",
+      "title": "Relative clauses: что выбрать",
+      "columns": ["Конструкция", "Когда используется", "Пример"],
+      "rows": [
+        ["who / which в non-defining (с запятыми)", "дополнительная информация о человеке (who) или предмете (which); that запрещён, союз не опускается", "My sister, who lives in Paris, is a doctor. / Mr Brown, who works in our office, is retiring."],
+        ["whose", "принадлежность: «чей» (для людей и вещей)", "The woman whose car was stolen called the police. / a company whose profits are falling"],
+        ["предлог + which / whom", "формальный стиль; в разговорном предлог остаётся в конце придаточного", "the city in which I grew up = the city I grew up in; the colleague to whom I spoke = the colleague I spoke to"],
+        ["defining без запятых", "уточняет, о ком или о чём речь; можно that, а объектный союз можно опустить", "The man who/that lives next door is a teacher. / The book (which/that) I bought yesterday is great."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Причастные обороты (participle clauses) — это компактная замена придаточных предложений. 1) -ing (present participle): одновременное или активное действие, и оно относится к тому же подлежащему, что и главное: Walking home, I met Anna (= While I was walking home, I met Anna). Knowing he was late, he took a taxi. Feeling tired, she went to bed. Отрицание — not + -ing: Not knowing what to say, she said nothing. 2) V3 (past participle): пассивное или уже завершённое действие: Built in 1920, the house is now a museum (= The house, which was built in 1920, is now a museum). Written in a hurry, the letter contained several mistakes. 3) Having + V3 (perfect participle): действие произошло раньше главного: Having finished the report, she sent it to her manager. Пассивный вариант — Having been + V3: Having been warned about the traffic, we left early. Разница такая: -ing подходит, когда действия почти одновременны или связаны причиной, а Having + V3 подчёркивает, что первое действие полностью завершилось до второго."
+    },
+    {
+      "type": "text",
+      "ru": "Сокращённые relative clauses (reduced relative clauses) заменяют who is / which was + глагол причастием: the man standing at the door = the man who is standing at the door; the girl singing on stage = the girl who was singing on stage; the book written in 1990 = the book which was written in 1990; the people invited to the party = the people who were invited to the party. Активное действие передаётся через -ing, пассивное — через V3. Нельзя оставлять who/which без глагола: ✗ the man who standing at the door. Сокращённое придаточное можно поставить и после подлежащего: The report written by the committee was published yesterday (= The report which was written by the committee...)."
+    },
+    {
+      "type": "tip",
+      "title": "Логическое подлежащее и типичные ошибки",
+      "ru": "1) Причастный оборот в начале предложения относится к подлежащему главного предложения: Having finished the report, she sent it to her manager (она закончила отчёт, и она же его отправила). Типичная ошибка — dangling modifier: Having finished the report, the manager received it ✗ (получается, что менеджер закончил отчёт); Walking home, the rain started ✗ → Walking home, I got caught in the rain ✓. 2) В non-defining нельзя that и нельзя пропускать союз: Mr Brown, that works here... ✗ → Mr Brown, who works here... ✓. 3) Whose — это «чей», а who’s — сокращение от who is или who has: the woman whose car was stolen ✓. 4) Не путайте предлог с relative: This is the city in which I grew up ✓ (или the city I grew up in), но This is the city which I grew up ✗. 5) В причастном обороте нет собственного подлежащего: Having finished the report, she sent it... ✓, но Having finished the report, it was sent... ✗. 6) В пассивном обороте не нужен лишний being: Built in 1920 ✓ (а не Being built in 1920, если речь о факте постройки). 7) В non-defining запятые обязательны, и они меняют смысл: My sister, who lives in Paris, is a doctor ≠ My sister who lives in Paris is a doctor. Если в русском перед «который» стоит запятая, в английском она тоже нужна."
+    }
+  ],
+  "examples": [
+    { "en": "My sister, who lives in Paris, is a doctor.", "ru": "Моя сестра, которая живёт в Париже, — врач.", "audio": "b2-u2-l8-ex1" },
+    { "en": "The woman whose car was stolen called the police.", "ru": "Женщина, чью машину угнали, вызвала полицию.", "audio": "b2-u2-l8-ex2" },
+    { "en": "This is the city in which I grew up.", "ru": "Это город, в котором я вырос.", "audio": "b2-u2-l8-ex3" },
+    { "en": "Walking home, I met Anna.", "ru": "Идя домой, я встретил Анну.", "audio": "b2-u2-l8-ex4" },
+    { "en": "Built in 1920, the house is now a museum.", "ru": "Дом, построенный в 1920 году, сейчас музей.", "audio": "b2-u2-l8-ex5" },
+    { "en": "Having finished the report, she sent it to her manager.", "ru": "Закончив отчёт, она отправила его менеджеру.", "audio": "b2-u2-l8-ex6" },
+    { "en": "The man standing at the door is my uncle.", "ru": "Мужчина, стоящий у двери, — мой дядя.", "audio": "b2-u2-l8-ex7" },
+    { "en": "The book written in 1990 is still popular.", "ru": "Книга, написанная в 1990 году, до сих пор популярна.", "audio": "b2-u2-l8-ex8" }
+  ],
+  "vocab": [
+    { "id": "grow_up", "en": "grow up", "ru": "расти, вырастать", "audio": "vocab-b2-u2-l8-grow_up" },
+    { "id": "colleague", "en": "colleague", "ru": "коллега", "audio": "vocab-b2-u2-l8-colleague" },
+    { "id": "annoy", "en": "annoy", "ru": "раздражать, досаждать", "audio": "vocab-b2-u2-l8-annoy" },
+    { "id": "steal", "en": "steal", "ru": "красть, угонять (steal – stole – stolen)", "audio": "vocab-b2-u2-l8-steal" },
+    { "id": "manager", "en": "manager", "ru": "менеджер, руководитель", "audio": "vocab-b2-u2-l8-manager" },
+    { "id": "report", "en": "report", "ru": "отчёт, доклад", "audio": "vocab-b2-u2-l8-report" },
+    { "id": "neighbour", "en": "neighbour", "ru": "сосед, соседка", "audio": "vocab-b2-u2-l8-neighbour" },
+    { "id": "volunteer", "en": "volunteer", "ru": "волонтёр", "audio": "vocab-b2-u2-l8-volunteer" },
+    { "id": "relative", "en": "relative", "ru": "родственник, родственница", "audio": "vocab-b2-u2-l8-relative" },
+    { "id": "turn_out", "en": "turn out", "ru": "оказаться (turn out to be)", "audio": "vocab-b2-u2-l8-turn_out" },
+    { "id": "cousin", "en": "cousin", "ru": "двоюродный брат / двоюродная сестра", "audio": "vocab-b2-u2-l8-cousin" },
+    { "id": "decade", "en": "decade", "ru": "десятилетие", "audio": "vocab-b2-u2-l8-decade" },
+    { "id": "come_alive", "en": "come alive", "ru": "оживать, становиться живым", "audio": "vocab-b2-u2-l8-come_alive" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "relative_clauses",
+      "instruction": "Выбери правильный вариант (non-defining relative clause).",
+      "prompt": "Mr Brown, ___ works in our office, is retiring next month.",
+      "options": ["that", "who", "which"],
+      "answer": 1,
+      "explanation": "Это non-defining придаточное: оно выделено запятыми и относится к человеку, поэтому нужно who. Местоимение that в non-defining не используется, а which относилось бы к предмету."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "relative_clauses",
+      "instruction": "Вставь пропущенное слово (притяжательное относительное местоимение).",
+      "prompt": "The woman ___ car was stolen called the police.",
+      "answers": ["whose"],
+      "explanation": "Нужно притяжательное местоимение whose («чья машина»): The woman whose car was stolen called the police. — Женщина, чью машину угнали, вызвала полицию."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "relative_clauses",
+      "instruction": "Выбери правильный вариант (предлог + which).",
+      "prompt": "This is the city ___ I grew up.",
+      "options": ["in which", "which", "that"],
+      "answer": 0,
+      "explanation": "Глагол grow up требует предлога in (grow up in a city). В формальном стиле предлог ставится перед which: the city in which I grew up. Разговорный вариант — the city I grew up in. Без предлога (which / that) предложение неверно."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "relative_clauses",
+      "instruction": "Вставь пропущенное слово (сокращённое придаточное).",
+      "prompt": "The report ___ by the committee was published yesterday.",
+      "answers": ["written"],
+      "explanation": "Отчёт написали (пассивное действие), поэтому относительное придаточное which was written сокращается до V3 written: The report written by the committee was published yesterday."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "relative_clauses",
+      "instruction": "Выбери правильный вариант (причастный оборот).",
+      "prompt": "___ home from work, I ran into an old friend.",
+      "options": ["Walked", "Walk", "Walking"],
+      "answer": 2,
+      "explanation": "Я шёл домой — действие активное и одновременное с главным, поэтому нужен оборот с -ing: Walking home from work, I ran into an old friend. — Идя домой с работы, я случайно встретил старого друга."
+    },
+    {
+      "kind": "gap",
+      "id": "ex6",
+      "topic": "relative_clauses",
+      "instruction": "Вставь пропущенное слово (пассивный причастный оборот).",
+      "prompt": "___ in 1920, the house is now a museum.",
+      "answers": ["Built"],
+      "explanation": "Дом был построен (пассив, уже завершено), поэтому причастный оборот строится с V3: Built in 1920, the house is now a museum. — Построенный в 1920 году, дом сейчас является музеем."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "relative_clauses",
+      "instruction": "Выбери правильное продолжение (следи за логическим подлежащим).",
+      "prompt": "Having finished the report, ___.",
+      "options": ["the manager received it", "it was sent to the manager", "she sent it to her manager"],
+      "answer": 2,
+      "explanation": "Причастный оборот Having finished the report относится к подлежащему главного предложения: закончила отчёт она, и она же его отправила → Having finished the report, she sent it to her manager. Варианты the manager received it и it was sent... создают ошибку dangling modifier: выходит, что отчёт закончил менеджер или сам отчёт."
+    },
+    {
+      "kind": "gap",
+      "id": "ex8",
+      "topic": "relative_clauses",
+      "instruction": "Вставь пропущенное слово (сокращённое придаточное с активным значением).",
+      "prompt": "The man ___ at the door is my uncle.",
+      "answers": ["standing"],
+      "explanation": "Мужчина стоит — действие активное, поэтому who is standing сокращается до -ing: The man standing at the door is my uncle. — Мужчина, стоящий у двери, — мой дядя."
+    },
+    {
+      "kind": "order",
+      "id": "ex9",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["city", "This", "the", "in", "is", "which", "I", "grew", "up"],
+      "answers": ["This is the city in which I grew up"],
+      "explanation": "В формальном стиле предлог in ставится перед which: This is the city in which I grew up. — Это город, в котором я вырос. В разговорной речи сказали бы the city I grew up in."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["finished", "Having", "she", "the", "sent", "report", "it", "to", "her", "manager"],
+      "answers": ["Having finished the report, she sent it to her manager"],
+      "explanation": "Having + V3 показывает, что первое действие завершилось до второго: Having finished the report, she sent it to her manager. — Закончив отчёт, она отправила его менеджеру. Оба действия выполняет одно подлежащее she."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Моя сестра, которая живёт в Париже, — врач.",
+      "answers": ["My sister, who lives in Paris, is a doctor"],
+      "explanation": "Это non-defining relative clause: в русском есть запятая перед «которая», значит и в английском нужны запятые и who (не that): My sister, who lives in Paris, is a doctor."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский, используя причастный оборот.",
+      "promptRu": "Услышав новость, он сразу позвонил мне.",
+      "answers": ["Having heard the news, he called me immediately", "Having heard the news, he immediately called me", "Having heard the news, he called me at once", "Having heard the news, he at once called me", "Having heard the news, he phoned me immediately", "Having heard the news, he immediately phoned me", "Having heard the news, he phoned me at once", "Having heard the news, he at once phoned me", "Having heard the news, he called me right away", "Having heard the news, he phoned me right away", "Hearing the news, he called me immediately", "Hearing the news, he immediately called me", "Hearing the news, he called me at once", "Hearing the news, he at once called me", "Hearing the news, he phoned me at once", "Hearing the news, he at once phoned me", "Hearing the news, he immediately phoned me", "Hearing the news, he phoned me immediately", "Hearing the news, he called me right away", "Hearing the news, he phoned me right away"],
+      "explanation": "Действие «услышал» произошло раньше, чем «позвонил», поэтому идеально подходит перфектный причастный оборот Having heard the news. Вариант Hearing the news тоже возможен, если действия воспринимаются как почти одновременные. Подлежащее оборота и главного предложения одно — he: Having heard the news, he called me immediately."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u2-l8-listen1",
+      "audioText": "Having finished the report, she sent it to her manager.",
+      "options": ["Having finished the report, she sent it to her manager.", "After she had sent the report, she finished it.", "Having finished the report, the manager sent it to her."],
+      "answer": 0,
+      "explanation": "Having finished the report, she sent it to her manager. — Закончив отчёт, она отправила его менеджеру. Во втором варианте события перепутаны: сначала отправила, потом закончила. В третьем нарушена логика причастного оборота: выходит, что отчёт закончил менеджер (dangling modifier)."
+    }
+  ],
+  "reading": {
+    "title": "The house on the hill",
+    "audio": "b2-u2-l8-reading",
+    "paragraphs": [
+      "Last summer I visited the small town in which my grandmother grew up. The house where she was born, built in 1875, is now a little museum run by volunteers.",
+      "The woman standing at the door turned out to be my grandmother’s cousin, whose old photographs covered the walls. Having heard that a relative from the city had arrived, she had opened the museum specially for me.",
+      "Walking through the rooms, I felt as if I was walking through my family’s history. The letters written by my great-grandfather, which had been kept in a wooden box for decades, were suddenly alive. Having spent years listening to stories about the town, I was surprised to find that they were true — and that the town, which I had imagined so often, was smaller and quieter than I had expected."
+    ],
+    "glossary": [
+      { "en": "run", "ru": "управлять, вести (музей, дело)" },
+      { "en": "turn out", "ru": "оказаться" },
+      { "en": "volunteer", "ru": "волонтёр" },
+      { "en": "decade", "ru": "десятилетие" },
+      { "en": "relative", "ru": "родственник, родственница" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What is the house where the author’s grandmother was born now?",
+        "options": ["A private home", "A museum run by volunteers", "A school for local children"],
+        "answer": 1,
+        "explanation": "В тексте: The house where she was born, built in 1875, is now a little museum run by volunteers. Оборот built in 1875 заменяет which was built in 1875."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Why had the woman opened the museum specially?",
+        "options": ["She had heard that a relative from the city had arrived.", "She was waiting for a group of foreign tourists.", "She wanted to sell the old photographs."],
+        "answer": 0,
+        "explanation": "В тексте: Having heard that a relative from the city had arrived, she had opened the museum specially for me. Перфектный причастный оборот показывает, что она сначала услышала новость, а потом открыла музей."
+      },
+      {
+        "id": "rq3",
+        "prompt": "How did the author feel during the visit?",
+        "options": ["Disappointed that the town was much larger than expected.", "Bored by the long stories about the town.", "As if the family’s history had come alive."],
+        "answer": 2,
+        "explanation": "В тексте: Walking through the rooms, I felt as if I was walking through my family’s history… were suddenly alive. Город же оказался меньше и тише, чем автор ожидал, а не больше."
+      }
+    ]
+  }
+}

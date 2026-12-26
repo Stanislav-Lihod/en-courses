@@ -1,0 +1,248 @@
+{
+  "id": "a2-u2-l7",
+  "level": "A2",
+  "unitId": "a2-u2",
+  "order": 3,
+  "title": "Must, have to и should",
+  "subtitle": "Обязанности, запреты и советы",
+  "description": "Разбираемся, чем отличаются must, have to и should, и учимся не путать mustn't и don't have to.",
+  "minutes": 13,
+  "goals": [
+    "Понимать разницу между must (личная убеждённость, строгое правило) и have to (внешняя обязанность)",
+    "Правильно использовать mustn't (запрет) и don't have to (не обязательно)",
+    "Давать советы с should и shouldn't",
+    "Строить вопросы и краткие ответы с have to и использовать didn't have to"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Must + инфинитив (без to) выражает личную убеждённость говорящего или строгое правило: I must call my mother tonight. — «Я должен позвонить маме сегодня вечером» (я сам так решил); You must stop at a red light. — «Ты должен остановиться на красный свет» (строгое правило). Отрицательная форма mustn't (must not) — это запрет: You mustn't take photos here. — «Здесь нельзя фотографировать»."
+    },
+    {
+      "type": "table",
+      "title": "must, have to и should",
+      "columns": ["Глагол", "Значение", "Пример"],
+      "rows": [
+        ["must", "личная убеждённость, строгое правило", "I must study harder. — Я должен учиться усерднее."],
+        ["have to / has to", "внешняя обязанность: правила, закон, обстоятельства", "She has to wear a uniform at work. — На работе ей приходится носить форму."],
+        ["mustn't", "запрет (нельзя, не разрешается)", "You mustn't park here. — Здесь нельзя парковаться."],
+        ["don't have to / doesn't have to", "не обязательно (можно не делать)", "You don't have to come. — Тебе не обязательно приходить."],
+        ["should / shouldn't", "совет", "You should see a doctor. — Тебе следует показаться врачу."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Have to используем, когда обязанность приходит извне — её ставят правила, закон, работа или обстоятельства: I have to wear a uniform at work. — «На работе мне приходится носить форму». Форма have to зависит от подлежащего: I / you / we / they have to, а he / she / it has to. Отрицание don't have to / doesn't have to означает «не обязательно»: You don't have to come if you are busy. — «Тебе не обязательно приходить, если ты занят». В прошедшем времени have to превращается в had to, а отрицание — в didn't have to: We didn't have to pay for the tickets. — «Нам не пришлось платить за билеты». Should и shouldn't (should not) не меняются по лицам и дают совет: You should see a doctor. — «Тебе следует показаться врачу»; You shouldn't eat so much sugar. — «Тебе не следует есть так много сахара»."
+    },
+    {
+      "type": "table",
+      "title": "Формы must и have to",
+      "columns": ["Форма", "must", "have to"],
+      "rows": [
+        ["Утверждение", "must + инфинитив (без to)", "have to / has to + инфинитив (с to)"],
+        ["Отрицание", "mustn't + инфинитив (запрет)", "don't / doesn't have to + инфинитив (не обязательно)"],
+        ["Вопрос", "Must I go? — Yes, you must. (реже)", "Do I have to go? — Yes, I do. / Does she have to go? — Yes, she does."],
+        ["Прошедшее время", "нет формы; о прошлом говорим had to / didn't have to", "had to (пришлось) / didn't have to (не нужно было, не было необходимости)"]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Mustn't и don't have to — разные вещи: mustn't = запрещено, нельзя; don't have to = не обязательно, можно не делать. Сравните: You mustn't pay. — «Платить нельзя»; You don't have to pay. — «Тебе не обязательно платить (можно, но не нужно)». 2) После must не ставим to: You must go (не must to go). А после have to — ставим: You have to go. 3) С he, she, it — has to: She has to get up early (не She have to). 4) В прошедшем времени: didn't have to (не didn't had to). 5) Should не меняется по лицам: she should (не she shoulds)."
+    }
+  ],
+  "examples": [
+    { "en": "I must call my mother tonight.", "ru": "Я должен позвонить маме сегодня вечером.", "audio": "a2-u2-l7-ex1" },
+    { "en": "You must stop at a red light.", "ru": "Ты должен остановиться на красный свет.", "audio": "a2-u2-l7-ex2" },
+    { "en": "You mustn't take photos in this museum.", "ru": "В этом музее нельзя фотографировать.", "audio": "a2-u2-l7-ex3" },
+    { "en": "She has to wear a uniform at work.", "ru": "На работе ей приходится носить форму.", "audio": "a2-u2-l7-ex4" },
+    { "en": "We didn't have to pay for the tickets.", "ru": "Нам не пришлось платить за билеты.", "audio": "a2-u2-l7-ex5" },
+    { "en": "You don't have to come if you are busy.", "ru": "Тебе не обязательно приходить, если ты занят.", "audio": "a2-u2-l7-ex6" },
+    { "en": "You should see a doctor.", "ru": "Тебе следует показаться врачу.", "audio": "a2-u2-l7-ex7" },
+    { "en": "Do you have to get up early tomorrow?", "ru": "Тебе завтра рано вставать?", "audio": "a2-u2-l7-ex8" }
+  ],
+  "vocab": [
+    { "id": "must", "en": "must", "ru": "должен (быть обязан)", "audio": "vocab-a2-u2-l7-must" },
+    { "id": "have_to", "en": "have to", "ru": "приходиться, быть должным (внешняя обязанность)", "audio": "vocab-a2-u2-l7-have_to" },
+    { "id": "should", "en": "should", "ru": "следует, стоит (совет)", "audio": "vocab-a2-u2-l7-should" },
+    { "id": "mustnt", "en": "mustn't", "ru": "нельзя, запрещено", "audio": "vocab-a2-u2-l7-mustnt" },
+    { "id": "dont_have_to", "en": "don't have to", "ru": "не обязательно", "audio": "vocab-a2-u2-l7-dont_have_to" },
+    { "id": "rule", "en": "rule", "ru": "правило", "audio": "vocab-a2-u2-l7-rule" },
+    { "id": "uniform", "en": "uniform", "ru": "форма (одежда)", "audio": "vocab-a2-u2-l7-uniform" },
+    { "id": "wear", "en": "wear", "ru": "носить (одежду)", "audio": "vocab-a2-u2-l7-wear" },
+    { "id": "pay", "en": "pay", "ru": "платить", "audio": "vocab-a2-u2-l7-pay" },
+    { "id": "ticket", "en": "ticket", "ru": "билет", "audio": "vocab-a2-u2-l7-ticket" },
+    { "id": "doctor", "en": "doctor", "ru": "врач", "audio": "vocab-a2-u2-l7-doctor" },
+    { "id": "advice", "en": "advice", "ru": "совет", "audio": "vocab-a2-u2-l7-advice" },
+    { "id": "busy", "en": "busy", "ru": "занятый", "audio": "vocab-a2-u2-l7-busy" },
+    { "id": "get_up", "en": "get up", "ru": "вставать (с постели)", "audio": "vocab-a2-u2-l7-get_up" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "modals",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "You ___ take photos in this museum. It's against the rules.",
+      "options": ["don't have to", "mustn't", "should"],
+      "answer": 1,
+      "explanation": "Запрет → mustn't («нельзя»). Don't have to означало бы «не обязательно», а should — «следует» (совет)."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "modals",
+      "instruction": "Вставь подходящий модальный глагол: речь о строгом запрете.",
+      "prompt": "You ___ tell anyone about this. It's against the rules!",
+      "answers": ["mustn't", "must not"],
+      "explanation": "Строгий запрет → mustn't (must not): You mustn't tell anyone about this. — «Ты никому не должен об этом рассказывать»."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "modals",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "I ___ get up early yesterday because it was Sunday.",
+      "options": ["didn't have to", "mustn't", "don't have to"],
+      "answer": 0,
+      "explanation": "Речь о прошлом: didn't have to = «не нужно было» (и я не вставал). Don't have to — настоящее время, а у mustn't нет прошедшей формы, и это запрет."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["has", "She", "to", "a", "wear", "uniform", "work", "at"],
+      "answers": ["She has to wear a uniform at work"],
+      "explanation": "Внешняя обязанность → have to; с she — has to. She has to wear a uniform at work. — Ей приходится носить форму на работе."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "modals",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "You look tired. You ___ take a break. (совет)",
+      "options": ["mustn't", "have to", "should"],
+      "answer": 2,
+      "explanation": "Мы даём совет → should + инфинитив: You should take a break. — «Тебе стоит сделать перерыв»."
+    },
+    {
+      "kind": "gap",
+      "id": "ex6",
+      "topic": "modals",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "My sister ___ to wear a uniform at the hospital every day.",
+      "answers": ["has"],
+      "explanation": "Речь о внешней обязанности (правило в больнице), с she используем has to: My sister has to wear a uniform at the hospital every day."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a2-u2-l7-listen1",
+      "audioText": "You don't have to pay for the tickets.",
+      "options": ["You don't have to pay for the tickets.", "You mustn't pay for the tickets.", "You should pay for the tickets."],
+      "answer": 0,
+      "explanation": "Прозвучало: You don't have to pay for the tickets. — «Тебе не обязательно платить за билеты» (don't have to, а не mustn't — «нельзя»)."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "modals",
+      "instruction": "Выбери грамматически правильное предложение.",
+      "prompt": "Какое предложение построено без ошибки?",
+      "options": ["She must to help her mum.", "She have to help her mum.", "She has to help her mum."],
+      "answer": 2,
+      "explanation": "После must не ставится to (She must help), а с she глагол have to принимает форму has to: She has to help her mum."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "modals",
+      "instruction": "Вставь подходящий модальный глагол: это совет.",
+      "prompt": "You ___ eat so much sugar. It's bad for your health.",
+      "answers": ["shouldn't", "should not"],
+      "explanation": "Совет не делать чего-то → shouldn't (should not): You shouldn't eat so much sugar. — «Тебе не следует есть так много сахара»."
+    },
+    {
+      "kind": "translate",
+      "id": "ex10",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Тебе не обязательно приходить.",
+      "answers": ["You don't have to come", "You do not have to come"],
+      "explanation": "«Не обязательно» → don't have to: You don't have to come. Mustn't означало бы «нельзя, запрещено»."
+    },
+    {
+      "kind": "translate",
+      "id": "ex11",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Тебе следует пить больше воды.",
+      "answers": ["You should drink more water"],
+      "explanation": "Совет → should + инфинитив: You should drink more water."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "modals",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "___ you have to get up early tomorrow? — Yes, I do.",
+      "options": ["Are", "Do", "Does"],
+      "answer": 1,
+      "explanation": "Вопрос с have to строится с помощью do/does: Do you have to...? Краткий ответ: Yes, I do. С you используем do, а не does, и не are."
+    },
+    {
+      "kind": "order",
+      "id": "ex13",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["don't", "We", "pay", "have", "to", "for", "the", "tickets"],
+      "answers": ["We don't have to pay for the tickets", "We do not have to pay for the tickets"],
+      "explanation": "Don't have to = «не обязательно»: We don't have to pay for the tickets. — Нам не обязательно платить за билеты (не «нельзя»)."
+    }
+  ],
+  "reading": {
+    "title": "Mark's New Job",
+    "audio": "a2-u2-l7-reading",
+    "paragraphs": [
+      "Mark has a new job at a bank. He has to get up at six o'clock every morning because the office opens at eight. He has to wear a dark suit and a tie.",
+      "At the bank, employees mustn't use their phones at the desk. They don't have to work on Saturdays, so Mark is happy about that.",
+      "Yesterday Mark's manager said, 'You should take a short break after lunch. You mustn't work all day without a rest.' Mark thinks his new job is difficult, but he likes it."
+    ],
+    "glossary": [
+      { "en": "suit", "ru": "костюм" },
+      { "en": "tie", "ru": "галстук" },
+      { "en": "employee", "ru": "сотрудник" },
+      { "en": "break", "ru": "перерыв" },
+      { "en": "rest", "ru": "отдых" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Why does Mark have to get up at six?",
+        "options": ["Because he lives far from the bank", "Because the office opens at eight", "Because he has a meeting at seven"],
+        "answer": 1,
+        "explanation": "В тексте: He has to get up at six o'clock every morning because the office opens at eight."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What mustn't employees do at the desk?",
+        "options": ["Wear a dark suit", "Take a break after lunch", "Use their phones"],
+        "answer": 2,
+        "explanation": "В тексте: At the bank, employees mustn't use their phones at the desk."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What does Mark's manager say about lunch?",
+        "options": ["He should take a short break after lunch", "He mustn't eat at the office", "He doesn't have to eat lunch"],
+        "answer": 0,
+        "explanation": "В тексте: ... 'You should take a short break after lunch.'"
+      }
+    ]
+  }
+}

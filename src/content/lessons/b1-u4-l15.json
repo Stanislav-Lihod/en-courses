@@ -1,0 +1,279 @@
+{
+  "id": "b1-u4-l15",
+  "level": "B1",
+  "unitId": "b1-u4",
+  "order": 3,
+  "title": "Фразовые глаголы B1",
+  "subtitle": "turn on, look after, give up и другие глаголы, которые всегда вместе",
+  "description": "Изучаем 13 самых нужных фразовых глаголов уровня B1, их значения в контексте и правило о разделяемых и неразделяемых глаголах.",
+  "minutes": 15,
+  "goals": [
+    "Понимать значения 13 частотных фразовых глаголов в контексте",
+    "Правильно использовать разделяемые и неразделяемые фразовые глаголы",
+    "Ставить местоимения (it, me, her, them) в правильное место",
+    "Не путать похожие фразовые глаголы: wake up / get up, look after / look forward to"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Фразовый глагол — это глагол с предлогом или наречием (частицей), и вместе они образуют новое значение, которое часто не совпадает со значением самого глагола. Сравните: turn on — включать, turn off — выключать, give up — сдаваться или бросать привычку, find out — выяснять, узнавать, run out of — заканчиваться (о запасах). Значение фразового глагола лучше запоминать в контексте, целым выражением: give up smoking (бросить курить), run out of milk (закончилось молоко), find out the truth (узнать правду). Один и тот же глагол с разными частицами имеет разные значения: look after — заботиться, присматривать; look forward to — ждать с нетерпением; look for — искать."
+    },
+    {
+      "type": "table",
+      "title": "13 фразовых глаголов уровня B1",
+      "columns": ["Фразовый глагол", "Значение", "Пример"],
+      "rows": [
+        ["turn on", "включать", "Please turn on the light."],
+        ["turn off", "выключать", "Don't forget to turn off the TV."],
+        ["look after", "присматривать, заботиться", "She looks after her little brother."],
+        ["put off", "откладывать на более позднее время", "We had to put off the meeting until Friday."],
+        ["give up", "сдаваться; бросать (привычку)", "Don't give up! / He gave up smoking."],
+        ["find out", "выяснять, узнавать", "I need to find out when the train leaves."],
+        ["get on with", "ладить с кем-либо", "Do you get on with your neighbours?"],
+        ["look forward to", "ждать с нетерпением (+ -ing)", "I'm looking forward to seeing you again."],
+        ["take off", "снимать (одежду); взлетать (о самолёте)", "Take off your coat. / The plane took off on time."],
+        ["run out of", "заканчиваться, исчерпать запас", "We've run out of milk."],
+        ["pick up", "забирать, подбирать; поднимать", "Can you pick me up at the station?"],
+        ["wake up", "просыпаться; будить", "I usually wake up at seven."],
+        ["grow up", "расти, вырастать", "I grew up in a small town."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Некоторые фразовые глаголы можно «разорвать» дополнением: turn off the TV = turn the TV off, put off the meeting = put the meeting off. Это разделяемые глаголы (separable): turn on/off, put off, give up, find out, pick up, wake up, take off (в значении «снимать»). Если дополнение выражено местоимением (it, me, you, him, her, us, them), оно обязательно ставится в середину: turn it off, put it off, pick me up, wake her up, take it off. Нельзя сказать turn off it или pick up me. Другие фразовые глаголы не разделяются (inseparable): look after her (не look her after), get on with them, look forward to it, run out of milk. Глаголы get up, grow up и take off в значении «взлетать» не употребляются с дополнением: I get up at six. I grew up in a village. The plane took off. А wake up может быть и без дополнения (I woke up early), и разделяемым с дополнением (wake her up); give up — без дополнения (Don't give up!) или с дополнением (give up smoking)."
+    },
+    {
+      "type": "table",
+      "title": "Разделяемые и неразделяемые глаголы",
+      "columns": ["Тип", "Глаголы", "Пример с местоимением"],
+      "rows": [
+        ["Разделяемые (separable): местоимение ставится в середину", "turn on/off, put off, give up, find out, pick up, wake up, take off (снимать)", "turn it off, put it off, pick me up, wake her up, take it off"],
+        ["Неразделяемые (inseparable): местоимение ставится после частицы", "look after, get on with, look forward to, run out of", "look after her, get on with them, look forward to it, run out of it"],
+        ["Без дополнения (в этих значениях)", "get up, grow up, take off (взлетать)", "I get up at seven. / I grew up in a small town. / The plane took off on time."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "Запомните правильный порядок слов: pick up me — неверно, pick me up — верно; turn off it — неверно, turn it off — верно; look her after — неверно, look after her — верно. В конструкции look forward to слово to — предлог, поэтому после него глагол получает окончание -ing: look forward to seeing you (не look forward to see you). Не путайте wake up и get up: wake up — проснуться (открыть глаза), get up — встать с постели. И не путайте look after (заботиться) с look forward to (ждать с нетерпением)."
+    }
+  ],
+  "examples": [
+    { "en": "Please turn off the lights when you leave.", "ru": "Пожалуйста, выключай свет, когда уходишь.", "audio": "b1-u4-l15-ex1" },
+    { "en": "The plane took off on time.", "ru": "Самолёт взлетел вовремя.", "audio": "b1-u4-l15-ex2" },
+    { "en": "We've run out of milk — could you buy some?", "ru": "У нас закончилось молоко — не мог бы ты купить немного?", "audio": "b1-u4-l15-ex3" },
+    { "en": "Don't give up — you're making great progress!", "ru": "Не сдавайся — ты делаешь большие успехи!", "audio": "b1-u4-l15-ex4" },
+    { "en": "I need to find out when the train leaves.", "ru": "Мне нужно выяснить, когда отправляется поезд.", "audio": "b1-u4-l15-ex5" },
+    { "en": "Do you get on well with your neighbours?", "ru": "Ты хорошо ладишь с соседями?", "audio": "b1-u4-l15-ex6" },
+    { "en": "I'm looking forward to seeing you again.", "ru": "Я с нетерпением жду новой встречи с тобой.", "audio": "b1-u4-l15-ex7" },
+    { "en": "Could you pick me up at the station at six?", "ru": "Ты можешь забрать меня с вокзала в шесть?", "audio": "b1-u4-l15-ex8" }
+  ],
+  "vocab": [
+    { "id": "turn_on", "en": "turn on", "ru": "включать", "audio": "vocab-b1-u4-l15-turn_on" },
+    { "id": "turn_off", "en": "turn off", "ru": "выключать", "audio": "vocab-b1-u4-l15-turn_off" },
+    { "id": "look_after", "en": "look after", "ru": "присматривать, заботиться", "audio": "vocab-b1-u4-l15-look_after" },
+    { "id": "put_off", "en": "put off", "ru": "откладывать", "audio": "vocab-b1-u4-l15-put_off" },
+    { "id": "give_up", "en": "give up", "ru": "сдаваться; бросать", "audio": "vocab-b1-u4-l15-give_up" },
+    { "id": "find_out", "en": "find out", "ru": "выяснять, узнавать", "audio": "vocab-b1-u4-l15-find_out" },
+    { "id": "get_on_with", "en": "get on with", "ru": "ладить с кем-либо", "audio": "vocab-b1-u4-l15-get_on_with" },
+    { "id": "look_forward_to", "en": "look forward to", "ru": "ждать с нетерпением", "audio": "vocab-b1-u4-l15-look_forward_to" },
+    { "id": "take_off", "en": "take off", "ru": "взлетать; снимать (одежду)", "audio": "vocab-b1-u4-l15-take_off" },
+    { "id": "run_out_of", "en": "run out of", "ru": "заканчиваться, исчерпать запас", "audio": "vocab-b1-u4-l15-run_out_of" },
+    { "id": "pick_up", "en": "pick up", "ru": "забирать, подбирать; поднимать", "audio": "vocab-b1-u4-l15-pick_up" },
+    { "id": "wake_up", "en": "wake up", "ru": "просыпаться; будить", "audio": "vocab-b1-u4-l15-wake_up" },
+    { "id": "grow_up", "en": "grow up", "ru": "расти, вырастать", "audio": "vocab-b1-u4-l15-grow_up" },
+    { "id": "get_up", "en": "get up", "ru": "вставать с постели", "audio": "vocab-b1-u4-l15-get_up" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "phrasal_verbs",
+      "instruction": "Выбери правильный фразовый глагол.",
+      "prompt": "Could you ___ the TV? I'm trying to study.",
+      "options": ["turn off", "look after", "give up"],
+      "answer": 0,
+      "explanation": "Turn off = выключать. Look after — присматривать, заботиться; give up — сдаваться, бросать. По смыслу нужно выключить телевизор."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "phrasal_verbs",
+      "instruction": "Вставь пропущенное местоимение или слово.",
+      "prompt": "I don't like this film. Please turn ___ off.",
+      "answers": ["it"],
+      "explanation": "Turn off — разделяемый фразовый глагол: местоимение it ставится между глаголом и частицей: turn it off. Нельзя сказать turn off it."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "phrasal_verbs",
+      "instruction": "Выбери правильный фразовый глагол.",
+      "prompt": "Our plane ___ at ten o'clock from Terminal 2.",
+      "options": ["put off", "took off", "turned off"],
+      "answer": 1,
+      "explanation": "Take off = взлетать (о самолёте). В прошедшем времени: took off. Put off — откладывать, turn off — выключать."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "phrasal_verbs",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "She is very kind: she ___ after her elderly neighbour every weekend.",
+      "answers": ["looks"],
+      "explanation": "Look after = присматривать, заботиться. Подлежащее she, Present Simple (в первой части стоит is), поэтому looks. Глагол неразделяемый: look after her, а не look her after."
+    },
+    {
+      "kind": "order",
+      "id": "ex5",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["Can", "you", "pick", "me", "up", "from", "the", "station"],
+      "answers": ["Can you pick me up from the station"],
+      "explanation": "Can you pick me up from the station? — Ты можешь забрать меня со станции? Pick up — разделяемый глагол, поэтому местоимение me стоит в середине: pick me up, а не pick up me."
+    },
+    {
+      "kind": "translate",
+      "id": "ex6",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Нам пришлось отложить встречу до пятницы.",
+      "answers": [
+        "We had to put off the meeting until Friday",
+        "We had to put the meeting off until Friday",
+        "We had to put off the meeting till Friday",
+        "We had to put the meeting off till Friday",
+        "We had to postpone the meeting until Friday",
+        "We had to postpone the meeting till Friday",
+        "We had to delay the meeting until Friday",
+        "We had to delay the meeting till Friday"
+      ],
+      "explanation": "Правильно: We had to put off the meeting until Friday. Put off = откладывать; глагол разделяемый, поэтому возможен и вариант put the meeting off. Had to = пришлось. Синонимы postpone и delay тоже подходят."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "phrasal_verbs",
+      "instruction": "Выбери правильный фразовый глагол.",
+      "prompt": "I need to ___ when the train leaves.",
+      "options": ["find out", "look after", "run out of"],
+      "answer": 0,
+      "explanation": "Find out = выяснять, узнавать. Look after — присматривать, заботиться; run out of — исчерпать запас, закончиться."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u4-l15-listen1",
+      "audioText": "I usually wake up at seven o'clock.",
+      "options": [
+        "I usually get up at seven o'clock.",
+        "I usually wake up at eleven o'clock.",
+        "I usually wake up at seven o'clock."
+      ],
+      "answer": 2,
+      "explanation": "I usually wake up at seven o'clock. — Я обычно просыпаюсь в семь часов. Wake up — просыпаться, а get up — вставать с постели; время в аудио — семь, а не одиннадцать."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "phrasal_verbs",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "We've ___ out of milk. Could you buy some?",
+      "answers": ["run"],
+      "explanation": "Run out of = заканчиваться, исчерпать запас. После have (We've) используется причастие прошедшего времени run: run – ran – run."
+    },
+    {
+      "kind": "choice",
+      "id": "ex10",
+      "topic": "phrasal_verbs",
+      "instruction": "Выбери правильный фразовый глагол.",
+      "prompt": "My new neighbour is very friendly. I ___ her really well.",
+      "options": ["run out of", "look forward to", "get on with"],
+      "answer": 2,
+      "explanation": "Get on with = ладить с кем-либо: get on with her. Run out of — заканчиваться, look forward to — ждать с нетерпением (после to нужен глагол с -ing)."
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "phrasal_verbs",
+      "instruction": "Выбери правильный фразовый глагол.",
+      "prompt": "Don't ___! You're almost there — just a few more kilometres.",
+      "options": ["wake up", "give up", "grow up"],
+      "answer": 1,
+      "explanation": "Give up = сдаваться, прекращать борьбу. Wake up — просыпаться, grow up — расти. Don't give up! — Не сдавайся!"
+    },
+    {
+      "kind": "order",
+      "id": "ex12",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["I", "am", "looking", "forward", "to", "seeing", "you", "again"],
+      "answers": ["I am looking forward to seeing you again", "I'm looking forward to seeing you again"],
+      "explanation": "I am looking forward to seeing you again. — Я с нетерпением жду новой встречи с тобой. Look forward to + глагол с окончанием -ing, потому что to здесь — предлог."
+    },
+    {
+      "kind": "translate",
+      "id": "ex13",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Она присматривает за своим младшим братом.",
+      "answers": [
+        "She looks after her little brother",
+        "She looks after her younger brother",
+        "She is looking after her little brother",
+        "She is looking after her younger brother",
+        "She takes care of her little brother",
+        "She takes care of her younger brother",
+        "She is taking care of her little brother",
+        "She is taking care of her younger brother",
+        "She's taking care of her little brother",
+        "She's taking care of her younger brother"
+      ],
+      "explanation": "Правильно: She looks after her little brother. Look after — неразделяемый фразовый глагол: местоимение ставится после after (look after him), а не в середине. Синоним — take care of."
+    }
+  ],
+  "reading": {
+    "title": "A New Start",
+    "audio": "b1-u4-l15-reading",
+    "paragraphs": [
+      "When I was a child, I grew up in a small village in the north. I used to get up at six o'clock, and my grandmother looked after me while my parents were at work.",
+      "Last year I moved to the city. At first, everything was difficult. I often woke up late and ran out of time. Then I decided to give up my bad habits and get up at six.",
+      "Now I have a job I enjoy, and I'm getting on well with my colleagues. I'm not going to give up, and I'm looking forward to what the future will bring."
+    ],
+    "glossary": [
+      { "en": "used to", "ru": "раньше, бывало" },
+      { "en": "while", "ru": "пока" },
+      { "en": "habits", "ru": "привычки" },
+      { "en": "colleagues", "ru": "коллеги" },
+      { "en": "future", "ru": "будущее" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Where did the writer grow up?",
+        "options": ["In a big city", "In a small village", "Near the sea"],
+        "answer": 1,
+        "explanation": "В тексте: I grew up in a small village in the north."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Why did the writer decide to get up earlier?",
+        "options": ["Because she often woke up late and ran out of time", "Because her grandmother asked her to", "Because her new job started at six"],
+        "answer": 0,
+        "explanation": "В тексте: I often woke up late and ran out of time. Then I decided to give up my bad habits and get up at six."
+      },
+      {
+        "id": "rq3",
+        "prompt": "How does the writer feel about the future?",
+        "options": ["She is worried about it", "She wants to give up her job", "She is looking forward to it"],
+        "answer": 2,
+        "explanation": "В тексте: I'm looking forward to what the future will bring. Автор с нетерпением ждёт будущего."
+      }
+    ]
+  }
+}

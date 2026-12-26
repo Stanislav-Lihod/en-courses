@@ -1,0 +1,266 @@
+{
+  "id": "a2-u3-l11",
+  "level": "A2",
+  "unitId": "a2-u3",
+  "order": 3,
+  "title": "Some, any, much, many, a lot of",
+  "subtitle": "Говорим о количестве: исчисляемые и неисчисляемые существительные",
+  "description": "Разберём, чем отличаются исчисляемые и неисчисляемые существительные и как правильно использовать some, any, much, many, a lot of, a little и a few.",
+  "minutes": 13,
+  "goals": [
+    "Отличать исчисляемые существительные от неисчисляемых",
+    "Правильно выбирать some, any, much, many и a lot of",
+    "Задавать вопросы с how much и how many",
+    "Употреблять a little и a few и не путать much и many"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "В английском существительные делятся на исчисляемые (countable) и неисчисляемые (uncountable). Исчисляемые можно посчитать: one apple — two apples, one book — three books. Они имеют форму единственного и множественного числа. Неисчисляемые посчитать нельзя: water, milk, bread, money, time, homework, information, advice, news. У них нет множественного числа и обычно не бывает артикля a/an, а глагол после них стоит в единственном числе: The information is useful. — Информация полезная (не are)."
+    },
+    {
+      "type": "table",
+      "title": "some и any",
+      "columns": ["Слово", "Когда используем", "Пример"],
+      "rows": [
+        ["some", "утвердительные предложения", "I have some apples in my bag."],
+        ["some", "просьбы и предложения (мы ждём ответ «да»)", "Would you like some tea? Can I have some water?"],
+        ["any", "вопросы", "Do you have any brothers or sisters?"],
+        ["any", "отрицания", "There isn't any milk in the fridge."],
+        ["some / any", "с неисчисляемыми и с исчисляемыми во множественном числе", "some money — some books; any time — any questions"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "much, many, a lot of, a little, a few",
+      "columns": ["Слово", "С какими существительными", "Пример"],
+      "rows": [
+        ["much", "неисчисляемые; чаще в вопросах и отрицаниях", "How much time do we have?"],
+        ["many", "исчисляемые во множественном числе; чаще в вопросах и отрицаниях", "How many students are there in your class?"],
+        ["a lot of", "и с исчисляемыми, и с неисчисляемыми; обычно в утверждениях", "I have a lot of friends. She drinks a lot of coffee."],
+        ["a little", "неисчисляемые — «немного»", "There is a little milk in the fridge."],
+        ["a few", "исчисляемые — «несколько, немного»", "I have a few questions."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Вопросы о количестве строятся так: How much + неисчисляемое существительное (How much money…? How much sugar…?) и How many + исчисляемое существительное во множественном числе (How many books…? How many people…?). Обрати внимание: в утверждениях much и many звучат книжно, поэтому там чаще говорят a lot of: I have a lot of friends (а не «I have much friends»). A little и a few значат «немного, несколько»: a little sugar — немного сахара, a few apples — несколько яблок."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) «much people» — неверно: people — исчисляемое существительное во множественном числе, поэтому many people или a lot of people. 2) «many information», «an information» — неверно: information — неисчисляемое, правильно much information / a lot of information, без -s и без an. Так же ведут себя advice, news, money, homework, bread. 3) «a few money» — неверно, money неисчисляемое: a little money. 4) «How much books…?» — неверно, books исчисляемое: How many books…? 5) «I have much free time» звучит неестественно: в утверждении лучше I have a lot of free time."
+    }
+  ],
+  "examples": [
+    { "en": "I have some apples in my bag.", "ru": "У меня в сумке несколько яблок.", "audio": "a2-u3-l11-ex1" },
+    { "en": "Do you have any brothers or sisters?", "ru": "У тебя есть братья или сёстры?", "audio": "a2-u3-l11-ex2" },
+    { "en": "There isn't any milk in the fridge.", "ru": "В холодильнике нет молока.", "audio": "a2-u3-l11-ex3" },
+    { "en": "Would you like some tea?", "ru": "Хочешь чаю?", "audio": "a2-u3-l11-ex4" },
+    { "en": "How much time do we have?", "ru": "Сколько у нас времени?", "audio": "a2-u3-l11-ex5" },
+    { "en": "How many students are there in your class?", "ru": "Сколько учеников в твоём классе?", "audio": "a2-u3-l11-ex6" },
+    { "en": "We have a lot of homework today.", "ru": "У нас сегодня много домашней работы.", "audio": "a2-u3-l11-ex7" },
+    { "en": "There is a little milk and a few apples on the table.", "ru": "На столе есть немного молока и несколько яблок.", "audio": "a2-u3-l11-ex8" }
+  ],
+  "vocab": [
+    { "id": "some", "en": "some", "ru": "немного, несколько; некоторый", "audio": "vocab-a2-u3-l11-some" },
+    { "id": "any", "en": "any", "ru": "какой-либо, сколько-нибудь (в вопросах и отрицаниях)", "audio": "vocab-a2-u3-l11-any" },
+    { "id": "much", "en": "much", "ru": "много (с неисчисляемыми существительными)", "audio": "vocab-a2-u3-l11-much" },
+    { "id": "many", "en": "many", "ru": "много (с исчисляемыми существительными)", "audio": "vocab-a2-u3-l11-many" },
+    { "id": "a_lot_of", "en": "a lot of", "ru": "много (с любыми существительными)", "audio": "vocab-a2-u3-l11-a_lot_of" },
+    { "id": "a_little", "en": "a little", "ru": "немного (с неисчисляемыми)", "audio": "vocab-a2-u3-l11-a_little" },
+    { "id": "a_few", "en": "a few", "ru": "несколько, немного (с исчисляемыми)", "audio": "vocab-a2-u3-l11-a_few" },
+    { "id": "how_much", "en": "how much", "ru": "сколько (с неисчисляемыми)", "audio": "vocab-a2-u3-l11-how_much" },
+    { "id": "how_many", "en": "how many", "ru": "сколько (с исчисляемыми)", "audio": "vocab-a2-u3-l11-how_many" },
+    { "id": "information", "en": "information", "ru": "информация (неисчисляемое)", "audio": "vocab-a2-u3-l11-information" },
+    { "id": "advice", "en": "advice", "ru": "совет (неисчисляемое)", "audio": "vocab-a2-u3-l11-advice" },
+    { "id": "money", "en": "money", "ru": "деньги (неисчисляемое)", "audio": "vocab-a2-u3-l11-money" },
+    { "id": "news", "en": "news", "ru": "новости (неисчисляемое)", "audio": "vocab-a2-u3-l11-news" },
+    { "id": "people", "en": "people", "ru": "люди (исчисляемое, множественное число)", "audio": "vocab-a2-u3-l11-people" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "quantifiers",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "How ___ time do we have before the film?",
+      "options": ["many", "much", "a few"],
+      "answer": 1,
+      "explanation": "Time — неисчисляемое существительное, поэтому вопрос о количестве строится с how much: How much time…? How many используется с исчисляемыми, a few — в утверждениях."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "quantifiers",
+      "instruction": "Вставь пропущенное слово (some или any).",
+      "prompt": "I have ___ bread. Let's make sandwiches.",
+      "answers": ["some"],
+      "explanation": "Утвердительное предложение → some: I have some bread. Bread — неисчисляемое, поэтому без артикля a."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "quantifiers",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "Would you like ___ coffee?",
+      "options": ["any", "many", "some"],
+      "answer": 2,
+      "explanation": "В просьбах и предложениях (Would you like…? Can I have…?) используем some, а не any: Would you like some coffee?"
+    },
+    {
+      "kind": "choice",
+      "id": "ex4",
+      "topic": "quantifiers",
+      "instruction": "Выбери правильное слово.",
+      "prompt": "Do you have ___ brothers or sisters?",
+      "options": ["any", "much", "a little"],
+      "answer": 0,
+      "explanation": "В вопросе используем any: Do you have any brothers or sisters? Much и a little не сочетаются с исчисляемым brothers во множественном числе."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "quantifiers",
+      "instruction": "Вставь пропущенное слово (much или many).",
+      "prompt": "There isn't ___ sugar left.",
+      "answers": ["much"],
+      "explanation": "Sugar — неисчисляемое существительное, а предложение отрицательное, поэтому much: There isn't much sugar left."
+    },
+    {
+      "kind": "order",
+      "id": "ex6",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["any", "the", "there", "eggs", "fridge", "aren't", "in"],
+      "answers": ["There aren't any eggs in the fridge", "There are not any eggs in the fridge"],
+      "explanation": "There aren't any eggs in the fridge. В отрицании с существительным во множественном числе используем any; aren't = are not."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a2-u3-l11-listen1",
+      "audioText": "How much time do we have?",
+      "options": [
+        "How many time do we have?",
+        "How much money do we have?",
+        "How much time do we have?"
+      ],
+      "answer": 2,
+      "explanation": "How much time do we have? — Сколько у нас времени? В записи звучит time (время), а не money (деньги); с неисчисляемым time нужно much, а не many."
+    },
+    {
+      "kind": "gap",
+      "id": "ex8",
+      "topic": "quantifiers",
+      "instruction": "Вставь a few или a little.",
+      "prompt": "I have ___ questions for you.",
+      "answers": ["a few"],
+      "explanation": "Questions — исчисляемое существительное во множественном числе, поэтому a few: I have a few questions for you."
+    },
+    {
+      "kind": "translate",
+      "id": "ex9",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Хочешь чаю?",
+      "answers": ["Would you like some tea", "Do you want some tea"],
+      "explanation": "Would you like some tea? В предложении и просьбе используем some; в разговорной речи можно сказать и Do you want some tea?"
+    },
+    {
+      "kind": "choice",
+      "id": "ex10",
+      "topic": "quantifiers",
+      "instruction": "Выбери грамматически правильное предложение.",
+      "prompt": "Какое предложение составлено правильно?",
+      "options": [
+        "There are a lot of people in the park.",
+        "There are much people in the park.",
+        "There is a lot of people in the park."
+      ],
+      "answer": 0,
+      "explanation": "People — исчисляемое существительное во множественном числе, поэтому much с ним не используется, а глагол стоит во множественном числе: There are a lot of people in the park."
+    },
+    {
+      "kind": "gap",
+      "id": "ex11",
+      "topic": "quantifiers",
+      "instruction": "Вставь a few или a little.",
+      "prompt": "There is ___ milk in the fridge, so we can make pancakes.",
+      "answers": ["a little"],
+      "explanation": "Milk — неисчисляемое существительное, поэтому a little: There is a little milk in the fridge."
+    },
+    {
+      "kind": "order",
+      "id": "ex12",
+      "topic": "word_order",
+      "instruction": "Составь вопрос из слов.",
+      "prompt": "Составь вопрос.",
+      "tokens": ["students", "there", "how", "your", "many", "class", "in", "are"],
+      "answers": ["How many students are there in your class?", "How many students are there in your class", "How many students are in your class", "How many students are in your class?"],
+      "explanation": "How many students are there in your class? Вопрос о количестве исчисляемых существительных: how many + students (множественное число). Вариант без there тоже правильный: How many students are in your class?"
+    },
+    {
+      "kind": "translate",
+      "id": "ex13",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "У нас сегодня много домашней работы.",
+      "answers": [
+        "We have a lot of homework today",
+        "We have lots of homework today",
+        "We have got a lot of homework today",
+        "We have got lots of homework today",
+        "Today we have a lot of homework",
+        "Today we have lots of homework",
+        "Today we have got a lot of homework",
+        "Today we have got lots of homework"
+      ],
+      "explanation": "We have a lot of homework today. Homework — неисчисляемое существительное, поэтому в утверждении используем a lot of (или lots of), а не many."
+    }
+  ],
+  "reading": {
+    "title": "Shopping for a Party",
+    "audio": "a2-u3-l11-reading",
+    "paragraphs": [
+      "On Saturday, we are having a party for my mother's birthday. My sister and I want to cook a big dinner.",
+      "First, we go to the market. We buy some vegetables, a few apples and a lot of bread. We also need some milk and a little sugar for the cake.",
+      "At the market, I ask my sister: \"How much cheese do we need? How many people are coming?\" She says twelve people are coming, so we need a lot of cheese.",
+      "At home, we don't have any eggs! My sister goes to the shop again. Everything is ready. I hope we have a lot of fun!"
+    ],
+    "glossary": [
+      { "en": "party", "ru": "вечеринка" },
+      { "en": "market", "ru": "рынок" },
+      { "en": "cheese", "ru": "сыр" },
+      { "en": "ready", "ru": "готовый" },
+      { "en": "fun", "ru": "веселье, удовольствие" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What do they buy at the market?",
+        "options": ["Some vegetables, apples and bread", "Cheese, milk and fish", "Only a cake"],
+        "answer": 0,
+        "explanation": "В тексте: We buy some vegetables, a few apples and a lot of bread. Ещё они покупают молоко и немного сахара."
+      },
+      {
+        "id": "rq2",
+        "prompt": "How many people are coming to the party?",
+        "options": ["Two", "Twelve", "Twenty"],
+        "answer": 1,
+        "explanation": "В тексте: She says twelve people are coming."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Why does the sister go to the shop again?",
+        "options": ["They don't have any eggs.", "They don't have any milk.", "They don't have any bread."],
+        "answer": 0,
+        "explanation": "В тексте: At home, we don't have any eggs!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "id": "a2-u2-l5",
+  "level": "A2",
+  "unitId": "a2-u2",
+  "order": 1,
+  "title": "Будущее: will и be going to",
+  "subtitle": "Спонтанные решения, обещания, планы и предсказания",
+  "description": "Учимся говорить о будущем: когда нужно will, а когда be going to, и как строить вопросы и отрицания.",
+  "minutes": 13,
+  "goals": [
+    "Понимать разницу между will и be going to",
+    "Выражать спонтанные решения, обещания, предложения помощи и предсказания с will",
+    "Говорить о планах и предсказывать события по очевидным признакам с be going to",
+    "Правильно строить вопросы и отрицания и не допускать ошибок will to и going to + V-ing"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Будущее время в английском можно выразить разными способами. Конструкция will + инфинитив (без to) используется, когда решение принимается прямо сейчас, в момент речи: спонтанные решения, обещания, предложения помощи и предсказания, основанные на нашем мнении. Например: The phone is ringing. I'll answer it! — «Телефон звонит. Я отвечу!»; I promise I will help you. — «Обещаю, я тебе помогу»; I think it will be sunny tomorrow. — «Я думаю, завтра будет солнечно». Сокращённая форма will — 'll (I'll, she'll), отрицание — will not = won't."
+    },
+    {
+      "type": "table",
+      "title": "will или be going to?",
+      "columns": ["Ситуация", "will", "be going to"],
+      "rows": [
+        ["Спонтанное решение в момент речи", "The phone is ringing. I'll answer it!", "—"],
+        ["Обещание, предложение помощи", "I'll carry your bag. I won't be late.", "—"],
+        ["Предсказание-мнение (I think, probably, maybe)", "I think it will rain tomorrow.", "—"],
+        ["План или намерение (решение принято заранее)", "—", "We are going to buy a new car next year."],
+        ["Предсказание по очевидным признакам", "—", "Look at those clouds! It's going to rain."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Конструкция be going to + инфинитив тоже говорит о будущем, но по-другому. Во-первых, она нужна для планов и намерений, которые уже решены: We are going to buy a new car next year. — «Мы собираемся купить новую машину в следующем году». Во-вторых, be going to используют для предсказаний по очевидным признакам, когда мы видим, что сейчас произойдёт: Look at that car! It's going to hit the tree! — «Посмотри на ту машину! Она сейчас врежется в дерево!». Глагол be меняется по лицам: I am going to, he / she / it is going to, we / you / they are going to."
+    },
+    {
+      "type": "table",
+      "title": "Вопросы и отрицания",
+      "columns": ["Форма", "will", "be going to"],
+      "rows": [
+        ["Утверждение", "She will help us. (She'll help us.)", "She is going to help us."],
+        ["Отрицание", "She will not (won't) help us.", "She is not (isn't) going to help us."],
+        ["Вопрос", "Will she help us?", "Is she going to help us?"],
+        ["Краткий ответ", "Yes, she will. / No, she won't.", "Yes, she is. / No, she isn't."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Нельзя ставить to после will: I will call you (не will to call). 2) После going to нужен инфинитив, а не форма с -ing: I'm going to visit my sister (не going to visiting). 3) В вопросе с be going to на первом месте стоит am / is / are: Are you going to come? (не Do you going to come?). 4) Не путайте: will — решение прямо сейчас, be going to — заранее обдуманный план. 5) Won't = will not, никакого to после него не нужно: I won't tell anyone."
+    }
+  ],
+  "examples": [
+    { "en": "I'll help you with your bags.", "ru": "Я помогу тебе с сумками.", "audio": "a2-u2-l5-ex1" },
+    { "en": "I promise I will call you tomorrow.", "ru": "Обещаю, я позвоню тебе завтра.", "audio": "a2-u2-l5-ex2" },
+    { "en": "I think it will be sunny tomorrow.", "ru": "Я думаю, завтра будет солнечно.", "audio": "a2-u2-l5-ex3" },
+    { "en": "Look at those clouds! It's going to rain.", "ru": "Посмотри на те облака! Сейчас пойдёт дождь.", "audio": "a2-u2-l5-ex4" },
+    { "en": "We are going to buy a new car next year.", "ru": "Мы собираемся купить новую машину в следующем году.", "audio": "a2-u2-l5-ex5" },
+    { "en": "She is going to start a new job in May.", "ru": "Она собирается начать новую работу в мае.", "audio": "a2-u2-l5-ex6" },
+    { "en": "What are you going to do after dinner?", "ru": "Что ты собираешься делать после ужина?", "audio": "a2-u2-l5-ex7" },
+    { "en": "Will they come to the party?", "ru": "Они придут на вечеринку?", "audio": "a2-u2-l5-ex8" }
+  ],
+  "vocab": [
+    { "id": "tomorrow", "en": "tomorrow", "ru": "завтра", "audio": "vocab-a2-u2-l5-tomorrow" },
+    { "id": "next_week", "en": "next week", "ru": "на следующей неделе", "audio": "vocab-a2-u2-l5-next_week" },
+    { "id": "soon", "en": "soon", "ru": "скоро", "audio": "vocab-a2-u2-l5-soon" },
+    { "id": "probably", "en": "probably", "ru": "вероятно", "audio": "vocab-a2-u2-l5-probably" },
+    { "id": "think", "en": "think", "ru": "думать", "audio": "vocab-a2-u2-l5-think" },
+    { "id": "promise", "en": "promise", "ru": "обещать", "audio": "vocab-a2-u2-l5-promise" },
+    { "id": "plan", "en": "plan", "ru": "план; планировать", "audio": "vocab-a2-u2-l5-plan" },
+    { "id": "decide", "en": "decide", "ru": "решать", "audio": "vocab-a2-u2-l5-decide" },
+    { "id": "help", "en": "help", "ru": "помогать", "audio": "vocab-a2-u2-l5-help" },
+    { "id": "buy", "en": "buy", "ru": "покупать", "audio": "vocab-a2-u2-l5-buy" },
+    { "id": "cloudy", "en": "cloudy", "ru": "облачный", "audio": "vocab-a2-u2-l5-cloudy" },
+    { "id": "rain", "en": "rain", "ru": "дождь; идти (о дожде)", "audio": "vocab-a2-u2-l5-rain" },
+    { "id": "late", "en": "late", "ru": "поздний; поздно", "audio": "vocab-a2-u2-l5-late" },
+    { "id": "party", "en": "party", "ru": "вечеринка", "audio": "vocab-a2-u2-l5-party" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "future_forms",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "— I can't carry this heavy box. — Don't worry, I ___ you. (спонтанное решение)",
+      "options": ["am going to help", "help", "will help"],
+      "answer": 2,
+      "explanation": "Решение принимается прямо сейчас, в момент речи, поэтому используем will + инфинитив: I will help you (I'll help you)."
+    },
+    {
+      "kind": "translate",
+      "id": "ex2",
+      "topic": "translation",
+      "instruction": "Переведи на английский. Речь о предсказании-мнении.",
+      "promptRu": "Я думаю, тебе понравится этот фильм.",
+      "answers": [
+        "I think you will like this film",
+        "I think you'll like this film",
+        "I think you will like this movie",
+        "I think you'll like this movie",
+        "I think you are going to like this film",
+        "I think you're going to like this film",
+        "I think you are going to like this movie",
+        "I think you're going to like this movie"
+      ],
+      "explanation": "Предсказание-мнение с I think → will + инфинитив: I think you will like this film. Сокращённо: I think you'll like this film."
+    },
+    {
+      "kind": "gap",
+      "id": "ex3",
+      "topic": "future_forms",
+      "instruction": "Вставь пропущенное: предсказание по тому, что мы видим.",
+      "prompt": "Look at those clouds! It ___ rain.",
+      "answers": ["is going to"],
+      "explanation": "Мы видим тучи, то есть есть очевидный признак, поэтому используем be going to: It is going to rain. Сокращённо: It's going to rain."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["going", "I", "am", "to", "cook", "dinner"],
+      "answers": ["I am going to cook dinner", "I'm going to cook dinner"],
+      "explanation": "План или намерение → be going to + инфинитив: I am going to cook dinner. — Я собираюсь приготовить ужин."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "future_forms",
+      "instruction": "Выбери правильный вариант (речь о плане).",
+      "prompt": "She ___ start a new job next month.",
+      "options": ["will", "is going to", "going to"],
+      "answer": 1,
+      "explanation": "Речь о заранее принятом плане, поэтому нужно be going to; с she → is going to: She is going to start a new job next month. Вариант going to без is неполный."
+    },
+    {
+      "kind": "gap",
+      "id": "ex6",
+      "topic": "future_forms",
+      "instruction": "Вставь пропущенное слово (обещание).",
+      "prompt": "Don't worry! I ___ tell anyone your secret. I promise.",
+      "answers": ["won't", "will not"],
+      "explanation": "Обещание не делать чего-то → will not + инфинитив, сокращённо won't: I won't tell anyone your secret."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a2-u2-l5-listen1",
+      "audioText": "I'm going to visit my grandparents on Sunday.",
+      "options": ["I'm going to visit my grandparents on Saturday.", "I'm going to visit my grandparents on Sunday.", "I'm going to call my grandparents on Sunday."],
+      "answer": 1,
+      "explanation": "Прозвучало: I'm going to visit my grandparents on Sunday. — Я собираюсь навестить бабушку и дедушку в воскресенье (on Sunday, а не on Saturday)."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "future_forms",
+      "instruction": "Выбери грамматически правильное предложение.",
+      "prompt": "Какое предложение построено без ошибки?",
+      "options": ["I will to call you later.", "I'm going to calling you later.", "I will call you later."],
+      "answer": 2,
+      "explanation": "После will нужен инфинитив без to: I will call you later. Нельзя говорить will to call, а после going to нужен инфинитив без -ing: I'm going to call you later."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "future_forms",
+      "instruction": "Вставь пропущенное слово (спонтанное решение).",
+      "prompt": "— The phone is ringing! — OK, I ___ answer it.",
+      "answers": ["will"],
+      "explanation": "Решение принимается прямо сейчас, в момент речи → will + инфинитив: OK, I will answer it (I'll answer it)."
+    },
+    {
+      "kind": "order",
+      "id": "ex10",
+      "topic": "word_order",
+      "instruction": "Составь вопрос из слов.",
+      "prompt": "Составь вопрос.",
+      "tokens": ["going", "Is", "he", "to", "sell", "his", "car"],
+      "answers": ["Is he going to sell his car?", "Is he going to sell his car"],
+      "explanation": "Вопрос с be going to: am / is / are + подлежащее + going to + инфинитив. Is he going to sell his car? — Он собирается продать свою машину?"
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "future_forms",
+      "instruction": "Выбери грамматически правильное продолжение.",
+      "prompt": "I think people ___ on Mars one day.",
+      "options": ["will live", "will to live", "will living"],
+      "answer": 0,
+      "explanation": "После will всегда стоит инфинитив без to и без -ing: will live. I think people will live on Mars one day. — Я думаю, однажды люди будут жить на Марсе."
+    },
+    {
+      "kind": "translate",
+      "id": "ex12",
+      "topic": "translation",
+      "instruction": "Переведи на английский (предсказание по очевидным признакам).",
+      "promptRu": "Посмотри на те облака! Сейчас пойдёт дождь.",
+      "answers": ["Look at those clouds! It is going to rain.", "Look at those clouds! It's going to rain.", "Look at those clouds! It is going to rain", "Look at those clouds! It's going to rain"],
+      "explanation": "Предсказание по очевидным признакам → be going to: Look at those clouds! It's going to rain. (полная форма: It is going to rain)."
+    },
+    {
+      "kind": "translate",
+      "id": "ex13",
+      "topic": "translation",
+      "instruction": "Переведи на английский (речь о плане).",
+      "promptRu": "Она собирается начать новую работу в мае.",
+      "answers": ["She is going to start a new job in May", "She's going to start a new job in May"],
+      "explanation": "План → be going to + инфинитив: She is going to start a new job in May (She's going to start a new job in May)."
+    }
+  ],
+  "reading": {
+    "title": "Saturday Plans",
+    "audio": "a2-u2-l5-reading",
+    "paragraphs": [
+      "On Saturday morning, Lena and her brother Max are going to clean the flat. Their mother is going to come home from the hospital at six. They want to make a surprise for her.",
+      "Lena is going to cook a cake, and Max is going to buy some flowers. 'I think Mum will love the cake,' says Lena. 'Maybe she will be tired, so we will wash the dishes too.'",
+      "Suddenly Max looks out of the window. 'Look at the sky! It's very dark. It's going to rain.' He takes an umbrella and runs to the flower shop before the rain starts."
+    ],
+    "glossary": [
+      { "en": "flat", "ru": "квартира" },
+      { "en": "surprise", "ru": "сюрприз" },
+      { "en": "tired", "ru": "усталый" },
+      { "en": "dark", "ru": "тёмный" },
+      { "en": "umbrella", "ru": "зонт" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What are Lena and Max going to do on Saturday morning?",
+        "options": ["Visit their grandmother", "Clean the flat", "Go to the cinema"],
+        "answer": 1,
+        "explanation": "В тексте: On Saturday morning, Lena and her brother Max are going to clean the flat."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Why is Max going to the flower shop?",
+        "options": ["To buy a cake", "To meet his friend", "To buy some flowers"],
+        "answer": 2,
+        "explanation": "В тексте: Max is going to buy some flowers."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What is the weather going to be like?",
+        "options": ["It's going to rain", "It's going to be sunny", "It's going to snow"],
+        "answer": 0,
+        "explanation": "В тексте: Look at the sky! It's very dark. It's going to rain."
+      }
+    ]
+  }
+}

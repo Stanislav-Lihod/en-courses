@@ -1,0 +1,249 @@
+{
+  "id": "b1-u1-l3",
+  "level": "B1",
+  "unitId": "b1-u1",
+  "order": 3,
+  "title": "Past Perfect",
+  "subtitle": "Какое действие в прошлом случилось раньше другого",
+  "description": "Разбираем Past Perfect (had + V3): действие, которое произошло раньше другого действия в прошлом. Учимся использовать by the time, after, before, when, слова already и yet и не ставить Past Perfect для последовательных действий.",
+  "minutes": 15,
+  "goals": [
+    "Образовывать Past Perfect (had + V3) в утверждениях, отрицаниях и вопросах",
+    "Показывать, что одно действие в прошлом произошло раньше другого",
+    "Правильно использовать by the time, after, before, when, already и yet",
+    "Не путать Past Perfect с Past Simple в рассказе о последовательных действиях"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "title": "Что такое Past Perfect",
+      "ru": "Past Perfect образуется очень просто: had + третья форма глагола (V3). Форма had одинакова для всех лиц: I had left, she had left, they had left. Past Perfect («предпрошедшее») нужен, когда в прошлом произошли два действия и мы хотим подчеркнуть, что одно случилось раньше другого. Более позднее действие ставим в Past Simple, а более раннее — в Past Perfect: When I arrived at the station, the train had left. — Когда я пришёл на станцию, поезд уже ушёл (ушёл раньше, чем я пришёл)."
+    },
+    {
+      "type": "table",
+      "title": "Схемы с Past Perfect",
+      "columns": ["Ситуация", "Схема", "Пример"],
+      "rows": [
+        ["Действие раньше другого в прошлом", "Past Perfect → Past Simple", "She had cooked dinner before we came home."],
+        ["by the time", "by the time + Past Simple, Past Perfect", "By the time I arrived, the film had started."],
+        ["after", "after + Past Perfect, Past Simple", "After he had finished his work, he went home."],
+        ["before", "Past Perfect + before + Past Simple", "He had left before I could say goodbye."],
+        ["already и yet", "had already + V3; hadn't + V3 + yet", "She had already left. He hadn't finished yet."]
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Past Perfect и Past Simple в рассказе",
+      "ru": "Если действия идут одно за другим, Past Perfect не нужен — используем обычный Past Simple: I got up, had breakfast and went to work. — Я встал, позавтракал и пошёл на работу. Сравни: When I arrived, she made coffee. — Когда я пришёл, она сварила кофе (пришёл, потом сварила). When I arrived, she had made coffee. — Когда я пришёл, кофе уже был сварен (сварила раньше). Past Perfect не ставят «везде»: он нужен только там, где важно, что одно действие уже завершилось к моменту другого."
+    },
+    {
+      "type": "tip",
+      "title": "Отрицания, вопросы и типичные ошибки",
+      "ru": "Отрицание: had not = hadn't + V3: I hadn't finished my homework. Вопрос: Had you ever been there before? Краткий ответ: Yes, I had. / No, I hadn't. Third form (V3) нужно знать: see — seen, go — gone, leave — left, do — done, write — written, eat — eaten, have — had. Типичные ошибки: I had went (нужно I had gone), а также лишний Past Perfect там, где действия просто идут по порядку: I had got up, had had breakfast and had gone to work — правильно без Past Perfect: I got up, had breakfast and went to work."
+    },
+    {
+      "type": "table",
+      "title": "Past Perfect или Past Simple?",
+      "columns": ["Пример", "Порядок действий", "Перевод"],
+      "rows": [
+        ["I got up, washed my face and went to work.", "1 → 2 → 3 (по порядку)", "Я встал, умылся и пошёл на работу."],
+        ["When I got to the party, it had started.", "Сначала началась вечеринка, потом я пришёл", "Когда я пришёл на вечеринку, она уже началась."],
+        ["After she had finished the report, she sent it to her boss.", "Сначала закончила отчёт, потом отправила", "После того как она закончила отчёт, она отправила его начальнику."],
+        ["When he arrived, she made coffee.", "Он пришёл, потом она сварила кофе", "Когда он пришёл, она сварила кофе."],
+        ["When he arrived, she had made coffee.", "Она сварила кофе, потом он пришёл", "Когда он пришёл, кофе уже был готов."]
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "When I arrived at the station, the train had left.", "ru": "Когда я пришёл на станцию, поезд уже ушёл.", "audio": "b1-u1-l3-ex1" },
+    { "en": "She had cooked dinner before we came home.", "ru": "Она приготовила ужин до того, как мы пришли домой.", "audio": "b1-u1-l3-ex2" },
+    { "en": "By the time we got to the cinema, the film had started.", "ru": "К тому времени, как мы добрались до кинотеатра, фильм уже начался.", "audio": "b1-u1-l3-ex3" },
+    { "en": "After he had finished his work, he went home.", "ru": "После того как он закончил работу, он пошёл домой.", "audio": "b1-u1-l3-ex4" },
+    { "en": "She hadn't arrived yet when the concert began.", "ru": "Она ещё не пришла, когда начался концерт.", "audio": "b1-u1-l3-ex5" },
+    { "en": "When I called her, she had already left.", "ru": "Когда я позвонил ей, она уже ушла.", "audio": "b1-u1-l3-ex6" },
+    { "en": "We got ready, had breakfast and left the house.", "ru": "Мы собрались, позавтракали и вышли из дома.", "audio": "b1-u1-l3-ex7" },
+    { "en": "Had you ever been to Paris before that trip?", "ru": "Ты когда-нибудь был в Париже до той поездки?", "audio": "b1-u1-l3-ex8" }
+  ],
+  "vocab": [
+    { "id": "already", "en": "already", "ru": "уже", "audio": "vocab-b1-u1-l3-already" },
+    { "id": "yet", "en": "yet", "ru": "ещё (в отрицаниях и вопросах)", "audio": "vocab-b1-u1-l3-yet" },
+    { "id": "before", "en": "before", "ru": "до, прежде чем", "audio": "vocab-b1-u1-l3-before" },
+    { "id": "after", "en": "after", "ru": "после того как", "audio": "vocab-b1-u1-l3-after" },
+    { "id": "by_the_time", "en": "by the time", "ru": "к тому времени как", "audio": "vocab-b1-u1-l3-by_the_time" },
+    { "id": "arrive", "en": "arrive", "ru": "прибывать, приходить", "audio": "vocab-b1-u1-l3-arrive" },
+    { "id": "leave", "en": "leave", "ru": "уходить, уезжать", "audio": "vocab-b1-u1-l3-leave" },
+    { "id": "finish", "en": "finish", "ru": "заканчивать", "audio": "vocab-b1-u1-l3-finish" },
+    { "id": "station", "en": "station", "ru": "станция, вокзал", "audio": "vocab-b1-u1-l3-station" },
+    { "id": "train", "en": "train", "ru": "поезд", "audio": "vocab-b1-u1-l3-train" },
+    { "id": "concert", "en": "concert", "ru": "концерт", "audio": "vocab-b1-u1-l3-concert" },
+    { "id": "happen", "en": "happen", "ru": "случаться, происходить", "audio": "vocab-b1-u1-l3-happen" },
+    { "id": "get_ready", "en": "get ready", "ru": "собираться, готовиться", "audio": "vocab-b1-u1-l3-get_ready" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "past_perfect",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "When we got to the theatre, the play ___.",
+      "options": ["already started", "had already started", "has already started"],
+      "answer": 1,
+      "explanation": "Пьеса началась раньше, чем мы пришли в театр, поэтому более раннее действие ставим в Past Perfect: had already started. Has already started (Present Perfect) в рассказе о прошлом здесь не подходит."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "past_perfect",
+      "instruction": "Фильм начался раньше, чем мы пришли в кинотеатр. Вставь глагол в скобках в правильной форме.",
+      "prompt": "When we arrived at the cinema, the film ___ (start).",
+      "answers": ["had started", "had already started"],
+      "explanation": "Фильм начался до нашего прихода → Past Perfect: had started. Past Simple started означал бы, что фильм начался уже после того, как мы пришли."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "past_perfect",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "When I got to the party, everyone ___ home.",
+      "options": ["went", "has gone", "had gone"],
+      "answer": 2,
+      "explanation": "Все ушли до того, как я пришёл на вечеринку, поэтому Past Perfect: had gone. Has gone — Present Perfect, он не подходит для рассказа о прошлом."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "past_perfect",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "By the time I called her, she ___ already left.",
+      "answers": ["had"],
+      "explanation": "Past Perfect = had + V3. Она ушла раньше, чем я позвонил: she had already left."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "past_perfect",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "I got up, ___ breakfast and went to work.",
+      "options": ["had had", "have had", "had"],
+      "answer": 2,
+      "explanation": "Это последовательные действия в прошлом: встал → позавтракал → пошёл на работу. Past Perfect здесь не нужен, используем Past Simple: had (вторая форма глагола have)."
+    },
+    {
+      "kind": "order",
+      "id": "ex6",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["the", "had", "By", "we", "time", "started", "arrived", "the", "concert"],
+      "answers": ["By the time we arrived, the concert had started", "The concert had started by the time we arrived"],
+      "explanation": "By the time + Past Simple (we arrived), а действие, которое началось раньше, — в Past Perfect: the concert had started. — К тому времени, как мы пришли, концерт уже начался."
+    },
+    {
+      "kind": "order",
+      "id": "ex7",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["already", "when", "had", "She", "I", "left", "called", "her"],
+      "answers": ["She had already left when I called her", "When I called her, she had already left"],
+      "explanation": "Она ушла раньше, чем я позвонил, поэтому Past Perfect: She had already left; звонок — Past Simple called. Порядок слов: She had already left when I called her."
+    },
+    {
+      "kind": "translate",
+      "id": "ex8",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Когда я пришёл на станцию, поезд уже ушёл.",
+      "answers": ["When I arrived at the station, the train had already left", "When I got to the station, the train had already left", "When I arrived at the station, the train had left", "When I got to the station, the train had left", "When I arrived at the station, the train had left already", "When I got to the station, the train had left already"],
+      "explanation": "Поезд ушёл раньше, чем я пришёл: When I arrived at the station, the train had already left. Приход — Past Simple (arrived / got to), более раннее действие — Past Perfect (had left)."
+    },
+    {
+      "kind": "choice",
+      "id": "ex9",
+      "topic": "vocabulary",
+      "instruction": "Выбери подходящее по смыслу слово.",
+      "prompt": "She hadn't finished her report ___ when the meeting began.",
+      "options": ["already", "yet", "ever"],
+      "answer": 1,
+      "explanation": "Yet — «ещё (не)», оно ставится в конце отрицательного предложения: hadn't finished ... yet. Already — «уже» (для утверждений), ever — «когда-либо» (для вопросов)."
+    },
+    {
+      "kind": "translate",
+      "id": "ex10",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "К тому времени, как мы приехали, концерт уже начался.",
+      "answers": ["By the time we arrived, the concert had already started", "By the time we got there, the concert had already started", "By the time we arrived, the concert had started", "By the time we got there, the concert had started", "By the time we arrived, the concert had already begun", "By the time we got there, the concert had already begun", "By the time we arrived, the concert had begun", "By the time we got there, the concert had begun"],
+      "explanation": "By the time + Past Simple (we arrived / got there), а концерт начался раньше — Past Perfect: the concert had (already) started. Слово already ставится между had и started."
+    },
+    {
+      "kind": "gap",
+      "id": "ex11",
+      "topic": "past_perfect",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "I ___ never seen such a beautiful sunset before that evening.",
+      "answers": ["had"],
+      "explanation": "Речь об опыте до определённого момента в прошлом (before that evening), поэтому нужен Past Perfect: I had never seen such a beautiful sunset before that evening."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u1-l3-listen1",
+      "audioText": "She had already left when I called her.",
+      "options": ["She had already left when I called her.", "She has already left, so I can't call her.", "She had already left when I came home."],
+      "answer": 0,
+      "explanation": "Прозвучало: She had already left when I called her. — Она уже ушла, когда я ей позвонил."
+    },
+    {
+      "kind": "translate",
+      "id": "ex13",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Когда я пришёл домой, мои родители уже поужинали.",
+      "answers": ["When I got home, my parents had already had dinner", "When I came home, my parents had already had dinner", "When I got home, my parents had had dinner", "When I came home, my parents had had dinner", "When I got home, my parents had already had their dinner", "When I came home, my parents had already had their dinner", "When I got home, my parents had had their dinner", "When I came home, my parents had had their dinner", "When I got home, my parents had already eaten dinner", "When I came home, my parents had already eaten dinner", "When I got home, my parents had already eaten", "When I came home, my parents had already eaten"],
+      "explanation": "«Пришёл домой» — Past Simple: got (came) home. «Уже поужинали» — Past Perfect от глагола have: had already had dinner. Ужин был раньше, чем я пришёл: When I got home, my parents had already had dinner."
+    }
+  ],
+  "reading": {
+    "title": "Late for the Film",
+    "audio": "b1-u1-l3-reading",
+    "paragraphs": [
+      "Last Saturday, Mark planned to meet his friends at the cinema at seven o'clock. He got ready quickly and left home at half past six. But when he got to the station, he realized that he had left his phone on the kitchen table.",
+      "He ran back home, took his phone and called a taxi. By the time the taxi arrived, it was already ten past seven. When Mark finally got to the cinema, the film had started, and his friends had already finished their popcorn!",
+      "They laughed and bought new tickets for the next show. Mark had never been late for a film before."
+    ],
+    "glossary": [
+      { "en": "realize", "ru": "понимать, осознавать" },
+      { "en": "popcorn", "ru": "попкорн" },
+      { "en": "laugh", "ru": "смеяться" },
+      { "en": "show", "ru": "сеанс, показ" },
+      { "en": "half past six", "ru": "половина седьмого" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What did Mark realize when he got to the station?",
+        "options": ["That he had lost his ticket", "That he had left his phone at home", "That his friends had already gone home"],
+        "answer": 1,
+        "explanation": "В тексте: he realized that he had left his phone on the kitchen table."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What had Mark's friends done by the time he got to the cinema?",
+        "options": ["They had bought tickets for the next show", "They had called a taxi for him", "They had already finished their popcorn"],
+        "answer": 2,
+        "explanation": "В тексте: his friends had already finished their popcorn! Новые билеты они купили уже потом."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What did Mark and his friends do?",
+        "options": ["They bought new tickets for the next show", "They went home without watching the film", "They watched the end of the film"],
+        "answer": 0,
+        "explanation": "В тексте: They laughed and bought new tickets for the next show."
+      }
+    ]
+  }
+}

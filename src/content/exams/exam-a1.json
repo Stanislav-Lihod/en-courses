@@ -1,0 +1,789 @@
+{
+  "id": "exam-a1",
+  "level": "A1",
+  "title": "Экзамен A1",
+  "description": "Проверяем базовый уровень: грамматика и лексика, чтение и аудирование. Сдашь — откроешь следующий уровень и сможешь не проходить уже знакомые темы.",
+  "rules": [
+    "25 минут на весь экзамен",
+    "33 вопроса: 20 грамматика и лексика, 5 чтение, 8 аудирование",
+    "Зачёт: не меньше 80% за весь экзамен и не меньше 60% за каждый раздел",
+    "Когда время выйдет, экзамен завершится автоматически"
+  ],
+  "timeLimitSec": 1500,
+  "passPercent": 80,
+  "sectionMinPercent": 60,
+  "topics": {
+    "to_be": "Глагол to be",
+    "questions_negatives": "Вопросы и отрицания",
+    "articles_plurals": "Артикли и множественное число",
+    "have_got": "Конструкция have got",
+    "possessives": "Притяжательные местоимения",
+    "present_simple": "Present Simple",
+    "present_continuous": "Present Continuous",
+    "past_simple": "Past Simple",
+    "can": "Глагол can",
+    "prepositions": "Предлоги",
+    "there_is_are": "There is / there are",
+    "vocabulary": "Базовая лексика",
+    "reading": "Чтение",
+    "listening": "Аудирование"
+  },
+  "recommendations": {
+    "to_be": {
+      "text": "Повтори урок «Глагол to be: am / is / are»: I am, he / she / it is, you / we / they are.",
+      "lessonId": "a1-u1-l1"
+    },
+    "questions_negatives": {
+      "text": "Повтори урок «Вопросы и отрицания с to be»: not после am / is / are, вопрос — глагол перед подлежащим.",
+      "lessonId": "a1-u1-l2"
+    },
+    "articles_plurals": {
+      "text": "Повтори урок «Артикли a / an и множественное число»: a перед согласным звуком, an перед гласным, множественное число с -s.",
+      "lessonId": "a1-u1-l3"
+    },
+    "have_got": {
+      "text": "Повтори урок «My, your, his, her и have got»: have got / has got, вопросы Have you got...? и краткие ответы.",
+      "lessonId": "a1-u1-l4"
+    },
+    "possessives": {
+      "text": "Повтори урок «My, your, his, her и have got»: притяжательные местоимения my, your, his, her, our, their.",
+      "lessonId": "a1-u1-l4"
+    },
+    "present_simple": {
+      "text": "Повтори уроки «Present Simple: утверждения» и «Present Simple: вопросы и отрицания»: -s у he / she / it и do / does в вопросах.",
+      "lessonId": "a1-u2-l5"
+    },
+    "present_continuous": {
+      "text": "Повтори урок «Present Continuous: что происходит сейчас»: am / is / are + глагол с -ing и слова-подсказки now, Look!, at the moment.",
+      "lessonId": "a1-u2-l7"
+    },
+    "past_simple": {
+      "text": "Повтори уроки «Past Simple: was и were» и «Past Simple: действия»: was / were, окончание -ed, неправильные глаголы и did в вопросах.",
+      "lessonId": "a1-u3-l10"
+    },
+    "can": {
+      "text": "Повтори урок «Can / can't: умения, просьбы и разрешения»: can + глагол без to, вопросы Can you...? и краткие ответы.",
+      "lessonId": "a1-u2-l8"
+    },
+    "prepositions": {
+      "text": "Повтори урок «There is / there are и предлоги места»: in, on, under, behind, next to, between и устойчивые at home / at work.",
+      "lessonId": "a1-u3-l11"
+    },
+    "there_is_are": {
+      "text": "Повтори урок «There is / there are и предлоги места»: there is с единственным числом, there are с множественным, вопросы Is there...? / Are there...?",
+      "lessonId": "a1-u3-l11"
+    },
+    "vocabulary": {
+      "text": "Повтори итоговый урок «A1: повторяем и рассказываем о себе»: профессии, распорядок дня, город и простые описания.",
+      "lessonId": "a1-u3-l12"
+    },
+    "reading": {
+      "text": "Чтение: ищи в тексте имена, числа и знакомые конструкции, а затем проверяй каждый вариант по тексту."
+    },
+    "listening": {
+      "text": "Аудирование: слушай фразу целиком и опирайся на знакомые конструкции и слова-подсказки."
+    }
+  },
+  "sections": {
+    "grammar": {
+      "title": "Грамматика и лексика",
+      "pick": 20,
+      "items": [
+        {
+          "id": "g1",
+          "kind": "choice",
+          "topic": "to_be",
+          "prompt": "My sister ___ a doctor.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": 1,
+          "explanation": "My sister — это she, поэтому is."
+        },
+        {
+          "id": "g2",
+          "kind": "gap",
+          "topic": "to_be",
+          "prompt": "We ___ from Lithuania.",
+          "answers": [
+            "are"
+          ],
+          "explanation": "We → are."
+        },
+        {
+          "id": "g3",
+          "kind": "choice",
+          "topic": "to_be",
+          "prompt": "I ___ at home now.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": 0,
+          "explanation": "I → am."
+        },
+        {
+          "id": "g4",
+          "kind": "choice",
+          "topic": "questions_negatives",
+          "prompt": "___ you a student?",
+          "options": [
+            "Is",
+            "Am",
+            "Are"
+          ],
+          "answer": 2,
+          "explanation": "You → are: Are you a student?"
+        },
+        {
+          "id": "g5",
+          "kind": "gap",
+          "topic": "questions_negatives",
+          "prompt": "He ___ not my brother.",
+          "answers": [
+            "is"
+          ],
+          "explanation": "He is not my brother. или He isn't my brother."
+        },
+        {
+          "id": "g6",
+          "kind": "choice",
+          "topic": "questions_negatives",
+          "prompt": "Where ___ she from?",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": 0,
+          "explanation": "She → is: Where is she from?"
+        },
+        {
+          "id": "g7",
+          "kind": "choice",
+          "topic": "questions_negatives",
+          "prompt": "Is he a teacher? — No, he ___.",
+          "options": [
+            "isn't",
+            "aren't",
+            "am not"
+          ],
+          "answer": 0,
+          "explanation": "Короткий ответ: No, he isn't."
+        },
+        {
+          "id": "g8",
+          "kind": "choice",
+          "topic": "articles_plurals",
+          "prompt": "She is ___ artist.",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": 1,
+          "explanation": "Artist начинается с гласного звука: an artist."
+        },
+        {
+          "id": "g9",
+          "kind": "gap",
+          "topic": "articles_plurals",
+          "prompt": "One child, two ___.",
+          "answers": [
+            "children"
+          ],
+          "explanation": "Child → children."
+        },
+        {
+          "id": "g10",
+          "kind": "choice",
+          "topic": "articles_plurals",
+          "prompt": "These are ___.",
+          "options": [
+            "a books",
+            "books",
+            "book"
+          ],
+          "answer": 1,
+          "explanation": "Во множественном числе артикль a не нужен: books."
+        },
+        {
+          "id": "g11",
+          "kind": "gap",
+          "topic": "articles_plurals",
+          "prompt": "It is ___ apple.",
+          "answers": [
+            "an"
+          ],
+          "explanation": "Apple начинается с гласного звука: an apple."
+        },
+        {
+          "id": "g12",
+          "kind": "choice",
+          "topic": "have_got",
+          "prompt": "She ___ got a cat.",
+          "options": [
+            "have",
+            "has",
+            "is"
+          ],
+          "answer": 1,
+          "explanation": "She → has got."
+        },
+        {
+          "id": "g13",
+          "kind": "gap",
+          "topic": "have_got",
+          "prompt": "Have you ___ a car?",
+          "answers": [
+            "got"
+          ],
+          "explanation": "Have you got a car?"
+        },
+        {
+          "id": "g14",
+          "kind": "choice",
+          "topic": "have_got",
+          "prompt": "Has he got a dog? — Yes, he ___.",
+          "options": [
+            "has",
+            "have",
+            "is"
+          ],
+          "answer": 0,
+          "explanation": "В вопросе has, в ответе тоже has: Yes, he has."
+        },
+        {
+          "id": "g15",
+          "kind": "choice",
+          "topic": "possessives",
+          "prompt": "This is my sister. ___ name is Anna.",
+          "options": [
+            "His",
+            "Her",
+            "Their"
+          ],
+          "answer": 1,
+          "explanation": "Sister — she, поэтому Her name is Anna."
+        },
+        {
+          "id": "g16",
+          "kind": "gap",
+          "topic": "possessives",
+          "prompt": "We love ___ family. (наш)",
+          "answers": [
+            "our"
+          ],
+          "explanation": "We → our."
+        },
+        {
+          "id": "g17",
+          "kind": "choice",
+          "topic": "present_simple",
+          "prompt": "He ___ to school every day.",
+          "options": [
+            "go",
+            "goes",
+            "going"
+          ],
+          "answer": 1,
+          "explanation": "В Present Simple с he / she / it добавляем -s: goes."
+        },
+        {
+          "id": "g18",
+          "kind": "choice",
+          "topic": "present_simple",
+          "prompt": "I ___ coffee in the morning.",
+          "options": [
+            "drink",
+            "drinks",
+            "drinking"
+          ],
+          "answer": 0,
+          "explanation": "С I глагол не меняется: I drink."
+        },
+        {
+          "id": "g19",
+          "kind": "choice",
+          "topic": "present_simple",
+          "prompt": "My brother ___ English every day.",
+          "options": [
+            "study",
+            "studies",
+            "studying"
+          ],
+          "answer": 1,
+          "explanation": "С he / she / it: study → studies."
+        },
+        {
+          "id": "g20",
+          "kind": "choice",
+          "topic": "present_continuous",
+          "prompt": "Look! The cat ___ on the sofa.",
+          "options": [
+            "sleep",
+            "sleeps",
+            "is sleeping"
+          ],
+          "answer": 2,
+          "explanation": "Look! — действие происходит сейчас: is sleeping."
+        },
+        {
+          "id": "g21",
+          "kind": "choice",
+          "topic": "present_continuous",
+          "prompt": "We ___ watching TV now.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": 2,
+          "explanation": "We are watching TV now."
+        },
+        {
+          "id": "g22",
+          "kind": "choice",
+          "topic": "past_simple",
+          "prompt": "Yesterday I ___ to the shop.",
+          "options": [
+            "go",
+            "went",
+            "gone"
+          ],
+          "answer": 1,
+          "explanation": "Yesterday — Past Simple: go → went."
+        },
+        {
+          "id": "g23",
+          "kind": "choice",
+          "topic": "past_simple",
+          "prompt": "She ___ at home yesterday.",
+          "options": [
+            "was",
+            "were",
+            "is"
+          ],
+          "answer": 0,
+          "explanation": "She → was."
+        },
+        {
+          "id": "g24",
+          "kind": "choice",
+          "topic": "can",
+          "prompt": "I ___ swim very well.",
+          "options": [
+            "can",
+            "cans",
+            "to can"
+          ],
+          "answer": 0,
+          "explanation": "Модальный глагол can не меняется: I can swim."
+        },
+        {
+          "id": "g25",
+          "kind": "choice",
+          "topic": "prepositions",
+          "prompt": "We are ___ home.",
+          "options": [
+            "in",
+            "at",
+            "on"
+          ],
+          "answer": 1,
+          "explanation": "Устойчивое выражение: at home."
+        },
+        {
+          "id": "g26",
+          "kind": "choice",
+          "topic": "there_is_are",
+          "prompt": "There ___ a cat in the room.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": 0,
+          "explanation": "Один предмет: There is a cat."
+        },
+        {
+          "id": "g27",
+          "kind": "choice",
+          "topic": "there_is_are",
+          "prompt": "There ___ two books on the table.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": 1,
+          "explanation": "Много предметов: There are two books."
+        },
+        {
+          "id": "g28",
+          "kind": "choice",
+          "topic": "vocabulary",
+          "prompt": "A person who teaches is a ___.",
+          "options": [
+            "doctor",
+            "teacher",
+            "student"
+          ],
+          "answer": 1,
+          "explanation": "Teacher — учитель."
+        },
+        {
+          "id": "g29",
+          "kind": "choice",
+          "topic": "vocabulary",
+          "prompt": "The opposite of big is ___.",
+          "options": [
+            "small",
+            "good",
+            "new"
+          ],
+          "answer": 0,
+          "explanation": "Big — большой, small — маленький."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Чтение",
+      "pick": 1,
+      "passages": [
+        {
+          "id": "exam-a1-passage-1",
+          "title": "Anna's day",
+          "audio": "exam-a1-reading-1",
+          "paragraphs": [
+            "Anna is a student from Poland. She lives in Warsaw with her family.",
+            "Every morning she gets up at seven o'clock. She has breakfast and goes to school by bus.",
+            "Anna likes English and music. After school she does her homework and helps her mother.",
+            "In the evening she reads books or watches TV. At ten o'clock she goes to bed."
+          ],
+          "questions": [
+            {
+              "id": "r1-q1",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "Where does Anna live?",
+              "options": [
+                "In Warsaw",
+                "In London",
+                "In Canada"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: She lives in Warsaw with her family."
+            },
+            {
+              "id": "r1-q2",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "How does she go to school?",
+              "options": [
+                "By bus",
+                "By car",
+                "On foot"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: She goes to school by bus."
+            },
+            {
+              "id": "r1-q3",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What does Anna like?",
+              "options": [
+                "English and music",
+                "Maths and art",
+                "Sport"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: Anna likes English and music."
+            },
+            {
+              "id": "r1-q4",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "When does she go to bed?",
+              "options": [
+                "At ten o'clock",
+                "At seven o'clock",
+                "At nine o'clock"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: At ten o'clock she goes to bed."
+            },
+            {
+              "id": "r1-q5",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What does she do in the evening?",
+              "options": [
+                "Reads books or watches TV",
+                "Goes to school",
+                "Plays football"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: In the evening she reads books or watches TV."
+            }
+          ]
+        },
+        {
+          "id": "exam-a1-passage-2",
+          "title": "Tom's family",
+          "audio": "exam-a1-reading-2",
+          "paragraphs": [
+            "Tom is ten years old. He lives in a small house in London.",
+            "He has got a mother, a father and a sister. His mother is a doctor and his father is a teacher.",
+            "Tom has got a dog. Its name is Jack. Jack is big and black.",
+            "Tom and his sister go to school. In the evening they play with Jack in the garden."
+          ],
+          "questions": [
+            {
+              "id": "r2-q1",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "How old is Tom?",
+              "options": [
+                "Ten",
+                "Seven",
+                "Twelve"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: Tom is ten years old."
+            },
+            {
+              "id": "r2-q2",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "Where does Tom live?",
+              "options": [
+                "In London",
+                "In Warsaw",
+                "In Canada"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: He lives in a small house in London."
+            },
+            {
+              "id": "r2-q3",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What is Tom's father?",
+              "options": [
+                "A teacher",
+                "A doctor",
+                "A student"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: His father is a teacher."
+            },
+            {
+              "id": "r2-q4",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What is the dog's name?",
+              "options": [
+                "Jack",
+                "Tom",
+                "Max"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: Its name is Jack."
+            },
+            {
+              "id": "r2-q5",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "When do they play with the dog?",
+              "options": [
+                "In the evening",
+                "In the morning",
+                "At school"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: In the evening they play with Jack in the garden."
+            }
+          ]
+        }
+      ]
+    },
+    "listening": {
+      "title": "Аудирование",
+      "pick": 8,
+      "items": [
+        {
+          "id": "l1",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a1-listen-1",
+          "audioText": "I am from Canada.",
+          "options": [
+            "I am from Canada.",
+            "I am from London.",
+            "I am from Russia."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l2",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a1-listen-2",
+          "audioText": "She is a teacher.",
+          "options": [
+            "She is a teacher.",
+            "She is a doctor.",
+            "He is a teacher."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l3",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a1-listen-3",
+          "audioText": "They are at home.",
+          "options": [
+            "They are at school.",
+            "They are at home.",
+            "We are at home."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l4",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a1-listen-4",
+          "audioText": "My name is Anna.",
+          "options": [
+            "My name is Anna.",
+            "His name is Anna.",
+            "My name is Mark."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l5",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a1-listen-5",
+          "audioText": "Have you got a brother?",
+          "options": [
+            "Have you got a brother?",
+            "Has she got a brother?",
+            "Have you got a sister?"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l6",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a1-listen-6",
+          "audioText": "Where are you from?",
+          "options": [
+            "What is your name?",
+            "Where are you from?",
+            "Who is your friend?"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l7",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a1-listen-7",
+          "audioText": "My mother is a doctor.",
+          "options": [
+            "My mother is a doctor.",
+            "My father is a doctor.",
+            "My mother is a teacher."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l8",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a1-listen-8",
+          "audioText": "He has got a big dog.",
+          "options": [
+            "He has got a big dog.",
+            "She has got a big dog.",
+            "He hasn't got a dog."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l9",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a1-listen-9",
+          "audioText": "There are two cats in the room.",
+          "options": [
+            "There is a cat in the room.",
+            "There are two cats in the room.",
+            "There are two books in the room."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l10",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a1-listen-10",
+          "audioText": "I usually go to school by bus.",
+          "options": [
+            "I usually go to school by bus.",
+            "I usually go to school by car.",
+            "I go to school every day."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l11",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a1-listen-11",
+          "audioText": "She is reading a book now.",
+          "options": [
+            "She is reading a book now.",
+            "She reads a book every day.",
+            "He is reading a book now."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l12",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-a1-listen-12",
+          "audioText": "We went to London yesterday.",
+          "options": [
+            "We went to London yesterday.",
+            "We go to London every year.",
+            "They went to London yesterday."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

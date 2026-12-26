@@ -1,0 +1,297 @@
+{
+  "id": "b2-u1-l3",
+  "level": "B2",
+  "unitId": "b2-u1",
+  "order": 3,
+  "title": "Mixed Conditionals и wish",
+  "subtitle": "Смешанные условные предложения и сожаление о прошлом и настоящем",
+  "description": "Учимся соединять разные времена в условных предложениях (прошлое условие → результат в настоящем и настоящее условие → результат в прошлом), а также выражать сожаление и раздражение с помощью I wish и If only.",
+  "minutes": 16,
+  "goals": [
+    "Строить Mixed Conditionals двух типов: прошлое → настоящее и настоящее → прошлое",
+    "Использовать I wish + Past Simple, I wish + Past Perfect и I wish + would по назначению",
+    "Усиливать сожаление конструкцией If only",
+    "Не путать I wish с would have и правильно выбирать время для результата",
+    "Избегать типичных ошибок: I wish I would have..., would после if"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Mixed Conditionals (смешанные условные) соединяют две разные временные плоскости: условие относится к одному времени, а результат — к другому. В английском это обычно два сценария. 1) Условие в прошлом → результат в настоящем: If I had studied medicine, I would be a doctor now. — Если бы я учился на врача, сейчас я был бы врачом (в прошлом не учился, поэтому сейчас не врач). Схема: If + had + V3, ... would + V1. 2) Условие в настоящем → результат в прошлом: If I weren't so busy, I would have gone to the party last night. — Если бы я не был так занят, я бы пошёл на вечеринку вчера (я занят вообще, поэтому вчера не пошёл). Схема: If + Past Simple, ... would have + V3. Подсказки: now, today, these days в главной части говорят о результате в настоящем, а yesterday, last night, then — о результате в прошлом."
+    },
+    {
+      "type": "table",
+      "title": "Три вида условных предложений",
+      "columns": ["Тип", "Схема", "Пример и смысл"],
+      "rows": [
+        ["Third Conditional: чистое прошлое", "If + had + V3, ... would have + V3", "If I had taken your advice, I wouldn't have got into trouble. — Совет не был принят тогда, и проблемы тогда были."],
+        ["Second Conditional: чистое настоящее/будущее", "If + Past Simple, ... would + V1", "If I were braver, I would talk to her now. — Я не настолько смелый сейчас и не говорю с ней."],
+        ["Mixed: прошлое → настоящее", "If + had + V3, ... would + V1", "If I had taken your advice, I wouldn't be in trouble now. — Совет не был принят тогда, а проблемы есть сейчас."],
+        ["Mixed: настоящее → прошлое", "If + Past Simple, ... would have + V3", "If I were braver, I would have talked to her at the party. — Я не смелый вообще, поэтому не заговорил тогда."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Конструкции I wish и If only выражают сожаление или сильное желание изменить ситуацию. I wish + Past Simple — сожаление о настоящем: I wish I had more time. — Жаль, что у меня мало времени. I wish + Past Perfect — сожаление о прошлом, которое уже нельзя изменить: I wish I had studied harder at school. — Жаль, что я недостаточно старался в школе. I wish + would + V1 — раздражение или нетерпеливое желание, чтобы кто-то другой изменил поведение (или изменилась ситуация): I wish you would stop interrupting me! / I wish it would stop raining. I wish + could — сожаление об отсутствии умения или возможности: I wish I could speak Japanese. If only — усиленный вариант I wish: If only I had listened to you! — Если бы только я тебя послушал! После I wish и If only используются те же времена, что и в условных предложениях: мы как бы сдвигаем время на шаг назад. С I, he, she, it в формальном стиле возможно were: I wish I were taller (= I wish I was taller)."
+    },
+    {
+      "type": "table",
+      "title": "I wish / If only: что выбрать",
+      "columns": ["Конструкция", "О чём сожалеем", "Пример"],
+      "rows": [
+        ["I wish / If only + Past Simple", "о настоящем: ситуация не такая, как хочется", "I wish I had a bigger flat. / If only I knew her number."],
+        ["I wish / If only + Past Perfect", "о прошлом: уже нельзя исправить", "I wish I hadn't said that. / If only we had booked earlier!"],
+        ["I wish + would + V1", "о чужом поведении или изменении ситуации: раздражение, нетерпение", "I wish you wouldn't play music so loud. / I wish it would stop raining."],
+        ["I wish + could + V1", "о нехватке умения или возможности", "I wish I could drive."]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) I wish I would have studied harder → I wish I had studied harder. После I wish о прошлом используется Past Perfect, а не would have. 2) I wish I have more time → I wish I had more time (о настоящем — Past Simple). 3) I wish I would stop being late — так сказать о себе нельзя: с would мы говорим о других людях или о ситуациях (I wish you would..., I wish it would...). 4) В придаточной части условного после if не ставится would: If I would be taller... → If I were taller... 5) В Mixed Conditionals следите за временем результата: сейчас — would + V1, вчера — would have + V3. 6) Двойное had в I wish I had had more time — это нормально: первый had — вспомогательный глагол Past Perfect, второй — третья форма (V3) глагола have («жаль, что тогда у меня не было больше времени»)."
+    }
+  ],
+  "examples": [
+    { "en": "If I had studied medicine, I would be a doctor now.", "ru": "Если бы я учился на врача, сейчас я был бы врачом.", "audio": "b2-u1-l3-ex1" },
+    { "en": "If I weren't so busy this week, I would have gone to the party with you.", "ru": "Если бы я не был так занят на этой неделе, я бы пошёл с тобой на вечеринку.", "audio": "b2-u1-l3-ex2" },
+    { "en": "If I had taken your advice, I wouldn't be in this mess now.", "ru": "Если бы я послушал твоего совета, я бы не был сейчас в такой передряге.", "audio": "b2-u1-l3-ex3" },
+    { "en": "I wish I had more time to read.", "ru": "Жаль, что у меня так мало времени на чтение.", "audio": "b2-u1-l3-ex4" },
+    { "en": "I wish I had studied harder at school.", "ru": "Жаль, что я недостаточно старательно учился в школе.", "audio": "b2-u1-l3-ex5" },
+    { "en": "I wish you would stop interrupting me!", "ru": "Как бы я хотел, чтобы ты перестал меня перебивать!", "audio": "b2-u1-l3-ex6" },
+    { "en": "If only we had booked the tickets earlier!", "ru": "Если бы только мы забронировали билеты раньше!", "audio": "b2-u1-l3-ex7" },
+    { "en": "I wish I could speak Spanish fluently.", "ru": "Жаль, что я не говорю свободно по-испански.", "audio": "b2-u1-l3-ex8" }
+  ],
+  "vocab": [
+    { "id": "chance", "en": "chance", "ru": "шанс, возможность", "audio": "vocab-b2-u1-l3-chance" },
+    { "id": "take_a_chance", "en": "take a chance", "ru": "рискнуть, попробовать", "audio": "vocab-b2-u1-l3-take_a_chance" },
+    { "id": "portfolio", "en": "portfolio", "ru": "портфолио, собрание работ", "audio": "vocab-b2-u1-l3-portfolio" },
+    { "id": "gallery", "en": "gallery", "ru": "галерея", "audio": "vocab-b2-u1-l3-gallery" },
+    { "id": "look_back", "en": "look back", "ru": "оглядываться назад, вспоминать прошлое", "audio": "vocab-b2-u1-l3-look_back" },
+    { "id": "regret", "en": "regret", "ru": "сожалеть; сожаление", "audio": "vocab-b2-u1-l3-regret" },
+    { "id": "accept", "en": "accept", "ru": "принимать (предложение, приглашение)", "audio": "vocab-b2-u1-l3-accept" },
+    { "id": "offer", "en": "offer", "ru": "предложение", "audio": "vocab-b2-u1-l3-offer" },
+    { "id": "apply", "en": "apply", "ru": "подавать заявку, обращаться (apply for)", "audio": "vocab-b2-u1-l3-apply" },
+    { "id": "afraid_of", "en": "afraid of", "ru": "боящийся чего-либо", "audio": "vocab-b2-u1-l3-afraid_of" },
+    { "id": "fail", "en": "fail", "ru": "потерпеть неудачу, провалиться", "audio": "vocab-b2-u1-l3-fail" },
+    { "id": "attitude", "en": "attitude", "ru": "отношение (к жизни, к ситуации)", "audio": "vocab-b2-u1-l3-attitude" },
+    { "id": "trouble", "en": "trouble", "ru": "неприятности, беда", "audio": "vocab-b2-u1-l3-trouble" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "mixed_conditionals",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "If he ___ the earlier train, he would be in London now.",
+      "options": ["took", "had taken", "would take"],
+      "answer": 1,
+      "explanation": "Условие относится к прошлому (он не сел на ранний поезд), а результат — к настоящему (сейчас его нет в Лондоне). Это Mixed Conditional «прошлое → настоящее»: If + had + V3, ... would + V1."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "mixed_conditionals",
+      "instruction": "Вставь пропущенную форму глагола.",
+      "prompt": "If we ___ the tickets earlier, we would be in Lisbon right now. (book)",
+      "answers": ["had booked", "'d booked"],
+      "explanation": "Результат в настоящем (would be in Lisbon right now) подсказывает, что условие было в прошлом → Past Perfect: had booked. Сокращённо: If we'd booked..."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "mixed_conditionals",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "If I ___ drive, I would have driven you to the station yesterday.",
+      "options": ["could", "had could", "would drive"],
+      "answer": 0,
+      "explanation": "Условие о настоящем (я вообще не умею водить), а результат в прошлом (вчера не отвёз). Это Mixed Conditional «настоящее → прошлое»: If + Past Simple (could — форма прошедшего времени от can), ... would have + V3. После if не бывает would, а had could — неверная форма."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["If", "I", "were", "braver", "I", "would", "have", "spoken", "to", "her"],
+      "answers": [
+        "If I were braver I would have spoken to her",
+        "If I was braver I would have spoken to her",
+        "If I were braver I'd have spoken to her",
+        "If I was braver I'd have spoken to her"
+      ],
+      "explanation": "Смешанное условное: условие о характере в настоящем (If I were braver) и результат в прошлом (I would have spoken to her). В формальном стиле с I используется were, в разговорной речи допустимо was."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "mixed_conditionals",
+      "instruction": "Вставь пропущенную форму глагола.",
+      "prompt": "I wish I ___ more time to read. (have)",
+      "answers": ["had"],
+      "explanation": "Сожаление о настоящем: у меня мало времени сейчас. I wish + Past Simple → I wish I had more time to read."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "mixed_conditionals",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "I wish you ___ interrupting me when I'm speaking!",
+      "options": ["stopped", "had stopped", "would stop"],
+      "answer": 2,
+      "explanation": "Мы выражаем раздражение и хотим, чтобы другой человек изменил поведение → I wish + would + V1: I wish you would stop interrupting me. Past Simple (stopped) и Past Perfect (had stopped) здесь не подходят."
+    },
+    {
+      "kind": "translate",
+      "id": "ex7",
+      "topic": "mixed_conditionals",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Жаль, что я не изучал испанский в школе.",
+      "answers": [
+        "I wish I had studied Spanish at school",
+        "I wish I'd studied Spanish at school",
+        "I wish I had learned Spanish at school",
+        "I wish I'd learned Spanish at school",
+        "I wish I had learnt Spanish at school",
+        "I wish I'd learnt Spanish at school",
+        "I wish I had studied Spanish in school",
+        "I wish I'd studied Spanish in school"
+      ],
+      "explanation": "Сожаление о прошлом → I wish + Past Perfect: I wish I had studied Spanish at school. Нельзя сказать I wish I would have studied или I wish I studied — это типичные ошибки."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "third_conditional",
+      "instruction": "Выбери предложение, которое правильно передаёт ситуацию.",
+      "prompt": "Ситуация: я не знал о встрече, поэтому не пришёл. Какое предложение правильно её передаёт?",
+      "options": [
+        "If I had known about the meeting, I would join you.",
+        "If I knew about the meeting, I would have joined you.",
+        "If I had known about the meeting, I would have joined you."
+      ],
+      "answer": 2,
+      "explanation": "Оба события относятся к прошлому (не знал тогда → не пришёл тогда), поэтому нужно чистое Third Conditional: If + had + V3, ... would have + V3. Первый вариант — смешанный (результат в настоящем would join), второй — тоже смешанный (условие в настоящем knew); для описанной прошлой ситуации они не подходят."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "mixed_conditionals",
+      "instruction": "Вставь пропущенную форму глагола.",
+      "prompt": "If only I ___ that to her yesterday! (not / say)",
+      "answers": ["hadn't said", "had not said"],
+      "explanation": "If only усиливает сожаление; yesterday указывает на прошлое, поэтому нужен Past Perfect: had not said / hadn't said. Получается: If only I hadn't said that to her yesterday!"
+    },
+    {
+      "kind": "translate",
+      "id": "ex10",
+      "topic": "mixed_conditionals",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Если бы я послушал твоего совета, сейчас у меня не было бы проблем.",
+      "answers": [
+        "If I had taken your advice, I wouldn't have any problems now",
+        "If I had taken your advice, I would not have any problems now",
+        "If I'd taken your advice, I wouldn't have any problems now",
+        "If I had taken your advice, I wouldn't have problems now",
+        "If I had taken your advice, I would not have problems now",
+        "If I had followed your advice, I wouldn't have any problems now",
+        "If I'd followed your advice, I wouldn't have any problems now",
+        "If I had listened to your advice, I wouldn't have any problems now",
+        "If I had listened to your advice, I wouldn't have problems now",
+        "If I had taken your advice, now I wouldn't have any problems",
+        "If I had taken your advice, now I wouldn't have problems"
+      ],
+      "explanation": "Прошлое условие (совет не был принят) и результат в настоящем (now) → Mixed Conditional: If I had taken your advice, I wouldn't have any problems now."
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b2-u1-l3-listen1",
+      "audioText": "If I had taken your advice, I wouldn't be in trouble now.",
+      "options": [
+        "I took your advice, so I am not in trouble now.",
+        "If I took your advice, I wouldn't have been in trouble then.",
+        "If I had taken your advice, I wouldn't be in trouble now."
+      ],
+      "answer": 2,
+      "explanation": "Правильный вариант: If I had taken your advice, I wouldn't be in trouble now. — Если бы я послушал твоего совета, сейчас у меня не было бы неприятностей. Это Mixed Conditional: условие в прошлом, результат в настоящем. Первый вариант описывает реальное прошлое, второй переносит результат в прошлое (then)."
+    },
+    {
+      "kind": "order",
+      "id": "ex12",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["I", "wish", "you", "would", "stop", "interrupting", "me"],
+      "answers": [
+        "I wish you would stop interrupting me",
+        "I wish you'd stop interrupting me"
+      ],
+      "explanation": "Конструкция I wish + would + V1 выражает раздражение и желание, чтобы другой человек изменил поведение: I wish you would stop interrupting me. — Как бы я хотел, чтобы ты перестал меня перебивать!"
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "vocabulary",
+      "instruction": "Выбери слово, которое лучше всего подходит по смыслу.",
+      "prompt": "She keeps a ___ of her best photographs on her laptop.",
+      "options": ["gallery", "portfolio", "chance"],
+      "answer": 1,
+      "explanation": "Portfolio — «портфолио, собрание работ»: She keeps a portfolio of her best photographs. Gallery — «галерея» (место для выставок), chance — «шанс, возможность»; по смыслу не подходят."
+    }
+  ],
+  "reading": {
+    "title": "Two Lives",
+    "audio": "b2-u1-l3-reading",
+    "paragraphs": [
+      "Sofia still keeps a photo of herself at nineteen, standing in front of a small café in Lisbon. If she had accepted the job offer she received back then, she would be running that café today instead of working in a bank.",
+      "She does not regret her family: if she hadn't met her husband at university, she wouldn't have stayed in her hometown, and her daughter wouldn't exist. But she wishes she had been braver about one thing — she had always wanted to study photography, and she never applied.",
+      "“I wish I had taken that chance,” she says. “If I weren't so afraid of failing, I would have sent my portfolio to a gallery years ago.”",
+      "Her daughter has a different attitude. She wishes her mother would stop looking back and start taking pictures again. “You are forty-five, Mum. If you started now, in five years you would have a whole book.”"
+    ],
+    "glossary": [
+      { "en": "chance", "ru": "шанс, возможность" },
+      { "en": "portfolio", "ru": "портфолио, собрание работ" },
+      { "en": "gallery", "ru": "галерея" },
+      { "en": "look back", "ru": "оглядываться назад, вспоминать прошлое" },
+      { "en": "attitude", "ru": "отношение (к жизни, к ситуации)" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What would Sofia be doing now if she had accepted the job offer in Lisbon?",
+        "options": [
+          "She would be working in a bank.",
+          "She would be running a café in Lisbon.",
+          "She would be studying photography at university."
+        ],
+        "answer": 1,
+        "explanation": "В тексте: If she had accepted the job offer she received back then, she would be running that café today instead of working in a bank."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What does Sofia regret most about her past?",
+        "options": [
+          "She never met her husband at university.",
+          "She never moved to Lisbon with her family.",
+          "She never applied to study photography when she had the chance."
+        ],
+        "answer": 2,
+        "explanation": "В тексте: she had always wanted to study photography, and she never applied. Семьёй она не сожалеет: She does not regret her family."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What does Sofia's daughter want her mother to do?",
+        "options": [
+          "She wants her to stop looking back and start taking photos again.",
+          "She wants her to move to Lisbon and run a café.",
+          "She wants her to leave her job at the bank immediately."
+        ],
+        "answer": 0,
+        "explanation": "В тексте: She wishes her mother would stop looking back and start taking pictures again."
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "id": "b1-u1-l2",
+  "level": "B1",
+  "unitId": "b1-u1",
+  "order": 2,
+  "title": "Present Perfect Continuous",
+  "subtitle": "have been doing: действие началось раньше и идёт до сих пор",
+  "description": "Учимся строить Present Perfect Continuous (have/has been + -ing) и использовать его для действий, которые начались в прошлом и продолжаются, повторяются или только что дали видимый результат. Сравниваем с Present Perfect Simple и разбираем ошибки.",
+  "minutes": 15,
+  "goals": [
+    "Образовывать Present Perfect Continuous: have/has been + V-ing",
+    "Говорить о действии, которое началось в прошлом и продолжается сейчас, и о повторяющемся действии",
+    "Понимать видимый результат и видеть разницу с Present Perfect Simple",
+    "Не употреблять Continuous с глаголами состояния (know, like, be) и избегать ошибки I am working here for five years"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "title": "Форма и смысл",
+      "ru": "Present Perfect Continuous образуется по схеме have/has been + глагол с -ing: I have been working, she has been reading. Он нужен, когда действие началось в прошлом и продолжается до сих пор: I have been learning English for three years. — Я учу английский уже три года (и продолжаю). Также он показывает повторяющееся действие, которое происходило всё это время: She has been calling me all morning. — Она звонит мне всё утро."
+    },
+    {
+      "type": "table",
+      "title": "Когда использовать Present Perfect Continuous",
+      "columns": ["Смысл", "Пример", "Комментарий"],
+      "rows": [
+        ["Началось в прошлом и продолжается сейчас", "I have been learning English for three years.", "Учу уже три года и продолжаю учить."],
+        ["Повторяющееся действие до настоящего момента", "She has been calling me all morning.", "Она звонит мне всё утро, звонки продолжаются."],
+        ["Видимый результат сейчас", "She has been running. She is out of breath.", "Она бегала — сейчас запыхалась."],
+        ["for и since", "We have been waiting for an hour / since ten o'clock.", "for + период, since + точка отсчёта."]
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Present Perfect Continuous или Present Perfect Simple?",
+      "ru": "Если важен процесс и длительность, используем Continuous: I have been writing the report. — Я пишу отчёт (процесс, возможно, ещё не закончен). Если важен результат, количество или законченное действие — Simple: I have written three pages. — Я написал три страницы. Ещё пример: I have been cleaning the flat. (занимался уборкой) и I have cleaned the flat. (квартира убрана). Глаголы состояния know, like, be, have (в значении «иметь») в Continuous не употребляются: I have known him for years (не I have been knowing him). Типичная ошибка — I am working here for five years; правильно: I have been working here for five years."
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Для длительности «уже сколько-то» нужен have/has been + -ing, а не Present Continuous: I have been waiting for an hour (не I am waiting for an hour). 2) Глаголы состояния не ставим в Continuous: I have known her since school (не I have been knowing her). 3) В вопросе о длительности используем How long have you been...?: How long have you been waiting? — For twenty minutes. 4) Краткий ответ: Yes, I have. / No, I haven't."
+    },
+    {
+      "type": "table",
+      "title": "Continuous или Simple: сравнение",
+      "columns": ["Что сравниваем", "Present Perfect Continuous", "Present Perfect Simple"],
+      "rows": [
+        ["Главный акцент", "Процесс и длительность", "Результат и количество"],
+        ["Пример", "I have been writing the report.", "I have written three pages."],
+        ["Вопрос", "How long have you been working here?", "How many reports have you written?"],
+        ["Глаголы состояния", "✗ I have been knowing him.", "✓ I have known him for years."]
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "I have been learning English for three years.", "ru": "Я учу английский уже три года.", "audio": "b1-u1-l2-ex1" },
+    { "en": "She has been working here since 2020.", "ru": "Она работает здесь с 2020 года.", "audio": "b1-u1-l2-ex2" },
+    { "en": "We have been waiting for the bus for twenty minutes.", "ru": "Мы ждём автобус уже двадцать минут.", "audio": "b1-u1-l2-ex3" },
+    { "en": "He has been running, so he is out of breath.", "ru": "Он бегал, поэтому запыхался.", "audio": "b1-u1-l2-ex4" },
+    { "en": "It has been raining all day.", "ru": "Весь день идёт дождь.", "audio": "b1-u1-l2-ex5" },
+    { "en": "I have been writing the report.", "ru": "Я пишу отчёт.", "audio": "b1-u1-l2-ex6" },
+    { "en": "I have written three pages.", "ru": "Я написал три страницы.", "audio": "b1-u1-l2-ex7" },
+    { "en": "How long have you been waiting for me?", "ru": "Как долго ты меня ждёшь?", "audio": "b1-u1-l2-ex8" }
+  ],
+  "vocab": [
+    { "id": "learn", "en": "learn", "ru": "учить, изучать", "audio": "vocab-b1-u1-l2-learn" },
+    { "id": "wait_for", "en": "wait for", "ru": "ждать (кого-то или что-то)", "audio": "vocab-b1-u1-l2-wait_for" },
+    { "id": "run", "en": "run", "ru": "бегать, бежать", "audio": "vocab-b1-u1-l2-run" },
+    { "id": "rain", "en": "rain", "ru": "идти (о дожде)", "audio": "vocab-b1-u1-l2-rain" },
+    { "id": "tired", "en": "tired", "ru": "уставший", "audio": "vocab-b1-u1-l2-tired" },
+    { "id": "out_of_breath", "en": "out of breath", "ru": "запыхавшийся", "audio": "vocab-b1-u1-l2-out_of_breath" },
+    { "id": "report", "en": "report", "ru": "отчёт, доклад", "audio": "vocab-b1-u1-l2-report" },
+    { "id": "page", "en": "page", "ru": "страница", "audio": "vocab-b1-u1-l2-page" },
+    { "id": "since", "en": "since", "ru": "с (какого-то момента)", "audio": "vocab-b1-u1-l2-since" },
+    { "id": "for", "en": "for", "ru": "в течение (какого-то периода)", "audio": "vocab-b1-u1-l2-for" },
+    { "id": "all_day", "en": "all day", "ru": "весь день", "audio": "vocab-b1-u1-l2-all_day" },
+    { "id": "lately", "en": "lately", "ru": "в последнее время", "audio": "vocab-b1-u1-l2-lately" },
+    { "id": "result", "en": "result", "ru": "результат", "audio": "vocab-b1-u1-l2-result" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "present_perfect_continuous",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "I ___ for the bus for twenty minutes.",
+      "options": ["am waiting", "have been waiting", "wait"],
+      "answer": 1,
+      "explanation": "Действие началось в прошлом и продолжается уже двадцать минут, поэтому нужен Present Perfect Continuous: have been waiting. Present Continuous (am waiting) не передаёт значение «уже двадцать минут»."
+    },
+    {
+      "kind": "choice",
+      "id": "ex2",
+      "topic": "present_perfect_continuous",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "She is tired because she ___ all morning.",
+      "options": ["has been cleaning", "is cleaning", "cleans"],
+      "answer": 0,
+      "explanation": "Она устала сейчас, потому что всё утро занималась уборкой. Действие продолжалось до настоящего момента → Present Perfect Continuous: has been cleaning."
+    },
+    {
+      "kind": "gap",
+      "id": "ex3",
+      "topic": "present_perfect_continuous",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "They have ___ playing football since two o'clock.",
+      "answers": ["been"],
+      "explanation": "Схема Present Perfect Continuous: have/has + been + глагол с -ing. They have been playing football since two o'clock."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "present_perfect_continuous",
+      "instruction": "Вставь глагол в скобках в правильной форме.",
+      "prompt": "He is out of breath because he has been ___ (run) for two hours.",
+      "answers": ["running"],
+      "explanation": "После have been основной глагол стоит в форме -ing: run → running (n удваивается). He has been running for two hours."
+    },
+    {
+      "kind": "choice",
+      "id": "ex5",
+      "topic": "present_perfect_continuous",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "The ground is wet. It ___ all day.",
+      "options": ["rains", "is raining", "has been raining"],
+      "answer": 2,
+      "explanation": "Земля мокрая сейчас, а дождь шёл всё это время → Present Perfect Continuous: has been raining. Is raining не сочетается с all day в значении «весь день до сих пор»."
+    },
+    {
+      "kind": "order",
+      "id": "ex6",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["working", "since", "has", "She", "here", "been", "2020"],
+      "answers": ["She has been working here since 2020", "She's been working here since 2020", "Since 2020 she has been working here", "Since 2020 she's been working here"],
+      "explanation": "Порядок слов: подлежащее → has been + V-ing → остальное. She has been working here since 2020. — Она работает здесь с 2020 года."
+    },
+    {
+      "kind": "order",
+      "id": "ex7",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["three", "written", "I", "pages", "have"],
+      "answers": ["I have written three pages", "I've written three pages"],
+      "explanation": "Здесь важен результат и количество — три страницы написаны, поэтому Present Perfect Simple: have + V3 written. I have written three pages. — Я написал три страницы."
+    },
+    {
+      "kind": "translate",
+      "id": "ex8",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я учу английский уже три года.",
+      "answers": ["I have been learning English for three years", "I've been learning English for three years", "I have been studying English for three years", "I've been studying English for three years"],
+      "explanation": "Учу — процесс, который начался три года назад и продолжается → Present Perfect Continuous: I have been learning English for three years. С for указываем период."
+    },
+    {
+      "kind": "choice",
+      "id": "ex9",
+      "topic": "vocabulary",
+      "instruction": "Выбери подходящее по смыслу выражение.",
+      "prompt": "She is ___ because she has been running for an hour.",
+      "options": ["out of work", "out of breath", "out of order"],
+      "answer": 1,
+      "explanation": "Out of breath — «запыхавшись»: She is out of breath because she has been running. Out of work — «без работы», out of order — «не работает, сломан»."
+    },
+    {
+      "kind": "choice",
+      "id": "ex10",
+      "topic": "present_perfect_continuous",
+      "instruction": "Выбери правильную форму глагола.",
+      "prompt": "Don't worry, I ___ three pages of the report already.",
+      "options": ["have been writing", "have written", "am writing"],
+      "answer": 1,
+      "explanation": "Указано количество — три страницы, важен результат. Поэтому Present Perfect Simple: have written. Continuous (have been writing) говорят о процессе, а не о количестве готового."
+    },
+    {
+      "kind": "gap",
+      "id": "ex11",
+      "topic": "present_perfect_continuous",
+      "instruction": "Вставь глагол в скобках в правильной форме.",
+      "prompt": "I have ___ (know) him since we were at school.",
+      "answers": ["known"],
+      "explanation": "Know — глагол состояния, он не употребляется в Continuous. Поэтому только Present Perfect Simple: have known. Нельзя сказать have been knowing."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u1-l2-listen1",
+      "audioText": "She has been working here since 2020.",
+      "options": ["She has been learning English since 2020.", "She has been working there since 2022.", "She has been working here since 2020."],
+      "answer": 2,
+      "explanation": "Прозвучало: She has been working here since 2020. — Она работает здесь с 2020 года."
+    },
+    {
+      "kind": "translate",
+      "id": "ex13",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я написал три страницы.",
+      "answers": ["I have written three pages", "I've written three pages"],
+      "explanation": "Важен результат и количество (три страницы уже готовы), поэтому Present Perfect Simple: I have written three pages. Continuous здесь не нужен: он показывает процесс, а не результат."
+    }
+  ],
+  "reading": {
+    "title": "Why Is Tom So Tired?",
+    "audio": "b1-u1-l2-reading",
+    "paragraphs": [
+      "Tom has been working at a small design company for six months. He likes his job, but this week has been very busy. He has been sitting at his computer since eight o'clock this morning, and he has already drunk four cups of coffee.",
+      "His colleague Anna has been preparing a big presentation for two days. She has just finished the slides, but she hasn't had lunch yet. 'I have been thinking about this project all week,' she says.",
+      "Now they are both tired, and it is still only Tuesday. They have been planning a short holiday for a long time. Maybe they will finally go to the mountains next month."
+    ],
+    "glossary": [
+      { "en": "colleague", "ru": "коллега" },
+      { "en": "presentation", "ru": "презентация" },
+      { "en": "slide", "ru": "слайд" },
+      { "en": "project", "ru": "проект" },
+      { "en": "finally", "ru": "наконец" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "How long has Tom been working at the design company?",
+        "options": ["Since eight o'clock", "For six months", "For two days"],
+        "answer": 1,
+        "explanation": "В тексте: Tom has been working at a small design company for six months."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What has Anna just done?",
+        "options": ["She has just finished the slides", "She has just had lunch", "She has just started the project"],
+        "answer": 0,
+        "explanation": "В тексте: She has just finished the slides. А вот обед она ещё не ела: she hasn't had lunch yet."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What have Tom and Anna been planning for a long time?",
+        "options": ["A big presentation", "A new company", "A short holiday"],
+        "answer": 2,
+        "explanation": "В тексте: They have been planning a short holiday for a long time."
+      }
+    ]
+  }
+}

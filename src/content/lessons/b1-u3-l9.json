@@ -1,0 +1,272 @@
+{
+  "id": "b1-u3-l9",
+  "level": "B1",
+  "unitId": "b1-u3",
+  "order": 1,
+  "title": "Relative clauses: defining и non-defining",
+  "subtitle": "Придаточные определительные: who, which, that, whose, where и запятые",
+  "description": "Учимся по-разному строить определяющие и неопределяющие придаточные предложения, выбирать относительные слова и не допускать типичных ошибок.",
+  "minutes": 15,
+  "goals": [
+    "Различать defining и non-defining relative clauses",
+    "Выбирать who, which, that, whose, where, when и предлог + which",
+    "Опускать who/which/that в роли дополнения и обходиться без лишнего it",
+    "Правильно расставлять запятые и не использовать that в неопределяющих придаточных"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Придаточные определительные (relative clauses) уточняют, о каком именно человеке, предмете, месте или времени идёт речь. Они вводятся относительными словами who, which, that, whose, where, when и стоят сразу после существительного, к которому относятся. Определяющее придаточное (defining) сообщает необходимую информацию: без него непонятно, о ком или о чём мы говорим. Запятыми оно не выделяется, и убрать его нельзя: The woman who lives next door is a doctor. — Женщина, которая живёт по соседству, врач (речь именно о той женщине, что живёт рядом). В определяющих придаточных вместо who или which можно использовать that: The woman that lives next door is a doctor."
+    },
+    {
+      "type": "table",
+      "title": "Относительные слова",
+      "columns": ["Слово", "Когда используем", "Пример"],
+      "rows": [
+        ["who", "о людях", "The man who called you is my brother. — Мужчина, который тебе звонил, — мой брат."],
+        ["which", "о предметах и животных", "The book which you lent me was great. — Книга, которую ты мне дал, была отличной."],
+        ["that", "о людях и предметах (только в defining)", "The film that we watched was boring. — Фильм, который мы смотрели, был скучным."],
+        ["whose", "чей, чья, чьё + существительное", "The man whose car was stolen called the police. — Мужчина, чью машину угнали, позвонил в полицию."],
+        ["where", "о месте (= in which)", "This is the house where I grew up. — Это дом, где я вырос."],
+        ["when", "о времени (= on/in which)", "I'll never forget the day when we met. — Я никогда не забуду день, когда мы познакомились."],
+        ["предлог + which", "в формальном стиле: о месте или предмете", "The house in which I live is very old. — Дом, в котором я живу, очень старый."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Неопределяющее придаточное (non-defining) содержит дополнительную информацию, без которой предложение останется понятным. Оно выделяется запятыми с обеих сторон, а слово that в нём использовать нельзя: My sister, who lives in Canada, is coming to visit us. — Моя сестра, которая живёт в Канаде, приезжает к нам в гости (сестра одна, а Канада — просто дополнительные сведения). В неопределяющих придаточных употребляются who, which, whose, where, when, но не that. В определяющих придаточных слова who, which и that в роли дополнения можно опустить: The book (which) I bought yesterday is really interesting. Если относительное слово является подлежащим (The woman who lives next door), опустить его нельзя. В неопределяющих придаточных относительное слово тоже не опускается: My sister, who I saw yesterday, called me."
+    },
+    {
+      "type": "table",
+      "title": "Defining или non-defining?",
+      "columns": ["Признак", "Defining (определяющее)", "Non-defining (неопределяющее)"],
+      "rows": [
+        ["Запятые", "нет", "есть, с обеих сторон"],
+        ["Смысл", "без придаточного мысль неполная, убрать его нельзя", "дополнительная информация, которую можно убрать"],
+        ["that", "можно (вместо who/which)", "нельзя"],
+        ["who/which в роли дополнения", "можно опустить", "опустить нельзя"]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) Запятые и that: нельзя сказать My brother, that lives in London, is a doctor. В неопределяющем придаточном с запятыми используем только who: My brother, who lives in London, is a doctor. 2) Лишнее местоимение: нельзя сказать the book which I bought it — слово which уже заменяет слово «книгу», поэтому правильно: the book (which) I bought. 3) После предлога нельзя использовать that: the house in which I live (не in that). 4) Where уже означает «в котором», поэтому не нужно повторять предлог в конце: the house where I live (не where I live in)."
+    }
+  ],
+  "examples": [
+    { "en": "The woman who lives next door is a doctor.", "ru": "Женщина, которая живёт по соседству, — врач.", "audio": "b1-u3-l9-ex1" },
+    { "en": "The book I bought yesterday is really interesting.", "ru": "Книга, которую я вчера купил, очень интересная.", "audio": "b1-u3-l9-ex2" },
+    { "en": "This is the house where I grew up.", "ru": "Это дом, где я вырос.", "audio": "b1-u3-l9-ex3" },
+    { "en": "My sister, who lives in Canada, is coming to visit us.", "ru": "Моя сестра, которая живёт в Канаде, приезжает к нам в гости.", "audio": "b1-u3-l9-ex4" },
+    { "en": "The man whose car was stolen called the police.", "ru": "Мужчина, чью машину угнали, позвонил в полицию.", "audio": "b1-u3-l9-ex5" },
+    { "en": "The café, which opened last month, is always full.", "ru": "Кафе, которое открылось в прошлом месяце, всегда полно посетителей.", "audio": "b1-u3-l9-ex6" },
+    { "en": "The house in which I live is very old.", "ru": "Дом, в котором я живу, очень старый.", "audio": "b1-u3-l9-ex7" },
+    { "en": "I'll never forget the day when we met.", "ru": "Я никогда не забуду день, когда мы познакомились.", "audio": "b1-u3-l9-ex8" }
+  ],
+  "vocab": [
+    { "id": "relative_clause", "en": "relative clause", "ru": "придаточное определительное предложение", "audio": "vocab-b1-u3-l9-relative_clause" },
+    { "id": "defining", "en": "defining", "ru": "определяющее (придаточное)", "audio": "vocab-b1-u3-l9-defining" },
+    { "id": "non_defining", "en": "non-defining", "ru": "неопределяющее (придаточное)", "audio": "vocab-b1-u3-l9-non_defining" },
+    { "id": "who", "en": "who", "ru": "который (о людях)", "audio": "vocab-b1-u3-l9-who" },
+    { "id": "which", "en": "which", "ru": "который (о предметах)", "audio": "vocab-b1-u3-l9-which" },
+    { "id": "whose", "en": "whose", "ru": "чей, чья, чьё", "audio": "vocab-b1-u3-l9-whose" },
+    { "id": "where", "en": "where", "ru": "где; в котором (о месте)", "audio": "vocab-b1-u3-l9-where" },
+    { "id": "neighbour", "en": "neighbour", "ru": "сосед / соседка", "audio": "vocab-b1-u3-l9-neighbour" },
+    { "id": "grow_up", "en": "grow up", "ru": "расти, вырастать", "audio": "vocab-b1-u3-l9-grow_up" },
+    { "id": "steal", "en": "steal", "ru": "красть, угонять", "audio": "vocab-b1-u3-l9-steal" },
+    { "id": "next_door", "en": "next door", "ru": "по соседству", "audio": "vocab-b1-u3-l9-next_door" },
+    { "id": "comma", "en": "comma", "ru": "запятая", "audio": "vocab-b1-u3-l9-comma" },
+    { "id": "extra_information", "en": "extra information", "ru": "дополнительная информация", "audio": "vocab-b1-u3-l9-extra_information" },
+    { "id": "childhood", "en": "childhood", "ru": "детство", "audio": "vocab-b1-u3-l9-childhood" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "relative_clauses",
+      "instruction": "Выбери правильное относительное слово.",
+      "prompt": "The man ___ called you is my brother.",
+      "options": ["which", "who", "whose"],
+      "answer": 1,
+      "explanation": "О человеке, который является подлежащим придаточного, говорим who (в определяющем придаточном возможно и that): The man who called you is my brother."
+    },
+    {
+      "kind": "gap",
+      "id": "ex2",
+      "topic": "relative_clauses",
+      "instruction": "Вставь подходящее относительное слово (можно с предлогом).",
+      "prompt": "This is the town ___ I was born.",
+      "answers": ["where", "in which"],
+      "explanation": "О месте говорим where (= in which): This is the town where I was born. — Это город, где я родился."
+    },
+    {
+      "kind": "choice",
+      "id": "ex3",
+      "topic": "relative_clauses",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "My uncle, ___ lives in Australia, is a doctor.",
+      "options": ["that", "which", "who"],
+      "answer": 2,
+      "explanation": "Придаточное с запятыми — неопределяющее. О человеке в нём используем только who; that в неопределяющих придаточных невозможен."
+    },
+    {
+      "kind": "order",
+      "id": "ex4",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["The", "book", "I", "bought", "yesterday", "is", "really", "interesting"],
+      "answers": [
+        "The book I bought yesterday is really interesting",
+        "The book that I bought yesterday is really interesting",
+        "The book which I bought yesterday is really interesting"
+      ],
+      "explanation": "The book (which/that) I bought yesterday is really interesting. — Книга, которую я вчера купил, очень интересная. В роли дополнения which/that можно опустить."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "relative_clauses",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "The girl ___ mother is a doctor is my best friend.",
+      "answers": ["whose"],
+      "explanation": "Чья мама? — whose mother. После whose обязательно стоит существительное без артикля: the girl whose mother is a doctor. — девочка, чья мама врач."
+    },
+    {
+      "kind": "choice",
+      "id": "ex6",
+      "topic": "relative_clauses",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "The museum, ___ opened last year, is very popular.",
+      "options": ["which", "that", "who"],
+      "answer": 0,
+      "explanation": "Неопределяющее придаточное с запятыми; о предмете (музее) говорим which. That в неопределяющих придаточных не используется, а who — только о людях."
+    },
+    {
+      "kind": "translate",
+      "id": "ex7",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Это дом, в котором я живу.",
+      "answers": [
+        "This is the house in which I live",
+        "This is the house where I live",
+        "This is the house I live in",
+        "This is the house that I live in",
+        "This is the house which I live in"
+      ],
+      "explanation": "This is the house in which I live. После предлога используем which (не that); в разговорной речи чаще говорят This is the house where I live или This is the house I live in."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "relative_clauses",
+      "instruction": "Выбери грамматически правильное предложение.",
+      "prompt": "Какое предложение составлено правильно?",
+      "options": [
+        "The book which I bought it is really interesting.",
+        "The book which I bought is really interesting.",
+        "The book which I bought it really interesting."
+      ],
+      "answer": 1,
+      "explanation": "В придаточном нельзя повторять дополнение местоимением it: слово which уже заменяет «книгу». Правильно: The book (which) I bought is really interesting."
+    },
+    {
+      "kind": "translate",
+      "id": "ex9",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я знаю девушку, чей брат живёт в Лондоне.",
+      "answers": ["I know a girl whose brother lives in London", "I know the girl whose brother lives in London"],
+      "explanation": "I know a girl whose brother lives in London. «Чей брат» — whose brother: после whose ставим существительное без артикля."
+    },
+    {
+      "kind": "gap",
+      "id": "ex10",
+      "topic": "relative_clauses",
+      "instruction": "Вставь подходящее относительное слово (можно с предлогом).",
+      "prompt": "2007 was the year ___ my sister was born.",
+      "answers": ["when", "in which"],
+      "explanation": "О годе, дне, моменте говорим when (= in which): the year when my sister was born. Where здесь не подходит, потому что речь не о месте."
+    },
+    {
+      "kind": "order",
+      "id": "ex11",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["I'll", "never", "forget", "the", "day", "when", "we", "met"],
+      "answers": [
+        "I'll never forget the day when we met",
+        "I will never forget the day when we met"
+      ],
+      "explanation": "I'll never forget the day when we met. — Я никогда не забуду день, когда мы познакомились. После существительного the day ставим придаточное с when."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u3-l9-listen1",
+      "audioText": "The book that I bought yesterday is really interesting.",
+      "options": [
+        "The book that I bought last week was really boring.",
+        "The book that I bought yesterday is really interesting.",
+        "The book that I read yesterday is really interesting."
+      ],
+      "answer": 1,
+      "explanation": "Ты услышал: The book that I bought yesterday is really interesting. — Книга, которую я вчера купил, очень интересная. В остальных вариантах другие слова: last week / was boring и read."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "relative_clauses",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "The film ___ we watched last night was great.",
+      "options": ["who", "whose", "that"],
+      "answer": 2,
+      "explanation": "О предмете (фильме) в определяющем придаточном говорим that или which, а в роли дополнения их можно опустить: The film (that) we watched last night was great. Who — только о людях, whose — «чей»."
+    }
+  ],
+  "reading": {
+    "title": "Back to my village",
+    "audio": "b1-u3-l9-reading",
+    "paragraphs": [
+      "Last summer I went back to the small village where I grew up. The old house which my grandparents built in 1965 is still there. I stood in front of it and remembered my childhood.",
+      "The woman who lives next door is Mrs Brown, my old neighbour. She was my first teacher, and she still remembers the day when I read my first book.",
+      "The café, which used to be a bakery, is now my favourite place in the village. I met a man whose son works in Moscow, and we talked for an hour.",
+      "Some things have changed, but the people who live there are as friendly as ever."
+    ],
+    "glossary": [
+      { "en": "go back", "ru": "возвращаться" },
+      { "en": "childhood", "ru": "детство" },
+      { "en": "neighbour", "ru": "сосед, соседка" },
+      { "en": "bakery", "ru": "пекарня" },
+      { "en": "as friendly as ever", "ru": "такими же дружелюбными, как всегда" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Where did the writer go last summer?",
+        "options": ["To the village where the writer grew up", "To Moscow, to visit an old friend", "To a new café in London"],
+        "answer": 0,
+        "explanation": "В тексте: Last summer I went back to the small village where I grew up."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Who was Mrs Brown?",
+        "options": ["The owner of the café", "The writer's first teacher", "The writer's sister"],
+        "answer": 1,
+        "explanation": "В тексте: The woman who lives next door is Mrs Brown, my old neighbour. She was my first teacher."
+      },
+      {
+        "id": "rq3",
+        "prompt": "What does the writer say about the people in the village?",
+        "options": ["They have all moved to Moscow", "They are not friendly anymore", "They are as friendly as ever"],
+        "answer": 2,
+        "explanation": "В тексте: ... the people who live there are as friendly as ever. — ... люди, которые там живут, всё так же дружелюбны."
+      }
+    ]
+  }
+}

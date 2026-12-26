@@ -1,0 +1,444 @@
+{
+  "id": "a1-u1-l3",
+  "level": "A1",
+  "unitId": "a1-u1",
+  "order": 3,
+  "title": "Артикли a / an и множественное число",
+  "subtitle": "Один предмет, много предметов: a book — books",
+  "description": "Учимся выбирать a или an и образовывать множественное число существительных.",
+  "minutes": 12,
+  "goals": [
+    "Выбирать артикль a или an по первому звуку слова",
+    "Образовывать множественное число с помощью -s",
+    "Знать основные исключения: man, woman, child"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Артикль a / an ставится перед исчисляемым существительным в единственном числе, когда речь идёт о чём-то одном, любом: a student, an apple. Выбор зависит от звука в начале слова: a перед согласным звуком, an перед гласным (a, e, i, o, u)."
+    },
+    {
+      "type": "table",
+      "title": "Единственное и множественное число",
+      "columns": [
+        "Один предмет",
+        "Много предметов"
+      ],
+      "rows": [
+        [
+          "a student",
+          "students"
+        ],
+        [
+          "a book",
+          "books"
+        ],
+        [
+          "an apple",
+          "apples"
+        ],
+        [
+          "a man",
+          "men"
+        ],
+        [
+          "a woman",
+          "women"
+        ],
+        [
+          "a child",
+          "children"
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Как образовать множественное число",
+      "ru": "Обычно добавляем -s: friends, students, books. После -s, -x, -sh, -ch добавляем -es: boxes. Некоторые слова нужно запомнить: man → men, woman → women, child → children, person → people."
+    },
+    {
+      "type": "text",
+      "ru": "С артиклем a / an и множественным числом будьте внимательны: артикль a / an ставится только в единственном числе. Мы говорим a student, но students (без a)."
+    }
+  ],
+  "examples": [
+    {
+      "en": "I am a student.",
+      "ru": "Я студент.",
+      "audio": "a1-u1-l3-ex1"
+    },
+    {
+      "en": "She is an artist.",
+      "ru": "Она художница.",
+      "audio": "a1-u1-l3-ex2"
+    },
+    {
+      "en": "This is a book.",
+      "ru": "Это книга.",
+      "audio": "a1-u1-l3-ex3"
+    },
+    {
+      "en": "These are books.",
+      "ru": "Это книги.",
+      "audio": "a1-u1-l3-ex4"
+    },
+    {
+      "en": "He is a good man.",
+      "ru": "Он хороший человек.",
+      "audio": "a1-u1-l3-ex5"
+    },
+    {
+      "en": "They are women.",
+      "ru": "Они женщины.",
+      "audio": "a1-u1-l3-ex6"
+    },
+    {
+      "en": "It is an orange.",
+      "ru": "Это апельсин.",
+      "audio": "a1-u1-l3-ex7"
+    },
+    {
+      "en": "We are friends.",
+      "ru": "Мы друзья.",
+      "audio": "a1-u1-l3-ex8"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "book",
+      "en": "book",
+      "ru": "книга",
+      "audio": "vocab-a1-u1-l3-book"
+    },
+    {
+      "id": "cat",
+      "en": "cat",
+      "ru": "кошка",
+      "audio": "vocab-a1-u1-l3-cat"
+    },
+    {
+      "id": "dog",
+      "en": "dog",
+      "ru": "собака",
+      "audio": "vocab-a1-u1-l3-dog"
+    },
+    {
+      "id": "apple",
+      "en": "apple",
+      "ru": "яблоко",
+      "audio": "vocab-a1-u1-l3-apple"
+    },
+    {
+      "id": "orange",
+      "en": "orange",
+      "ru": "апельсин",
+      "audio": "vocab-a1-u1-l3-orange"
+    },
+    {
+      "id": "man",
+      "en": "man",
+      "ru": "мужчина",
+      "audio": "vocab-a1-u1-l3-man"
+    },
+    {
+      "id": "woman",
+      "en": "woman",
+      "ru": "женщина",
+      "audio": "vocab-a1-u1-l3-woman"
+    },
+    {
+      "id": "child",
+      "en": "child",
+      "ru": "ребёнок",
+      "audio": "vocab-a1-u1-l3-child"
+    },
+    {
+      "id": "artist",
+      "en": "artist",
+      "ru": "художник / художница",
+      "audio": "vocab-a1-u1-l3-artist"
+    },
+    {
+      "id": "boy",
+      "en": "boy",
+      "ru": "мальчик",
+      "audio": "vocab-a1-u1-l3-boy"
+    },
+    {
+      "id": "girl",
+      "en": "girl",
+      "ru": "девочка",
+      "audio": "vocab-a1-u1-l3-girl"
+    },
+    {
+      "id": "family",
+      "en": "family",
+      "ru": "семья",
+      "audio": "vocab-a1-u1-l3-family"
+    },
+    {
+      "id": "this",
+      "en": "this",
+      "ru": "это / этот",
+      "audio": "vocab-a1-u1-l3-this"
+    },
+    {
+      "id": "these",
+      "en": "these",
+      "ru": "эти",
+      "audio": "vocab-a1-u1-l3-these"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "articles_plurals",
+      "instruction": "Выбери правильный артикль.",
+      "prompt": "She is ___ artist.",
+      "options": [
+        "a",
+        "an",
+        "—"
+      ],
+      "answer": 1,
+      "explanation": "Artist начинается с гласного звука, поэтому an artist. Нулевой артикль (—) здесь невозможен: перед профессией в единственном числе нужен a/an."
+    },
+    {
+      "kind": "choice",
+      "id": "ex2",
+      "topic": "articles_plurals",
+      "instruction": "Выбери правильный артикль.",
+      "prompt": "He is ___ teacher.",
+      "options": [
+        "a",
+        "an",
+        "—"
+      ],
+      "answer": 0,
+      "explanation": "Teacher начинается с согласного звука: a teacher. Перед профессией в единственном числе артикль обязателен."
+    },
+    {
+      "kind": "gap",
+      "id": "ex3",
+      "topic": "articles_plurals",
+      "instruction": "Вставь артикль a или an.",
+      "prompt": "It is ___ orange.",
+      "answers": [
+        "an"
+      ],
+      "explanation": "Orange начинается с гласного звука: an orange."
+    },
+    {
+      "kind": "gap",
+      "id": "ex4",
+      "topic": "articles_plurals",
+      "instruction": "Напиши множественное число.",
+      "prompt": "One book, two ___.",
+      "answers": [
+        "books"
+      ],
+      "explanation": "К обычному слову добавляем -s: book → books."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "articles_plurals",
+      "instruction": "Напиши множественное число.",
+      "prompt": "One child, two ___.",
+      "answers": [
+        "children"
+      ],
+      "explanation": "Child — исключение, множественное число children."
+    },
+    {
+      "kind": "gap",
+      "id": "ex6",
+      "topic": "articles_plurals",
+      "instruction": "Напиши множественное число.",
+      "prompt": "One man, two ___.",
+      "answers": [
+        "men"
+      ],
+      "explanation": "Man — исключение, множественное число men."
+    },
+    {
+      "kind": "choice",
+      "id": "ex7",
+      "topic": "articles_plurals",
+      "instruction": "Выбери правильную форму множественного числа.",
+      "prompt": "One woman, two ___.",
+      "options": [
+        "womans",
+        "women",
+        "womens"
+      ],
+      "answer": 1,
+      "explanation": "Woman — исключение, множественное число women."
+    },
+    {
+      "kind": "order",
+      "id": "ex8",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": [
+        "are",
+        "They",
+        "students"
+      ],
+      "answers": [
+        "They are students"
+      ],
+      "explanation": "They are students. Во множественном числе артикль a не нужен."
+    },
+    {
+      "kind": "translate",
+      "id": "ex9",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Это книга.",
+      "answers": [
+        "This is a book",
+        "It is a book",
+        "It's a book"
+      ],
+      "explanation": "This is a book. или It is a book."
+    },
+    {
+      "kind": "translate",
+      "id": "ex10",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Они друзья.",
+      "answers": [
+        "They are friends"
+      ],
+      "explanation": "They are friends. Без артикля a."
+    },
+    {
+      "kind": "choice",
+      "id": "ex11",
+      "topic": "articles_plurals",
+      "instruction": "Выбери правильный артикль.",
+      "prompt": "I am ___ student.",
+      "explanation": "Student начинается с согласного звука, поэтому a student. Артикль обязателен: I am a student.",
+      "options": [
+        "a",
+        "an",
+        "—"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "a1-u1-l3-listen1",
+      "audioText": "These are apples.",
+      "options": [
+        "These are apples.",
+        "This is an apple.",
+        "Those are apples."
+      ],
+      "answer": 0,
+      "explanation": "These are apples. — Это яблоки."
+    },
+    {
+      "kind": "order",
+      "id": "ex13",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "explanation": "Порядок слов: подлежащее → глагол → профессия с артиклем. She is a teacher. = She's a teacher. — Она учительница.",
+      "prompt": "Составь предложение.",
+      "tokens": [
+        "is",
+        "She",
+        "a",
+        "teacher"
+      ],
+      "answers": [
+        "She is a teacher",
+        "She's a teacher"
+      ]
+    }
+  ],
+  "reading": {
+    "title": "My family",
+    "audio": "a1-u1-l3-reading",
+    "paragraphs": [
+      "This is my family. We are at home.",
+      "This is my mother. She is a teacher.",
+      "This is my father. He is a doctor.",
+      "My brother is a student. My sister is a child. She is a little girl.",
+      "We are a good family. I love my family."
+    ],
+    "glossary": [
+      {
+        "en": "my",
+        "ru": "мой"
+      },
+      {
+        "en": "mother",
+        "ru": "мама"
+      },
+      {
+        "en": "father",
+        "ru": "папа"
+      },
+      {
+        "en": "brother",
+        "ru": "брат"
+      },
+      {
+        "en": "sister",
+        "ru": "сестра"
+      },
+      {
+        "en": "little",
+        "ru": "маленький"
+      },
+      {
+        "en": "love",
+        "ru": "любить"
+      }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "What is the mother's job?",
+        "options": [
+          "A teacher",
+          "A doctor",
+          "A student"
+        ],
+        "answer": 0,
+        "explanation": "В тексте: She is a teacher."
+      },
+      {
+        "id": "rq2",
+        "prompt": "Who is a doctor?",
+        "options": [
+          "The father",
+          "The brother",
+          "The sister"
+        ],
+        "answer": 0,
+        "explanation": "В тексте: This is my father. He is a doctor."
+      },
+      {
+        "id": "rq3",
+        "prompt": "Who is a child?",
+        "options": [
+          "The sister",
+          "The brother",
+          "The mother"
+        ],
+        "answer": 0,
+        "explanation": "В тексте: My sister is a child."
+      }
+    ]
+  }
+}

@@ -1,0 +1,946 @@
+{
+  "id": "exam-b1",
+  "level": "B1",
+  "title": "Экзамен B1",
+  "description": "Проверяем средний уровень: времена в связном повествовании, условные предложения, пассив, косвенная речь, фразовые глаголы и понимание текстов.",
+  "rules": [
+    "40 минут на весь экзамен",
+    "40 вопросов: 24 грамматика и лексика, 6 чтение, 10 аудирование",
+    "Зачёт: не меньше 80% за весь экзамен и не меньше 60% за каждый раздел",
+    "Когда время выйдет, экзамен завершится автоматически"
+  ],
+  "timeLimitSec": 2400,
+  "passPercent": 80,
+  "sectionMinPercent": 60,
+  "topics": {
+    "present_perfect_vs_past": "Present Perfect vs Past Simple",
+    "present_perfect_continuous": "Present Perfect Continuous",
+    "past_perfect": "Past Perfect",
+    "conditionals": "Условные предложения 1 и 2 типа",
+    "passive": "Passive Voice",
+    "reported_speech": "Косвенная речь",
+    "relative_clauses": "Relative clauses",
+    "modals_deduction": "Модальные глаголы предположения",
+    "gerund_infinitive": "Gerund и infinitive",
+    "used_to_be_used_to": "Used to / be used to",
+    "phrasal_verbs": "Фразовые глаголы",
+    "so_such": "So и such",
+    "articles": "Артикли",
+    "future_forms": "Будущие времена",
+    "connectors": "Союзы и связки",
+    "vocabulary": "Лексика B1",
+    "reading": "Чтение",
+    "listening": "Аудирование"
+  },
+  "recommendations": {
+    "present_perfect_vs_past": {
+      "text": "Повтори урок «Present Perfect vs Past Simple»: конкретное законченное время — Past Simple, опыт и результат без времени — Present Perfect.",
+      "lessonId": "b1-u1-l1"
+    },
+    "present_perfect_continuous": {
+      "text": "Повтори урок «Present Perfect Continuous»: have / has been + -ing для процесса и длительности, Present Perfect Simple — для результата и количества.",
+      "lessonId": "b1-u1-l2"
+    },
+    "past_perfect": {
+      "text": "Повтори урок «Past Perfect»: had + третья форма для действия, которое произошло раньше другого в прошлом.",
+      "lessonId": "b1-u1-l3"
+    },
+    "conditionals": {
+      "text": "Повтори урок «Условные предложения 1 и 2 типа»: If + Present Simple, will — реально; If + Past Simple, would — воображаемо; If I were you.",
+      "lessonId": "b1-u2-l5"
+    },
+    "passive": {
+      "text": "Повтори урок «Passive Voice во всех временах»: be + третья форма, а время определяется формой be (is made, was built, has been done, will be done).",
+      "lessonId": "b1-u2-l6"
+    },
+    "reported_speech": {
+      "text": "Повтори урок «Косвенная речь»: сдвиг времён, say / tell, asked if, told somebody to, указатели времени now → then, tomorrow → the next day.",
+      "lessonId": "b1-u2-l7"
+    },
+    "relative_clauses": {
+      "text": "Повтори урок «Relative clauses»: запятые в non-defining clauses, нельзя that после запятой, whose и where.",
+      "lessonId": "b1-u3-l9"
+    },
+    "modals_deduction": {
+      "text": "Повтори урок «Модальные глаголы предположения»: must be — уверенность «да», can't be — уверенность «нет», might / could be — возможность.",
+      "lessonId": "b1-u2-l8"
+    },
+    "gerund_infinitive": {
+      "text": "Повтори урок «Gerund и infinitive: глагольные конструкции»: enjoy / avoid / look forward to + -ing, decide / promise + to, make / let + глагол без to.",
+      "lessonId": "b1-u3-l10"
+    },
+    "used_to_be_used_to": {
+      "text": "Повтори урок «Used to / be used to»: used to + инфинитив о прошлом, be used to + -ing о привычке сейчас.",
+      "lessonId": "b1-u3-l11"
+    },
+    "phrasal_verbs": {
+      "text": "Повтори урок «Фразовые глаголы B1»: turn on / off, look after, put off, give up, look forward to.",
+      "lessonId": "b1-u4-l15"
+    },
+    "so_such": {
+      "text": "Повтори урок «So и such»: so + прилагательное / наречие, such + (a / an) + прилагательное + существительное.",
+      "lessonId": "b1-u4-l13"
+    },
+    "articles": {
+      "text": "Повтори урок «Артикли: a, an, the и нулевой артикль»: the с уникальными объектами и инструментами, нулевой артикль с приёмами пищи, языками и транспортом.",
+      "lessonId": "b1-u3-l12"
+    },
+    "future_forms": {
+      "text": "Повтори урок «Будущие времена»: will, going to, Present Continuous для договорённостей и Future Perfect для результата к сроку.",
+      "lessonId": "b1-u1-l4"
+    },
+    "connectors": {
+      "text": "Повтори урок «Союзы и связки»: although + предложение, despite / in spite of + существительное или -ing, however с запятой.",
+      "lessonId": "b1-u4-l14"
+    },
+    "vocabulary": {
+      "text": "Повтори урок «Лексика B1: коллокации и словообразование»: make a decision, pay attention, take part in, comfortable / uncomfortable.",
+      "lessonId": "b1-u4-l16"
+    },
+    "reading": {
+      "text": "Чтение: определяй главную мысль каждого абзаца и проверяй ответ по всему тексту, а не по одному знакомому слову."
+    },
+    "listening": {
+      "text": "Аудирование: слушай смысл фразы целиком — правильный вариант часто перефразирует услышанное."
+    }
+  },
+  "sections": {
+    "grammar": {
+      "title": "Грамматика и лексика",
+      "pick": 24,
+      "items": [
+        {
+          "id": "g1",
+          "kind": "choice",
+          "topic": "present_perfect_vs_past",
+          "prompt": "I ___ my keys yesterday.",
+          "options": [
+            "have lost",
+            "lost",
+            "had lost"
+          ],
+          "answer": 1,
+          "explanation": "Yesterday — конкретное время в прошлом, поэтому Past Simple: lost."
+        },
+        {
+          "id": "g2",
+          "kind": "choice",
+          "topic": "present_perfect_vs_past",
+          "prompt": "She ___ her homework yet.",
+          "options": [
+            "didn't finish",
+            "hasn't finished",
+            "hadn't finished"
+          ],
+          "answer": 1,
+          "explanation": "Yet обычно используется с Present Perfect: hasn't finished yet."
+        },
+        {
+          "id": "g3",
+          "kind": "choice",
+          "topic": "present_perfect_vs_past",
+          "prompt": "We ___ to Paris three times.",
+          "options": [
+            "were",
+            "have been",
+            "have gone"
+          ],
+          "answer": 1,
+          "explanation": "Опыт в жизни: have been to (бывали и вернулись)."
+        },
+        {
+          "id": "g4",
+          "kind": "gap",
+          "topic": "present_perfect_vs_past",
+          "prompt": "I have ___ this film before.",
+          "answers": [
+            "seen"
+          ],
+          "explanation": "Опыт до настоящего момента: have seen."
+        },
+        {
+          "id": "g5",
+          "kind": "choice",
+          "topic": "present_perfect_continuous",
+          "prompt": "He ___ for two hours.",
+          "options": [
+            "is running",
+            "has been running",
+            "was running"
+          ],
+          "answer": 1,
+          "explanation": "Действие началось два часа назад и продолжается: has been running."
+        },
+        {
+          "id": "g6",
+          "kind": "choice",
+          "topic": "present_perfect_continuous",
+          "prompt": "My eyes are red because I ___ onions.",
+          "options": [
+            "have cut",
+            "have been cutting",
+            "cut"
+          ],
+          "answer": 1,
+          "explanation": "Длительная деятельность объясняет результат сейчас: have been cutting."
+        },
+        {
+          "id": "g7",
+          "kind": "choice",
+          "topic": "past_perfect",
+          "prompt": "When we arrived at the cinema, the film ___.",
+          "options": [
+            "already started",
+            "had already started",
+            "has already started"
+          ],
+          "answer": 1,
+          "explanation": "Фильм начался раньше, чем они пришли: had already started."
+        },
+        {
+          "id": "g8",
+          "kind": "gap",
+          "topic": "past_perfect",
+          "prompt": "By the time she called, I ___ finished my work.",
+          "answers": [
+            "had"
+          ],
+          "explanation": "Действие завершилось до другого действия в прошлом: I had finished."
+        },
+        {
+          "id": "g9",
+          "kind": "choice",
+          "topic": "conditionals",
+          "prompt": "If I ___ more money, I would travel the world.",
+          "options": [
+            "have",
+            "had",
+            "will have"
+          ],
+          "answer": 1,
+          "explanation": "2-й тип условного: if + Past Simple, would + глагол."
+        },
+        {
+          "id": "g10",
+          "kind": "choice",
+          "topic": "conditionals",
+          "prompt": "What ___ you do if you saw a ghost?",
+          "options": [
+            "will",
+            "would",
+            "did"
+          ],
+          "answer": 1,
+          "explanation": "Нереальное условие: What would you do if you saw...?"
+        },
+        {
+          "id": "g11",
+          "kind": "gap",
+          "topic": "conditionals",
+          "prompt": "If you don't hurry, you ___ miss the train.",
+          "answers": [
+            "will"
+          ],
+          "explanation": "1-й тип условного: if + Present Simple, will + глагол."
+        },
+        {
+          "id": "g12",
+          "kind": "gap",
+          "topic": "conditionals",
+          "prompt": "She would be happier if she ___ her job.",
+          "answers": [
+            "changed"
+          ],
+          "explanation": "2-й тип условного: if + Past Simple (changed)."
+        },
+        {
+          "id": "g13",
+          "kind": "choice",
+          "topic": "passive",
+          "prompt": "The letter ___ yesterday.",
+          "options": [
+            "sent",
+            "was sent",
+            "has sent"
+          ],
+          "answer": 1,
+          "explanation": "Пассив в Past Simple: was sent."
+        },
+        {
+          "id": "g14",
+          "kind": "choice",
+          "topic": "passive",
+          "prompt": "The room ___ every day.",
+          "options": [
+            "cleans",
+            "is cleaned",
+            "is cleaning"
+          ],
+          "answer": 1,
+          "explanation": "Пассив в Present Simple: is cleaned."
+        },
+        {
+          "id": "g15",
+          "kind": "gap",
+          "topic": "passive",
+          "prompt": "The new school will ___ opened next year.",
+          "answers": [
+            "be"
+          ],
+          "explanation": "Пассив с will: will be + третья форма (opened)."
+        },
+        {
+          "id": "g16",
+          "kind": "choice",
+          "topic": "reported_speech",
+          "prompt": "He said he ___ tired.",
+          "options": [
+            "is",
+            "was",
+            "were"
+          ],
+          "answer": 1,
+          "explanation": "В косвенной речи is сдвигается в was."
+        },
+        {
+          "id": "g17",
+          "kind": "choice",
+          "topic": "reported_speech",
+          "prompt": "She asked me ___ I liked coffee.",
+          "options": [
+            "do",
+            "if",
+            "that"
+          ],
+          "answer": 1,
+          "explanation": "Общий вопрос в косвенной речи вводится через if / whether."
+        },
+        {
+          "id": "g18",
+          "kind": "gap",
+          "topic": "reported_speech",
+          "prompt": "Tom said he ___ visit us the next day.",
+          "answers": [
+            "would"
+          ],
+          "explanation": "Will в косвенной речи становится would."
+        },
+        {
+          "id": "g19",
+          "kind": "choice",
+          "topic": "relative_clauses",
+          "prompt": "The woman ___ car was stolen called the police.",
+          "options": [
+            "who",
+            "which",
+            "whose"
+          ],
+          "answer": 2,
+          "explanation": "Чья машина — whose car."
+        },
+        {
+          "id": "g20",
+          "kind": "choice",
+          "topic": "relative_clauses",
+          "prompt": "This is the restaurant ___ we had dinner last night.",
+          "options": [
+            "which",
+            "where",
+            "who"
+          ],
+          "answer": 1,
+          "explanation": "Место — where: the restaurant where we had dinner."
+        },
+        {
+          "id": "g21",
+          "kind": "choice",
+          "topic": "modals_deduction",
+          "prompt": "You've been working all day. You ___ be exhausted.",
+          "options": [
+            "must",
+            "can't",
+            "shouldn't"
+          ],
+          "answer": 0,
+          "explanation": "Уверенное предположение на основе фактов: must be exhausted."
+        },
+        {
+          "id": "g22",
+          "kind": "choice",
+          "topic": "modals_deduction",
+          "prompt": "He ___ be at home — I saw him at the shop five minutes ago.",
+          "options": [
+            "must",
+            "can't",
+            "might"
+          ],
+          "answer": 1,
+          "explanation": "Уверен, что это невозможно: can't be at home."
+        },
+        {
+          "id": "g23",
+          "kind": "gap",
+          "topic": "modals_deduction",
+          "prompt": "This is impossible. It ___ be true.",
+          "answers": [
+            "can't",
+            "cannot"
+          ],
+          "explanation": "Невозможность: can't be true."
+        },
+        {
+          "id": "g24",
+          "kind": "choice",
+          "topic": "gerund_infinitive",
+          "prompt": "I'm looking forward to ___ you.",
+          "options": [
+            "see",
+            "seeing",
+            "saw"
+          ],
+          "answer": 1,
+          "explanation": "Look forward to + -ing: looking forward to seeing you."
+        },
+        {
+          "id": "g25",
+          "kind": "choice",
+          "topic": "gerund_infinitive",
+          "prompt": "She made me ___ the truth.",
+          "options": [
+            "tell",
+            "to tell",
+            "telling"
+          ],
+          "answer": 0,
+          "explanation": "После make — глагол без to: made me tell."
+        },
+        {
+          "id": "g26",
+          "kind": "gap",
+          "topic": "gerund_infinitive",
+          "prompt": "He suggested ___ to the cinema. (go)",
+          "answers": [
+            "going"
+          ],
+          "explanation": "Suggest + -ing: suggested going."
+        },
+        {
+          "id": "g27",
+          "kind": "choice",
+          "topic": "used_to_be_used_to",
+          "prompt": "I'm not used to ___ up early.",
+          "options": [
+            "get",
+            "getting",
+            "got"
+          ],
+          "answer": 1,
+          "explanation": "Be used to + -ing: not used to getting up early."
+        },
+        {
+          "id": "g28",
+          "kind": "choice",
+          "topic": "used_to_be_used_to",
+          "prompt": "There ___ a small shop here, but it closed last year.",
+          "options": [
+            "used to be",
+            "use to be",
+            "is used to"
+          ],
+          "answer": 0,
+          "explanation": "Привычное состояние в прошлом: used to be."
+        },
+        {
+          "id": "g29",
+          "kind": "choice",
+          "topic": "phrasal_verbs",
+          "prompt": "Please ___ the light when you leave.",
+          "options": [
+            "turn on",
+            "turn off",
+            "turn up"
+          ],
+          "answer": 1,
+          "explanation": "Turn off — выключить."
+        },
+        {
+          "id": "g30",
+          "kind": "choice",
+          "topic": "phrasal_verbs",
+          "prompt": "I need to ___ my younger sister while my parents are away.",
+          "options": [
+            "look after",
+            "look for",
+            "look up"
+          ],
+          "answer": 0,
+          "explanation": "Look after — присматривать, заботиться."
+        },
+        {
+          "id": "g31",
+          "kind": "choice",
+          "topic": "so_such",
+          "prompt": "It was ___ a nice day that we went to the beach.",
+          "options": [
+            "so",
+            "such",
+            "very"
+          ],
+          "answer": 1,
+          "explanation": "Such + a + прилагательное + существительное: such a nice day."
+        },
+        {
+          "id": "g32",
+          "kind": "choice",
+          "topic": "so_such",
+          "prompt": "The film was ___ boring that I fell asleep.",
+          "options": [
+            "so",
+            "such",
+            "such a"
+          ],
+          "answer": 0,
+          "explanation": "So + прилагательное: so boring."
+        },
+        {
+          "id": "g33",
+          "kind": "choice",
+          "topic": "articles",
+          "prompt": "I've never been to ___ United States.",
+          "options": [
+            "a",
+            "an",
+            "the"
+          ],
+          "answer": 2,
+          "explanation": "Страны во множественном числе и названия с States — с the."
+        },
+        {
+          "id": "g34",
+          "kind": "choice",
+          "topic": "articles",
+          "prompt": "She plays ___ piano very well.",
+          "options": [
+            "a",
+            "the",
+            "—"
+          ],
+          "answer": 1,
+          "explanation": "С музыкальными инструментами используется the: play the piano."
+        },
+        {
+          "id": "g35",
+          "kind": "choice",
+          "topic": "future_forms",
+          "prompt": "By this time next year I ___ my degree.",
+          "options": [
+            "will finish",
+            "will have finished",
+            "finish"
+          ],
+          "answer": 1,
+          "explanation": "Результат к сроку в будущем: Future Perfect — will have finished."
+        },
+        {
+          "id": "g36",
+          "kind": "choice",
+          "topic": "connectors",
+          "prompt": "___ it was raining, we went for a walk.",
+          "options": [
+            "Although",
+            "Because",
+            "So"
+          ],
+          "answer": 0,
+          "explanation": "Уступка: Although it was raining — хотя шёл дождь."
+        },
+        {
+          "id": "g37",
+          "kind": "choice",
+          "topic": "vocabulary",
+          "prompt": "Could you ___ me a favour?",
+          "options": [
+            "make",
+            "do",
+            "take"
+          ],
+          "answer": 1,
+          "explanation": "Устойчивое сочетание: do me a favour."
+        },
+        {
+          "id": "g38",
+          "kind": "choice",
+          "topic": "vocabulary",
+          "prompt": "Please, ___ your time — there's no rush.",
+          "options": [
+            "take",
+            "make",
+            "do"
+          ],
+          "answer": 0,
+          "explanation": "Устойчивое сочетание: take your time — не торопись."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Чтение",
+      "pick": 1,
+      "passages": [
+        {
+          "id": "exam-b1-passage-1",
+          "title": "Learning to cook",
+          "audio": "exam-b1-reading-1",
+          "paragraphs": [
+            "When I moved to a new city for university, I couldn't cook at all. I lived on sandwiches and ready meals, and I often felt tired and unhealthy. One day my grandmother gave me an old cookbook and told me to start with simple dishes.",
+            "At first, I made a lot of mistakes: I burned rice, forgot to add salt and once I put sugar in soup by mistake. But I didn't give up. Every Sunday I tried a new recipe and wrote down what worked. After a few months, I could make a proper dinner for my friends.",
+            "Cooking taught me that patience is more important than talent — and that it's fine to laugh at your own mistakes."
+          ],
+          "questions": [
+            {
+              "id": "r1-q1",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "Why did the writer feel tired and unhealthy?",
+              "options": [
+                "Because they ate sandwiches and ready meals",
+                "Because they studied too much",
+                "Because they didn't sleep"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: I lived on sandwiches and ready meals, and I often felt tired and unhealthy."
+            },
+            {
+              "id": "r1-q2",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "Who gave the writer a cookbook?",
+              "options": [
+                "Their grandmother",
+                "Their mother",
+                "Their friend"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: One day my grandmother gave me an old cookbook."
+            },
+            {
+              "id": "r1-q3",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What mistake did the writer make with soup?",
+              "options": [
+                "Put sugar in it",
+                "Burnt it",
+                "Forgot to add salt"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: once I put sugar in soup by mistake."
+            },
+            {
+              "id": "r1-q4",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "How often did the writer try a new recipe?",
+              "options": [
+                "Every Sunday",
+                "Every day",
+                "Once a month"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: Every Sunday I tried a new recipe."
+            },
+            {
+              "id": "r1-q5",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What does the writer think is more important than talent?",
+              "options": [
+                "Patience",
+                "Money",
+                "Luck"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: patience is more important than talent."
+            },
+            {
+              "id": "r1-q6",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "How does the writer feel about mistakes now?",
+              "options": [
+                "It's fine to laugh at them",
+                "They should be avoided at all costs",
+                "People should be ashamed of them"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: it's fine to laugh at your own mistakes."
+            }
+          ]
+        },
+        {
+          "id": "exam-b1-passage-2",
+          "title": "The city without cars",
+          "audio": "exam-b1-reading-2",
+          "paragraphs": [
+            "In the small town of Pontevedra in Spain, the city centre has been closed to most cars since 1999. At first, many shop owners were worried that they would lose customers. However, the opposite happened: people started walking more, and the streets became busier with shoppers.",
+            "The town also improved its public transport and built more bike lanes. Today, about 70% of journeys in the centre are made on foot. Visitors often say that the town feels quieter and friendlier than other cities of the same size.",
+            "The experiment shows that changing people's habits is possible when the streets become pleasant places to spend time."
+          ],
+          "questions": [
+            {
+              "id": "r2-q1",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What happened in Pontevedra in 1999?",
+              "options": [
+                "The city centre was closed to most cars",
+                "A new shopping centre opened",
+                "The town built a metro"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: the city centre has been closed to most cars since 1999."
+            },
+            {
+              "id": "r2-q2",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "How did many shop owners feel at first?",
+              "options": [
+                "Worried",
+                "Excited",
+                "Angry"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: many shop owners were worried that they would lose customers."
+            },
+            {
+              "id": "r2-q3",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What happened to the number of shoppers after the change?",
+              "options": [
+                "It increased",
+                "It stayed the same",
+                "It decreased"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: the opposite happened... the streets became busier with shoppers."
+            },
+            {
+              "id": "r2-q4",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What percentage of journeys in the centre are made on foot today?",
+              "options": [
+                "About 70%",
+                "About 30%",
+                "About 50%"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: about 70% of journeys in the centre are made on foot."
+            },
+            {
+              "id": "r2-q5",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "How do visitors describe the town?",
+              "options": [
+                "Quieter and friendlier",
+                "Bigger and busier",
+                "More modern"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: the town feels quieter and friendlier than other cities."
+            },
+            {
+              "id": "r2-q6",
+              "kind": "choice",
+              "topic": "reading",
+              "prompt": "What does the experiment show?",
+              "options": [
+                "Habits can change when streets are pleasant",
+                "Cars are necessary in city centres",
+                "Shop owners are always against change"
+              ],
+              "answer": 0,
+              "explanation": "В тексте: changing people's habits is possible when the streets become pleasant places to spend time."
+            }
+          ]
+        }
+      ]
+    },
+    "listening": {
+      "title": "Аудирование",
+      "pick": 10,
+      "items": [
+        {
+          "id": "l1",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b1-listen-1",
+          "audioText": "I've been waiting for the bus for twenty minutes.",
+          "options": [
+            "The speaker missed the bus.",
+            "The speaker has been waiting for twenty minutes.",
+            "The speaker is going to walk."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l2",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b1-listen-2",
+          "audioText": "If I were you, I would apologize.",
+          "options": [
+            "The speaker gives advice.",
+            "The speaker is angry.",
+            "The speaker wants an apology."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l3",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b1-listen-3",
+          "audioText": "The meeting has been postponed until Friday.",
+          "options": [
+            "The meeting was cancelled.",
+            "The meeting is on Friday.",
+            "The meeting was yesterday."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l4",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b1-listen-4",
+          "audioText": "She said she had already seen the film.",
+          "options": [
+            "She saw the film before.",
+            "She is watching the film now.",
+            "She hasn't seen the film."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l5",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b1-listen-5",
+          "audioText": "You don't have to bring anything to the party.",
+          "options": [
+            "You must bring something.",
+            "You can't bring anything.",
+            "It isn't necessary to bring anything."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "l6",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b1-listen-6",
+          "audioText": "We used to live by the sea.",
+          "options": [
+            "We live by the sea now.",
+            "We lived by the sea in the past.",
+            "We are going to move to the sea."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l7",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b1-listen-7",
+          "audioText": "Although he was tired, he finished the race.",
+          "options": [
+            "He finished the race despite being tired.",
+            "He stopped because he was tired.",
+            "He was too tired to finish."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l8",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b1-listen-8",
+          "audioText": "The museum isn't as big as the gallery.",
+          "options": [
+            "The museum is bigger than the gallery.",
+            "The gallery is bigger than the museum.",
+            "They are the same size."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l9",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b1-listen-9",
+          "audioText": "I'd rather stay at home tonight.",
+          "options": [
+            "The speaker wants to go out.",
+            "The speaker prefers staying at home.",
+            "The speaker has to stay at home."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "l10",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b1-listen-10",
+          "audioText": "He must have forgotten about the meeting.",
+          "options": [
+            "The speaker is sure he forgot.",
+            "The speaker is sure he didn't forget.",
+            "The speaker is asking him to forget."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l11",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b1-listen-11",
+          "audioText": "By the time we got there, the shop had closed.",
+          "options": [
+            "The shop closed before they arrived.",
+            "They arrived before the shop closed.",
+            "The shop was still open."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "l12",
+          "kind": "choice",
+          "topic": "listening",
+          "prompt": "Что ты услышал?",
+          "audio": "exam-b1-listen-12",
+          "audioText": "She's used to working late.",
+          "options": [
+            "She often used to work late.",
+            "Working late is normal for her now.",
+            "She doesn't like working late."
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

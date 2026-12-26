@@ -1,0 +1,261 @@
+{
+  "id": "b1-u3-l11",
+  "level": "B1",
+  "unitId": "b1-u3",
+  "order": 3,
+  "title": "Used to / be used to",
+  "subtitle": "Раньше vs привык: used to do, would do, be / get used to doing",
+  "description": "Учимся рассказывать о прошлых привычках с used to и would, говорить о привычном в настоящем с be used to и о процессе привыкания с get used to.",
+  "minutes": 15,
+  "goals": [
+    "Рассказывать о прошлых привычках и состояниях с used to",
+    "Использовать would для повторяющихся действий в прошлом и не путать его с состояниями",
+    "Правильно говорить be used to / get used to + существительное или -ing",
+    "Строить отрицания и вопросы и не допускать ошибок I use to, I'm used to get up, didn't used to"
+  ],
+  "theory": [
+    {
+      "type": "text",
+      "ru": "Конструкция used to + инфинитив говорит о привычках и состояниях в прошлом, которых сейчас уже нет. По-русски её часто передаёт слово «раньше»: I used to play football every day. — Раньше я каждый день играл в футбол (сейчас не играю). She used to be afraid of dogs. — Раньше она боялась собак. Used to работает и с действиями, и с состояниями (be, have, like, live, know). В настоящем времени used to не используется: для привычек в настоящем говорим usually или Present Simple — I usually get up at seven (не I use to get up at seven)."
+    },
+    {
+      "type": "table",
+      "title": "Used to: утверждение, отрицание, вопрос",
+      "columns": ["Форма", "Пример", "Перевод"],
+      "rows": [
+        ["Утверждение: used to + инфинитив", "I used to live in a small village.", "Раньше я жил в маленькой деревне."],
+        ["Отрицание: didn't use to + инфинитив", "I didn't use to like coffee.", "Раньше я не любил кофе."],
+        ["Вопрос: Did ... use to + инфинитив?", "Did you use to play football?", "Ты раньше играл в футбол?"],
+        ["Краткие ответы", "Yes, I did. / No, I didn't.", "Да. / Нет."]
+      ]
+    },
+    {
+      "type": "text",
+      "ru": "Для повторяющихся действий в прошлом (но не для состояний!) можно использовать would + инфинитив. Он звучит более литературно и всегда требует контекста прошлого: Every summer we would go to the sea. — Каждое лето мы, бывало, ездили на море. My grandfather would tell us stories before bed. — Дедушка, бывало, рассказывал нам истории перед сном. С глаголами состояния (be, have, like, know, live, believe) would не употребляется: I used to be shy (не I would be shy). Если сомневаетесь, выбирайте used to — оно возможно и с действиями, и с состояниями."
+    },
+    {
+      "type": "table",
+      "title": "Be used to и get used to",
+      "columns": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["be used to + существительное / -ing", "быть привычным к чему-то сейчас (состояние)", "I'm used to getting up early. — Я привык рано вставать."],
+        ["get used to + существительное / -ing", "привыкать к чему-то (процесс)", "I'm getting used to the noise. — Я постепенно привыкаю к шуму."],
+        ["be / get used to + существительное или местоимение", "после to может стоять существительное или местоимение", "She is used to the cold weather. He can't get used to it."],
+        ["Отрицание и вопрос", "с глаголом be или вспомогательным do", "I'm not used to this climate. Are you used to living alone?"]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Типичные ошибки",
+      "ru": "1) I use to play football → I used to play football (в утверждении used всегда с -d). 2) I didn't used to ... / Did you used to ...? → после did пишем use без -d: I didn't use to like coffee. Did you use to live here? 3) I'm used to get up early → I'm used to getting up early: после be / get used to ставим существительное или -ing, потому что to здесь — предлог. 4) Не путайте: used to do — «раньше делал», be used to doing — «привык делать». Есть и третье значение: be used to + инфинитив = «использоваться для чего-то»: This knife is used to cut bread. — Этот нож используют, чтобы резать хлеб."
+    }
+  ],
+  "examples": [
+    { "en": "I used to play football every day when I was a child.", "ru": "В детстве я каждый день играл в футбол.", "audio": "b1-u3-l11-ex1" },
+    { "en": "She used to be very shy at school.", "ru": "В школе она была очень застенчивой.", "audio": "b1-u3-l11-ex2" },
+    { "en": "We didn't use to have a car.", "ru": "Раньше у нас не было машины.", "audio": "b1-u3-l11-ex3" },
+    { "en": "Did you use to live in the country?", "ru": "Ты раньше жил за городом?", "audio": "b1-u3-l11-ex4" },
+    { "en": "Every summer we would go to our grandparents' house.", "ru": "Каждое лето мы, бывало, ездили к бабушке с дедушкой.", "audio": "b1-u3-l11-ex5" },
+    { "en": "I'm used to getting up early.", "ru": "Я привык рано вставать.", "audio": "b1-u3-l11-ex6" },
+    { "en": "I'm getting used to the noise in the new office.", "ru": "Я постепенно привыкаю к шуму в новом офисе.", "audio": "b1-u3-l11-ex7" },
+    { "en": "She can't get used to living alone.", "ru": "Она никак не привыкнет жить одна.", "audio": "b1-u3-l11-ex8" }
+  ],
+  "vocab": [
+    { "id": "used_to", "en": "used to", "ru": "раньше (о привычках и состояниях в прошлом)", "audio": "vocab-b1-u3-l11-used_to" },
+    { "id": "would", "en": "would", "ru": "бывало (о повторяющихся действиях в прошлом)", "audio": "vocab-b1-u3-l11-would" },
+    { "id": "be_used_to", "en": "be used to", "ru": "быть привычным к чему-либо", "audio": "vocab-b1-u3-l11-be_used_to" },
+    { "id": "get_used_to", "en": "get used to", "ru": "привыкать к чему-либо", "audio": "vocab-b1-u3-l11-get_used_to" },
+    { "id": "shy", "en": "shy", "ru": "застенчивый, стеснительный", "audio": "vocab-b1-u3-l11-shy" },
+    { "id": "noise", "en": "noise", "ru": "шум", "audio": "vocab-b1-u3-l11-noise" },
+    { "id": "climate", "en": "climate", "ru": "климат", "audio": "vocab-b1-u3-l11-climate" },
+    { "id": "live_alone", "en": "live alone", "ru": "жить одному", "audio": "vocab-b1-u3-l11-live_alone" },
+    { "id": "grandparents", "en": "grandparents", "ru": "бабушка и дедушка", "audio": "vocab-b1-u3-l11-grandparents" },
+    { "id": "move_to", "en": "move to", "ru": "переезжать (куда-либо)", "audio": "vocab-b1-u3-l11-move_to" },
+    { "id": "crowd", "en": "crowd", "ru": "толпа", "audio": "vocab-b1-u3-l11-crowd" },
+    { "id": "flat", "en": "flat", "ru": "квартира", "audio": "vocab-b1-u3-l11-flat" },
+    { "id": "busy", "en": "busy", "ru": "оживлённый, суетливый; занятой", "audio": "vocab-b1-u3-l11-busy" },
+    { "id": "weather", "en": "weather", "ru": "погода", "audio": "vocab-b1-u3-l11-weather" }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "id": "ex1",
+      "topic": "used_to",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "My grandfather ___ work in a factory when he was young.",
+      "options": ["use to", "used to", "am used to"],
+      "answer": 1,
+      "explanation": "Речь о занятии в прошлом, которого сейчас нет: used to + инфинитив. В утверждении used пишется с -d: My grandfather used to work in a factory."
+    },
+    {
+      "kind": "choice",
+      "id": "ex2",
+      "topic": "used_to_be_used_to",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "She is used to ___ in a noisy city.",
+      "options": ["living", "live", "to live"],
+      "answer": 0,
+      "explanation": "Be used to = «быть привычным сейчас», после to ставим существительное или -ing: She is used to living in a noisy city. Варианты с инфинитивом (live, to live) неверны."
+    },
+    {
+      "kind": "gap",
+      "id": "ex3",
+      "topic": "used_to",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "She didn't ___ to like coffee, but now she loves it.",
+      "answers": ["use"],
+      "explanation": "В отрицании с didn't пишем use без -d: She didn't use to like coffee. — Раньше она не любила кофе."
+    },
+    {
+      "kind": "choice",
+      "id": "ex4",
+      "topic": "used_to",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "When I was a child, I ___ be afraid of the dark.",
+      "options": ["would", "used to", "use to"],
+      "answer": 1,
+      "explanation": "Be afraid — состояние, а would используется только для повторяющихся действий, поэтому здесь только used to: I used to be afraid of the dark. В утверждении used с -d."
+    },
+    {
+      "kind": "gap",
+      "id": "ex5",
+      "topic": "used_to_be_used_to",
+      "instruction": "Вставь глагол в правильной форме: -ing или инфинитив.",
+      "prompt": "He can't get used to ___ (work) at night.",
+      "answers": ["working"],
+      "explanation": "Get used to = «привыкать», после to ставим -ing-форму: He can't get used to working at night. — Он не может привыкнуть работать по ночам."
+    },
+    {
+      "kind": "order",
+      "id": "ex6",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["Every", "summer", "we", "would", "go", "to", "the", "sea"],
+      "answers": ["Every summer we would go to the sea", "We would go to the sea every summer"],
+      "explanation": "Every summer we would go to the sea. — Каждое лето мы, бывало, ездили на море. Would подчёркивает повторяющееся действие в прошлом (здесь возможно и used to)."
+    },
+    {
+      "kind": "translate",
+      "id": "ex7",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Раньше у нас была большая собака.",
+      "answers": ["We used to have a big dog", "We used to have a large dog"],
+      "explanation": "We used to have a big dog. «Раньше у нас была» — used to + инфинитив have; в утверждении used пишется с -d."
+    },
+    {
+      "kind": "choice",
+      "id": "ex8",
+      "topic": "used_to_be_used_to",
+      "instruction": "Выбери правильный вариант.",
+      "prompt": "She is getting used to ___ in the city.",
+      "options": ["live", "to live", "living"],
+      "answer": 2,
+      "explanation": "Get used to = «привыкать» (процесс), после to ставим -ing: She is getting used to living in the city. — Она постепенно привыкает к жизни в городе."
+    },
+    {
+      "kind": "gap",
+      "id": "ex9",
+      "topic": "used_to",
+      "instruction": "Вставь пропущенное слово.",
+      "prompt": "___ your sister use to play the piano?",
+      "answers": ["Did"],
+      "explanation": "Вопрос о прошлом строится с помощью did, после которого use пишется без -d: Did your sister use to play the piano? — Твоя сестра раньше играла на пианино?"
+    },
+    {
+      "kind": "translate",
+      "id": "ex10",
+      "topic": "translation",
+      "instruction": "Переведи на английский.",
+      "promptRu": "Я привык рано вставать (сейчас это моя привычка).",
+      "answers": [
+        "I'm used to getting up early",
+        "I am used to getting up early"
+      ],
+      "explanation": "I'm used to getting up early. Be used to + -ing описывает привычное состояние в настоящем: «я привык, для меня это обычно», а не процесс привыкания."
+    },
+    {
+      "kind": "order",
+      "id": "ex11",
+      "topic": "word_order",
+      "instruction": "Составь предложение из слов.",
+      "prompt": "Составь предложение.",
+      "tokens": ["She", "can't", "get", "used", "to", "the", "noise"],
+      "answers": [
+        "She can't get used to the noise",
+        "She cannot get used to the noise"
+      ],
+      "explanation": "She can't get used to the noise. — Она не может привыкнуть к шуму. Get used to + существительное = «привыкать к чему-либо»."
+    },
+    {
+      "kind": "choice",
+      "id": "ex12",
+      "topic": "listening",
+      "instruction": "Послушай и выбери предложение, которое ты услышал.",
+      "prompt": "Что ты услышал?",
+      "audio": "b1-u3-l11-listen1",
+      "audioText": "My grandfather would tell us stories before bed.",
+      "options": [
+        "My grandfather would tell us stories before bed.",
+        "My grandfather used to read us stories before school.",
+        "My grandmother would tell us stories before bed."
+      ],
+      "answer": 0,
+      "explanation": "Ты услышал: My grandfather would tell us stories before bed. — Дедушка, бывало, рассказывал нам истории перед сном. В остальных вариантах другие слова: read / before school и grandmother."
+    },
+    {
+      "kind": "choice",
+      "id": "ex13",
+      "topic": "used_to_be_used_to",
+      "instruction": "Выбери грамматически правильное предложение.",
+      "prompt": "Какое предложение составлено правильно?",
+      "options": [
+        "I use to get up early when I worked in a factory.",
+        "I used to get up early when I worked in a factory.",
+        "I used to getting up early when I worked in a factory."
+      ],
+      "answer": 1,
+      "explanation": "«Раньше» — used to + инфинитив (без -ing), в утверждении used с -d: I used to get up early when I worked in a factory."
+    }
+  ],
+  "reading": {
+    "title": "A new life in the city",
+    "audio": "b1-u3-l11-reading",
+    "paragraphs": [
+      "When I was a child, we used to live in a small village by the sea. Every morning my grandfather would take me fishing, and in the evening we would sit by the fire and talk.",
+      "Two years ago I moved to a big city to study. At first I didn't like the noise or the crowds. I couldn't get used to living in a small flat without a garden.",
+      "Now I'm slowly getting used to the busy life here. I'm used to taking the metro every day, and I've even got used to the cold weather. Still, I often think about the quiet village where I grew up."
+    ],
+    "glossary": [
+      { "en": "by the sea", "ru": "у моря" },
+      { "en": "fishing", "ru": "рыбалка, рыбная ловля" },
+      { "en": "by the fire", "ru": "у камина, у костра" },
+      { "en": "quiet", "ru": "тихий, спокойный" },
+      { "en": "without", "ru": "без" }
+    ],
+    "questions": [
+      {
+        "id": "rq1",
+        "prompt": "Where did the writer live when he was a child?",
+        "options": ["In a small village by the sea", "In a big city", "In a small flat without a garden"],
+        "answer": 0,
+        "explanation": "В тексте: When I was a child, we used to live in a small village by the sea."
+      },
+      {
+        "id": "rq2",
+        "prompt": "What did the writer and his grandfather do every morning?",
+        "options": ["They sat by the fire and talked", "They went fishing", "They took the metro"],
+        "answer": 1,
+        "explanation": "В тексте: Every morning my grandfather would take me fishing. — Каждое утро дедушка брал меня на рыбалку."
+      },
+      {
+        "id": "rq3",
+        "prompt": "How does the writer feel about the city now?",
+        "options": ["He still hates the city and wants to leave", "He misses the village and never goes out", "He is slowly getting used to the busy life there"],
+        "answer": 2,
+        "explanation": "В тексте: Now I'm slowly getting used to the busy life here. — Теперь я постепенно привыкаю к здешней оживлённой жизни."
+      }
+    ]
+  }
+}
