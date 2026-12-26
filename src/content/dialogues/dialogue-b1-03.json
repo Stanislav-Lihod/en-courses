@@ -1,0 +1,21 @@
+{
+  "id": "dialogue-b1-03",
+  "level": "B1",
+  "order": 3,
+  "title": "A delayed train",
+  "subtitle": "На вокзале",
+  "description": "Анна собирается в Манчестер, но её поезд задерживается, и сотрудник вокзала Том помогает ей найти нужную платформу и разобраться с пересадкой.",
+  "minutes": 7,
+  "lines": [
+    { "speaker": "anna", "en": "Excuse me, the board says that the train to Manchester is delayed. Has it been cancelled?", "ru": "Извините, на табло написано, что поезд в Манчестер задерживается. Его отменили?", "audio": "dialogue-b1-03-line1" },
+    { "speaker": "tom", "en": "No, it hasn't been cancelled, but it has been delayed by about half an hour.", "ru": "Нет, его не отменили, но задержали примерно на полчаса.", "audio": "dialogue-b1-03-line2" },
+    { "speaker": "anna", "en": "Oh, that's a relief. Which platform does it leave from?", "ru": "Ох, отлегло. С какой платформы он отправляется?", "audio": "dialogue-b1-03-line3" },
+    { "speaker": "tom", "en": "It usually leaves from platform six, but there has been a change.", "ru": "Обычно он отправляется с шестой платформы, но были изменения.", "audio": "dialogue-b1-03-line4" },
+    { "speaker": "anna", "en": "So where should I go now?", "ru": "И куда мне теперь идти?", "audio": "dialogue-b1-03-line5" },
+    { "speaker": "tom", "en": "Please go to platform four. You will hear an announcement before the train arrives.", "ru": "Пожалуйста, пройдите на четвёртую платформу. Перед прибытием поезда вы услышите объявление.", "audio": "dialogue-b1-03-line6" },
+    { "speaker": "anna", "en": "Thank you. Will I miss my connection in Manchester?", "ru": "Спасибо. Я не пропущу пересадку в Манчестере?", "audio": "dialogue-b1-03-line7" },
+    { "speaker": "tom", "en": "How much time do you have between the trains?", "ru": "Сколько у вас времени между поездами?", "audio": "dialogue-b1-03-line8" },
+    { "speaker": "anna", "en": "Only twenty minutes, so I am a bit worried.", "ru": "Всего двадцать минут, поэтому я немного волнуюсь.", "audio": "dialogue-b1-03-line9" },
+    { "speaker": "tom", "en": "Don't worry. If you miss your connection, the company will give you a new ticket for free.", "ru": "Не волнуйтесь. Если вы не успеете на пересадку, компания бесплатно даст вам новый билет.", "audio": "dialogue-b1-03-line10" }
+  ]
+}

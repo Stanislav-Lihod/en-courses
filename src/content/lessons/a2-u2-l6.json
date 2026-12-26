@@ -79,6 +79,17 @@
     { "id": "far", "en": "far", "ru": "далёкий; далеко", "audio": "vocab-a2-u2-l6-far" },
     { "id": "than", "en": "than", "ru": "чем (при сравнении)", "audio": "vocab-a2-u2-l6-than" }
   ],
+  "dialogue": {
+    "title": "Choosing a hotel",
+    "lines": [
+      { "speaker": "anna", "en": "Tom, look at this hotel. It's cheaper than the other one.", "ru": "Том, посмотри на этот отель. Он дешевле другого.", "audio": "a2-u2-l6-dialogue-1" },
+      { "speaker": "tom", "en": "Yes, but the rooms there are smaller and darker.", "ru": "Да, но номера там меньше и темнее.", "audio": "a2-u2-l6-dialogue-2" },
+      { "speaker": "anna", "en": "What about the Grand Hotel? It's the most beautiful in our city.", "ru": "А как насчёт «Гранд-отеля»? Он самый красивый в нашем городе.", "audio": "a2-u2-l6-dialogue-3" },
+      { "speaker": "tom", "en": "It's also the most expensive, but it is the closest to the beach.", "ru": "Он ещё и самый дорогой, зато он ближе всех к пляжу.", "audio": "a2-u2-l6-dialogue-4" },
+      { "speaker": "anna", "en": "You're right. The beach is more important than the price!", "ru": "Ты прав. Пляж важнее цены!", "audio": "a2-u2-l6-dialogue-5" },
+      { "speaker": "tom", "en": "Then let's book it before the prices get higher!", "ru": "Тогда давай забронируем его, пока цены не выросли!", "audio": "a2-u2-l6-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",

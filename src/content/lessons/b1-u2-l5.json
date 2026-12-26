@@ -60,6 +60,17 @@
     { "en": "If she had more free time, she could learn French.", "ru": "Если бы у неё было больше свободного времени, она могла бы выучить французский.", "audio": "b1-u2-l5-ex7" },
     { "en": "If I knew his number, I would call him.", "ru": "Если бы я знал его номер, я бы позвонил ему.", "audio": "b1-u2-l5-ex8" }
   ],
+  "dialogue": {
+    "title": "A trip to the lake",
+    "lines": [
+      { "speaker": "tom", "en": "Are you coming to the lake with us on Saturday?", "ru": "Ты едешь с нами на озеро в субботу?", "audio": "b1-u2-l5-dialogue-1" },
+      { "speaker": "anna", "en": "If it doesn't rain, I will come. What time are you leaving?", "ru": "Если не будет дождя, я поеду. Во сколько вы выезжаете?", "audio": "b1-u2-l5-dialogue-2" },
+      { "speaker": "tom", "en": "At eight. Unless you hurry, we will leave without you.", "ru": "В восемь. Если не поторопишься, мы уедем без тебя.", "audio": "b1-u2-l5-dialogue-3" },
+      { "speaker": "anna", "en": "I'll try. I don't have a car, so I have to take the bus.", "ru": "Постараюсь. У меня нет машины, поэтому мне придётся ехать на автобусе.", "audio": "b1-u2-l5-dialogue-4" },
+      { "speaker": "tom", "en": "If I had a car, I would pick you up, but mine is at the garage.", "ru": "Если бы у меня была машина, я бы заехал за тобой, но моя сейчас в ремонте.", "audio": "b1-u2-l5-dialogue-5" },
+      { "speaker": "anna", "en": "Don't worry, I'll take the bus. If I were you, I would buy a new car!", "ru": "Не переживай, я поеду на автобусе. Если бы я была тобой, я бы купила новую машину!", "audio": "b1-u2-l5-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "condition", "en": "condition", "ru": "условие", "audio": "vocab-b1-u2-l5-condition" },
     { "id": "result", "en": "result", "ru": "результат", "audio": "vocab-b1-u2-l5-result" },

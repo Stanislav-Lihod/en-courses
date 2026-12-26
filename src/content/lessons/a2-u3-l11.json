@@ -78,6 +78,17 @@
     { "id": "news", "en": "news", "ru": "новости (неисчисляемое)", "audio": "vocab-a2-u3-l11-news" },
     { "id": "people", "en": "people", "ru": "люди (исчисляемое, множественное число)", "audio": "vocab-a2-u3-l11-people" }
   ],
+  "dialogue": {
+    "title": "Shopping for dinner",
+    "lines": [
+      { "speaker": "anna", "en": "How much milk do we need for dinner?", "ru": "Сколько молока нам нужно для ужина?", "audio": "a2-u3-l11-dialogue-1" },
+      { "speaker": "tom", "en": "There isn't any milk in the fridge, so we need to buy some.", "ru": "В холодильнике нет молока, поэтому нам нужно купить немного.", "audio": "a2-u3-l11-dialogue-2" },
+      { "speaker": "anna", "en": "How many eggs do we have?", "ru": "Сколько у нас яиц?", "audio": "a2-u3-l11-dialogue-3" },
+      { "speaker": "tom", "en": "There are a few eggs, but we have a lot of bread.", "ru": "Яиц немного, но хлеба у нас много.", "audio": "a2-u3-l11-dialogue-4" },
+      { "speaker": "anna", "en": "Do we have any apples or sugar?", "ru": "У нас есть яблоки или сахар?", "audio": "a2-u3-l11-dialogue-5" },
+      { "speaker": "tom", "en": "There are some apples on the table, but there isn't much sugar.", "ru": "На столе есть несколько яблок, но сахара у нас мало.", "audio": "a2-u3-l11-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",

@@ -62,6 +62,17 @@
     { "en": "We are going to the Netherlands next summer.", "ru": "Мы едем в Нидерланды следующим летом.", "audio": "b1-u3-l12-ex7" },
     { "en": "I found this information on the internet.", "ru": "Я нашёл эту информацию в интернете.", "audio": "b1-u3-l12-ex8" }
   ],
+  "dialogue": {
+    "title": "A trip to London",
+    "lines": [
+      { "speaker": "anna", "en": "How was your trip to London?", "ru": "Как прошла твоя поездка в Лондон?", "audio": "b1-u3-l12-dialogue-1" },
+      { "speaker": "tom", "en": "It was great! I saw the Tower of London and walked along the Thames.", "ru": "Было здорово! Я видел Лондонский Тауэр и гулял вдоль Темзы.", "audio": "b1-u3-l12-dialogue-2" },
+      { "speaker": "anna", "en": "Did you go to the Netherlands too?", "ru": "А в Нидерланды ты ездил?", "audio": "b1-u3-l12-dialogue-3" },
+      { "speaker": "tom", "en": "No, I stayed in England, but I met a girl from the Netherlands there.", "ru": "Нет, я остался в Англии, но там познакомился с девушкой из Нидерландов.", "audio": "b1-u3-l12-dialogue-4" },
+      { "speaker": "anna", "en": "What is she like? Did you spend the whole weekend together?", "ru": "Какая она? Вы провели вместе все выходные?", "audio": "b1-u3-l12-dialogue-5" },
+      { "speaker": "tom", "en": "No, we met on the last day. She is an artist and plays the piano, and we are going to have coffee next month.", "ru": "Нет, мы познакомились в последний день. Она художница и играет на пианино, а в следующем месяце мы собираемся выпить кофе.", "audio": "b1-u3-l12-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "article", "en": "article", "ru": "артикль", "audio": "vocab-b1-u3-l12-article" },
     { "id": "zero_article", "en": "zero article", "ru": "нулевой артикль", "audio": "vocab-b1-u3-l12-zero_article" },

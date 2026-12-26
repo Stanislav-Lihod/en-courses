@@ -76,6 +76,47 @@
     { "en": "We must meet the deadline, or the client will cancel the contract.", "ru": "Мы должны уложиться в срок, иначе клиент расторгнет контракт.", "audio": "b2-u4-l16-ex7" },
     { "en": "The campaign aims to raise awareness of mental health issues.", "ru": "Кампания направлена на повышение осведомлённости о проблемах психического здоровья.", "audio": "b2-u4-l16-ex8" }
   ],
+  "dialogue": {
+    "title": "Saving the product launch",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "We need to find a solution to the delivery problem, or we won't meet the deadline on Friday.",
+        "ru": "Нам нужно найти решение проблемы с доставкой, иначе мы не уложимся в срок к пятнице.",
+        "audio": "b2-u4-l16-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "I agree. Everyone has to take responsibility for their part, and we must pay attention to the smallest details.",
+        "ru": "Согласен. Каждый должен взять на себя ответственность за свою часть, и мы обязаны обращать внимание на мельчайшие детали.",
+        "audio": "b2-u4-l16-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "Exactly. If we launch the product on time, we'll make real progress and hopefully come to an agreement with the investors.",
+        "ru": "Именно. Если мы вовремя выпустим продукт, то добьёмся реального прогресса и, будем надеяться, придём к соглашению с инвесторами.",
+        "audio": "b2-u4-l16-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "And we should raise awareness of the new brand before the launch. The campaign could really make a difference.",
+        "ru": "И нам стоит привлечь внимание к новому бренду до запуска. Кампания действительно может многое изменить.",
+        "audio": "b2-u4-l16-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "Good idea. Let's take advantage of our social media channels, which play a key role in reaching younger customers.",
+        "ru": "Хорошая мысль. Давай воспользуемся нашими каналами в соцсетях, которые играют ключевую роль в охвате молодой аудитории.",
+        "audio": "b2-u4-l16-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "Perfect. Before we draw a conclusion, though, let's check whether the customers are satisfied with the current version.",
+        "ru": "Отлично. Но прежде чем делать выводы, давай проверим, довольны ли покупатели текущей версией.",
+        "audio": "b2-u4-l16-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "find_a_solution", "en": "find a solution", "ru": "находить решение (find a solution to a problem)", "audio": "vocab-b2-u4-l16-find_a_solution" },
     { "id": "launch_a_product", "en": "launch a product", "ru": "выпускать продукт на рынок", "audio": "vocab-b2-u4-l16-launch_a_product" },

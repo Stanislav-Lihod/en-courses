@@ -65,6 +65,47 @@
     { "en": "We got the roof repaired before winter.", "ru": "Нам починили крышу до зимы.", "audio": "b2-u2-l5-ex7" },
     { "en": "I got the plumber to fix the leak.", "ru": "Я уговорил сантехника починить течь.", "audio": "b2-u2-l5-ex8" }
   ],
+  "dialogue": {
+    "title": "The renovated flat",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "The flat looks amazing! When was the kitchen renovated?",
+        "ru": "Квартира выглядит потрясающе! Когда отремонтировали кухню?",
+        "audio": "b2-u2-l5-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "Last month. We had the whole room redesigned, and the new floor was laid by a local company.",
+        "ru": "В прошлом месяце. Мы заказали полную переделку комнаты, а новый пол уложила местная фирма.",
+        "audio": "b2-u2-l5-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "It's said to be one of the best firms in the area. Did you have them do the bathroom too?",
+        "ru": "Говорят, это одна из лучших фирм в округе. Ты и ванную им поручил?",
+        "audio": "b2-u2-l5-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "Not yet — we're getting the roof repaired first. I also had a new alarm installed, because our old one was useless.",
+        "ru": "Пока нет — сначала нам чинят крышу. Ещё мне установили новую сигнализацию, потому что старая никуда не годилась.",
+        "audio": "b2-u2-l5-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "Smart. Have you got someone to look after your plants while you're away?",
+        "ru": "Разумно. Ты нашёл кого-нибудь, кто бы поливал твои растения, пока тебя не будет?",
+        "audio": "b2-u2-l5-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "My neighbour promised to water them. She's believed to have the greenest garden on the street, so I'm not worried.",
+        "ru": "Соседка обещала их поливать. Считается, что у неё самый зелёный сад на улице, так что я не волнуюсь.",
+        "audio": "b2-u2-l5-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "it_is_said_that", "en": "it is said that", "ru": "говорят, что", "audio": "vocab-b2-u2-l5-it_is_said_that" },
     { "id": "be_believed_to", "en": "be believed to", "ru": "считаться, как считается", "audio": "vocab-b2-u2-l5-be_believed_to" },

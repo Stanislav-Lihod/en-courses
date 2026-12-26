@@ -1,6 +1,7 @@
 node_modules
 dist
 .netlify
+.cache-tts
 .DS_Store
 *.local
 .env*

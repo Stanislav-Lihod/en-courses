@@ -62,6 +62,17 @@
     { "en": "I have written three pages.", "ru": "Я написал три страницы.", "audio": "b1-u1-l2-ex7" },
     { "en": "How long have you been waiting for me?", "ru": "Как долго ты меня ждёшь?", "audio": "b1-u1-l2-ex8" }
   ],
+  "dialogue": {
+    "title": "A busy morning",
+    "lines": [
+      { "speaker": "anna", "en": "You look exhausted, Tom. What have you been doing?", "ru": "Ты выглядишь измотанным, Том. Чем ты занимался?", "audio": "b1-u1-l2-dialogue-1" },
+      { "speaker": "tom", "en": "I have been writing a report since eight o'clock this morning.", "ru": "Я пишу отчёт с восьми утра.", "audio": "b1-u1-l2-dialogue-2" },
+      { "speaker": "anna", "en": "Have you had a break at all?", "ru": "Ты вообще делал перерыв?", "audio": "b1-u1-l2-dialogue-3" },
+      { "speaker": "tom", "en": "No, I haven't. I have been sitting at my desk all day.", "ru": "Нет. Я весь день сижу за столом.", "audio": "b1-u1-l2-dialogue-4" },
+      { "speaker": "anna", "en": "You should stop. You have been working for six hours!", "ru": "Тебе стоит остановиться. Ты работаешь уже шесть часов!", "audio": "b1-u1-l2-dialogue-5" },
+      { "speaker": "tom", "en": "You're right. Let's get some lunch — I have been waiting for a break all morning.", "ru": "Ты права. Давай пообедаем — я всё утро ждал перерыва.", "audio": "b1-u1-l2-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "learn", "en": "learn", "ru": "учить, изучать", "audio": "vocab-b1-u1-l2-learn" },
     { "id": "wait_for", "en": "wait for", "ru": "ждать (кого-то или что-то)", "audio": "vocab-b1-u1-l2-wait_for" },

@@ -64,6 +64,17 @@
     { "en": "We got ready, had breakfast and left the house.", "ru": "Мы собрались, позавтракали и вышли из дома.", "audio": "b1-u1-l3-ex7" },
     { "en": "Had you ever been to Paris before that trip?", "ru": "Ты когда-нибудь был в Париже до той поездки?", "audio": "b1-u1-l3-ex8" }
   ],
+  "dialogue": {
+    "title": "Late for the film",
+    "lines": [
+      { "speaker": "tom", "en": "Where were you? By the time you arrived, the film had already started.", "ru": "Ты где была? К тому времени, как ты пришла, фильм уже начался.", "audio": "b1-u1-l3-dialogue-1" },
+      { "speaker": "anna", "en": "I'm sorry. I had left my keys at the office, so I had to go back.", "ru": "Прости. Я оставила ключи в офисе, поэтому мне пришлось вернуться.", "audio": "b1-u1-l3-dialogue-2" },
+      { "speaker": "tom", "en": "And did you miss the beginning?", "ru": "И ты пропустила начало?", "audio": "b1-u1-l3-dialogue-3" },
+      { "speaker": "anna", "en": "Yes, but I had seen the film before, so it wasn't a problem.", "ru": "Да, но я уже видела этот фильм раньше, так что это было не страшно.", "audio": "b1-u1-l3-dialogue-4" },
+      { "speaker": "tom", "en": "Well, I hadn't seen it before, so I was a bit confused at first.", "ru": "Ну, а я его раньше не видел, поэтому поначалу немного запутался.", "audio": "b1-u1-l3-dialogue-5" },
+      { "speaker": "anna", "en": "Don't worry. After the film, we'll have coffee and I'll explain everything.", "ru": "Не волнуйся. После фильма мы выпьем кофе, и я всё объясню.", "audio": "b1-u1-l3-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "already", "en": "already", "ru": "уже", "audio": "vocab-b1-u1-l3-already" },
     { "id": "yet", "en": "yet", "ru": "ещё (в отрицаниях и вопросах)", "audio": "vocab-b1-u1-l3-yet" },

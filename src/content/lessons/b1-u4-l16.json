@@ -75,6 +75,17 @@
     { "en": "It's impossible to be happy all the time.", "ru": "Невозможно быть счастливым всё время.", "audio": "b1-u4-l16-ex7" },
     { "en": "My sister is interested in art, and she's very creative.", "ru": "Моя сестра интересуется искусством, и она очень творческая.", "audio": "b1-u4-l16-ex8" }
   ],
+  "dialogue": {
+    "title": "A new career",
+    "lines": [
+      { "speaker": "tom", "en": "I heard you are thinking about a new career. Have you made a decision yet?", "ru": "Я слышал, ты думаешь о новой карьере. Ты уже приняла решение?", "audio": "b1-u4-l16-dialogue-1" },
+      { "speaker": "anna", "en": "Yes, I'm going to take part in a training programme for future managers.", "ru": "Да, я собираюсь принять участие в программе обучения для будущих менеджеров.", "audio": "b1-u4-l16-dialogue-2" },
+      { "speaker": "tom", "en": "That's brave! Does it depend on your level of English?", "ru": "Это смело! А это зависит от уровня твоего английского?", "audio": "b1-u4-l16-dialogue-3" },
+      { "speaker": "anna", "en": "Yes, a little. I need to pay attention to grammar and make progress quickly.", "ru": "Да, немного. Мне нужно уделять внимание грамматике и быстро добиваться прогресса.", "audio": "b1-u4-l16-dialogue-4" },
+      { "speaker": "tom", "en": "If you need help, I can give you some advice. I took a similar course last year.", "ru": "Если нужна помощь, я могу дать тебе совет. Я проходил похожий курс в прошлом году.", "audio": "b1-u4-l16-dialogue-5" },
+      { "speaker": "anna", "en": "Thank you! Could you do me a favour and send me your notes?", "ru": "Спасибо! Не мог бы ты сделать мне одолжение и прислать свои конспекты?", "audio": "b1-u4-l16-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "do_a_favour", "en": "do a favour", "ru": "сделать одолжение", "audio": "vocab-b1-u4-l16-do_a_favour" },
     { "id": "take_your_time", "en": "take your time", "ru": "не торопиться", "audio": "vocab-b1-u4-l16-take_your_time" },

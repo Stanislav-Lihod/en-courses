@@ -1,0 +1,71 @@
+{
+  "id": "dialogue-b2-04",
+  "level": "B2",
+  "order": 4,
+  "title": "Cars in the city centre",
+  "subtitle": "Спор об автомобилях в центре города",
+  "description": "Том предлагает запретить машины в центре, а Анна сомневается и предлагает компромисс.",
+  "minutes": 8,
+  "lines": [
+    {
+      "speaker": "tom",
+      "en": "Anna, don't you think it's time to ban cars from the city centre? The traffic there is getting worse and worse.",
+      "ru": "Анна, тебе не кажется, что пора запретить машины в центре города? Там пробки становятся всё хуже и хуже.",
+      "audio": "dialogue-b2-04-line1"
+    },
+    {
+      "speaker": "anna",
+      "en": "I understand your concern, but not everyone can use public transport. What about people who live in the centre or have disabilities?",
+      "ru": "Я понимаю твоё беспокойство, но не все могут пользоваться общественным транспортом. А как же люди, которые живут в центре или имеют инвалидность?",
+      "audio": "dialogue-b2-04-line2"
+    },
+    {
+      "speaker": "tom",
+      "en": "That's a fair point. However, the level of pollution in the centre is now considerably higher than in the suburbs, and something must be done.",
+      "ru": "Справедливое замечание. Однако уровень загрязнения в центре сейчас значительно выше, чем в пригородах, и с этим нужно что-то делать.",
+      "audio": "dialogue-b2-04-line3"
+    },
+    {
+      "speaker": "anna",
+      "en": "True, but the buses are overcrowded and rarely arrive on time. If the city doesn't improve the service first, commuters will simply ignore the ban.",
+      "ru": "Верно, но автобусы переполнены и редко приходят вовремя. Если город сначала не улучшит работу транспорта, люди просто проигнорируют запрет.",
+      "audio": "dialogue-b2-04-line4"
+    },
+    {
+      "speaker": "tom",
+      "en": "You're right. In fact, the council has promised to buy twenty electric buses, though nobody knows when they will actually be delivered.",
+      "ru": "Ты права. На самом деле городской совет пообещал закупить двадцать электробусов, хотя никто не знает, когда их на самом деле поставят.",
+      "audio": "dialogue-b2-04-line5"
+    },
+    {
+      "speaker": "anna",
+      "en": "Then why not start with smaller steps? For example, we could make the main street car-free at weekends and see how it works.",
+      "ru": "Тогда почему бы не начать с более скромных шагов? Например, мы могли бы сделать главную улицу свободной от машин по выходным и посмотреть, как это пойдёт.",
+      "audio": "dialogue-b2-04-line6"
+    },
+    {
+      "speaker": "tom",
+      "en": "That might be a sensible compromise. Still, I'd rather the council also introduced a congestion charge during rush hour.",
+      "ru": "Это может быть разумным компромиссом. И всё же я бы предпочёл, чтобы совет ещё и ввёл плату за въезд в час пик.",
+      "audio": "dialogue-b2-04-line7"
+    },
+    {
+      "speaker": "anna",
+      "en": "Only if the money is spent on public transport. Meanwhile, we should raise awareness of cycling and make the bike lanes safer.",
+      "ru": "Только если эти деньги пойдут на общественный транспорт. А пока нам стоит популяризировать езду на велосипеде и сделать велодорожки безопаснее.",
+      "audio": "dialogue-b2-04-line8"
+    },
+    {
+      "speaker": "tom",
+      "en": "I couldn't agree more. If the bike lanes were safer, far more people would cycle to work.",
+      "ru": "Полностью согласен. Если бы велодорожки были безопаснее, гораздо больше людей ездили бы на работу на велосипеде.",
+      "audio": "dialogue-b2-04-line9"
+    },
+    {
+      "speaker": "anna",
+      "en": "Exactly. So let's draw up a list of proposals and present them at the next council meeting — that way, everyone's interests are taken into account.",
+      "ru": "Именно. Давай составим список предложений и представим их на следующем заседании совета — так будут учтены интересы всех.",
+      "audio": "dialogue-b2-04-line10"
+    }
+  ]
+}

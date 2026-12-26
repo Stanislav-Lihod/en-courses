@@ -1,0 +1,21 @@
+{
+  "id": "dialogue-a2-03",
+  "level": "A2",
+  "order": 3,
+  "title": "At the doctor's",
+  "subtitle": "У врача",
+  "description": "Анна плохо себя чувствует, а врач Том объясняет, что ей делать.",
+  "minutes": 5,
+  "lines": [
+    { "speaker": "tom", "en": "Good morning, Anna. What's the matter?", "ru": "Доброе утро, Анна. Что вас беспокоит?", "audio": "dialogue-a2-03-line1" },
+    { "speaker": "anna", "en": "I have a sore throat and a headache. I don't feel well.", "ru": "У меня болит горло и голова. Я плохо себя чувствую.", "audio": "dialogue-a2-03-line2" },
+    { "speaker": "tom", "en": "When did you start to feel ill?", "ru": "Когда ты начала плохо себя чувствовать?", "audio": "dialogue-a2-03-line3" },
+    { "speaker": "anna", "en": "Two days ago. I also have a cough and a high temperature.", "ru": "Два дня назад. У меня ещё кашель и высокая температура.", "audio": "dialogue-a2-03-line4" },
+    { "speaker": "tom", "en": "Let me check your temperature. You must stay in bed and drink a lot of water.", "ru": "Давай я измерю тебе температуру. Ты должна оставаться в постели и пить много воды.", "audio": "dialogue-a2-03-line5" },
+    { "speaker": "anna", "en": "Should I take any medicine?", "ru": "Мне следует принять какие-нибудь лекарства?", "audio": "dialogue-a2-03-line6" },
+    { "speaker": "tom", "en": "Yes, take this medicine three times a day after meals.", "ru": "Да, принимай это лекарство три раза в день после еды.", "audio": "dialogue-a2-03-line7" },
+    { "speaker": "anna", "en": "Can I go to work tomorrow?", "ru": "Я могу завтра пойти на работу?", "audio": "dialogue-a2-03-line8" },
+    { "speaker": "tom", "en": "No, you shouldn't. You should rest for a few days.", "ru": "Нет, не стоит. Тебе следует отдохнуть несколько дней.", "audio": "dialogue-a2-03-line9" },
+    { "speaker": "anna", "en": "Thank you, Tom. I will call you if I don't feel better.", "ru": "Спасибо, Том. Я позвоню тебе, если мне не станет лучше.", "audio": "dialogue-a2-03-line10" }
+  ]
+}

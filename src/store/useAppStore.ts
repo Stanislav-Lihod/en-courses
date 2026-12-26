@@ -209,6 +209,7 @@ export const useAppStore = create<AppState>()(
               stepIndex: session.stepIndex,
               results: session.results,
               updatedAt: Date.now(),
+              revision: 2,
             },
           },
         }));

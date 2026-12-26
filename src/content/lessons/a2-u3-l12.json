@@ -78,6 +78,17 @@
     { "id": "laugh", "en": "laugh", "ru": "смеяться", "audio": "vocab-a2-u3-l12-laugh" },
     { "id": "wait", "en": "wait", "ru": "ждать", "audio": "vocab-a2-u3-l12-wait" }
   ],
+  "dialogue": {
+    "title": "Cooking together",
+    "lines": [
+      { "speaker": "anna", "en": "Do you enjoy cooking, Tom?", "ru": "Тебе нравится готовить, Том?", "audio": "a2-u3-l12-dialogue-1" },
+      { "speaker": "tom", "en": "Yes, I love making pasta, but I hate washing dishes.", "ru": "Да, я люблю готовить пасту, но ненавижу мыть посуду.", "audio": "a2-u3-l12-dialogue-2" },
+      { "speaker": "anna", "en": "Would you like to cook dinner with me tonight?", "ru": "Ты хотел бы сегодня приготовить ужин вместе со мной?", "audio": "a2-u3-l12-dialogue-3" },
+      { "speaker": "tom", "en": "Sure! Let me bring some fresh vegetables from my garden.", "ru": "Конечно! Давай я принесу немного свежих овощей из своего сада.", "audio": "a2-u3-l12-dialogue-4" },
+      { "speaker": "anna", "en": "Great. I suggest making a vegetable soup first.", "ru": "Отлично. Я предлагаю сначала сварить овощной суп.", "audio": "a2-u3-l12-dialogue-5" },
+      { "speaker": "tom", "en": "Perfect! I enjoy spending time with you, and I can't wait to try the soup!", "ru": "Отлично! Мне нравится проводить с тобой время, и мне не терпится попробовать суп!", "audio": "a2-u3-l12-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",

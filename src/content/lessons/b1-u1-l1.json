@@ -63,6 +63,17 @@
     { "en": "I worked there for five years.", "ru": "Я проработал там пять лет.", "audio": "b1-u1-l1-ex7" },
     { "en": "How long have you known her?", "ru": "Как давно ты её знаешь?", "audio": "b1-u1-l1-ex8" }
   ],
+  "dialogue": {
+    "title": "A trip to Italy",
+    "lines": [
+      { "speaker": "anna", "en": "Have you ever been to Italy?", "ru": "Ты когда-нибудь был в Италии?", "audio": "b1-u1-l1-dialogue-1" },
+      { "speaker": "tom", "en": "Yes, I went there last summer with my family.", "ru": "Да, я ездил туда прошлым летом с семьёй.", "audio": "b1-u1-l1-dialogue-2" },
+      { "speaker": "anna", "en": "Really? How long did you stay there?", "ru": "Правда? Как долго вы там пробыли?", "audio": "b1-u1-l1-dialogue-3" },
+      { "speaker": "tom", "en": "For two weeks. We visited Rome and Florence.", "ru": "Две недели. Мы посетили Рим и Флоренцию.", "audio": "b1-u1-l1-dialogue-4" },
+      { "speaker": "anna", "en": "I have never been to Italy, but I have just bought a ticket to Rome.", "ru": "Я никогда не была в Италии, но только что купила билет в Рим.", "audio": "b1-u1-l1-dialogue-5" },
+      { "speaker": "tom", "en": "You will love it! I have been there three times.", "ru": "Тебе там очень понравится! Я был там три раза.", "audio": "b1-u1-l1-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "yesterday", "en": "yesterday", "ru": "вчера", "audio": "vocab-b1-u1-l1-yesterday" },
     { "id": "last_week", "en": "last week", "ru": "на прошлой неделе", "audio": "vocab-b1-u1-l1-last_week" },

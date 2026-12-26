@@ -65,6 +65,47 @@
     { "en": "Tom apologised for breaking my cup.", "ru": "Том извинился за то, что разбил мою чашку.", "audio": "b2-u2-l6-ex7" },
     { "en": "They accused him of stealing the money.", "ru": "Они обвинили его в краже денег.", "audio": "b2-u2-l6-ex8" }
   ],
+  "dialogue": {
+    "title": "What happened at the meeting?",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "Did Mark explain why he refused to sign the contract?",
+        "ru": "Марк объяснил, почему он отказался подписывать контракт?",
+        "audio": "b2-u2-l6-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "He insisted that we should wait, and he accused the supplier of lying to us.",
+        "ru": "Он настаивал на том, чтобы мы подождали, и обвинил поставщика во лжи.",
+        "audio": "b2-u2-l6-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "That's serious. Did he admit that he had lost the original documents?",
+        "ru": "Это серьёзно. Он признался, что потерял оригиналы документов?",
+        "audio": "b2-u2-l6-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "No, he denied losing anything, but he apologised for the delay and promised to look into it.",
+        "ru": "Нет, он заявил, что ничего не терял, но извинился за задержку и пообещал разобраться.",
+        "audio": "b2-u2-l6-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "I see. And what did Sarah suggest at the end of the meeting?",
+        "ru": "Понятно. А что Сара предложила в конце встречи?",
+        "audio": "b2-u2-l6-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "She advised us not to rush and warned us not to mention the problem to the client until everything is checked.",
+        "ru": "Она посоветовала нам не торопиться и предупредила, чтобы мы не упоминали об этой проблеме перед клиентом, пока всё не будет проверено.",
+        "audio": "b2-u2-l6-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "announce", "en": "announce", "ru": "объявлять, сообщать официально", "audio": "vocab-b2-u2-l6-announce" },
     { "id": "promise", "en": "promise", "ru": "обещать (promise to do something)", "audio": "vocab-b2-u2-l6-promise" },

@@ -1,0 +1,20 @@
+{
+  "lessac": {
+    "label": "Lessac — US, женский",
+    "repo": "rhasspy/piper-voices",
+    "path": "en/en_US/lessac/high",
+    "model": "en_US-lessac-high.onnx"
+  },
+  "cori": {
+    "label": "Cori — GB, женский",
+    "repo": "rhasspy/piper-voices",
+    "path": "en/en_GB/cori/high",
+    "model": "en_GB-cori-high.onnx"
+  },
+  "ryan": {
+    "label": "Ryan — US, мужской",
+    "repo": "rhasspy/piper-voices",
+    "path": "en/en_US/ryan/high",
+    "model": "en_US-ryan-high.onnx"
+  }
+}

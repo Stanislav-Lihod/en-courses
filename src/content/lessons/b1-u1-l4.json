@@ -64,6 +64,17 @@
     { "en": "By 2030, I will have finished the course.", "ru": "К 2030 году я закончу курс.", "audio": "b1-u1-l4-ex7" },
     { "en": "If I have time, I will call you.", "ru": "Если у меня будет время, я тебе позвоню.", "audio": "b1-u1-l4-ex8" }
   ],
+  "dialogue": {
+    "title": "Weekend plans",
+    "lines": [
+      { "speaker": "anna", "en": "What are you doing this weekend?", "ru": "Что ты делаешь на этих выходных?", "audio": "b1-u1-l4-dialogue-1" },
+      { "speaker": "tom", "en": "I am helping my brother on Saturday. He is going to move to a new flat.", "ru": "В субботу я помогаю брату. Он собирается переезжать в новую квартиру.", "audio": "b1-u1-l4-dialogue-2" },
+      { "speaker": "anna", "en": "Sounds busy. What are you going to do on Sunday?", "ru": "Да, дел немало. А что ты собираешься делать в воскресенье?", "audio": "b1-u1-l4-dialogue-3" },
+      { "speaker": "tom", "en": "I'm not sure yet. Maybe I'll visit my parents, if the weather is nice.", "ru": "Я ещё не уверен. Может быть, навещу родителей, если будет хорошая погода.", "audio": "b1-u1-l4-dialogue-4" },
+      { "speaker": "anna", "en": "Don't forget about our report. The deadline is Monday, so by Sunday evening we will have finished everything.", "ru": "Не забывай про наш отчёт. Срок сдачи — понедельник, так что к вечеру воскресенья мы всё закончим.", "audio": "b1-u1-l4-dialogue-5" },
+      { "speaker": "tom", "en": "Don't worry. I'll help you with the data tonight, and I'll write the conclusion myself.", "ru": "Не волнуйся. Я помогу тебе с данными сегодня вечером и сам напишу вывод.", "audio": "b1-u1-l4-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "will", "en": "will", "ru": "вспомогательный глагол будущего (will + V1)", "audio": "vocab-b1-u1-l4-will" },
     { "id": "be_going_to", "en": "be going to", "ru": "собираться (план; предсказание по признакам)", "audio": "vocab-b1-u1-l4-be_going_to" },

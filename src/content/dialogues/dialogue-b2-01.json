@@ -1,0 +1,59 @@
+{
+  "id": "dialogue-b2-01",
+  "level": "B2",
+  "order": 1,
+  "title": "Interview for a leadership role",
+  "subtitle": "Собеседование на руководящую роль",
+  "description": "Анна претендует на должность руководителя проекта, а Том проверяет её опыт и мотивацию.",
+  "minutes": 7,
+  "lines": [
+    {
+      "speaker": "tom",
+      "en": "Thank you for coming, Anna. Could you tell me why you applied for this leadership role?",
+      "ru": "Спасибо, что пришли, Анна. Не могли бы вы рассказать, почему вы подали заявку на эту руководящую должность?",
+      "audio": "dialogue-b2-01-line1"
+    },
+    {
+      "speaker": "anna",
+      "en": "Absolutely. I've led several small teams, and I'd like to take responsibility for larger projects with bigger challenges.",
+      "ru": "Конечно. Я руководила несколькими небольшими командами и хотела бы взять на себя ответственность за более крупные проекты с более серьёзными задачами.",
+      "audio": "dialogue-b2-01-line2"
+    },
+    {
+      "speaker": "tom",
+      "en": "I see. Can you describe a difficult decision you had to make, and what you learned from it?",
+      "ru": "Понятно. Можете описать сложное решение, которое вам пришлось принять, и чему вы на этом научились?",
+      "audio": "dialogue-b2-01-line3"
+    },
+    {
+      "speaker": "anna",
+      "en": "Last year we nearly missed a deadline, so I chose to postpone the launch. If I hadn't acted quickly, we would have lost the client.",
+      "ru": "В прошлом году мы чуть не сорвали срок, и я решила отложить запуск. Если бы я не действовала быстро, мы потеряли бы клиента.",
+      "audio": "dialogue-b2-01-line4"
+    },
+    {
+      "speaker": "tom",
+      "en": "Interesting. Some managers believe that a leader should never admit mistakes. What's your attitude to that?",
+      "ru": "Любопытно. Некоторые руководители считают, что лидер никогда не должен признавать своих ошибок. Как вы к этому относитесь?",
+      "audio": "dialogue-b2-01-line5"
+    },
+    {
+      "speaker": "anna",
+      "en": "I completely disagree. Had I hidden that problem, the team would have lost trust in me, and that would have been far worse.",
+      "ru": "Я совершенно не согласна. Скрыла бы я ту проблему, и команда потеряла бы ко мне доверие, а это было бы гораздо хуже.",
+      "audio": "dialogue-b2-01-line6"
+    },
+    {
+      "speaker": "tom",
+      "en": "Fair enough. What motivates you most in this role, and where do you see yourself in five years?",
+      "ru": "Справедливо. Что мотивирует вас в этой роли больше всего и где вы видите себя через пять лет?",
+      "audio": "dialogue-b2-01-line7"
+    },
+    {
+      "speaker": "anna",
+      "en": "I'm motivated by helping people grow. Ideally, I'll be leading a department, and by then I'll have built several successful teams.",
+      "ru": "Меня мотивирует возможность помогать людям расти. В идеале я буду руководить отделом, а к тому времени уже создам несколько успешных команд.",
+      "audio": "dialogue-b2-01-line8"
+    }
+  ]
+}

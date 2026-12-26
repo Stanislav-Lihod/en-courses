@@ -59,6 +59,17 @@
     { "en": "They might be having lunch.", "ru": "Возможно, они сейчас обедают.", "audio": "b1-u2-l8-ex7" },
     { "en": "The keys shouldn't be on the table.", "ru": "Ключей не должно быть на столе.", "audio": "b1-u2-l8-ex8" }
   ],
+  "dialogue": {
+    "title": "A light in the house",
+    "lines": [
+      { "speaker": "tom", "en": "Look, there is a light on in Mr Brown's office. He must be working late again.", "ru": "Смотри, в кабинете мистера Брауна горит свет. Должно быть, он опять работает допоздна.", "audio": "b1-u2-l8-dialogue-1" },
+      { "speaker": "anna", "en": "He can't be at work. I saw him at the supermarket ten minutes ago.", "ru": "Не может быть, чтобы он был на работе. Я видела его в супермаркете десять минут назад.", "audio": "b1-u2-l8-dialogue-2" },
+      { "speaker": "tom", "en": "Then it might be his son. He has a key to the house.", "ru": "Тогда, возможно, это его сын. У него есть ключ от дома.", "audio": "b1-u2-l8-dialogue-3" },
+      { "speaker": "anna", "en": "Wait, I can hear music. They must be having a party!", "ru": "Подожди, я слышу музыку. Наверное, у них вечеринка!", "audio": "b1-u2-l8-dialogue-4" },
+      { "speaker": "tom", "en": "A party on a Tuesday? They might be celebrating the son's birthday.", "ru": "Вечеринка во вторник? Может быть, они празднуют день рождения сына.", "audio": "b1-u2-l8-dialogue-5" },
+      { "speaker": "anna", "en": "Maybe. Or it could just be the television. Let's call and find out.", "ru": "Может быть. А может, это просто телевизор. Давай позвоним и узнаем.", "audio": "b1-u2-l8-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "must", "en": "must", "ru": "наверняка, должно быть (уверенная догадка)", "audio": "vocab-b1-u2-l8-must" },
     { "id": "cant", "en": "can't", "ru": "не может быть; нельзя", "audio": "vocab-b1-u2-l8-cant" },

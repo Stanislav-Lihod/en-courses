@@ -67,6 +67,47 @@
     { "en": "It took him months to get over the break-up.", "ru": "Ему понадобились месяцы, чтобы оправиться от разрыва отношений.", "audio": "b2-u4-l14-ex7" },
     { "en": "I don't know how she puts up with her noisy neighbours.", "ru": "Не понимаю, как она терпит своих шумных соседей.", "audio": "b2-u4-l14-ex8" }
   ],
+  "dialogue": {
+    "title": "Opening a branch in Leeds",
+    "lines": [
+      {
+        "speaker": "tom",
+        "en": "The board has decided to set up a new branch in Leeds, and I've been asked to take over the project.",
+        "ru": "Совет директоров решил открыть новый филиал в Лидсе, и меня попросили возглавить этот проект.",
+        "audio": "b2-u4-l14-dialogue-1"
+      },
+      {
+        "speaker": "anna",
+        "en": "Congratulations! Have you come up with a plan for the first few months yet?",
+        "ru": "Поздравляю! Ты уже придумал план на первые несколько месяцев?",
+        "audio": "b2-u4-l14-dialogue-2"
+      },
+      {
+        "speaker": "tom",
+        "en": "Not yet. First, I need to look into the local market and put up with a lot of paperwork, I'm afraid.",
+        "ru": "Пока нет. Сначала мне нужно изучить местный рынок и, боюсь, смириться с горой бумажной работы.",
+        "audio": "b2-u4-l14-dialogue-3"
+      },
+      {
+        "speaker": "anna",
+        "en": "I see. Have they brought up the budget yet, and who will carry out the research?",
+        "ru": "Понятно. Они уже подняли вопрос о бюджете? И кто будет проводить исследование?",
+        "audio": "b2-u4-l14-dialogue-4"
+      },
+      {
+        "speaker": "tom",
+        "en": "An agency will carry out the research, but we had to put off the opening until September because of the renovation.",
+        "ru": "Исследование проведёт одно агентство, но из-за ремонта нам пришлось отложить открытие до сентября.",
+        "audio": "b2-u4-l14-dialogue-5"
+      },
+      {
+        "speaker": "anna",
+        "en": "Makes sense. I'd look up the agency's reviews before signing anything, and don't let them make up excuses later.",
+        "ru": "Логично. Я бы поискала отзывы об этом агентстве, прежде чем что-то подписывать, и не позволяй им потом придумывать отговорки.",
+        "audio": "b2-u4-l14-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "put_off", "en": "put off", "ru": "откладывать, переносить на более поздний срок", "audio": "vocab-b2-u4-l14-put_off" },
     { "id": "call_off", "en": "call off", "ru": "отменять", "audio": "vocab-b2-u4-l14-call_off" },

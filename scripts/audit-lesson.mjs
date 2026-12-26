@@ -66,6 +66,32 @@ for (const file of files) {
   }
   check(new Set(examples.map((example) => example.en)).size === examples.length, "examples: duplicate en", errors);
 
+  const dialogue = lesson.dialogue;
+  check(Boolean(dialogue) && typeof dialogue === "object", "dialogue: missing", errors);
+  const dialogueLines = Array.isArray(dialogue?.lines) ? dialogue.lines : [];
+  check(typeof dialogue?.title === "string" && dialogue.title.trim().length > 0, "dialogue: missing title", errors);
+  check(dialogueLines.length >= 4 && dialogueLines.length <= 6, `dialogue: expected 4..6 lines, got ${dialogueLines.length}`, errors);
+  for (const [index, line] of dialogueLines.entries()) {
+    const where = `dialogue line ${index + 1}`;
+    check(["anna", "tom"].includes(line?.speaker), `${where}: speaker must be anna or tom`, errors);
+    check(typeof line?.en === "string" && line.en.trim().length > 0, `${where}: missing en`, errors);
+    check(typeof line?.ru === "string" && line.ru.trim().length > 0, `${where}: missing ru`, errors);
+    check(line?.audio === `${id}-dialogue-${index + 1}`, `${where}: audio should be ${id}-dialogue-${index + 1}`, errors);
+    if (index > 0) {
+      check(line?.speaker !== dialogueLines[index - 1]?.speaker, `${where}: speakers must alternate`, errors);
+    }
+  }
+  check(
+    new Set(dialogueLines.map((line) => line?.speaker)).size === 2,
+    "dialogue: both anna and tom must speak",
+    errors
+  );
+  check(
+    new Set(dialogueLines.map((line) => String(line?.en ?? "").toLowerCase().trim())).size === dialogueLines.length,
+    "dialogue: duplicate en lines",
+    errors
+  );
+
   const vocab = Array.isArray(lesson.vocab) ? lesson.vocab : [];
   check(vocab.length >= 12 && vocab.length <= 14, `vocab: expected 12..14, got ${vocab.length}`, errors);
   const vocabIds = new Set();
@@ -184,7 +210,7 @@ for (const file of files) {
   } else {
     console.log(
       `OK ${id}: theory ${theory.length}, examples ${examples.length}, vocab ${vocab.length}, exercises ${exercises.length} ` +
-        `(choice ${kindCounts.choice}, gap ${kindCounts.gap}, order ${kindCounts.order}, translate ${kindCounts.translate}, listening ${kindCounts.listening}), reading 3, audio ${audioRefs.length}`
+        `(choice ${kindCounts.choice}, gap ${kindCounts.gap}, order ${kindCounts.order}, translate ${kindCounts.translate}, listening ${kindCounts.listening}), dialogue ${dialogueLines.length}, reading 3, audio ${audioRefs.length}`
     );
   }
 }

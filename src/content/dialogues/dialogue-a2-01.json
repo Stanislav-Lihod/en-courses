@@ -1,0 +1,21 @@
+{
+  "id": "dialogue-a2-01",
+  "level": "A2",
+  "order": 1,
+  "title": "Weekend plans",
+  "subtitle": "Планы на выходные",
+  "description": "Анна и Том обсуждают, что будут делать в выходные.",
+  "minutes": 5,
+  "lines": [
+    { "speaker": "anna", "en": "Tom, what are you going to do this weekend?", "ru": "Том, что ты собираешься делать в эти выходные?", "audio": "dialogue-a2-01-line1" },
+    { "speaker": "tom", "en": "I'm going to visit my parents on Saturday. What about you?", "ru": "Я собираюсь навестить родителей в субботу. А ты?", "audio": "dialogue-a2-01-line2" },
+    { "speaker": "anna", "en": "I want to see a new film about space at the cinema.", "ru": "Я хочу посмотреть в кино новый фильм про космос.", "audio": "dialogue-a2-01-line3" },
+    { "speaker": "tom", "en": "That sounds fun! Are you going to go alone?", "ru": "Звучит весело! Ты собираешься пойти одна?", "audio": "dialogue-a2-01-line4" },
+    { "speaker": "anna", "en": "No, I'm not. My sister is going to come with me.", "ru": "Нет. Моя сестра собирается пойти со мной.", "audio": "dialogue-a2-01-line5" },
+    { "speaker": "tom", "en": "Which day are you going to the cinema?", "ru": "В какой день ты собираешься в кино?", "audio": "dialogue-a2-01-line6" },
+    { "speaker": "anna", "en": "On Sunday afternoon. We will probably have lunch before the film.", "ru": "В воскресенье днём. Мы, вероятно, пообедаем перед фильмом.", "audio": "dialogue-a2-01-line7" },
+    { "speaker": "tom", "en": "I'll call you on Sunday. Maybe I can join you.", "ru": "Я позвоню тебе в воскресенье. Может быть, я смогу к вам присоединиться.", "audio": "dialogue-a2-01-line8" },
+    { "speaker": "anna", "en": "Great! I think the film will be very interesting.", "ru": "Отлично! Я думаю, фильм будет очень интересным.", "audio": "dialogue-a2-01-line9" },
+    { "speaker": "tom", "en": "OK! I will send you a message on Saturday evening.", "ru": "Хорошо! Я пришлю тебе сообщение в субботу вечером.", "audio": "dialogue-a2-01-line10" }
+  ]
+}

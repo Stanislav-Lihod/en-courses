@@ -63,6 +63,17 @@
     { "en": "The house in which I live is very old.", "ru": "Дом, в котором я живу, очень старый.", "audio": "b1-u3-l9-ex7" },
     { "en": "I'll never forget the day when we met.", "ru": "Я никогда не забуду день, когда мы познакомились.", "audio": "b1-u3-l9-ex8" }
   ],
+  "dialogue": {
+    "title": "The new neighbour",
+    "lines": [
+      { "speaker": "tom", "en": "Did you meet the new neighbour who moved in next door?", "ru": "Ты познакомилась с новым соседом, который въехал в соседний дом?", "audio": "b1-u3-l9-dialogue-1" },
+      { "speaker": "anna", "en": "Yes, his name is Mark, and he is a doctor who works at the city hospital.", "ru": "Да, его зовут Марк, и он врач, который работает в городской больнице.", "audio": "b1-u3-l9-dialogue-2" },
+      { "speaker": "tom", "en": "Is he the man whose bike was stolen last week?", "ru": "Это тот мужчина, у которого на прошлой неделе украли велосипед?", "audio": "b1-u3-l9-dialogue-3" },
+      { "speaker": "anna", "en": "That's right. He's also a photographer, and his photos, which he takes on weekends, are amazing.", "ru": "Всё верно. Он ещё и фотограф, а его фотографии, которые он снимает по выходным, просто потрясающие.", "audio": "b1-u3-l9-dialogue-4" },
+      { "speaker": "tom", "en": "Interesting. We should invite him to the café where we usually have lunch.", "ru": "Интересно. Может, пригласим его в кафе, где мы обычно обедаем?", "audio": "b1-u3-l9-dialogue-5" },
+      { "speaker": "anna", "en": "Good idea. The café, which is always full at lunchtime, has the best coffee in town.", "ru": "Хорошая идея. В этом кафе, которое всегда полно в обед, самый вкусный кофе в городе.", "audio": "b1-u3-l9-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "relative_clause", "en": "relative clause", "ru": "придаточное определительное предложение", "audio": "vocab-b1-u3-l9-relative_clause" },
     { "id": "defining", "en": "defining", "ru": "определяющее (придаточное)", "audio": "vocab-b1-u3-l9-defining" },

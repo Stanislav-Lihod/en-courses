@@ -77,6 +77,17 @@
     { "id": "late", "en": "late", "ru": "поздний; поздно", "audio": "vocab-a2-u2-l5-late" },
     { "id": "party", "en": "party", "ru": "вечеринка", "audio": "vocab-a2-u2-l5-party" }
   ],
+  "dialogue": {
+    "title": "A picnic in the rain",
+    "lines": [
+      { "speaker": "anna", "en": "Look at those clouds! It's going to rain.", "ru": "Посмотри на эти тучи! Сейчас пойдёт дождь.", "audio": "a2-u2-l5-dialogue-1" },
+      { "speaker": "tom", "en": "Oh no! I'm going to have a picnic with my friends.", "ru": "Ой нет! Я собираюсь на пикник с друзьями.", "audio": "a2-u2-l5-dialogue-2" },
+      { "speaker": "anna", "en": "Don't worry, I'll help you. I'll bring a big umbrella.", "ru": "Не волнуйся, я тебе помогу. Я принесу большой зонт.", "audio": "a2-u2-l5-dialogue-3" },
+      { "speaker": "tom", "en": "Thanks! Are you going to join us?", "ru": "Спасибо! Ты собираешься к нам присоединиться?", "audio": "a2-u2-l5-dialogue-4" },
+      { "speaker": "anna", "en": "I don't know. My phone is ringing. I'll answer it.", "ru": "Не знаю. Мой телефон звонит. Я отвечу.", "audio": "a2-u2-l5-dialogue-5" },
+      { "speaker": "tom", "en": "OK! I think the rain will stop soon anyway.", "ru": "Ладно! Я думаю, дождь всё равно скоро закончится.", "audio": "a2-u2-l5-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",

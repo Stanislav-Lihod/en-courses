@@ -44,7 +44,7 @@ export function AudioButton({ audio, label, large }: AudioButtonProps) {
   return (
     <button
       type="button"
-      className={`audio-btn${large ? " large" : ""}${playing ? " playing" : ""}`}
+      className={`audio-btn${label ? " with-label" : ""}${large ? " large" : ""}${playing ? " playing" : ""}`}
       onClick={toggle}
       aria-label={label ?? "Прослушать"}
     >

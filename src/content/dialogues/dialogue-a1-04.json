@@ -1,0 +1,71 @@
+{
+  "id": "dialogue-a1-04",
+  "level": "A1",
+  "order": 4,
+  "title": "Buying a jacket",
+  "subtitle": "Покупка одежды в магазине",
+  "description": "Анна и Том выбирают одежду в магазине, и Анна покупает куртку.",
+  "minutes": 6,
+  "lines": [
+    {
+      "speaker": "anna",
+      "en": "Tom, look at this jacket! Do you like it?",
+      "ru": "Том, посмотри на эту куртку! Тебе она нравится?",
+      "audio": "dialogue-a1-04-line1"
+    },
+    {
+      "speaker": "tom",
+      "en": "Yes, it is very nice! Is it your size?",
+      "ru": "Да, она очень красивая! Это твой размер?",
+      "audio": "dialogue-a1-04-line2"
+    },
+    {
+      "speaker": "anna",
+      "en": "It is size small. I would like to try it on.",
+      "ru": "Это маленький размер. Я бы хотела её примерить.",
+      "audio": "dialogue-a1-04-line3"
+    },
+    {
+      "speaker": "tom",
+      "en": "The fitting room is over there. I can wait here.",
+      "ru": "Примерочная вон там. Я могу подождать здесь.",
+      "audio": "dialogue-a1-04-line4"
+    },
+    {
+      "speaker": "anna",
+      "en": "Tom, I am back! How is it? Is it too big?",
+      "ru": "Том, я вернулась! Ну как? Она слишком большая?",
+      "audio": "dialogue-a1-04-line5"
+    },
+    {
+      "speaker": "tom",
+      "en": "No, it is not too big. It looks very good!",
+      "ru": "Нет, она не слишком большая. Она очень хорошо смотрится!",
+      "audio": "dialogue-a1-04-line6"
+    },
+    {
+      "speaker": "anna",
+      "en": "I like it too. How much is it?",
+      "ru": "Мне она тоже нравится. Сколько она стоит?",
+      "audio": "dialogue-a1-04-line7"
+    },
+    {
+      "speaker": "tom",
+      "en": "Look at the price. It is forty pounds.",
+      "ru": "Посмотри на цену. Это сорок фунтов.",
+      "audio": "dialogue-a1-04-line8"
+    },
+    {
+      "speaker": "anna",
+      "en": "Forty pounds? Okay, I will buy it!",
+      "ru": "Сорок фунтов? Хорошо, я её куплю!",
+      "audio": "dialogue-a1-04-line9"
+    },
+    {
+      "speaker": "tom",
+      "en": "Great! And now I would like a T-shirt too.",
+      "ru": "Отлично! А теперь я бы хотел ещё и футболку.",
+      "audio": "dialogue-a1-04-line10"
+    }
+  ]
+}

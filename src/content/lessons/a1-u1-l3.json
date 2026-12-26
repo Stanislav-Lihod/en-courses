@@ -103,6 +103,47 @@
       "audio": "a1-u1-l3-ex8"
     }
   ],
+  "dialogue": {
+    "title": "Apples and oranges",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "Tom, this is my bag. Look!",
+        "ru": "Том, это моя сумка. Посмотри!",
+        "audio": "a1-u1-l3-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "What is this? Is it a book?",
+        "ru": "Что это? Это книга?",
+        "audio": "a1-u1-l3-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "Yes, it is a book. And these are apples.",
+        "ru": "Да, это книга. А это яблоки.",
+        "audio": "a1-u1-l3-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "Apples! I like apples. Is this an orange too?",
+        "ru": "Яблоки! Я люблю яблоки. Это тоже апельсин?",
+        "audio": "a1-u1-l3-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "Yes, it is an orange. Take an apple, Tom!",
+        "ru": "Да, это апельсин. Возьми яблоко, Том!",
+        "audio": "a1-u1-l3-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "Thank you! These are big apples.",
+        "ru": "Спасибо! Это большие яблоки.",
+        "audio": "a1-u1-l3-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     {
       "id": "book",

@@ -68,6 +68,17 @@
     { "en": "The teacher told us to open our books.", "ru": "Учитель велел нам открыть учебники.", "audio": "b1-u2-l7-ex7" },
     { "en": "Mum asked me not to be late.", "ru": "Мама попросила меня не опаздывать.", "audio": "b1-u2-l7-ex8" }
   ],
+  "dialogue": {
+    "title": "What did she say?",
+    "lines": [
+      { "speaker": "tom", "en": "Did Kate invite you to her party?", "ru": "Кейт пригласила тебя на вечеринку?", "audio": "b1-u2-l7-dialogue-1" },
+      { "speaker": "anna", "en": "Yes, she said she was planning a big party on Saturday.", "ru": "Да, она сказала, что планирует большую вечеринку в субботу.", "audio": "b1-u2-l7-dialogue-2" },
+      { "speaker": "tom", "en": "Did she say where it was going to be?", "ru": "А она сказала, где она будет?", "audio": "b1-u2-l7-dialogue-3" },
+      { "speaker": "anna", "en": "She told me it was at her parents' house, and she asked if I could bring some music.", "ru": "Она сказала, что вечеринка у её родителей, и спросила, не могла бы я принести музыку.", "audio": "b1-u2-l7-dialogue-4" },
+      { "speaker": "tom", "en": "What else did she ask?", "ru": "А что ещё она спросила?", "audio": "b1-u2-l7-dialogue-5" },
+      { "speaker": "anna", "en": "She asked me whether I had met her cousin before, and told me not to be late.", "ru": "Она спросила, встречала ли я раньше её двоюродного брата, и попросила не опаздывать.", "audio": "b1-u2-l7-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "say", "en": "say", "ru": "говорить, сказать", "audio": "vocab-b1-u2-l7-say" },
     { "id": "tell", "en": "tell", "ru": "говорить, рассказывать (кому-то)", "audio": "vocab-b1-u2-l7-tell" },

@@ -1,0 +1,21 @@
+{
+  "id": "dialogue-b1-01",
+  "level": "B1",
+  "order": 1,
+  "title": "A job interview",
+  "subtitle": "Собеседование",
+  "description": "Анна пришла на собеседование в туристическое агентство, а Том, менеджер, задаёт ей вопросы о её опыте, навыках и ожиданиях.",
+  "minutes": 6,
+  "lines": [
+    { "speaker": "tom", "en": "Good morning, Anna. Thank you for coming. Please tell me a little about your work experience.", "ru": "Доброе утро, Анна. Спасибо, что пришли. Расскажите немного о своём опыте работы.", "audio": "dialogue-b1-01-line1" },
+    { "speaker": "anna", "en": "I worked as a sales assistant for three years, and I have just finished a course in marketing.", "ru": "Я три года работала продавцом-консультантом и только что закончила курс по маркетингу.", "audio": "dialogue-b1-01-line2" },
+    { "speaker": "tom", "en": "Interesting. What were your main tasks at your last job?", "ru": "Интересно. Какие основные обязанности вы выполняли на прошлой работе?", "audio": "dialogue-b1-01-line3" },
+    { "speaker": "anna", "en": "I served customers, took payments and helped to promote the shop online.", "ru": "Я обслуживала покупателей, принимала оплату и помогала продвигать магазин онлайн.", "audio": "dialogue-b1-01-line4" },
+    { "speaker": "tom", "en": "That sounds useful. Why do you want to leave your current job?", "ru": "Звучит полезно. Почему вы хотите уйти с нынешней работы?", "audio": "dialogue-b1-01-line5" },
+    { "speaker": "anna", "en": "I would like to learn new skills and work with bigger clients.", "ru": "Мне хотелось бы освоить новые навыки и работать с более крупными клиентами.", "audio": "dialogue-b1-01-line6" },
+    { "speaker": "tom", "en": "Our company is quite small, so you might have to do many different things.", "ru": "Наша компания довольно небольшая, поэтому вам, возможно, придётся заниматься самыми разными вещами.", "audio": "dialogue-b1-01-line7" },
+    { "speaker": "anna", "en": "That's exactly what I am looking for. I enjoy learning new things and working in a team.", "ru": "Именно это я и ищу. Мне нравится узнавать новое и работать в команде.", "audio": "dialogue-b1-01-line8" },
+    { "speaker": "tom", "en": "Good. Do you have any questions for me?", "ru": "Хорошо. У вас есть ко мне вопросы?", "audio": "dialogue-b1-01-line9" },
+    { "speaker": "anna", "en": "Yes. Could you tell me what training the company offers and when I will hear the result?", "ru": "Да. Не могли бы вы рассказать, какое обучение предлагает компания и когда я узнаю результат?", "audio": "dialogue-b1-01-line10" }
+  ]
+}

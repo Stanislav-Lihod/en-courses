@@ -91,6 +91,47 @@
       "audio": "a1-u1-l1-ex8"
     }
   ],
+  "dialogue": {
+    "title": "Meeting a new neighbour",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "Hi! I'm Anna. I'm from Russia.",
+        "ru": "Привет! Я Анна. Я из России.",
+        "audio": "a1-u1-l1-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "Hello, Anna! I'm Tom. I'm from London.",
+        "ru": "Привет, Анна! Я Том. Я из Лондона.",
+        "audio": "a1-u1-l1-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "Nice to meet you, Tom! You are my new neighbour.",
+        "ru": "Приятно познакомиться, Том! Ты мой новый сосед.",
+        "audio": "a1-u1-l1-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "Nice to meet you too! I'm a student. And you?",
+        "ru": "Мне тоже приятно познакомиться! Я студент. А ты?",
+        "audio": "a1-u1-l1-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "I'm a student too. We are students!",
+        "ru": "Я тоже студентка. Мы студенты!",
+        "audio": "a1-u1-l1-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "Yes! And now we are friends.",
+        "ru": "Да! И теперь мы друзья.",
+        "audio": "a1-u1-l1-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     {
       "id": "i",

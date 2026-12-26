@@ -77,6 +77,17 @@
     { "id": "have_lunch", "en": "have lunch", "ru": "обедать", "audio": "vocab-a2-u1-l4-have_lunch" },
     { "id": "walk_home", "en": "walk home", "ru": "идти домой", "audio": "vocab-a2-u1-l4-walk_home" }
   ],
+  "dialogue": {
+    "title": "A rainy walk home",
+    "lines": [
+      { "speaker": "tom", "en": "I was walking home when it started to rain.", "ru": "Я шёл домой, когда начался дождь.", "audio": "a2-u1-l4-dialogue-1" },
+      { "speaker": "anna", "en": "Oh no! What did you do?", "ru": "Ой нет! Что ты сделал?", "audio": "a2-u1-l4-dialogue-2" },
+      { "speaker": "tom", "en": "While I was running to the bus stop, I met my old teacher.", "ru": "Пока я бежал к автобусной остановке, я встретил своего старого учителя.", "audio": "a2-u1-l4-dialogue-3" },
+      { "speaker": "anna", "en": "Really? Did you talk to him?", "ru": "Правда? Ты с ним поговорил?", "audio": "a2-u1-l4-dialogue-4" },
+      { "speaker": "tom", "en": "Yes, we were talking when the bus arrived, so I missed it.", "ru": "Да, мы разговаривали, когда приехал автобус, поэтому я не успел на него.", "audio": "a2-u1-l4-dialogue-5" },
+      { "speaker": "anna", "en": "Oh no! Did you get home safely?", "ru": "Ой нет! Ты благополучно добрался до дома?", "audio": "a2-u1-l4-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",

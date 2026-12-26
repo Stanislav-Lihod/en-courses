@@ -63,6 +63,47 @@
     { "en": "Most people prefer to have lunch at home.", "ru": "Большинство людей предпочитают обедать дома.", "audio": "b2-u3-l10-ex7" },
     { "en": "Neither of my brothers speaks French, but both understand it.", "ru": "Ни один из моих братьев не говорит по-французски, но оба понимают его.", "audio": "b2-u3-l10-ex8" }
   ],
+  "dialogue": {
+    "title": "Dinner in the new neighbourhood",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "Most people in my new neighbourhood go to work by bike, while the wealthy still drive their cars everywhere.",
+        "ru": "Большинство людей в моём новом районе ездят на работу на велосипеде, тогда как богатые по-прежнему везде ездят на машинах.",
+        "audio": "b2-u3-l10-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "That sounds like a lovely area. Is there a good restaurant near your flat? I'd love to try some of the local cuisine.",
+        "ru": "Похоже, это прекрасный район. Есть ли хороший ресторан рядом с твоей квартирой? Я бы с удовольствием попробовал местную кухню.",
+        "audio": "b2-u3-l10-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "There's a little place run by an Italian family. The elderly living nearby say it serves the best pizza in the city.",
+        "ru": "Там есть одно местечко, которым управляет итальянская семья. Пожилые люди, живущие по соседству, говорят, что там подают лучшую пиццу в городе.",
+        "audio": "b2-u3-l10-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "Great. I usually have lunch at home, but on Friday I'm free. Do you know if either of the owners is actually Italian?",
+        "ru": "Отлично. Обычно я обедаю дома, но в пятницу я свободен. Ты не знаешь, кто-нибудь из хозяев вообще итальянец?",
+        "audio": "b2-u3-l10-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "Both of them are, actually. The younger one plays the violin in a local orchestra, and the other one used to work in a bank.",
+        "ru": "На самом деле оба итальянцы. Младший играет на скрипке в местном оркестре, а второй раньше работал в банке.",
+        "audio": "b2-u3-l10-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "Perfect. Let's go on Friday, and I'll tell my sister — she has little patience for cooking, so she'll be delighted.",
+        "ru": "Отлично. Давай сходим в пятницу, и я скажу сестре — у неё мало терпения возиться с готовкой, так что она будет в восторге.",
+        "audio": "b2-u3-l10-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "wealthy", "en": "wealthy", "ru": "богатый, состоятельный", "audio": "vocab-b2-u3-l10-wealthy" },
     { "id": "overcrowded", "en": "overcrowded", "ru": "переполненный (о транспорте, жилье)", "audio": "vocab-b2-u3-l10-overcrowded" },

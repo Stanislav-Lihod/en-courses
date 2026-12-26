@@ -60,6 +60,47 @@
     { "en": "What time do you have lunch?", "ru": "Во сколько ты обедаешь?", "audio": "a1-u2-l6-ex7" },
     { "en": "How often does she read English books?", "ru": "Как часто она читает английские книги?", "audio": "a1-u2-l6-ex8" }
   ],
+  "dialogue": {
+    "title": "Morning questions",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "Do you get up early, Tom?",
+        "ru": "Ты рано встаёшь, Том?",
+        "audio": "a1-u2-l6-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "Yes, I do. I get up at six every day.",
+        "ru": "Да. Я встаю в шесть каждый день.",
+        "audio": "a1-u2-l6-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "And what time does your brother get up?",
+        "ru": "А во сколько встаёт твой брат?",
+        "audio": "a1-u2-l6-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "Mark doesn't get up early. He gets up at nine.",
+        "ru": "Марк не встаёт рано. Он встаёт в девять.",
+        "audio": "a1-u2-l6-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "Does he watch TV in the morning?",
+        "ru": "Он смотрит телевизор утром?",
+        "audio": "a1-u2-l6-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "No, he doesn't. He reads a book every morning.",
+        "ru": "Нет. Он каждое утро читает книгу.",
+        "audio": "a1-u2-l6-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "what", "en": "what", "ru": "что / какой", "audio": "vocab-a1-u2-l6-what" },
     { "id": "where", "en": "where", "ru": "где / куда", "audio": "vocab-a1-u2-l6-where" },

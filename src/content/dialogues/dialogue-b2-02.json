@@ -1,0 +1,59 @@
+{
+  "id": "dialogue-b2-02",
+  "level": "B2",
+  "order": 2,
+  "title": "Renting a flat",
+  "subtitle": "Аренда квартиры: просмотр и торг",
+  "description": "Анна осматривает квартиру и пытается договориться с арендодателем Томом о цене и условиях.",
+  "minutes": 6,
+  "lines": [
+    {
+      "speaker": "tom",
+      "en": "So, this is the two-bedroom flat. It was renovated last spring, and the roof was replaced two years ago.",
+      "ru": "Итак, это двухкомнатная квартира. Её отремонтировали прошлой весной, а крышу заменили два года назад.",
+      "audio": "dialogue-b2-02-line1"
+    },
+    {
+      "speaker": "anna",
+      "en": "It looks lovely, and the rooms are much brighter than the photos suggested. How long has the flat been on the market?",
+      "ru": "Выглядит прелестно, и комнаты гораздо светлее, чем можно было судить по фотографиям. Как долго квартира сдаётся?",
+      "audio": "dialogue-b2-02-line2"
+    },
+    {
+      "speaker": "tom",
+      "en": "About three weeks. The previous tenants, who lived here for five years, moved out because they bought a house.",
+      "ru": "Около трёх недель. Прежние жильцы, которые прожили здесь пять лет, съехали, потому что купили дом.",
+      "audio": "dialogue-b2-02-line3"
+    },
+    {
+      "speaker": "anna",
+      "en": "I see. I'd rather have a fixed rent for two years. Would you consider reducing the price if I signed a longer contract?",
+      "ru": "Понятно. Я предпочла бы фиксированную арендную плату на два года. Вы бы рассмотрели возможность снизить цену, если бы я подписала более длительный договор?",
+      "audio": "dialogue-b2-02-line4"
+    },
+    {
+      "speaker": "tom",
+      "en": "Well, the asking price is already slightly lower than in similar flats nearby. Still, I might agree to a small discount.",
+      "ru": "Ну, запрашиваемая цена уже немного ниже, чем в похожих квартирах по соседству. И всё же я, возможно, соглашусь на небольшую скидку.",
+      "audio": "dialogue-b2-02-line5"
+    },
+    {
+      "speaker": "anna",
+      "en": "That would be great. Also, the boiler is quite old — could you have it checked before I move in?",
+      "ru": "Это было бы замечательно. И ещё, котёл довольно старый — вы могли бы организовать его проверку до моего переезда?",
+      "audio": "dialogue-b2-02-line6"
+    },
+    {
+      "speaker": "tom",
+      "en": "Of course. If you hadn't pointed that out, I would have forgotten about it. I'll get a plumber to look at it next week.",
+      "ru": "Разумеется. Если бы вы на это не указали, я бы об этом забыл. На следующей неделе я вызову сантехника, чтобы он его осмотрел.",
+      "audio": "dialogue-b2-02-line7"
+    },
+    {
+      "speaker": "anna",
+      "en": "Perfect. Then let's come to an agreement: I'll take the flat if the rent stays the same for two years and the boiler is repaired.",
+      "ru": "Отлично. Тогда давайте прийти к соглашению: я снимаю квартиру, если арендная плата не меняется два года, а котёл починят.",
+      "audio": "dialogue-b2-02-line8"
+    }
+  ]
+}

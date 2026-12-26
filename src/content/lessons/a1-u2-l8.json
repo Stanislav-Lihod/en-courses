@@ -49,6 +49,47 @@
     { "en": "Can you ride a bike?", "ru": "Ты умеешь кататься на велосипеде?", "audio": "a1-u2-l8-ex7" },
     { "en": "No, she can't.", "ru": "Нет (не умеет).", "audio": "a1-u2-l8-ex8" }
   ],
+  "dialogue": {
+    "title": "Can you cook?",
+    "lines": [
+      {
+        "speaker": "tom",
+        "en": "Anna, can you play the piano?",
+        "ru": "Анна, ты умеешь играть на пианино?",
+        "audio": "a1-u2-l8-dialogue-1"
+      },
+      {
+        "speaker": "anna",
+        "en": "No, I can't. But I can sing. Can you sing?",
+        "ru": "Нет, не умею. Но я умею петь. А ты умеешь петь?",
+        "audio": "a1-u2-l8-dialogue-2"
+      },
+      {
+        "speaker": "tom",
+        "en": "No, I can't sing. I can play football and ride a bike.",
+        "ru": "Нет, я не умею петь. Я умею играть в футбол и кататься на велосипеде.",
+        "audio": "a1-u2-l8-dialogue-3"
+      },
+      {
+        "speaker": "anna",
+        "en": "Can you cook? I can't cook, but my mother can.",
+        "ru": "Ты умеешь готовить? Я не умею готовить, а моя мама умеет.",
+        "audio": "a1-u2-l8-dialogue-4"
+      },
+      {
+        "speaker": "tom",
+        "en": "Yes, I can cook. Can I open the window? It is hot in here.",
+        "ru": "Да, я умею готовить. Можно мне открыть окно? Здесь жарко.",
+        "audio": "a1-u2-l8-dialogue-5"
+      },
+      {
+        "speaker": "anna",
+        "en": "Of course! And I can make tea for you.",
+        "ru": "Конечно! А я могу заварить тебе чай.",
+        "audio": "a1-u2-l8-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "swim", "en": "swim", "ru": "плавать", "audio": "vocab-a1-u2-l8-swim" },
     { "id": "cook", "en": "cook", "ru": "готовить (еду)", "audio": "vocab-a1-u2-l8-cook" },

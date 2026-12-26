@@ -83,6 +83,23 @@ for (const { file, lesson } of lessons) {
   if (!Array.isArray(lesson.examples) || !lesson.examples.length) fail(`${prefix}: missing examples`);
   if (!Array.isArray(lesson.vocab) || !lesson.vocab.length) fail(`${prefix}: missing vocab`);
   if (!Array.isArray(lesson.exercises) || !lesson.exercises.length) fail(`${prefix}: missing exercises`);
+  if (!lesson.dialogue) {
+    fail(`${prefix}: missing dialogue`);
+  } else {
+    const lines = Array.isArray(lesson.dialogue.lines) ? lesson.dialogue.lines : [];
+    if (!lesson.dialogue.title) fail(`${prefix}: dialogue missing title`);
+    if (lines.length < 4 || lines.length > 6) fail(`${prefix}: dialogue expected 4..6 lines, got ${lines.length}`);
+    for (const [index, line] of lines.entries()) {
+      if (!["anna", "tom"].includes(line.speaker)) fail(`${prefix}: dialogue line ${index + 1} bad speaker`);
+      if (!line.en || !line.ru) fail(`${prefix}: dialogue line ${index + 1} missing en/ru`);
+      if (line.audio !== `${lesson.id}-dialogue-${index + 1}`) {
+        fail(`${prefix}: dialogue line ${index + 1} bad audio id ${line.audio}`);
+      }
+      if (index > 0 && line.speaker === lines[index - 1].speaker) {
+        fail(`${prefix}: dialogue line ${index + 1} speakers must alternate`);
+      }
+    }
+  }
 
   const vocabIds = new Set();
   for (const item of lesson.vocab ?? []) {
@@ -108,6 +125,65 @@ for (const { file, lesson } of lessons) {
       checkExercise(`${prefix}/reading`, { kind: "choice", topic: "reading", ...question });
     }
   }
+}
+
+const dialogueDir = path.join(contentDir, "dialogues");
+const dialogueFiles = fs.existsSync(dialogueDir)
+  ? fs.readdirSync(dialogueDir).filter((file) => file.endsWith(".json")).sort()
+  : [];
+
+const standaloneDialogues = dialogueFiles.map((file) => ({
+  file,
+  dialogue: readJson(`dialogues/${file}`),
+}));
+
+const dialogueIds = new Set();
+const dialogueOrders = new Set();
+const dialoguesPerLevel = { A1: 0, A2: 0, B1: 0, B2: 0 };
+for (const { file, dialogue } of standaloneDialogues) {
+  const prefix = `dialogue/${dialogue.id ?? file}`;
+  if (!dialogue.id) fail(`${file}: missing id`);
+  if (`${dialogue.id}.json` !== file) fail(`${file}: file name must match id ${dialogue.id}`);
+  if (dialogueIds.has(dialogue.id)) fail(`duplicate dialogue id ${dialogue.id}`);
+  dialogueIds.add(dialogue.id);
+  if (!(dialogue.level in dialoguesPerLevel)) {
+    fail(`${prefix}: bad level ${dialogue.level}`);
+  } else {
+    dialoguesPerLevel[dialogue.level] += 1;
+  }
+  if (!Number.isInteger(dialogue.order) || dialogue.order < 1) {
+    fail(`${prefix}: bad order`);
+  } else {
+    const key = `${dialogue.level}:${dialogue.order}`;
+    if (dialogueOrders.has(key)) fail(`${prefix}: duplicate order ${dialogue.order} in ${dialogue.level}`);
+    dialogueOrders.add(key);
+  }
+  if (!dialogue.title || !dialogue.subtitle || !dialogue.description) {
+    fail(`${prefix}: missing title/subtitle/description`);
+  }
+  if (!Number.isInteger(dialogue.minutes) || dialogue.minutes < 3 || dialogue.minutes > 15) {
+    fail(`${prefix}: minutes must be 3..15`);
+  }
+  const lines = Array.isArray(dialogue.lines) ? dialogue.lines : [];
+  if (lines.length < 8 || lines.length > 10) {
+    fail(`${prefix}: expected 8..10 lines, got ${lines.length}`);
+  }
+  for (const [index, line] of lines.entries()) {
+    if (!["anna", "tom"].includes(line.speaker)) fail(`${prefix}: line ${index + 1} bad speaker`);
+    if (!line.en || !line.ru) fail(`${prefix}: line ${index + 1} missing en/ru`);
+    if (line.audio !== `${dialogue.id}-line${index + 1}`) {
+      fail(`${prefix}: line ${index + 1} bad audio id ${line.audio}`);
+    }
+    if (index > 0 && line.speaker === lines[index - 1].speaker) {
+      fail(`${prefix}: line ${index + 1} speakers must alternate`);
+    }
+  }
+  if (new Set(lines.map((line) => line.speaker)).size !== 2) {
+    fail(`${prefix}: both anna and tom must speak`);
+  }
+}
+for (const [level, count] of Object.entries(dialoguesPerLevel)) {
+  if (count !== 4) fail(`dialogues: expected 4 for ${level}, got ${count}`);
 }
 
 const examFiles = fs
@@ -235,6 +311,7 @@ function gather(node) {
   for (const value of Object.values(node)) gather(value);
 }
 gather(lessons.map(({ lesson }) => lesson));
+gather(standaloneDialogues.map(({ dialogue }) => dialogue));
 gather(exams.map(({ exam }) => exam));
 
 const missingAudio = [...allRefs].filter(
@@ -262,5 +339,5 @@ const totalExamItems = exams.reduce((sum, { exam }) => {
 }, 0);
 
 console.log(
-  `Content OK: ${course.levels.length} levels, ${totalLessons} lessons, ${exams.length} exams, ${totalExamItems} exam bank items, ${allRefs.size} audio refs`
+  `Content OK: ${course.levels.length} levels, ${totalLessons} lessons, ${standaloneDialogues.length} dialogues, ${exams.length} exams, ${totalExamItems} exam bank items, ${allRefs.size} audio refs`
 );

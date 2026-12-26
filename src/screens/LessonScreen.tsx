@@ -2,16 +2,35 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, ArrowRight, CheckCircle2, Clock, ListChecks, RotateCcw, Sparkles } from "lucide-react";
 import { AudioButton } from "~/components/AudioButton";
+import { DialoguePlayer } from "~/components/DialoguePlayer";
 import { ExerciseCard, type ExerciseResult } from "~/components/ExerciseCard";
 import { TheoryBlocks } from "~/components/TheoryBlocks";
 import { getLesson, getOrderedLessons, getUnitForLesson } from "~/content";
 import { useAppStore } from "~/store/useAppStore";
-import type { ChoiceExercise, Exercise, TheoryBlock } from "~/types";
+import type { ChoiceExercise, Exercise, LessonSession, TheoryBlock } from "~/types";
+
+const SESSION_REVISION = 2;
+
+function migrateSession(session: LessonSession | null, dialogueIndex: number | null): LessonSession | null {
+  if (!session || session.revision === SESSION_REVISION || dialogueIndex === null) return session;
+  const results: Record<string, boolean> = {};
+  for (const [key, value] of Object.entries(session.results)) {
+    const index = Number(key);
+    results[Number.isInteger(index) && index >= dialogueIndex ? String(index + 1) : key] = value;
+  }
+  return {
+    ...session,
+    stepIndex: session.stepIndex >= dialogueIndex ? session.stepIndex + 1 : session.stepIndex,
+    results,
+    revision: SESSION_REVISION,
+  };
+}
 
 type LessonStep =
   | { type: "intro" }
   | { type: "theory"; block: TheoryBlock; index: number; total: number }
   | { type: "examples" }
+  | { type: "dialogue" }
   | { type: "exercise"; exercise: Exercise; isReading: boolean }
   | { type: "reading" }
   | { type: "result" };
@@ -37,6 +56,7 @@ function LessonView({ lessonId }: { lessonId: string }) {
       result.push({ type: "theory", block, index, total: lesson.theory.length });
     });
     result.push({ type: "examples" });
+    if (lesson.dialogue) result.push({ type: "dialogue" });
     for (const exercise of lesson.exercises) {
       result.push({ type: "exercise", exercise, isReading: false });
     }
@@ -57,7 +77,10 @@ function LessonView({ lessonId }: { lessonId: string }) {
     return result;
   }, [lesson]);
 
-  const savedSessionRef = useRef(useAppStore.getState().lessonSessions[lessonId] ?? null);
+  const dialogueIndex = lesson?.dialogue ? lesson.theory.length + 2 : null;
+  const savedSessionRef = useRef<LessonSession | null>(
+    migrateSession(useAppStore.getState().lessonSessions[lessonId] ?? null, dialogueIndex)
+  );
   const savedSession = savedSessionRef.current;
   const lastRestorableIndex = Math.max(0, steps.length - 2);
   const [stepIndex, setStepIndex] = useState(() =>
@@ -227,6 +250,22 @@ function LessonView({ lessonId }: { lessonId: string }) {
                 </div>
               ))}
             </div>
+            <div className="step-actions">
+              <button type="button" className="btn primary large" onClick={goNext}>
+                К упражнениям <ArrowRight size={18} />
+              </button>
+            </div>
+          </div>
+        ) : null}
+
+        {current.type === "dialogue" && lesson.dialogue ? (
+          <div>
+            <div className="eyebrow">Диалог</div>
+            <h2 className="step-title">{lesson.dialogue.title}</h2>
+            <p className="muted">
+              Послушай, как Анна и Том используют новую грамматику и слова. Перевод можно скрыть и проверить себя.
+            </p>
+            <DialoguePlayer lines={lesson.dialogue.lines} title={lesson.dialogue.title} />
             <div className="step-actions">
               <button type="button" className="btn primary large" onClick={goNext}>
                 К упражнениям <ArrowRight size={18} />

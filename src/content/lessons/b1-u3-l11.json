@@ -60,6 +60,17 @@
     { "en": "I'm getting used to the noise in the new office.", "ru": "Я постепенно привыкаю к шуму в новом офисе.", "audio": "b1-u3-l11-ex7" },
     { "en": "She can't get used to living alone.", "ru": "Она никак не привыкнет жить одна.", "audio": "b1-u3-l11-ex8" }
   ],
+  "dialogue": {
+    "title": "Life in the city",
+    "lines": [
+      { "speaker": "anna", "en": "Did you use to live in a small village, Tom?", "ru": "Том, ты раньше жил в маленькой деревне?", "audio": "b1-u3-l11-dialogue-1" },
+      { "speaker": "tom", "en": "Yes, I used to live in the country, and I used to walk to school every morning.", "ru": "Да, я раньше жил за городом и каждое утро ходил в школу пешком.", "audio": "b1-u3-l11-dialogue-2" },
+      { "speaker": "anna", "en": "Was it difficult to move to a big city?", "ru": "Трудно было переехать в большой город?", "audio": "b1-u3-l11-dialogue-3" },
+      { "speaker": "tom", "en": "At first, yes. I wasn't used to the noise, and I couldn't get used to living in such a small flat.", "ru": "Сначала да. Я не привык к шуму и никак не мог привыкнуть к жизни в такой маленькой квартире.", "audio": "b1-u3-l11-dialogue-4" },
+      { "speaker": "anna", "en": "And how do you feel now?", "ru": "А как ты чувствуешь себя сейчас?", "audio": "b1-u3-l11-dialogue-5" },
+      { "speaker": "tom", "en": "I'm used to the crowds now, and I'm getting used to the busy lifestyle.", "ru": "Сейчас я уже привык к толпам и постепенно привыкаю к насыщенной жизни.", "audio": "b1-u3-l11-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "used_to", "en": "used to", "ru": "раньше (о привычках и состояниях в прошлом)", "audio": "vocab-b1-u3-l11-used_to" },
     { "id": "would", "en": "would", "ru": "бывало (о повторяющихся действиях в прошлом)", "audio": "vocab-b1-u3-l11-would" },

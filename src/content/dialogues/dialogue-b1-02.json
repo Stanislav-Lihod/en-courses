@@ -1,0 +1,21 @@
+{
+  "id": "dialogue-b1-02",
+  "level": "B1",
+  "order": 2,
+  "title": "Returning a faulty kettle",
+  "subtitle": "Возврат неисправного товара",
+  "description": "Анна пытается вернуть в магазин неисправный чайник, а продавец Том помогает ей оформить возврат денег.",
+  "minutes": 6,
+  "lines": [
+    { "speaker": "anna", "en": "Excuse me, I bought this kettle here last Friday, and it has stopped working.", "ru": "Извините, я купила этот чайник здесь в прошлую пятницу, и он перестал работать.", "audio": "dialogue-b1-02-line1" },
+    { "speaker": "tom", "en": "I'm sorry to hear that. Could you show me your receipt, please?", "ru": "Мне жаль это слышать. Можете показать чек, пожалуйста?", "audio": "dialogue-b1-02-line2" },
+    { "speaker": "anna", "en": "Yes, here it is. It heats the water for a minute and then turns off by itself.", "ru": "Да, вот он. Он нагревает воду минуту, а потом сам выключается.", "audio": "dialogue-b1-02-line3" },
+    { "speaker": "tom", "en": "I see. Did it work properly when you first used it?", "ru": "Понятно. Он работал нормально, когда вы его впервые включили?", "audio": "dialogue-b1-02-line4" },
+    { "speaker": "anna", "en": "Yes, but only for two days. I would like to exchange it for a new one or get my money back.", "ru": "Да, но только два дня. Я хотела бы обменять его на новый или вернуть деньги.", "audio": "dialogue-b1-02-line5" },
+    { "speaker": "tom", "en": "Of course. Have you brought the box and everything that came with it?", "ru": "Конечно. Вы принесли коробку и всё, что было в комплекте?", "audio": "dialogue-b1-02-line6" },
+    { "speaker": "anna", "en": "Yes, everything is here. I have already cleaned it and packed it carefully.", "ru": "Да, всё здесь. Я уже помыла его и аккуратно упаковала.", "audio": "dialogue-b1-02-line7" },
+    { "speaker": "tom", "en": "Thank you. Unfortunately, we don't have this model in stock, so we can only offer a refund.", "ru": "Спасибо. К сожалению, этой модели сейчас нет в наличии, поэтому мы можем предложить вам только возврат денег.", "audio": "dialogue-b1-02-line8" },
+    { "speaker": "anna", "en": "That's fine. How long will it take to get the money back?", "ru": "Хорошо. Сколько времени займёт возврат денег?", "audio": "dialogue-b1-02-line9" },
+    { "speaker": "tom", "en": "Just sign here, please. The money will be returned to your card within five working days.", "ru": "Просто распишитесь здесь, пожалуйста. Деньги вернутся на вашу карту в течение пяти рабочих дней.", "audio": "dialogue-b1-02-line10" }
+  ]
+}

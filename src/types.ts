@@ -102,6 +102,31 @@ export interface Reading {
   questions: ReadingQuestion[];
 }
 
+export type DialogueSpeaker = "anna" | "tom";
+
+export interface DialogueLine {
+  speaker: DialogueSpeaker;
+  en: string;
+  ru: string;
+  audio: string;
+}
+
+export interface DialogueScript {
+  title: string;
+  lines: DialogueLine[];
+}
+
+export interface StandaloneDialogue {
+  id: string;
+  level: LevelId;
+  order: number;
+  title: string;
+  subtitle: string;
+  description: string;
+  minutes: number;
+  lines: DialogueLine[];
+}
+
 export interface Lesson {
   id: string;
   level: LevelId;
@@ -114,6 +139,7 @@ export interface Lesson {
   goals: string[];
   theory: TheoryBlock[];
   examples: Example[];
+  dialogue?: DialogueScript;
   vocab: VocabItem[];
   exercises: Exercise[];
   reading: Reading;
@@ -294,6 +320,7 @@ export interface LessonSession {
   stepIndex: number;
   results: Record<string, boolean>;
   updatedAt: number;
+  revision?: number;
 }
 
 export interface ProgressSnapshot {

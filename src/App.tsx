@@ -2,6 +2,8 @@ import { HashRouter, Navigate, Route, Routes } from "react-router-dom";
 import { Shell } from "~/components/Shell";
 import { TodayScreen } from "~/screens/TodayScreen";
 import { CourseScreen } from "~/screens/CourseScreen";
+import { DialoguesScreen } from "~/screens/DialoguesScreen";
+import { DialogueScreen } from "~/screens/DialogueScreen";
 import { LessonScreen } from "~/screens/LessonScreen";
 import { ReviewScreen } from "~/screens/ReviewScreen";
 import { ExamsScreen } from "~/screens/ExamsScreen";
@@ -17,6 +19,8 @@ export default function App() {
           <Route index element={<TodayScreen />} />
           <Route path="course" element={<CourseScreen />} />
           <Route path="course/:levelId" element={<CourseScreen />} />
+          <Route path="dialogues" element={<DialoguesScreen />} />
+          <Route path="dialogues/:dialogueId" element={<DialogueScreen />} />
           <Route path="lesson/:lessonId" element={<LessonScreen />} />
           <Route path="review" element={<ReviewScreen />} />
           <Route path="exams" element={<ExamsScreen />} />

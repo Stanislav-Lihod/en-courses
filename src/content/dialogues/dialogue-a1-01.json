@@ -1,0 +1,71 @@
+{
+  "id": "dialogue-a1-01",
+  "level": "A1",
+  "order": 1,
+  "title": "Meeting a new neighbour",
+  "subtitle": "Знакомство с новым соседом",
+  "description": "Анна только что переехала и знакомится с новым соседом Томом.",
+  "minutes": 5,
+  "lines": [
+    {
+      "speaker": "anna",
+      "en": "Hi! I'm Anna. I'm your new neighbour.",
+      "ru": "Привет! Я Анна. Я твоя новая соседка.",
+      "audio": "dialogue-a1-01-line1"
+    },
+    {
+      "speaker": "tom",
+      "en": "Hello, Anna! I'm Tom. Welcome to our street!",
+      "ru": "Привет, Анна! Я Том. Добро пожаловать на нашу улицу!",
+      "audio": "dialogue-a1-01-line2"
+    },
+    {
+      "speaker": "anna",
+      "en": "Thank you! I'm from Russia. Where are you from?",
+      "ru": "Спасибо! Я из России. А ты откуда?",
+      "audio": "dialogue-a1-01-line3"
+    },
+    {
+      "speaker": "tom",
+      "en": "I'm from London. I'm a student. And you?",
+      "ru": "Я из Лондона. Я студент. А ты?",
+      "audio": "dialogue-a1-01-line4"
+    },
+    {
+      "speaker": "anna",
+      "en": "I'm a student too. I live here with my sister.",
+      "ru": "Я тоже студентка. Я живу здесь со своей сестрой.",
+      "audio": "dialogue-a1-01-line5"
+    },
+    {
+      "speaker": "tom",
+      "en": "Nice! I have got a brother. His name is Mark.",
+      "ru": "Здорово! У меня есть брат. Его зовут Марк.",
+      "audio": "dialogue-a1-01-line6"
+    },
+    {
+      "speaker": "anna",
+      "en": "My sister Lena has got a big cat.",
+      "ru": "У моей сестры Лены есть большая кошка.",
+      "audio": "dialogue-a1-01-line7"
+    },
+    {
+      "speaker": "tom",
+      "en": "We have got a cat too! Her name is Daisy.",
+      "ru": "У нас тоже есть кошка! Её зовут Дейзи.",
+      "audio": "dialogue-a1-01-line8"
+    },
+    {
+      "speaker": "anna",
+      "en": "Great! And is there a café near our house?",
+      "ru": "Здорово! А рядом с нашим домом есть кафе?",
+      "audio": "dialogue-a1-01-line9"
+    },
+    {
+      "speaker": "tom",
+      "en": "Yes, there is! Let's go there with Mark.",
+      "ru": "Да, есть! Пойдём туда с Марком.",
+      "audio": "dialogue-a1-01-line10"
+    }
+  ]
+}

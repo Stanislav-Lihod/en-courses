@@ -58,6 +58,47 @@
     { "en": "Are you listening to me?", "ru": "Ты меня слушаешь?", "audio": "a1-u2-l7-ex7" },
     { "en": "What is she writing?", "ru": "Что она пишет?", "audio": "a1-u2-l7-ex8" }
   ],
+  "dialogue": {
+    "title": "What are you doing?",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "Hi, Tom! What are you doing?",
+        "ru": "Привет, Том! Что ты делаешь?",
+        "audio": "a1-u2-l7-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "Hi, Anna! Come in! I am cooking dinner now.",
+        "ru": "Привет, Анна! Заходи! Я сейчас готовлю ужин.",
+        "audio": "a1-u2-l7-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "Thank you! Look, your cat is sleeping on the chair.",
+        "ru": "Спасибо! Смотри, твоя кошка спит на стуле.",
+        "audio": "a1-u2-l7-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "Yes, she is. She is very tired. And what are you doing now?",
+        "ru": "Да. Она очень устала. А что ты сейчас делаешь?",
+        "audio": "a1-u2-l7-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "I am drawing a picture for my mother. Look!",
+        "ru": "Я рисую картину для мамы. Посмотри!",
+        "audio": "a1-u2-l7-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "Nice! Sit down. I am making tea for us.",
+        "ru": "Здорово! Садись. Я завариваю нам чай.",
+        "audio": "a1-u2-l7-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "write", "en": "write", "ru": "писать", "audio": "vocab-a1-u2-l7-write" },
     { "id": "draw", "en": "draw", "ru": "рисовать", "audio": "vocab-a1-u2-l7-draw" },

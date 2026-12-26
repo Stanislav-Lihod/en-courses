@@ -1,0 +1,71 @@
+{
+  "id": "dialogue-a1-02",
+  "level": "A1",
+  "order": 2,
+  "title": "At the café",
+  "subtitle": "Заказ еды и напитков в кафе",
+  "description": "Анна и Том заходят в кафе и заказывают еду и напитки.",
+  "minutes": 5,
+  "lines": [
+    {
+      "speaker": "tom",
+      "en": "Anna, this café is very nice!",
+      "ru": "Анна, это кафе очень милое!",
+      "audio": "dialogue-a1-02-line1"
+    },
+    {
+      "speaker": "anna",
+      "en": "Yes, it is! I am very hungry.",
+      "ru": "Да! Я очень голодна.",
+      "audio": "dialogue-a1-02-line2"
+    },
+    {
+      "speaker": "tom",
+      "en": "Look, here is the menu. What would you like?",
+      "ru": "Вот меню. Что бы ты хотела?",
+      "audio": "dialogue-a1-02-line3"
+    },
+    {
+      "speaker": "anna",
+      "en": "Can I have a sandwich and a cup of tea, please?",
+      "ru": "Можно мне сэндвич и чашку чая, пожалуйста?",
+      "audio": "dialogue-a1-02-line4"
+    },
+    {
+      "speaker": "tom",
+      "en": "And I would like a pizza and an orange juice, please.",
+      "ru": "А я бы хотел пиццу и апельсиновый сок, пожалуйста.",
+      "audio": "dialogue-a1-02-line5"
+    },
+    {
+      "speaker": "anna",
+      "en": "Pizza and orange juice! That is a good lunch.",
+      "ru": "Пицца и апельсиновый сок! Это хороший обед.",
+      "audio": "dialogue-a1-02-line6"
+    },
+    {
+      "speaker": "tom",
+      "en": "Yes! Do you like pizza, Anna?",
+      "ru": "Да! Ты любишь пиццу, Анна?",
+      "audio": "dialogue-a1-02-line7"
+    },
+    {
+      "speaker": "anna",
+      "en": "I like pizza, but today I want a sandwich.",
+      "ru": "Я люблю пиццу, но сегодня я хочу сэндвич.",
+      "audio": "dialogue-a1-02-line8"
+    },
+    {
+      "speaker": "tom",
+      "en": "Our food is here! It looks very good.",
+      "ru": "Наша еда уже здесь! Выглядит очень вкусно.",
+      "audio": "dialogue-a1-02-line9"
+    },
+    {
+      "speaker": "anna",
+      "en": "Yes! Enjoy your lunch, Tom!",
+      "ru": "Да! Приятного аппетита, Том!",
+      "audio": "dialogue-a1-02-line10"
+    }
+  ]
+}

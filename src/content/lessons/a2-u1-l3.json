@@ -76,6 +76,17 @@
     { "id": "work", "en": "work", "ru": "работать", "audio": "vocab-a2-u1-l3-work" },
     { "id": "flat", "en": "flat", "ru": "квартира", "audio": "vocab-a2-u1-l3-flat" }
   ],
+  "dialogue": {
+    "title": "A busy evening at home",
+    "lines": [
+      { "speaker": "anna", "en": "What were you doing at 8 p.m. yesterday?", "ru": "Что ты делал вчера в 8 вечера?", "audio": "a2-u1-l3-dialogue-1" },
+      { "speaker": "tom", "en": "I was cooking dinner while my sister was drawing.", "ru": "Я готовил ужин, пока моя сестра рисовала.", "audio": "a2-u1-l3-dialogue-2" },
+      { "speaker": "anna", "en": "Was your brother helping you?", "ru": "А твой брат тебе помогал?", "audio": "a2-u1-l3-dialogue-3" },
+      { "speaker": "tom", "en": "No, he wasn't. He was playing computer games all evening.", "ru": "Нет, не помогал. Он весь вечер играл в компьютерные игры.", "audio": "a2-u1-l3-dialogue-4" },
+      { "speaker": "anna", "en": "At that moment I was cleaning my flat and listening to music.", "ru": "В тот момент я убирала квартиру и слушала музыку.", "audio": "a2-u1-l3-dialogue-5" },
+      { "speaker": "tom", "en": "We were all very busy yesterday!", "ru": "Мы все вчера были очень заняты!", "audio": "a2-u1-l3-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",

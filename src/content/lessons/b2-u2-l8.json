@@ -53,6 +53,47 @@
     { "en": "The man standing at the door is my uncle.", "ru": "Мужчина, стоящий у двери, — мой дядя.", "audio": "b2-u2-l8-ex7" },
     { "en": "The book written in 1990 is still popular.", "ru": "Книга, написанная в 1990 году, до сих пор популярна.", "audio": "b2-u2-l8-ex8" }
   ],
+  "dialogue": {
+    "title": "The new café in Manchester",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "My cousin, who has just moved to Manchester, is opening a small café there next month.",
+        "ru": "Моя двоюродная сестра, которая только что переехала в Манчестер, в следующем месяце открывает там маленькое кафе.",
+        "audio": "b2-u2-l8-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "That's exciting. Is that the cousin whose wedding we saw in your photos last summer?",
+        "ru": "Как здорово. Это та самая двоюродная сестра, чью свадьбу мы видели на твоих фотографиях прошлым летом?",
+        "audio": "b2-u2-l8-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "Yes, exactly. The old bookshop she bought, built in the 1930s, is being turned into a café with a small library.",
+        "ru": "Да, именно. Старый книжный магазин, купленный ею и построенный в 1930-х, превращают в кафе с небольшой библиотекой.",
+        "audio": "b2-u2-l8-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "Love it. Having worked as a barista for a decade, my neighbour says places like that only come alive when the owner really knows the customers.",
+        "ru": "Здорово. Поработав бариста десять лет, моя соседка говорит, что такие места оживают, только когда владелец действительно знает своих гостей.",
+        "audio": "b2-u2-l8-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "She has invited the volunteers living nearby to help her on the opening day.",
+        "ru": "Она пригласила волонтёров, живущих по соседству, помочь ей в день открытия.",
+        "audio": "b2-u2-l8-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "Let me know when it opens. The colleague sitting next to me in the office grew up in Manchester and would love to come too.",
+        "ru": "Дай знать, когда кафе откроется. Коллега, который сидит рядом со мной в офисе, вырос в Манчестере и тоже с удовольствием пришёл бы.",
+        "audio": "b2-u2-l8-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "grow_up", "en": "grow up", "ru": "расти, вырастать", "audio": "vocab-b2-u2-l8-grow_up" },
     { "id": "colleague", "en": "colleague", "ru": "коллега", "audio": "vocab-b2-u2-l8-colleague" },

@@ -1,5 +1,5 @@
 import courseJson from "./course.json";
-import type { CourseIndex, ExamBank, Lesson } from "~/types";
+import type { CourseIndex, ExamBank, Lesson, StandaloneDialogue } from "~/types";
 
 const lessonModules = import.meta.glob<Lesson>("./lessons/*.json", {
   eager: true,
@@ -11,18 +11,31 @@ const examModules = import.meta.glob<ExamBank>("./exams/*.json", {
   import: "default",
 });
 
+const dialogueModules = import.meta.glob<StandaloneDialogue>("./dialogues/*.json", {
+  eager: true,
+  import: "default",
+});
+
 export const course = courseJson as unknown as CourseIndex;
 
 export const lessons: Lesson[] = Object.values(lessonModules);
 
+const levelOrder = ["A1", "A2", "B1", "B2"];
+
 export const exams: ExamBank[] = Object.values(examModules).sort((a, b) => {
-  const order = ["A1", "A2", "B1", "B2"];
-  return order.indexOf(a.level) - order.indexOf(b.level);
+  return levelOrder.indexOf(a.level) - levelOrder.indexOf(b.level);
+});
+
+export const dialogues: StandaloneDialogue[] = Object.values(dialogueModules).sort((a, b) => {
+  const byLevel = levelOrder.indexOf(a.level) - levelOrder.indexOf(b.level);
+  return byLevel !== 0 ? byLevel : a.order - b.order;
 });
 
 export const lessonMap = new Map(lessons.map((lesson) => [lesson.id, lesson]));
 
 export const examMap = new Map(exams.map((exam) => [exam.id, exam]));
+
+export const dialogueMap = new Map(dialogues.map((dialogue) => [dialogue.id, dialogue]));
 
 export function getLesson(id: string): Lesson | undefined {
   return lessonMap.get(id);
@@ -30,6 +43,10 @@ export function getLesson(id: string): Lesson | undefined {
 
 export function getExam(id: string): ExamBank | undefined {
   return examMap.get(id);
+}
+
+export function getDialogue(id: string): StandaloneDialogue | undefined {
+  return dialogueMap.get(id);
 }
 
 export function getOrderedLessons(): Lesson[] {
@@ -46,7 +63,13 @@ export function getOrderedLessons(): Lesson[] {
 }
 
 export function getLessonStepCount(lesson: Lesson): number {
-  return 4 + lesson.theory.length + lesson.exercises.length + lesson.reading.questions.length;
+  return (
+    4 +
+    lesson.theory.length +
+    (lesson.dialogue ? 1 : 0) +
+    lesson.exercises.length +
+    lesson.reading.questions.length
+  );
 }
 
 export function getUnitForLesson(lesson: Lesson) {

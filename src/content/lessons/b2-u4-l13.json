@@ -61,6 +61,47 @@
     { "en": "Under no circumstances should you share your password.", "ru": "Ни при каких обстоятельствах не сообщай свой пароль.", "audio": "b2-u4-l13-ex7" },
     { "en": "Only when I got home did I realise I had left my keys at the office.", "ru": "Только когда я пришёл домой, я понял, что оставил ключи в офисе.", "audio": "b2-u4-l13-ex8" }
   ],
+  "dialogue": {
+    "title": "After the conference in Lisbon",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "Never have I seen such a breathtaking view from a hotel window. Lisbon is even lovelier than I expected.",
+        "ru": "Никогда я не видела такого потрясающего вида из окна отеля. Лиссабон даже прекраснее, чем я ожидала.",
+        "audio": "b2-u4-l13-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "Rarely does our company send anyone to such a beautiful place, so we were really lucky.",
+        "ru": "Редко наша компания отправляет кого-то в такое прекрасное место, так что нам очень повезло.",
+        "audio": "b2-u4-l13-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "No sooner had we arrived than the conference started, though. Not only did we miss lunch, but we also had to work until midnight.",
+        "ru": "Но не успели мы приехать, как началась конференция. Мы не только пропустили обед, но и работали до полуночи.",
+        "audio": "b2-u4-l13-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "Hardly had the first speaker finished when my phone rang. Little did we know that the client wanted to cancel the whole project.",
+        "ru": "Едва первый докладчик закончил, как зазвонил мой телефон. Мы и не подозревали, что клиент хочет отменить весь проект.",
+        "audio": "b2-u4-l13-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "Really? Under no circumstances should we panic. Only after we've spoken to the client will we know what to do.",
+        "ru": "Серьёзно? Ни при каких обстоятельствах нам нельзя паниковать. Только после того, как мы поговорим с клиентом, мы узнаем, что делать.",
+        "audio": "b2-u4-l13-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "True. Not until we've heard their side of the story should we make any decisions. Let's go and call them now.",
+        "ru": "Верно. Только после того, как мы выслушаем их версию событий, нам стоит принимать какие-либо решения. Пойдём позвоним им сейчас.",
+        "audio": "b2-u4-l13-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "never", "en": "never", "ru": "никогда (Never have I... — Никогда я не...)", "audio": "vocab-b2-u4-l13-never" },
     { "id": "rarely", "en": "rarely", "ru": "редко", "audio": "vocab-b2-u4-l13-rarely" },

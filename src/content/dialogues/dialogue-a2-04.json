@@ -1,0 +1,21 @@
+{
+  "id": "dialogue-a2-04",
+  "level": "A2",
+  "order": 4,
+  "title": "Hotel check-in",
+  "subtitle": "Заселение в отель",
+  "description": "Том приезжает в отель и задаёт вопросы о брони и номере.",
+  "minutes": 5,
+  "lines": [
+    { "speaker": "tom", "en": "Good evening! I have a reservation for two nights.", "ru": "Добрый вечер! У меня забронирован номер на две ночи.", "audio": "dialogue-a2-04-line1" },
+    { "speaker": "anna", "en": "Good evening! What's your name, please?", "ru": "Добрый вечер! Как вас зовут?", "audio": "dialogue-a2-04-line2" },
+    { "speaker": "tom", "en": "Tom Brown. I booked a single room with breakfast.", "ru": "Том Браун. Я бронировал одноместный номер с завтраком.", "audio": "dialogue-a2-04-line3" },
+    { "speaker": "anna", "en": "Let me check. Yes, your room is on the third floor.", "ru": "Сейчас посмотрю. Да, ваш номер на третьем этаже.", "audio": "dialogue-a2-04-line4" },
+    { "speaker": "tom", "en": "Does the room have a bathroom and Wi-Fi?", "ru": "В номере есть ванная и Wi-Fi?", "audio": "dialogue-a2-04-line5" },
+    { "speaker": "anna", "en": "Yes, it does. Wi-Fi is free, and breakfast is from seven to ten.", "ru": "Да. Wi-Fi бесплатный, а завтрак с семи до десяти.", "audio": "dialogue-a2-04-line6" },
+    { "speaker": "tom", "en": "Great. Is there a lift in the hotel?", "ru": "Отлично. В отеле есть лифт?", "audio": "dialogue-a2-04-line7" },
+    { "speaker": "anna", "en": "Yes, there is. It's next to the stairs. Here is your key.", "ru": "Да, есть. Он рядом с лестницей. Вот ваш ключ.", "audio": "dialogue-a2-04-line8" },
+    { "speaker": "tom", "en": "Thank you. What time must I check out?", "ru": "Спасибо. Во сколько я должен выехать из номера?", "audio": "dialogue-a2-04-line9" },
+    { "speaker": "anna", "en": "You must check out before twelve o'clock. Enjoy your stay!", "ru": "Вы должны выехать из номера до двенадцати часов. Приятного вам отдыха!", "audio": "dialogue-a2-04-line10" }
+  ]
+}

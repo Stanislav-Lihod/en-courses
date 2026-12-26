@@ -66,6 +66,47 @@
     { "en": "Last weekend I was at home.", "ru": "На прошлых выходных я был дома.", "audio": "a1-u3-l12-ex7" },
     { "en": "Yesterday I went to the park with my friends.", "ru": "Вчера я ходил в парк с друзьями.", "audio": "a1-u3-l12-ex8" }
   ],
+  "dialogue": {
+    "title": "Talking about myself",
+    "lines": [
+      {
+        "speaker": "tom",
+        "en": "Anna, where do you live?",
+        "ru": "Анна, где ты живёшь?",
+        "audio": "a1-u3-l12-dialogue-1"
+      },
+      {
+        "speaker": "anna",
+        "en": "I live in a small city. There are two parks in it.",
+        "ru": "Я живу в небольшом городе. В нём есть два парка.",
+        "audio": "a1-u3-l12-dialogue-2"
+      },
+      {
+        "speaker": "tom",
+        "en": "What did you do last weekend?",
+        "ru": "Что ты делала на прошлых выходных?",
+        "audio": "a1-u3-l12-dialogue-3"
+      },
+      {
+        "speaker": "anna",
+        "en": "I was at home on Saturday. On Sunday I went to the park with my friends.",
+        "ru": "В субботу я была дома. В воскресенье я ходила в парк с друзьями.",
+        "audio": "a1-u3-l12-dialogue-4"
+      },
+      {
+        "speaker": "tom",
+        "en": "Can you swim?",
+        "ru": "Ты умеешь плавать?",
+        "audio": "a1-u3-l12-dialogue-5"
+      },
+      {
+        "speaker": "anna",
+        "en": "Yes, I can. I can swim and cook, but I can't drive.",
+        "ru": "Да. Я умею плавать и готовить, но не умею водить машину.",
+        "audio": "a1-u3-l12-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "live_in", "en": "live in", "ru": "жить в (городе, стране)", "audio": "vocab-a1-u3-l12-live_in" },
     { "id": "usually", "en": "usually", "ru": "обычно", "audio": "vocab-a1-u3-l12-usually" },

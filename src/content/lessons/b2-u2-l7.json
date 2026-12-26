@@ -56,6 +56,47 @@
     { "en": "You needn't have bought milk — we have plenty.", "ru": "Ты зря купил молоко — у нас его полно.", "audio": "b2-u2-l7-ex7" },
     { "en": "I didn't need to get up early, so I stayed in bed.", "ru": "Мне не нужно было вставать рано, поэтому я остался в постели.", "audio": "b2-u2-l7-ex8" }
   ],
+  "dialogue": {
+    "title": "The missing presentation",
+    "lines": [
+      {
+        "speaker": "tom",
+        "en": "I'm looking for the presentation files, but I can't find them anywhere on my laptop. I must have deleted them by mistake.",
+        "ru": "Я ищу файлы презентации, но на ноутбуке их нигде нет. Должно быть, я случайно их удалил.",
+        "audio": "b2-u2-l7-dialogue-1"
+      },
+      {
+        "speaker": "anna",
+        "en": "You can't have deleted them — you sent me a draft yesterday evening. Check your downloads folder.",
+        "ru": "Ты не мог их удалить — ты прислал мне черновик вчера вечером. Проверь папку загрузок.",
+        "audio": "b2-u2-l7-dialogue-2"
+      },
+      {
+        "speaker": "tom",
+        "en": "You're right! Still, I should have saved a copy in the cloud. I could have lost a whole week's work.",
+        "ru": "Ты права! И всё же мне следовало сохранить копию в облаке. Я мог потерять целую неделю работы.",
+        "audio": "b2-u2-l7-dialogue-3"
+      },
+      {
+        "speaker": "anna",
+        "en": "Don't worry, we've got plenty of time. You needn't have panicked — we can still finish the slides by Friday.",
+        "ru": "Не волнуйся, у нас полно времени. Мог и не паниковать — мы всё ещё успеваем доделать слайды к пятнице.",
+        "audio": "b2-u2-l7-dialogue-4"
+      },
+      {
+        "speaker": "tom",
+        "en": "I know, but I might have made another mistake. Look, this file is from Monday, not from last night.",
+        "ru": "Знаю, но, возможно, я допустил ещё одну ошибку. Смотри, этот файл от понедельника, а не от вчерашнего вечера.",
+        "audio": "b2-u2-l7-dialogue-5"
+      },
+      {
+        "speaker": "anna",
+        "en": "Then you probably overwrote it by accident. You didn't need to stay up so late last night — no wonder you're exhausted.",
+        "ru": "Тогда ты, наверное, случайно его перезаписал. Тебе не нужно было засиживаться вчера так поздно — неудивительно, что ты измотан.",
+        "audio": "b2-u2-l7-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "ground", "en": "ground", "ru": "земля, почва", "audio": "vocab-b2-u2-l7-ground" },
     { "id": "wet", "en": "wet", "ru": "мокрый", "audio": "vocab-b2-u2-l7-wet" },

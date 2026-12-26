@@ -62,6 +62,47 @@
     { "en": "I will have sent all the invitations by the end of the week.", "ru": "Я разошлю все приглашения к концу недели.", "audio": "b2-u1-l4-ex7" },
     { "en": "Don't call me at eight — I will be driving to the airport.", "ru": "Не звони мне в восемь — я буду ехать в аэропорт.", "audio": "b2-u1-l4-ex8" }
   ],
+  "dialogue": {
+    "title": "Before the contract signing",
+    "lines": [
+      {
+        "speaker": "tom",
+        "en": "This time tomorrow I will be flying to Zurich to sign the new contract.",
+        "ru": "Завтра в это время я буду лететь в Цюрих подписывать новый контракт.",
+        "audio": "b2-u1-l4-dialogue-1"
+      },
+      {
+        "speaker": "anna",
+        "en": "Really? By the time you land, I will have sent all the invitations to the launch party.",
+        "ru": "Правда? К тому времени как ты приземлишься, я уже разошлю все приглашения на презентацию.",
+        "audio": "b2-u1-l4-dialogue-2"
+      },
+      {
+        "speaker": "tom",
+        "en": "Perfect. Don't call me at nine, though — I will be boarding the plane at that exact moment.",
+        "ru": "Отлично. Только не звони мне в девять — я как раз в этот момент буду садиться на борт самолёта.",
+        "audio": "b2-u1-l4-dialogue-3"
+      },
+      {
+        "speaker": "anna",
+        "en": "No problem. By the end of the week, we will have finished everything, so we can finally celebrate.",
+        "ru": "Без проблем. К концу недели мы всё закончим, и тогда наконец сможем отпраздновать.",
+        "audio": "b2-u1-l4-dialogue-4"
+      },
+      {
+        "speaker": "tom",
+        "en": "Will you be using the company car tomorrow morning? I need to get to the airport somehow.",
+        "ru": "Ты будешь завтра утром пользоваться служебной машиной? Мне ведь как-то нужно добраться до аэропорта.",
+        "audio": "b2-u1-l4-dialogue-5"
+      },
+      {
+        "speaker": "anna",
+        "en": "Yes, I'll drop you off at seven. By then, I will have been working on this project for six months, so I'll be glad to see it finished.",
+        "ru": "Да, я подброшу тебя в семь. К тому моменту я буду работать над этим проектом уже полгода, так что буду рада увидеть его завершённым.",
+        "audio": "b2-u1-l4-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "this_time_tomorrow", "en": "this time tomorrow", "ru": "завтра в это время", "audio": "vocab-b2-u1-l4-this_time_tomorrow" },
     { "id": "by_the_time", "en": "by the time", "ru": "к тому времени как", "audio": "vocab-b2-u1-l4-by_the_time" },

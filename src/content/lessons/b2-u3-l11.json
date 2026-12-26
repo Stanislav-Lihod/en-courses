@@ -57,6 +57,47 @@
     { "en": "She works as a nurse, but she sings like a professional.", "ru": "Она работает медсестрой, но поёт как профессионалка.", "audio": "b2-u3-l11-ex7" },
     { "en": "I'd rather you didn't mention this to anyone.", "ru": "Я бы предпочёл, чтобы ты никому об этом не говорил.", "audio": "b2-u3-l11-ex8" }
   ],
+  "dialogue": {
+    "title": "Choosing a new supplier",
+    "lines": [
+      {
+        "speaker": "tom",
+        "en": "The sooner we choose a new supplier, the earlier we can start production.",
+        "ru": "Чем скорее мы выберем нового поставщика, тем раньше сможем запустить производство.",
+        "audio": "b2-u3-l11-dialogue-1"
+      },
+      {
+        "speaker": "anna",
+        "en": "True, but the new provider is nowhere near as reliable as our current one, and they're slightly more expensive.",
+        "ru": "Верно, но новый поставщик далеко не так надёжен, как наш нынешний, и к тому же он немного дороже.",
+        "audio": "b2-u3-l11-dialogue-2"
+      },
+      {
+        "speaker": "tom",
+        "en": "Are they? I heard their service is getting better and better, and their team is far more experienced than our current provider's.",
+        "ru": "Правда? Я слышал, их сервис становится всё лучше и лучше, а их команда гораздо опытнее, чем у нынешнего поставщика.",
+        "audio": "b2-u3-l11-dialogue-3"
+      },
+      {
+        "speaker": "anna",
+        "en": "Maybe, but I'd rather we didn't sign anything until we've checked their references.",
+        "ru": "Может быть, но я предпочла бы ничего не подписывать, пока мы не проверим их рекомендации.",
+        "audio": "b2-u3-l11-dialogue-4"
+      },
+      {
+        "speaker": "tom",
+        "en": "Fair enough. The more carefully we compare the offers, the more confident we'll feel about the decision.",
+        "ru": "Разумно. Чем внимательнее мы сравним предложения, тем увереннее будем в своём решении.",
+        "audio": "b2-u3-l11-dialogue-5"
+      },
+      {
+        "speaker": "anna",
+        "en": "Exactly. I'd rather wait a week than make a costly mistake, even if it means working slightly harder this month.",
+        "ru": "Именно. Я лучше подожду неделю, чем допущу ошибку, которая дорого нам обойдётся, даже если в этом месяце придётся поработать чуть больше.",
+        "audio": "b2-u3-l11-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "reliable", "en": "reliable", "ru": "надёжный, безотказный", "audio": "vocab-b2-u3-l11-reliable" },
     { "id": "confident", "en": "confident", "ru": "уверенный в себе", "audio": "vocab-b2-u3-l11-confident" },

@@ -63,6 +63,47 @@
     { "en": "I'm still not used to working night shifts.", "ru": "Я всё ещё не привык работать в ночную смену.", "audio": "b2-u3-l9-ex7" },
     { "en": "She made me promise not to tell anyone.", "ru": "Она заставила меня пообещать никому не рассказывать.", "audio": "b2-u3-l9-ex8" }
   ],
+  "dialogue": {
+    "title": "The coffee stain",
+    "lines": [
+      {
+        "speaker": "tom",
+        "en": "I clearly remember locking up the kitchen last night, so I can't understand how these coffee stains got here.",
+        "ru": "Я точно помню, что вчера вечером запер кухню, так что не понимаю, откуда здесь эти кофейные пятна.",
+        "audio": "b2-u3-l9-dialogue-1"
+      },
+      {
+        "speaker": "anna",
+        "en": "Maybe the cleaner forgot to lock the window. Anyway, the stain needs cleaning before the client meeting at ten.",
+        "ru": "Может, уборщик забыл запереть окно. В любом случае пятно нужно вывести до встречи с клиентом в десять.",
+        "audio": "b2-u3-l9-dialogue-2"
+      },
+      {
+        "speaker": "tom",
+        "en": "I tried using a little vinegar on it, and it worked a bit, but then I had to stop to answer the phone.",
+        "ru": "Я попробовал нанести немного уксуса, и это немного помогло, но потом мне пришлось прерваться, чтобы ответить на звонок.",
+        "audio": "b2-u3-l9-dialogue-3"
+      },
+      {
+        "speaker": "anna",
+        "en": "Look, it's getting worse. I regret not calling the cleaners yesterday. Do you think we should give up and just move the sofa?",
+        "ru": "Смотри, становится только хуже. Я жалею, что не вызвала уборщиков вчера. Как думаешь, может, бросить это и просто передвинуть диван?",
+        "audio": "b2-u3-l9-dialogue-4"
+      },
+      {
+        "speaker": "tom",
+        "en": "No, let me make more of an effort. I'm still not used to cleaning carpets myself, but I'm getting used to it.",
+        "ru": "Нет, дай мне приложить ещё немного усилий. Я всё ещё не привык сам чистить ковры, но постепенно привыкаю.",
+        "audio": "b2-u3-l9-dialogue-5"
+      },
+      {
+        "speaker": "anna",
+        "en": "Fine. I'll lock the door after the meeting. And please remember to tell the cleaner not to use that cupboard again.",
+        "ru": "Ладно. Я запру дверь после встречи. И пожалуйста, не забудь сказать уборщику, чтобы он больше не пользовался тем шкафчиком.",
+        "audio": "b2-u3-l9-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "regret", "en": "regret", "ru": "сожалеть (о чём-либо)", "audio": "vocab-b2-u3-l9-regret" },
     { "id": "inform", "en": "inform", "ru": "сообщать, информировать", "audio": "vocab-b2-u3-l9-inform" },

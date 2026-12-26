@@ -68,6 +68,17 @@
     { "en": "I'm looking forward to seeing you again.", "ru": "Я с нетерпением жду новой встречи с тобой.", "audio": "b1-u4-l15-ex7" },
     { "en": "Could you pick me up at the station at six?", "ru": "Ты можешь забрать меня с вокзала в шесть?", "audio": "b1-u4-l15-ex8" }
   ],
+  "dialogue": {
+    "title": "Moving into a new flat",
+    "lines": [
+      { "speaker": "anna", "en": "How is your new flat, Tom? Did you get on well with your neighbours?", "ru": "Как тебе новая квартира, Том? Ты поладил с соседями?", "audio": "b1-u4-l15-dialogue-1" },
+      { "speaker": "tom", "en": "Yes, they're friendly. They even offered to look after my cat when I travel.", "ru": "Да, они дружелюбные. Они даже предложили присматривать за моим котом, когда я уезжаю.", "audio": "b1-u4-l15-dialogue-2" },
+      { "speaker": "anna", "en": "That's nice! Do you need anything for the flat?", "ru": "Здорово! Тебе нужно что-нибудь для квартиры?", "audio": "b1-u4-l15-dialogue-3" },
+      { "speaker": "tom", "en": "Actually, I have run out of coffee, and I need to find out where the nearest supermarket is.", "ru": "Вообще-то у меня закончился кофе, и мне нужно узнать, где ближайший супермаркет.", "audio": "b1-u4-l15-dialogue-4" },
+      { "speaker": "anna", "en": "I can pick you up at six, and we'll go shopping together.", "ru": "Я могу заехать за тобой в шесть, и мы вместе поедем за покупками.", "audio": "b1-u4-l15-dialogue-5" },
+      { "speaker": "tom", "en": "Perfect. I'm looking forward to walking around the city with you, and I won't put off unpacking any longer!", "ru": "Отлично. Жду не дождусь, когда мы с тобой погуляем по городу, и больше не буду откладывать распаковку!", "audio": "b1-u4-l15-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "turn_on", "en": "turn on", "ru": "включать", "audio": "vocab-b1-u4-l15-turn_on" },
     { "id": "turn_off", "en": "turn off", "ru": "выключать", "audio": "vocab-b1-u4-l15-turn_off" },

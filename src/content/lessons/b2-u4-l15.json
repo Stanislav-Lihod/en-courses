@@ -72,6 +72,47 @@
     { "en": "Regular exercise can strengthen your immune system.", "ru": "Регулярные физические упражнения могут укрепить иммунную систему.", "audio": "b2-u4-l15-ex7" },
     { "en": "Who is responsible for organising the conference?", "ru": "Кто отвечает за организацию конференции?", "audio": "b2-u4-l15-ex8" }
   ],
+  "dialogue": {
+    "title": "A confusing email",
+    "lines": [
+      {
+        "speaker": "tom",
+        "en": "I think I misunderstood your instructions — I made a decision that turned out to be completely wrong.",
+        "ru": "Кажется, я неправильно понял твои указания — я принял решение, которое оказалось совершенно неправильным.",
+        "audio": "b2-u4-l15-dialogue-1"
+      },
+      {
+        "speaker": "anna",
+        "en": "Oh no, what happened? Was my explanation really that confusing?",
+        "ru": "О нет, что случилось? Неужели моё объяснение было таким непонятным?",
+        "audio": "b2-u4-l15-dialogue-2"
+      },
+      {
+        "speaker": "tom",
+        "en": "Not exactly. I was irresponsible and didn't check the details, so it's impossible to blame anyone else.",
+        "ru": "Не совсем. Я повёл себя безответственно и не проверил детали, так что винить, кроме себя, некого.",
+        "audio": "b2-u4-l15-dialogue-3"
+      },
+      {
+        "speaker": "anna",
+        "en": "Well, it's not a disaster. The mistake is easy to correct, and the client doesn't even know about it yet.",
+        "ru": "Ну, это не катастрофа. Ошибку легко исправить, а клиент о ней даже ещё не знает.",
+        "audio": "b2-u4-l15-dialogue-4"
+      },
+      {
+        "speaker": "tom",
+        "en": "That's a relief. Still, I really need to pay more attention to detail. To be honest, I underestimated how many rules there were.",
+        "ru": "Прямо камень с души. И всё же мне нужно быть гораздо внимательнее к деталям. Честно говоря, я недооценил, сколько там было правил.",
+        "audio": "b2-u4-l15-dialogue-5"
+      },
+      {
+        "speaker": "anna",
+        "en": "Let's both be more careful. I'll rewrite the instructions to make them clearer, and then we'll check the plan together.",
+        "ru": "Давай оба будем внимательнее. Я перепишу инструкции, чтобы они были понятнее, а потом мы вместе проверим план.",
+        "audio": "b2-u4-l15-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "impossible", "en": "impossible", "ru": "невозможный", "audio": "vocab-b2-u4-l15-impossible" },
     { "id": "impolite", "en": "impolite", "ru": "невежливый", "audio": "vocab-b2-u4-l15-impolite" },

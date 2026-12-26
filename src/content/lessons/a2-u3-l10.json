@@ -70,6 +70,17 @@
     { "id": "village", "en": "village", "ru": "деревня", "audio": "vocab-a2-u3-l10-village" },
     { "id": "market", "en": "market", "ru": "рынок", "audio": "vocab-a2-u3-l10-market" }
   ],
+  "dialogue": {
+    "title": "Our new neighbours",
+    "lines": [
+      { "speaker": "anna", "en": "Tom, who is the woman who lives next door?", "ru": "Том, кто та женщина, которая живёт по соседству?", "audio": "a2-u3-l10-dialogue-1" },
+      { "speaker": "tom", "en": "She is a doctor who works at the local hospital.", "ru": "Она врач, которая работает в местной больнице.", "audio": "a2-u3-l10-dialogue-2" },
+      { "speaker": "anna", "en": "And what about the man whose car is always in front of our house?", "ru": "А что насчёт мужчины, чья машина всегда стоит перед нашим домом?", "audio": "a2-u3-l10-dialogue-3" },
+      { "speaker": "tom", "en": "Oh, he is a kind man that helps everybody in our street.", "ru": "А, это добрый мужчина, который помогает всем на нашей улице.", "audio": "a2-u3-l10-dialogue-4" },
+      { "speaker": "anna", "en": "I see. Is there a café where we can have lunch?", "ru": "Понятно. Здесь есть кафе, где мы можем пообедать?", "audio": "a2-u3-l10-dialogue-5" },
+      { "speaker": "tom", "en": "Yes, there is a nice café which is just round the corner.", "ru": "Да, есть хорошее кафе, которое находится прямо за углом.", "audio": "a2-u3-l10-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",

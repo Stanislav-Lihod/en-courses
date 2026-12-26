@@ -77,6 +77,17 @@
     { "id": "busy", "en": "busy", "ru": "занятый", "audio": "vocab-a2-u2-l7-busy" },
     { "id": "get_up", "en": "get up", "ru": "вставать (с постели)", "audio": "vocab-a2-u2-l7-get_up" }
   ],
+  "dialogue": {
+    "title": "Tom's new job",
+    "lines": [
+      { "speaker": "anna", "en": "Tom, do you have to wear a uniform at your new job?", "ru": "Том, тебе приходится носить форму на новой работе?", "audio": "a2-u2-l7-dialogue-1" },
+      { "speaker": "tom", "en": "Yes, I do. I also have to get up at six every morning.", "ru": "Да, приходится. Мне ещё приходится вставать в шесть каждое утро.", "audio": "a2-u2-l7-dialogue-2" },
+      { "speaker": "anna", "en": "That's hard! You should go to bed earlier.", "ru": "Это тяжело! Тебе следует ложиться спать пораньше.", "audio": "a2-u2-l7-dialogue-3" },
+      { "speaker": "tom", "en": "I know. At the museum we mustn't take photos or touch the paintings.", "ru": "Я знаю. В музее нам нельзя фотографировать и трогать картины.", "audio": "a2-u2-l7-dialogue-4" },
+      { "speaker": "anna", "en": "Do you have to work at the weekend?", "ru": "Тебе приходится работать по выходным?", "audio": "a2-u2-l7-dialogue-5" },
+      { "speaker": "tom", "en": "No, I don't. I don't have to work on Sundays, so I can rest.", "ru": "Нет, не приходится. Мне не обязательно работать по воскресеньям, поэтому я могу отдыхать.", "audio": "a2-u2-l7-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",

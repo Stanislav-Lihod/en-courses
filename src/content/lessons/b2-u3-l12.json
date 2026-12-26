@@ -62,6 +62,47 @@
     { "en": "He didn't study for the exam; consequently, he failed it.", "ru": "Он не готовился к экзамену; в результате он его провалил.", "audio": "b2-u3-l12-ex7" },
     { "en": "I booked the tickets in advance so that we could sit together.", "ru": "Я забронировал билеты заранее, чтобы мы могли сидеть вместе.", "audio": "b2-u3-l12-ex8" }
   ],
+  "dialogue": {
+    "title": "The delayed product launch",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "Although the team worked overtime, the launch was delayed due to a technical problem with the website.",
+        "ru": "Хотя команда работала сверхурочно, запуск отложили из-за технической проблемы с сайтом.",
+        "audio": "b2-u3-l12-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "I know. Despite all the testing, the payment system kept crashing, and consequently we lost two important clients.",
+        "ru": "Знаю. Несмотря на все тесты, платёжная система продолжала давать сбои, и в результате мы потеряли двух важных клиентов.",
+        "audio": "b2-u3-l12-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "Nevertheless, the developers found a temporary solution. They've promised to fix everything by Monday so that we can relaunch on Tuesday.",
+        "ru": "Тем не менее разработчики нашли временное решение. Они пообещали всё исправить к понедельнику, чтобы мы могли перезапуститься во вторник.",
+        "audio": "b2-u3-l12-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "However, we still need to inform customers. We should send an email now so as not to lose their trust.",
+        "ru": "Однако нам всё ещё нужно сообщить клиентам. Стоит отправить письмо сейчас, чтобы не потерять их доверие.",
+        "audio": "b2-u3-l12-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "Good point. Our regular customers are very loyal, whereas the bigger companies are already looking at other suppliers.",
+        "ru": "Верное замечание. Наши постоянные клиенты очень лояльны, тогда как крупные компании уже присматриваются к другим поставщикам.",
+        "audio": "b2-u3-l12-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "Then I'll draft the email today, and you check the figures in the report. We've already lost two days; therefore, we can't afford any more delays.",
+        "ru": "Тогда я сегодня подготовлю письмо, а ты проверь цифры в отчёте. Мы уже потеряли два дня, поэтому больше не можем себе позволить никаких задержек.",
+        "audio": "b2-u3-l12-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "despite", "en": "despite", "ru": "несмотря на", "audio": "vocab-b2-u3-l12-despite" },
     { "id": "in_spite_of", "en": "in spite of", "ru": "несмотря на (то же, что despite)", "audio": "vocab-b2-u3-l12-in_spite_of" },

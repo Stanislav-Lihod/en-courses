@@ -59,6 +59,47 @@
     { "en": "Water boils at 100 degrees.", "ru": "Вода кипит при 100 градусах.", "audio": "a1-u2-l5-ex7" },
     { "en": "My sister has a cat.", "ru": "У моей сестры есть кошка.", "audio": "a1-u2-l5-ex8" }
   ],
+  "dialogue": {
+    "title": "Our usual day",
+    "lines": [
+      {
+        "speaker": "tom",
+        "en": "I get up at seven o'clock every day. My mother always gets up at six.",
+        "ru": "Я встаю в семь часов каждый день. Моя мама всегда встаёт в шесть.",
+        "audio": "a1-u2-l5-dialogue-1"
+      },
+      {
+        "speaker": "anna",
+        "en": "Really? I always get up at eight. I have breakfast at home.",
+        "ru": "Правда? А я всегда встаю в восемь. Я завтракаю дома.",
+        "audio": "a1-u2-l5-dialogue-2"
+      },
+      {
+        "speaker": "tom",
+        "en": "I usually go to work by bus. What about you?",
+        "ru": "Я обычно езжу на работу на автобусе. А ты?",
+        "audio": "a1-u2-l5-dialogue-3"
+      },
+      {
+        "speaker": "anna",
+        "en": "I go to work by bus too. I usually have lunch at one.",
+        "ru": "Я тоже езжу на работу на автобусе. Я обычно обедаю в час.",
+        "audio": "a1-u2-l5-dialogue-4"
+      },
+      {
+        "speaker": "tom",
+        "en": "I have lunch at twelve. In the evening I read or watch TV.",
+        "ru": "Я обедаю в двенадцать. Вечером я читаю или смотрю телевизор.",
+        "audio": "a1-u2-l5-dialogue-5"
+      },
+      {
+        "speaker": "anna",
+        "en": "I never watch TV. I read a book and go to bed at ten.",
+        "ru": "Я никогда не смотрю телевизор. Я читаю книгу и ложусь спать в десять.",
+        "audio": "a1-u2-l5-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "get_up", "en": "get up", "ru": "вставать (с постели)", "audio": "vocab-a1-u2-l5-get_up" },
     { "id": "have_breakfast", "en": "have breakfast", "ru": "завтракать", "audio": "vocab-a1-u2-l5-have_breakfast" },

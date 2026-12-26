@@ -70,6 +70,17 @@
     { "en": "I like coffee, whereas my sister prefers tea.", "ru": "Я люблю кофе, тогда как моя сестра предпочитает чай.", "audio": "b1-u4-l14-ex7" },
     { "en": "I called him in order to apologise.", "ru": "Я позвонил ему, чтобы извиниться.", "audio": "b1-u4-l14-ex8" }
   ],
+  "dialogue": {
+    "title": "A rainy match",
+    "lines": [
+      { "speaker": "anna", "en": "Did you enjoy the match on Saturday?", "ru": "Тебе понравился матч в субботу?", "audio": "b1-u4-l14-dialogue-1" },
+      { "speaker": "tom", "en": "Yes, although it was raining heavily, the match continued and our team won.", "ru": "Да, хотя шёл сильный дождь, матч продолжался, и наша команда победила.", "audio": "b1-u4-l14-dialogue-2" },
+      { "speaker": "anna", "en": "That's great news. However, I stayed at home because of the rain.", "ru": "Отличные новости. Однако я осталась дома из-за дождя.", "audio": "b1-u4-l14-dialogue-3" },
+      { "speaker": "tom", "en": "You missed a lot. Despite the bad weather, the stadium was full.", "ru": "Ты многое пропустила. Несмотря на плохую погоду, стадион был полон.", "audio": "b1-u4-l14-dialogue-4" },
+      { "speaker": "anna", "en": "I know, but I was tired, so I watched the match on TV.", "ru": "Знаю, но я устала, поэтому смотрела матч по телевизору.", "audio": "b1-u4-l14-dialogue-5" },
+      { "speaker": "tom", "en": "Well, I'll come over to your place in order to give you a ticket for the next game.", "ru": "Ну, я зайду к тебе, чтобы отдать билет на следующую игру.", "audio": "b1-u4-l14-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "although", "en": "although", "ru": "хотя", "audio": "vocab-b1-u4-l14-although" },
     { "id": "even_though", "en": "even though", "ru": "даже хотя; несмотря на то что", "audio": "vocab-b1-u4-l14-even_though" },

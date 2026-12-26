@@ -61,6 +61,17 @@
     { "en": "We spent such a lot of money on the trip.", "ru": "Мы потратили так много денег на поездку.", "audio": "b1-u4-l13-ex7" },
     { "en": "It was so beautiful a day that we stayed outside until evening.", "ru": "Был такой прекрасный день, что мы оставались на улице до вечера.", "audio": "b1-u4-l13-ex8" }
   ],
+  "dialogue": {
+    "title": "Such terrible weather",
+    "lines": [
+      { "speaker": "tom", "en": "How was your weekend at the lake?", "ru": "Как прошли выходные на озере?", "audio": "b1-u4-l13-dialogue-1" },
+      { "speaker": "anna", "en": "Terrible! There was such terrible weather that we spent two days in the hotel.", "ru": "Ужасно! Погода была настолько ужасной, что мы провели два дня в отеле.", "audio": "b1-u4-l13-dialogue-2" },
+      { "speaker": "tom", "en": "Oh no! Was it so cold that you couldn't go outside?", "ru": "О нет! Было так холодно, что нельзя было выйти на улицу?", "audio": "b1-u4-l13-dialogue-3" },
+      { "speaker": "anna", "en": "Yes, and the hotel was so expensive that we ran out of money.", "ru": "Да, к тому же отель был таким дорогим, что у нас закончились деньги.", "audio": "b1-u4-l13-dialogue-4" },
+      { "speaker": "tom", "en": "Poor you! Next time, come to my village — there are so many beautiful places nearby.", "ru": "Бедная! В следующий раз приезжай в мою деревню — там так много красивых мест рядом.", "audio": "b1-u4-l13-dialogue-5" },
+      { "speaker": "anna", "en": "Maybe! It was such a boring trip that I want to try something new.", "ru": "Может быть! Это была такая скучная поездка, что хочется попробовать что-то новое.", "audio": "b1-u4-l13-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "tired", "en": "tired", "ru": "усталый", "audio": "vocab-b1-u4-l13-tired" },
     { "id": "quickly", "en": "quickly", "ru": "быстро", "audio": "vocab-b1-u4-l13-quickly" },

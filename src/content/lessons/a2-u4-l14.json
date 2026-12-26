@@ -228,6 +228,17 @@
       "audio": "vocab-a2-u4-l14-arrive_at"
     }
   ],
+  "dialogue": {
+    "title": "A weekend in London",
+    "lines": [
+      { "speaker": "tom", "en": "When did you arrive in London?", "ru": "Когда ты приехала в Лондон?", "audio": "a2-u4-l14-dialogue-1" },
+      { "speaker": "anna", "en": "On Friday evening. I came by train with my sister.", "ru": "В пятницу вечером. Мы с сестрой приехали на поезде.", "audio": "a2-u4-l14-dialogue-2" },
+      { "speaker": "tom", "en": "What did you do at the weekend?", "ru": "Что ты делала на выходных?", "audio": "a2-u4-l14-dialogue-3" },
+      { "speaker": "anna", "en": "On Saturday we visited a museum and waited for a bus in the rain.", "ru": "В субботу мы сходили в музей и ждали автобус под дождём.", "audio": "a2-u4-l14-dialogue-4" },
+      { "speaker": "tom", "en": "Oh dear! Are you interested in modern art?", "ru": "Ох! А ты интересуешься современным искусством?", "audio": "a2-u4-l14-dialogue-5" },
+      { "speaker": "anna", "en": "Yes, I am. I'm also good at taking photos with my old camera.", "ru": "Да, интересуюсь. Я ещё хорошо умею фотографировать на свой старый фотоаппарат.", "audio": "a2-u4-l14-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",

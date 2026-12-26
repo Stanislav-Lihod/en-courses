@@ -1,0 +1,21 @@
+{
+  "id": "dialogue-a2-02",
+  "level": "A2",
+  "order": 2,
+  "title": "Finding the museum",
+  "subtitle": "Как добраться до музея",
+  "description": "Анна спрашивает у Тома, как добраться до городского музея.",
+  "minutes": 5,
+  "lines": [
+    { "speaker": "anna", "en": "Excuse me, Tom, how do I get to the city museum?", "ru": "Извини, Том, как мне добраться до городского музея?", "audio": "dialogue-a2-02-line1" },
+    { "speaker": "tom", "en": "It's easy. Go straight and turn left at the bank.", "ru": "Это просто. Иди прямо и поверни налево у банка.", "audio": "dialogue-a2-02-line2" },
+    { "speaker": "anna", "en": "Is it far from here?", "ru": "Это далеко отсюда?", "audio": "dialogue-a2-02-line3" },
+    { "speaker": "tom", "en": "No, it's about ten minutes on foot. You can also take bus number five.", "ru": "Нет, это примерно десять минут пешком. Ты также можешь сесть на пятый автобус.", "audio": "dialogue-a2-02-line4" },
+    { "speaker": "anna", "en": "Where is the bus stop?", "ru": "Где автобусная остановка?", "audio": "dialogue-a2-02-line5" },
+    { "speaker": "tom", "en": "It's in front of the bank, next to the supermarket. Get off at the park.", "ru": "Она перед банком, рядом с супермаркетом. Выходи у парка.", "audio": "dialogue-a2-02-line6" },
+    { "speaker": "anna", "en": "Great! Is there a café near the museum?", "ru": "Отлично! Рядом с музеем есть кафе?", "audio": "dialogue-a2-02-line7" },
+    { "speaker": "tom", "en": "Yes, there is a nice café behind the museum. You can have lunch there.", "ru": "Да, за музеем есть хорошее кафе. Ты можешь там пообедать.", "audio": "dialogue-a2-02-line8" },
+    { "speaker": "anna", "en": "Perfect. Can I buy tickets online?", "ru": "Замечательно. Я могу купить билеты онлайн?", "audio": "dialogue-a2-02-line9" },
+    { "speaker": "tom", "en": "Yes, you can. The tickets are cheap, and you can also buy them at the museum.", "ru": "Да, можно. Билеты недорогие, и их также можно купить в музее.", "audio": "dialogue-a2-02-line10" }
+  ]
+}

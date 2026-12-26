@@ -61,6 +61,47 @@
     { "en": "If only we had booked the tickets earlier!", "ru": "Если бы только мы забронировали билеты раньше!", "audio": "b2-u1-l3-ex7" },
     { "en": "I wish I could speak Spanish fluently.", "ru": "Жаль, что я не говорю свободно по-испански.", "audio": "b2-u1-l3-ex8" }
   ],
+  "dialogue": {
+    "title": "Looking back at art school",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "I wish I had accepted that offer from the gallery in Berlin — if I had, I would be working there now.",
+        "ru": "Жаль, что я не приняла то предложение от берлинской галереи — если бы приняла, я бы сейчас там работала.",
+        "audio": "b2-u1-l3-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "I wish you would stop looking back and regretting things you can't change.",
+        "ru": "Как бы я хотел, чтобы ты перестала оглядываться назад и жалеть о том, что не можешь изменить.",
+        "audio": "b2-u1-l3-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "You're right, but if I weren't so afraid of failing, I would have taken that chance years ago.",
+        "ru": "Ты прав, но если бы я так не боялась провала, я бы рискнула ещё много лет назад.",
+        "audio": "b2-u1-l3-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "If you had taken it, you wouldn't be stuck in this boring job now. Still, it's never too late to apply for something new.",
+        "ru": "Если бы ты рискнула, ты бы сейчас не застряла на этой скучной работе. И всё же никогда не поздно подать заявку на что-то новое.",
+        "audio": "b2-u1-l3-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "I know. If only I had kept updating my portfolio, I would feel much more confident today.",
+        "ru": "Знаю. Если бы я продолжала обновлять портфолио, я бы сегодня чувствовала себя гораздо увереннее.",
+        "audio": "b2-u1-l3-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "Then start today. I wish I had the same courage, so maybe we should both take a chance this year.",
+        "ru": "Тогда начни сегодня. Вот бы у меня была такая же смелость — может, нам обоим стоит рискнуть в этом году.",
+        "audio": "b2-u1-l3-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "chance", "en": "chance", "ru": "шанс, возможность", "audio": "vocab-b2-u1-l3-chance" },
     { "id": "take_a_chance", "en": "take a chance", "ru": "рискнуть, попробовать", "audio": "vocab-b2-u1-l3-take_a_chance" },

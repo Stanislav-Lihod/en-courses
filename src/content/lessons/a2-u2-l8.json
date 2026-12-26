@@ -75,6 +75,17 @@
     { "id": "invite", "en": "invite", "ru": "приглашать", "audio": "vocab-a2-u2-l8-invite" },
     { "id": "tired", "en": "tired", "ru": "усталый", "audio": "vocab-a2-u2-l8-tired" }
   ],
+  "dialogue": {
+    "title": "If the weather is good",
+    "lines": [
+      { "speaker": "anna", "en": "If the weather is good tomorrow, we will go to the park.", "ru": "Если завтра будет хорошая погода, мы пойдём в парк.", "audio": "a2-u2-l8-dialogue-1" },
+      { "speaker": "tom", "en": "Great! If you bring your football, we will play a game.", "ru": "Отлично! Если ты возьмёшь футбольный мяч, мы сыграем.", "audio": "a2-u2-l8-dialogue-2" },
+      { "speaker": "anna", "en": "OK. I will take some fruit and sandwiches too.", "ru": "Хорошо. Я ещё возьму фруктов и бутербродов.", "audio": "a2-u2-l8-dialogue-3" },
+      { "speaker": "tom", "en": "When I cook, I always make too much food. I'll bring some juice too.", "ru": "Когда я готовлю, я всегда делаю слишком много еды. Я ещё принесу сок.", "audio": "a2-u2-l8-dialogue-4" },
+      { "speaker": "anna", "en": "Perfect. We won't cancel our picnic unless it rains.", "ru": "Отлично. Мы не отменим пикник, если не пойдёт дождь.", "audio": "a2-u2-l8-dialogue-5" },
+      { "speaker": "tom", "en": "Good. If it rains, we will stay at home and watch a film.", "ru": "Хорошо. Если пойдёт дождь, мы останемся дома и посмотрим фильм.", "audio": "a2-u2-l8-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",

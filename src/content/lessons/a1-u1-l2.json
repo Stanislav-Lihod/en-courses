@@ -95,6 +95,47 @@
       "audio": "a1-u1-l2-ex8"
     }
   ],
+  "dialogue": {
+    "title": "A new student in class",
+    "lines": [
+      {
+        "speaker": "tom",
+        "en": "Hello! Are you a new student?",
+        "ru": "Привет! Ты новая студентка?",
+        "audio": "a1-u1-l2-dialogue-1"
+      },
+      {
+        "speaker": "anna",
+        "en": "Yes, I am. My name is Anna. And you?",
+        "ru": "Да. Меня зовут Анна. А ты?",
+        "audio": "a1-u1-l2-dialogue-2"
+      },
+      {
+        "speaker": "tom",
+        "en": "I'm Tom. I'm from London. Are you from Russia?",
+        "ru": "Я Том. Я из Лондона. Ты из России?",
+        "audio": "a1-u1-l2-dialogue-3"
+      },
+      {
+        "speaker": "anna",
+        "en": "Yes, I am. Are you a teacher?",
+        "ru": "Да. А ты преподаватель?",
+        "audio": "a1-u1-l2-dialogue-4"
+      },
+      {
+        "speaker": "tom",
+        "en": "No, I'm not. I'm a student too.",
+        "ru": "Нет. Я тоже студент.",
+        "audio": "a1-u1-l2-dialogue-5"
+      },
+      {
+        "speaker": "anna",
+        "en": "Great! You are my first friend here.",
+        "ru": "Здорово! Ты мой первый друг здесь.",
+        "audio": "a1-u1-l2-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     {
       "id": "not",

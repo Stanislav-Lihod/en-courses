@@ -35,6 +35,7 @@ export function ExamScreen() {
   const [remaining, setRemaining] = useState(0);
   const [confirmFinish, setConfirmFinish] = useState(false);
   const finishedRef = useRef(false);
+  const sectionRef = useRef<string | null>(null);
 
   const isCurrentExam = Boolean(exam && activeExam && activeExam.examId === exam.id);
   const seed = activeExam?.seed;
@@ -84,9 +85,15 @@ export function ExamScreen() {
     return () => window.clearInterval(timer);
   }, [activeExam?.deadlineAt, activeExam?.examId, exam, submit]);
 
+  const currentSection = currentItem?.section ?? null;
+
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }, [index]);
+    if (!currentSection) return;
+    if (sectionRef.current !== null && sectionRef.current !== currentSection) {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    sectionRef.current = currentSection;
+  }, [currentSection]);
 
   if (!exam) {
     return (

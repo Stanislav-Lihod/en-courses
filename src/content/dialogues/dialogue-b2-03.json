@@ -1,0 +1,59 @@
+{
+  "id": "dialogue-b2-03",
+  "level": "B2",
+  "order": 3,
+  "title": "Project kick-off meeting",
+  "subtitle": "Рабочая встреча по проекту",
+  "description": "Анна и Том обсуждают сроки, бюджет и распределение задач по новому проекту.",
+  "minutes": 7,
+  "lines": [
+    {
+      "speaker": "anna",
+      "en": "Thanks for joining, Tom. Let's discuss the schedule and budget for the new project before we go any further.",
+      "ru": "Спасибо, что присоединился, Том. Давай обсудим сроки и бюджет нового проекта, прежде чем двигаться дальше.",
+      "audio": "dialogue-b2-03-line1"
+    },
+    {
+      "speaker": "tom",
+      "en": "Sure. The client has asked for the first version by the end of May, and to be honest, that deadline may be hard to meet.",
+      "ru": "Конечно. Клиент просит первую версию к концу мая, и, честно говоря, в этот срок может оказаться трудно уложиться.",
+      "audio": "dialogue-b2-03-line2"
+    },
+    {
+      "speaker": "anna",
+      "en": "I agree. If we hired two more developers, we could finish on time, but the budget has already been cut due to rising costs.",
+      "ru": "Согласна. Если бы мы наняли ещё двух разработчиков, мы могли бы уложиться в срок, но бюджет уже урезали из-за растущих расходов.",
+      "audio": "dialogue-b2-03-line3"
+    },
+    {
+      "speaker": "tom",
+      "en": "Then why don't we focus on the most important features first? That way, we'll still be able to launch the product on schedule.",
+      "ru": "Тогда почему бы нам сначала не сосредоточиться на самых важных функциях? Так мы всё равно сможем выпустить продукт по плану.",
+      "audio": "dialogue-b2-03-line4"
+    },
+    {
+      "speaker": "anna",
+      "en": "Good point. I'll take responsibility for the design, and you could look into the technical side. Who will carry out the testing, though?",
+      "ru": "Хорошая мысль. Я возьму на себя дизайн, а ты мог бы разобраться с технической частью. Но кто будет проводить тестирование?",
+      "audio": "dialogue-b2-03-line5"
+    },
+    {
+      "speaker": "tom",
+      "en": "I suggest that Sarah should lead the testing. She has been working here for eight years, so she's far more experienced than anyone else.",
+      "ru": "Предлагаю, чтобы тестирование возглавила Сара. Она работает здесь уже восемь лет, так что она гораздо опытнее всех остальных.",
+      "audio": "dialogue-b2-03-line6"
+    },
+    {
+      "speaker": "anna",
+      "en": "Fine. By Friday, I will have prepared the new plan, and I'll send it to everyone so as not to waste any more time.",
+      "ru": "Хорошо. К пятнице я подготовлю новый план и разошлю его всем, чтобы не терять больше времени.",
+      "audio": "dialogue-b2-03-line7"
+    },
+    {
+      "speaker": "tom",
+      "en": "Perfect. If we hadn't had this meeting today, we might have spent another week going round in circles.",
+      "ru": "Отлично. Если бы мы не провели эту встречу сегодня, мы могли бы потратить ещё неделю, ходя по кругу.",
+      "audio": "dialogue-b2-03-line8"
+    }
+  ]
+}

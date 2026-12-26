@@ -75,6 +75,17 @@
     { "id": "afraid_of", "en": "afraid of", "ru": "бояться чего-либо", "audio": "vocab-a2-u4-l13-afraid_of" },
     { "id": "every_day", "en": "every day", "ru": "каждый день", "audio": "vocab-a2-u4-l13-every_day" }
   ],
+  "dialogue": {
+    "title": "Childhood memories",
+    "lines": [
+      { "speaker": "anna", "en": "Did you use to play football when you were a child?", "ru": "Ты играл в футбол, когда был ребёнком?", "audio": "a2-u4-l13-dialogue-1" },
+      { "speaker": "tom", "en": "Yes, I did. I used to play every day after school.", "ru": "Да, играл. Раньше я играл каждый день после школы.", "audio": "a2-u4-l13-dialogue-2" },
+      { "speaker": "anna", "en": "I didn't use to like sport. I used to draw for hours.", "ru": "Раньше я не любила спорт. Зато я часами рисовала.", "audio": "a2-u4-l13-dialogue-3" },
+      { "speaker": "tom", "en": "Really? Did you use to have long hair?", "ru": "Правда? У тебя раньше были длинные волосы?", "audio": "a2-u4-l13-dialogue-4" },
+      { "speaker": "anna", "en": "Yes, I did. I also used to live in a small village.", "ru": "Да, были. А ещё я раньше жила в маленькой деревне.", "audio": "a2-u4-l13-dialogue-5" },
+      { "speaker": "tom", "en": "Wow! My grandmother used to live in a village too.", "ru": "Ух ты! Моя бабушка тоже раньше жила в деревне.", "audio": "a2-u4-l13-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",

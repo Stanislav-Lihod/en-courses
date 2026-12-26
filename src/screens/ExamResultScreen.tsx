@@ -173,28 +173,53 @@ export function ExamResultScreen() {
           <h2 className="card-title">Ошибки на экзамене</h2>
           <div className="wrong-list">
             {attempt.wrong.map((entry, index) => (
-              <details key={`${entry.item.id}-${index}`} className="wrong-item">
-                <summary>
+              <article key={`${entry.item.id}-${index}`} className="wrong-item">
+                <div className="wrong-head">
                   <span className="wrong-index">{index + 1}</span>
-                  <span className="wrong-prompt"><ResultPrompt prompt={entry.item.prompt} /></span>
-                </summary>
+                  <div className="wrong-prompt">
+                    <ResultPrompt prompt={entry.item.prompt} />
+                    <div className="wrong-meta">
+                      {entry.item.sectionTitle}
+                      {entry.item.passage ? ` · ${entry.item.passage.title}` : ""}
+                    </div>
+                  </div>
+                </div>
                 <div className="wrong-body">
                   {entry.item.audio ? (
                     <div className="exercise-audio-row">
-                      <AudioButton audio={entry.item.audio} label="Прослушать ещё раз" />
+                      <AudioButton audio={entry.item.audio} label="Прослушать ещё раз" large />
                     </div>
                   ) : null}
-                  <div className="feedback bad">
-                    <div className="feedback-your">Твой ответ: {displayAnswer(entry.item, entry.yourAnswer)}</div>
-                    <div className="feedback-answer">
-                      Правильный ответ: <strong>{correctAnswerText(entry.item)}</strong>
+                  {entry.item.passage ? (
+                    <details className="wrong-passage">
+                      <summary>Показать текст «{entry.item.passage.title}»</summary>
+                      {entry.item.passage.audio ? (
+                        <div className="exercise-audio-row">
+                          <AudioButton audio={entry.item.passage.audio} label="Прослушать текст" />
+                        </div>
+                      ) : null}
+                      {entry.item.passage.paragraphs.map((paragraph, paragraphIndex) => (
+                        <p key={paragraphIndex}>{paragraph}</p>
+                      ))}
+                    </details>
+                  ) : null}
+                  <div className="answer-compare">
+                    <div className="answer-box bad">
+                      <div className="answer-box-label">Твой ответ</div>
+                      <div className="answer-box-value">
+                        {displayAnswer(entry.item, entry.yourAnswer)}
+                      </div>
                     </div>
-                    {entry.item.explanation ? (
-                      <div className="feedback-explain">{entry.item.explanation}</div>
-                    ) : null}
+                    <div className="answer-box good">
+                      <div className="answer-box-label">Правильный ответ</div>
+                      <div className="answer-box-value">{correctAnswerText(entry.item)}</div>
+                    </div>
                   </div>
+                  {entry.item.explanation ? (
+                    <div className="feedback-explain">{entry.item.explanation}</div>
+                  ) : null}
                 </div>
-              </details>
+              </article>
             ))}
           </div>
         </section>

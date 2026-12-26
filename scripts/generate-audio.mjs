@@ -1,18 +1,28 @@
-import { execFile } from "node:child_process";
 import fs from "node:fs";
-import os from "node:os";
 import path from "node:path";
-import { promisify } from "node:util";
+import { CACHE, ROOT, ensureTts, getVoice, runWorker } from "./tts/piper.mjs";
 
-const run = promisify(execFile);
-const root = process.cwd();
-const contentDir = path.join(root, "src/content");
-const audioDir = path.join(root, "public/audio");
-const voice = process.env.AUDIO_VOICE ?? "Samantha";
-const rate = process.env.AUDIO_RATE ?? "155";
-const jobs = Math.max(1, Math.min(8, Number(process.env.AUDIO_JOBS ?? 4)));
-const force = process.argv.includes("--force");
-const prefixes = process.argv.slice(2).filter((arg) => !arg.startsWith("--"));
+const contentDir = path.join(ROOT, "src/content");
+const audioDir = path.join(ROOT, "public/audio");
+
+const args = process.argv.slice(2);
+function option(name, fallback) {
+  const prefix = `--${name}=`;
+  const hit = args.find((arg) => arg.startsWith(prefix));
+  return hit ? hit.slice(prefix.length) : fallback;
+}
+
+const force = args.includes("--force");
+const prefixes = args.filter((arg) => !arg.startsWith("--"));
+const defaultVoice = option("voice", "lessac");
+const scale = Number(option("scale", "1.05"));
+const vocabScale = Number(option("vocab-scale", "1.15"));
+const jobs = Math.max(1, Math.min(8, Number(option("jobs", process.env.AUDIO_JOBS ?? 2))));
+
+if (![scale, vocabScale].every((value) => Number.isFinite(value) && value > 0)) {
+  console.error("--scale и --vocab-scale должны быть положительными числами");
+  process.exit(1);
+}
 
 function collectAudioFiles(dir) {
   return fs.readdirSync(dir, { recursive: true }).filter((entry) => entry.endsWith(".json"));
@@ -26,10 +36,16 @@ function resolveText(obj) {
   return null;
 }
 
-function walk(node, map) {
+function resolveVoice(node, fallbackVoice) {
+  if (node.speaker === "anna") return "lessac";
+  if (node.speaker === "tom") return "ryan";
+  return fallbackVoice;
+}
+
+function walk(node, map, fallbackVoice) {
   if (!node || typeof node !== "object") return;
   if (Array.isArray(node)) {
-    for (const item of node) walk(item, map);
+    for (const item of node) walk(item, map, fallbackVoice);
     return;
   }
   if (typeof node.audio === "string") {
@@ -37,28 +53,36 @@ function walk(node, map) {
     if (!text) {
       throw new Error(`No text found for audio "${node.audio}"`);
     }
+    const voice = resolveVoice(node, fallbackVoice);
     const existing = map.get(node.audio);
-    if (existing && existing !== text) {
-      throw new Error(`Conflicting text for audio "${node.audio}"`);
+    if (existing && (existing.text !== text || existing.voice !== voice)) {
+      throw new Error(`Conflicting text or voice for audio "${node.audio}"`);
     }
-    map.set(node.audio, text);
+    map.set(node.audio, { text, voice });
   }
-  for (const value of Object.values(node)) walk(value, map);
+  for (const value of Object.values(node)) walk(value, map, fallbackVoice);
 }
 
 const audioMap = new Map();
 for (const relative of collectAudioFiles(contentDir)) {
   const json = JSON.parse(fs.readFileSync(path.join(contentDir, relative), "utf8"));
-  walk(json, audioMap);
+  walk(json, audioMap, defaultVoice);
 }
 
 fs.mkdirSync(audioDir, { recursive: true });
+ensureTts();
+
+const voiceCache = new Map();
+function loadVoice(name) {
+  if (!voiceCache.has(name)) voiceCache.set(name, getVoice(name));
+  return voiceCache.get(name);
+}
 
 const queue = [];
 let skipped = 0;
 let filtered = 0;
 
-for (const [id, text] of audioMap) {
+for (const [id, entry] of audioMap) {
   if (prefixes.length > 0 && !prefixes.some((prefix) => id.startsWith(prefix))) {
     filtered += 1;
     continue;
@@ -68,30 +92,60 @@ for (const [id, text] of audioMap) {
     skipped += 1;
     continue;
   }
-  queue.push({ id, text, target });
+  queue.push({
+    id,
+    text: entry.text,
+    voice: entry.voice,
+    target,
+    scale: id.startsWith("vocab-") ? vocabScale : scale,
+  });
 }
 
-const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), "english-course-audio-"));
+if (queue.length === 0) {
+  console.log(
+    `\nAudio files: ${audioMap.size}, generated: 0, skipped: ${skipped}${filtered ? `, outside filter: ${filtered}` : ""}`
+  );
+  process.exit(0);
+}
+
+const workerCount = Math.min(jobs, queue.length);
+const chunks = Array.from({ length: workerCount }, () => []);
+queue.forEach((job, index) => chunks[index % workerCount].push(job));
+const runRoot = path.join(CACHE, "work", `run-${Date.now()}-${process.pid}`);
+const usedVoices = [...new Set(queue.map((job) => job.voice))];
+
+console.log(`Голоса: ${usedVoices.map((name) => `${name} (${loadVoice(name).label})`).join(", ")}`);
+console.log(`Файлов к синтезу: ${queue.length}, потоков: ${workerCount}`);
+
 let generated = 0;
-let nextIndex = 0;
-
-async function worker() {
-  while (nextIndex < queue.length) {
-    const item = queue[nextIndex];
-    nextIndex += 1;
-    const aiff = path.join(tempDir, `${item.id}.aiff`);
-    await run("say", ["-v", voice, "-r", rate, "-o", aiff, item.text]);
-    await run("afconvert", ["-f", "m4af", "-d", "aac", "-b", "64000", aiff, item.target]);
-    fs.rmSync(aiff, { force: true });
-    generated += 1;
-    process.stdout.write(`.${item.id}`);
-  }
-}
-
 try {
-  await Promise.all(Array.from({ length: Math.min(jobs, queue.length) }, () => worker()));
+  const results = await Promise.all(
+    chunks.map((chunk, chunkIndex) => {
+      const voices = [...new Set(chunk.map((job) => job.voice))].map(loadVoice);
+      return runWorker({
+        voices,
+        jobs: chunk.map((job) => ({
+          id: job.id,
+          text: job.text,
+          file: job.target,
+          voice: job.voice,
+          scale: job.scale,
+        })),
+        workRoot: path.join(runRoot, `w${chunkIndex}`),
+        label: workerCount > 1 ? `${voices.map((voice) => voice.name).join("+")} #${chunkIndex + 1}` : voices[0].name,
+      });
+    })
+  );
+  const produced = new Set(results.flat().map((item) => item.file));
+  for (const job of queue) {
+    const stat = fs.existsSync(job.target) ? fs.statSync(job.target) : null;
+    if (!produced.has(job.target) || !stat || stat.size <= 500) {
+      throw new Error(`Не сгенерирован файл: ${job.id}`);
+    }
+    generated += 1;
+  }
 } finally {
-  fs.rmSync(tempDir, { recursive: true, force: true });
+  fs.rmSync(runRoot, { recursive: true, force: true });
 }
 
 console.log(

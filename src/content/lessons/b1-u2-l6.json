@@ -54,6 +54,17 @@
     { "en": "He was given a prize.", "ru": "Ему вручили приз.", "audio": "b1-u2-l6-ex7" },
     { "en": "My bike was stolen last night.", "ru": "Вчера вечером у меня украли велосипед.", "audio": "b1-u2-l6-ex8" }
   ],
+  "dialogue": {
+    "title": "A new library",
+    "lines": [
+      { "speaker": "anna", "en": "Have you heard about the new library in our town?", "ru": "Ты слышал о новой библиотеке в нашем городе?", "audio": "b1-u2-l6-dialogue-1" },
+      { "speaker": "tom", "en": "Yes, it was built in only two years, and the opening was announced last week.", "ru": "Да, её построили всего за два года, а открытие объявили на прошлой неделе.", "audio": "b1-u2-l6-dialogue-2" },
+      { "speaker": "anna", "en": "Is anything special going to be organized for the opening?", "ru": "А для открытия планируют что-то особенное?", "audio": "b1-u2-l6-dialogue-3" },
+      { "speaker": "tom", "en": "Yes, free tickets can be booked online, and a concert will be held in the garden.", "ru": "Да, бесплатные билеты можно забронировать онлайн, а в саду пройдёт концерт.", "audio": "b1-u2-l6-dialogue-4" },
+      { "speaker": "anna", "en": "Great! Are children invited too?", "ru": "Здорово! Детей тоже приглашают?", "audio": "b1-u2-l6-dialogue-5" },
+      { "speaker": "tom", "en": "Of course. The rules must be followed, but everyone is welcome.", "ru": "Конечно. Правила нужно соблюдать, но мы рады всем.", "audio": "b1-u2-l6-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "build", "en": "build", "ru": "строить", "audio": "vocab-b1-u2-l6-build" },
     { "id": "bridge", "en": "bridge", "ru": "мост", "audio": "vocab-b1-u2-l6-bridge" },

@@ -76,6 +76,17 @@
     { "id": "how_long", "en": "how long", "ru": "как долго, сколько времени", "audio": "vocab-a2-u1-l2-how_long" },
     { "id": "when", "en": "when", "ru": "когда", "audio": "vocab-a2-u1-l2-when" }
   ],
+  "dialogue": {
+    "title": "A trip to Paris",
+    "lines": [
+      { "speaker": "tom", "en": "Have you ever been to Paris?", "ru": "Ты когда-нибудь бывала в Париже?", "audio": "a2-u1-l2-dialogue-1" },
+      { "speaker": "anna", "en": "Yes, I have. I went there with my family in 2022.", "ru": "Да, бывала. Я ездила туда с семьёй в 2022 году.", "audio": "a2-u1-l2-dialogue-2" },
+      { "speaker": "tom", "en": "How long did you stay there?", "ru": "Как долго ты там пробыла?", "audio": "a2-u1-l2-dialogue-3" },
+      { "speaker": "anna", "en": "We stayed for a week and saw the Louvre and the Eiffel Tower.", "ru": "Мы пробыли там неделю и увидели Лувр и Эйфелеву башню.", "audio": "a2-u1-l2-dialogue-4" },
+      { "speaker": "tom", "en": "When did you come back?", "ru": "Когда вы вернулись?", "audio": "a2-u1-l2-dialogue-5" },
+      { "speaker": "anna", "en": "We came back on 15 August. I have kept the tickets since then.", "ru": "Мы вернулись 15 августа. С тех пор я храню билеты.", "audio": "a2-u1-l2-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",

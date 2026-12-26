@@ -10,7 +10,9 @@
     "typecheck": "tsc --noEmit",
     "validate": "node scripts/validate-content.mjs",
     "audit": "node scripts/audit-lesson.mjs src/content/lessons/*.json",
-    "audio": "node scripts/generate-audio.mjs"
+    "audio": "node scripts/generate-audio.mjs",
+    "tts:setup": "bash scripts/tts/setup.sh",
+    "tts:samples": "node scripts/tts/sample.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.96.0",

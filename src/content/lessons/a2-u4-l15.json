@@ -78,6 +78,17 @@
     { "id": "worried_about", "en": "worried about", "ru": "беспокоиться, волноваться о чём-то", "audio": "vocab-a2-u4-l15-worried_about" },
     { "id": "decision", "en": "decision", "ru": "решение", "audio": "vocab-a2-u4-l15-decision" }
   ],
+  "dialogue": {
+    "title": "Before the interview",
+    "lines": [
+      { "speaker": "anna", "en": "Tom, you look worried. What's wrong?", "ru": "Том, ты выглядишь обеспокоенным. Что случилось?", "audio": "a2-u4-l15-dialogue-1" },
+      { "speaker": "tom", "en": "I have a job interview tomorrow, and I'm nervous about it.", "ru": "Завтра у меня собеседование, и я волнуюсь из-за него.", "audio": "a2-u4-l15-dialogue-2" },
+      { "speaker": "anna", "en": "Don't worry! You are good at talking to people.", "ru": "Не волнуйся! Ты хорошо умеешь разговаривать с людьми.", "audio": "a2-u4-l15-dialogue-3" },
+      { "speaker": "tom", "en": "Thanks. I have to make a decision about my future this week.", "ru": "Спасибо. На этой неделе мне нужно принять решение о своём будущем.", "audio": "a2-u4-l15-dialogue-4" },
+      { "speaker": "anna", "en": "Let me do you a favour. I can help you get ready for the interview.", "ru": "Давай я окажу тебе услугу. Я могу помочь тебе подготовиться к собеседованию.", "audio": "a2-u4-l15-dialogue-5" },
+      { "speaker": "tom", "en": "That would be great! I'm excited about this job, and I'm sure I'll get it.", "ru": "Это было бы здорово! Я в восторге от этой работы и уверен, что получу её.", "audio": "a2-u4-l15-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",

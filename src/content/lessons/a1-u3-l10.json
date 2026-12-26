@@ -68,6 +68,47 @@
     { "en": "Did you go to school yesterday?", "ru": "Ты вчера ходил в школу?", "audio": "a1-u3-l10-ex7" },
     { "en": "Yes, I did.", "ru": "Да, ходил.", "audio": "a1-u3-l10-ex8" }
   ],
+  "dialogue": {
+    "title": "What did you do yesterday?",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "Tom, what did you do yesterday?",
+        "ru": "Том, что ты делал вчера?",
+        "audio": "a1-u3-l10-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "I worked at home, then I went to the shop.",
+        "ru": "Я работал дома, потом ходил в магазин.",
+        "audio": "a1-u3-l10-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "What did you buy?",
+        "ru": "Что ты купил?",
+        "audio": "a1-u3-l10-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "I bought apples and a big cake.",
+        "ru": "Я купил яблоки и большой торт.",
+        "audio": "a1-u3-l10-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "Nice! I studied English and went to the park. I didn't see you there.",
+        "ru": "Здорово! Я учила английский и ходила в парк. Я тебя там не видела.",
+        "audio": "a1-u3-l10-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "I didn't go to the park. I ate cake with Mark at home!",
+        "ru": "Я не ходил в парк. Я ел торт с Марком дома!",
+        "audio": "a1-u3-l10-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "yesterday", "en": "yesterday", "ru": "вчера", "audio": "vocab-a1-u3-l10-yesterday" },
     { "id": "ago", "en": "ago", "ru": "назад (тому назад)", "audio": "vocab-a1-u3-l10-ago" },

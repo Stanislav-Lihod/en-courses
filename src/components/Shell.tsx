@@ -4,12 +4,14 @@ import {
   BookOpen,
   CalendarCheck,
   GraduationCap,
+  MessageCircle,
   RotateCcw,
 } from "lucide-react";
 
 const navItems = [
   { to: "/", label: "Сегодня", icon: CalendarCheck, end: true },
   { to: "/course", label: "Курс", icon: BookOpen, end: false },
+  { to: "/dialogues", label: "Диалоги", icon: MessageCircle, end: false },
   { to: "/review", label: "Повторение", icon: RotateCcw, end: false },
   { to: "/exams", label: "Экзамены", icon: GraduationCap, end: false },
   { to: "/progress", label: "Прогресс", icon: BarChart3, end: false },

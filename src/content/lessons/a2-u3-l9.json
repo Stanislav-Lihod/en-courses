@@ -80,6 +80,17 @@
     { "id": "all_over_the_world", "en": "all over the world", "ru": "по всему миру", "audio": "vocab-a2-u3-l9-all_over_the_world" },
     { "id": "every_day", "en": "every day", "ru": "каждый день", "audio": "vocab-a2-u3-l9-every_day" }
   ],
+  "dialogue": {
+    "title": "Facts about a museum",
+    "lines": [
+      { "speaker": "anna", "en": "This museum is visited by thousands of tourists every year.", "ru": "Этот музей каждый год посещают тысячи туристов.", "audio": "a2-u3-l9-dialogue-1" },
+      { "speaker": "tom", "en": "Really? When was it built?", "ru": "Правда? Когда он был построен?", "audio": "a2-u3-l9-dialogue-2" },
+      { "speaker": "anna", "en": "It was built in 1890. Many of its paintings were bought by a rich family.", "ru": "Он был построен в 1890 году. Многие его картины были куплены богатой семьёй.", "audio": "a2-u3-l9-dialogue-3" },
+      { "speaker": "tom", "en": "Was it closed during the war?", "ru": "Он был закрыт во время войны?", "audio": "a2-u3-l9-dialogue-4" },
+      { "speaker": "anna", "en": "Yes, it was. But now it is cleaned every day and repaired when needed.", "ru": "Да, был. Но сейчас его убирают каждый день и ремонтируют при необходимости.", "audio": "a2-u3-l9-dialogue-5" },
+      { "speaker": "tom", "en": "Amazing! This museum is shown in many travel films.", "ru": "Потрясающе! Этот музей показывают во многих фильмах о путешествиях.", "audio": "a2-u3-l9-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",

@@ -61,6 +61,47 @@
     { "en": "He might have got the job if he had prepared for the interview.", "ru": "Он, возможно, получил бы работу, если бы подготовился к собеседованию.", "audio": "b2-u1-l2-ex7" },
     { "en": "If she had taken the medicine, she would have recovered much faster.", "ru": "Если бы она приняла лекарство, она бы гораздо быстрее поправилась.", "audio": "b2-u1-l2-ex8" }
   ],
+  "dialogue": {
+    "title": "The missed interview",
+    "lines": [
+      {
+        "speaker": "tom",
+        "en": "If I had checked the address carefully, I wouldn't have gone to the wrong office for the interview.",
+        "ru": "Если бы я внимательно проверил адрес, то не приехал бы на собеседование не в тот офис.",
+        "audio": "b2-u1-l2-dialogue-1"
+      },
+      {
+        "speaker": "anna",
+        "en": "Honestly, if you had asked me, I could have driven you there myself.",
+        "ru": "Честно говоря, если бы ты попросил меня, я могла бы сама тебя туда отвезти.",
+        "audio": "b2-u1-l2-dialogue-2"
+      },
+      {
+        "speaker": "tom",
+        "en": "I know, and I regret not asking you. If it hadn't been for my carelessness, I might have got the job.",
+        "ru": "Знаю, и я жалею, что не попросил. Если бы не моя невнимательность, я, возможно, получил бы эту работу.",
+        "audio": "b2-u1-l2-dialogue-3"
+      },
+      {
+        "speaker": "anna",
+        "en": "Don't blame yourself. Had you got the job, you might have hated that company anyway.",
+        "ru": "Не вини себя. Если бы ты получил ту работу, ты, возможно, всё равно возненавидел бы эту компанию.",
+        "audio": "b2-u1-l2-dialogue-4"
+      },
+      {
+        "speaker": "tom",
+        "en": "Perhaps. If they had rejected me because of ten minutes, they wouldn't have been the right employer for me.",
+        "ru": "Возможно. Если бы они отвергли меня из-за десяти минут, это была бы не та компания, где мне стоило бы работать.",
+        "audio": "b2-u1-l2-dialogue-5"
+      },
+      {
+        "speaker": "anna",
+        "en": "Exactly. And if you hadn't gone there today, you would never have met their HR manager, who offered to call you next week.",
+        "ru": "Именно. И если бы ты не пошёл туда сегодня, ты бы никогда не познакомился с их HR-менеджером, который предложил позвонить тебе на следующей неделе.",
+        "audio": "b2-u1-l2-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "regret", "en": "regret", "ru": "сожалеть; сожаление", "audio": "vocab-b2-u1-l2-regret" },
     { "id": "make_a_mistake", "en": "make a mistake", "ru": "совершить ошибку", "audio": "vocab-b2-u1-l2-make_a_mistake" },

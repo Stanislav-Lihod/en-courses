@@ -61,6 +61,47 @@
     { "en": "They had been painting the living room all morning, so their hands were covered in paint.", "ru": "Они всё утро красили гостиную, поэтому руки были в краске.", "audio": "b2-u1-l1-ex7" },
     { "en": "I had known her for years before we finally met in person.", "ru": "Я был знаком с ней много лет, прежде чем мы наконец встретились лично.", "audio": "b2-u1-l1-ex8" }
   ],
+  "dialogue": {
+    "title": "The missed train",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "By the time we reached the station, the train had already left, and I was completely out of breath.",
+        "ru": "К тому времени, как мы добрались до вокзала, поезд уже ушёл, а я совсем запыхалась.",
+        "audio": "b2-u1-l1-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "You had been running for twenty minutes, so I'm not surprised. At least we're not the only ones who missed it.",
+        "ru": "Ты бежала двадцать минут, так что я не удивлён. По крайней мере, мы не единственные, кто на него опоздал.",
+        "audio": "b2-u1-l1-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "Actually, I had never missed a train before that awful morning, so I felt quite ashamed.",
+        "ru": "Вообще-то до того ужасного утра я никогда не опаздывала на поезд, поэтому мне было довольно стыдно.",
+        "audio": "b2-u1-l1-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "Don't blame yourself. The traffic had been terrible since seven o'clock, and even the taxi driver looked exhausted.",
+        "ru": "Не вини себя. Пробки были ужасные ещё с семи часов, и даже таксист выглядел измотанным.",
+        "audio": "b2-u1-l1-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "You're right. Let's find a café and look at the timetable while we wait for the next one.",
+        "ru": "Ты прав. Давай найдём кафе и посмотрим расписание, пока ждём следующий.",
+        "audio": "b2-u1-l1-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "Good idea. We had planned to arrive early, but we can still call the manager and explain what happened.",
+        "ru": "Хорошая мысль. Мы планировали приехать пораньше, но всё ещё можем позвонить менеджеру и объяснить, что случилось.",
+        "audio": "b2-u1-l1-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "by_the_time", "en": "by the time", "ru": "к тому времени как", "audio": "vocab-b2-u1-l1-by_the_time" },
     { "id": "already", "en": "already", "ru": "уже", "audio": "vocab-b2-u1-l1-already" },

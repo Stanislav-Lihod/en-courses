@@ -82,6 +82,17 @@
     { "id": "should", "en": "should", "ru": "следует (для совета)", "audio": "vocab-a2-u4-l16-should" },
     { "id": "have_a_great_time", "en": "have a great time", "ru": "отлично провести время", "audio": "vocab-a2-u4-l16-have_a_great_time" }
   ],
+  "dialogue": {
+    "title": "Back from Sochi",
+    "lines": [
+      { "speaker": "anna", "en": "How was your trip to Sochi, Tom?", "ru": "Как прошла твоя поездка в Сочи, Том?", "audio": "a2-u4-l16-dialogue-1" },
+      { "speaker": "tom", "en": "It was great! First we booked a hotel, and then we bought the tickets online.", "ru": "Было здорово! Сначала мы забронировали отель, а потом купили билеты онлайн.", "audio": "a2-u4-l16-dialogue-2" },
+      { "speaker": "anna", "en": "What did you do there?", "ru": "Что вы там делали?", "audio": "a2-u4-l16-dialogue-3" },
+      { "speaker": "tom", "en": "While we were swimming, it started to rain, so we went to a café.", "ru": "Пока мы плавали, пошёл дождь, поэтому мы пошли в кафе.", "audio": "a2-u4-l16-dialogue-4" },
+      { "speaker": "anna", "en": "Did you go to the beach again?", "ru": "Вы ещё раз ходили на пляж?", "audio": "a2-u4-l16-dialogue-5" },
+      { "speaker": "tom", "en": "Yes, on the last day. In the end, we were tired but very happy.", "ru": "Да, в последний день. В итоге мы устали, но были очень счастливы.", "audio": "a2-u4-l16-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",

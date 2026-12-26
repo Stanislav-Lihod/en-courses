@@ -61,6 +61,17 @@
     { "en": "She asked me to close the window.", "ru": "Она попросила меня закрыть окно.", "audio": "b1-u3-l10-ex7" },
     { "en": "This book is easy to read.", "ru": "Эту книгу легко читать.", "audio": "b1-u3-l10-ex8" }
   ],
+  "dialogue": {
+    "title": "A new hobby",
+    "lines": [
+      { "speaker": "tom", "en": "What do you enjoy doing in your free time?", "ru": "Чем тебе нравится заниматься в свободное время?", "audio": "b1-u3-l10-dialogue-1" },
+      { "speaker": "anna", "en": "I like reading, and I'm interested in learning to cook Italian dishes.", "ru": "Я люблю читать, и мне хочется научиться готовить итальянские блюда.", "audio": "b1-u3-l10-dialogue-2" },
+      { "speaker": "tom", "en": "Really? I'm thinking of taking a cooking course. My sister suggested joining a class together.", "ru": "Правда? Я думаю записаться на кулинарный курс. Сестра предложила пойти на занятия вместе.", "audio": "b1-u3-l10-dialogue-3" },
+      { "speaker": "anna", "en": "That sounds fun! Would you like me to find out more about it?", "ru": "Звучит здорово! Хочешь, я узнаю об этом подробнее?", "audio": "b1-u3-l10-dialogue-4" },
+      { "speaker": "tom", "en": "Yes, please. I keep forgetting to call them, so let me know what you find out.", "ru": "Да, пожалуйста. Я всё время забываю им позвонить, так что дай мне знать, что узнаешь.", "audio": "b1-u3-l10-dialogue-5" },
+      { "speaker": "anna", "en": "Sure. Maybe I'll join you — I'm looking forward to trying something new.", "ru": "Конечно. Может быть, я присоединюсь к тебе — мне не терпится попробовать что-то новое.", "audio": "b1-u3-l10-dialogue-6" }
+    ]
+  },
   "vocab": [
     { "id": "enjoy", "en": "enjoy", "ru": "получать удовольствие, любить (enjoy + -ing)", "audio": "vocab-b1-u3-l10-enjoy" },
     { "id": "avoid", "en": "avoid", "ru": "избегать", "audio": "vocab-b1-u3-l10-avoid" },

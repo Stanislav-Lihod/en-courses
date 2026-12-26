@@ -64,6 +64,47 @@
     { "en": "There is a tree in front of the house.", "ru": "Перед домом (есть) дерево.", "audio": "a1-u3-l11-ex7" },
     { "en": "There were two shops here in 2020.", "ru": "В 2020 году здесь было два магазина.", "audio": "a1-u3-l11-ex8" }
   ],
+  "dialogue": {
+    "title": "My new room",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "Tom, this is my new room. Look!",
+        "ru": "Том, это моя новая комната. Посмотри!",
+        "audio": "a1-u3-l11-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "Wow! There is a big sofa under the window.",
+        "ru": "Ого! Под окном большой диван.",
+        "audio": "a1-u3-l11-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "Yes, and there is a small table next to the sofa.",
+        "ru": "Да, а рядом с диваном есть небольшой стол.",
+        "audio": "a1-u3-l11-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "Are there any chairs in the room?",
+        "ru": "А в комнате есть стулья?",
+        "audio": "a1-u3-l11-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "Yes, there are two chairs. And my cat is under the table!",
+        "ru": "Да, есть два стула. А моя кошка — под столом!",
+        "audio": "a1-u3-l11-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "Lucky you! There is a park opposite your house.",
+        "ru": "Повезло! Напротив твоего дома есть парк.",
+        "audio": "a1-u3-l11-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "there_is", "en": "there is", "ru": "есть, находится (ед. ч.)", "audio": "vocab-a1-u3-l11-there_is" },
     { "id": "there_are", "en": "there are", "ru": "есть, находятся (мн. ч.)", "audio": "vocab-a1-u3-l11-there_are" },

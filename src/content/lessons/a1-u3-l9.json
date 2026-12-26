@@ -60,6 +60,47 @@
     { "en": "Was she late yesterday?", "ru": "Она вчера опоздала?", "audio": "a1-u3-l9-ex7" },
     { "en": "Yes, she was.", "ru": "Да, была.", "audio": "a1-u3-l9-ex8" }
   ],
+  "dialogue": {
+    "title": "After a long day",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "Tom, where were you yesterday?",
+        "ru": "Том, где ты был вчера?",
+        "audio": "a1-u3-l9-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "I was at work. I was at home last night.",
+        "ru": "Я был на работе. А вчера вечером я был дома.",
+        "audio": "a1-u3-l9-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "Were you tired last night?",
+        "ru": "Ты устал вчера вечером?",
+        "audio": "a1-u3-l9-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "Yes, I was. I was at work all day.",
+        "ru": "Да. Я был на работе весь день.",
+        "audio": "a1-u3-l9-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "Oh no! I was at school all day too. We were both tired!",
+        "ru": "Ох! Я тоже была в школе весь день. Мы оба устали!",
+        "audio": "a1-u3-l9-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "Yes, we were. And now we are at home and happy!",
+        "ru": "Да. А теперь мы дома и счастливы!",
+        "audio": "a1-u3-l9-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     { "id": "yesterday", "en": "yesterday", "ru": "вчера", "audio": "vocab-a1-u3-l9-yesterday" },
     { "id": "last_night", "en": "last night", "ru": "вчера вечером, прошлой ночью", "audio": "vocab-a1-u3-l9-last_night" },

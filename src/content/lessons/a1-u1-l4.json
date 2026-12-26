@@ -136,6 +136,47 @@
       "audio": "a1-u1-l4-ex8"
     }
   ],
+  "dialogue": {
+    "title": "Talking about family",
+    "lines": [
+      {
+        "speaker": "anna",
+        "en": "Tom, have you got a brother or a sister?",
+        "ru": "Том, у тебя есть брат или сестра?",
+        "audio": "a1-u1-l4-dialogue-1"
+      },
+      {
+        "speaker": "tom",
+        "en": "I have got a brother. His name is Mark.",
+        "ru": "У меня есть брат. Его зовут Марк.",
+        "audio": "a1-u1-l4-dialogue-2"
+      },
+      {
+        "speaker": "anna",
+        "en": "I have got a sister. Her name is Lena.",
+        "ru": "У меня есть сестра. Её зовут Лена.",
+        "audio": "a1-u1-l4-dialogue-3"
+      },
+      {
+        "speaker": "tom",
+        "en": "Has she got a cat? We have got a cat at home.",
+        "ru": "У неё есть кошка? У нас дома есть кошка.",
+        "audio": "a1-u1-l4-dialogue-4"
+      },
+      {
+        "speaker": "anna",
+        "en": "Yes, she has. She has got a very big cat.",
+        "ru": "Да, есть. У неё очень большая кошка.",
+        "audio": "a1-u1-l4-dialogue-5"
+      },
+      {
+        "speaker": "tom",
+        "en": "Really? We have got a big cat too!",
+        "ru": "Правда? У нас тоже есть большая кошка!",
+        "audio": "a1-u1-l4-dialogue-6"
+      }
+    ]
+  },
   "vocab": [
     {
       "id": "mother",

@@ -1,0 +1,21 @@
+{
+  "id": "dialogue-b1-04",
+  "level": "B1",
+  "order": 4,
+  "title": "A new city",
+  "subtitle": "Переезд в новый город",
+  "description": "Анна недавно переехала в новый город и делится с Томом первыми впечатлениями, плюсами, минусами и планами.",
+  "minutes": 7,
+  "lines": [
+    { "speaker": "tom", "en": "So, Anna, how do you like your new city?", "ru": "Ну что, Анна, как тебе нравится в новом городе?", "audio": "dialogue-b1-04-line1" },
+    { "speaker": "anna", "en": "I love it so far, although the first week was quite difficult.", "ru": "Мне здесь пока очень нравится, хотя первая неделя была довольно трудной.", "audio": "dialogue-b1-04-line2" },
+    { "speaker": "tom", "en": "Why was it difficult? Did you have problems with your new flat?", "ru": "Почему она была трудной? Были проблемы с новой квартирой?", "audio": "dialogue-b1-04-line3" },
+    { "speaker": "anna", "en": "Not really, but I got lost a few times because I didn't know the streets yet.", "ru": "Не особо, но я пару раз заблудилась, потому что ещё не знала улиц.", "audio": "dialogue-b1-04-line4" },
+    { "speaker": "tom", "en": "I can imagine! What do you like most about the city?", "ru": "Представляю! Что тебе больше всего нравится в городе?", "audio": "dialogue-b1-04-line5" },
+    { "speaker": "anna", "en": "There are so many parks and cafés that I never get bored. Public transport is much better than in my old town, too.", "ru": "Здесь так много парков и кафе, что я никогда не скучаю. Общественный транспорт здесь тоже гораздо лучше, чем в моём старом городе.", "audio": "dialogue-b1-04-line6" },
+    { "speaker": "tom", "en": "It sounds great. Is there anything you don't like?", "ru": "Звучит здорово. А тебе что-нибудь не нравится?", "audio": "dialogue-b1-04-line7" },
+    { "speaker": "anna", "en": "The rent is really expensive, and I'm still getting used to the noise at night.", "ru": "Аренда очень дорогая, и я всё ещё привыкаю к ночному шуму.", "audio": "dialogue-b1-04-line8" },
+    { "speaker": "tom", "en": "I see. Have you made any new friends there?", "ru": "Понятно. Ты уже завела там новых друзей?", "audio": "dialogue-b1-04-line9" },
+    { "speaker": "anna", "en": "Yes, I have already joined a running club, and I'm going to take a cooking class next month. Come and visit me soon!", "ru": "Да, я уже вступила в беговой клуб и собираюсь в следующем месяце пойти на кулинарные курсы. Приезжай ко мне в гости!", "audio": "dialogue-b1-04-line10" }
+  ]
+}

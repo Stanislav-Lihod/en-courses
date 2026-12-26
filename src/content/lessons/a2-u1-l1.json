@@ -82,6 +82,17 @@
     { "id": "ticket", "en": "ticket", "ru": "билет", "audio": "vocab-a2-u1-l1-ticket" },
     { "id": "film", "en": "film", "ru": "фильм", "audio": "vocab-a2-u1-l1-film" }
   ],
+  "dialogue": {
+    "title": "Have you ever been abroad?",
+    "lines": [
+      { "speaker": "anna", "en": "Tom, have you ever been abroad?", "ru": "Том, ты когда-нибудь бывал за границей?", "audio": "a2-u1-l1-dialogue-1" },
+      { "speaker": "tom", "en": "No, I haven't, but I have already bought a ticket to London.", "ru": "Нет, не бывал, но я уже купил билет в Лондон.", "audio": "a2-u1-l1-dialogue-2" },
+      { "speaker": "anna", "en": "Really? I have been to London twice.", "ru": "Правда? Я бывала в Лондоне дважды.", "audio": "a2-u1-l1-dialogue-3" },
+      { "speaker": "tom", "en": "Great! Have you seen Big Ben?", "ru": "Здорово! Ты видела Биг-Бен?", "audio": "a2-u1-l1-dialogue-4" },
+      { "speaker": "anna", "en": "Yes, I have. I have just found some photos on my phone.", "ru": "Да, видела. Я только что нашла в телефоне несколько фотографий.", "audio": "a2-u1-l1-dialogue-5" },
+      { "speaker": "tom", "en": "Show me! I have never been on a plane before.", "ru": "Покажи! Я никогда раньше не летал на самолёте.", "audio": "a2-u1-l1-dialogue-6" }
+    ]
+  },
   "exercises": [
     {
       "kind": "choice",
