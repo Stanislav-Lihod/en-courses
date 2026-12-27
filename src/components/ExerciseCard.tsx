@@ -9,6 +9,7 @@ export interface ExerciseResult {
   almost: boolean;
   yourAnswer: string;
   displayYour: string;
+  lookalikes?: string[];
 }
 
 interface ExerciseCardProps {
@@ -16,6 +17,16 @@ interface ExerciseCardProps {
   onResult: (result: ExerciseResult) => void;
   onNext?: () => void;
   nextLabel?: string;
+}
+
+function lookalikeNote(lookalikes: string[], correct: boolean): string {
+  const plural = lookalikes.length > 1;
+  const letters = lookalikes.map((char) => `«${char}»`).join(", ");
+  const verb = plural ? "были русские буквы" : "была русская буква";
+  const pronoun = plural ? "они выглядят" : "она выглядит";
+  const adjective = plural ? "латинские" : "латинская";
+  const start = correct ? "Засчитано, но в ответе" : "В ответе";
+  return `${start} ${verb} ${letters} — ${pronoun} как ${adjective}. Проверь раскладку клавиатуры.`;
 }
 
 function PromptText({ prompt }: { prompt: string }) {
@@ -66,6 +77,7 @@ export function ExerciseCard({ exercise, onResult, onNext, nextLabel }: Exercise
         almost: checked.almost,
         yourAnswer: text,
         displayYour: text,
+        lookalikes: checked.lookalikes,
       };
     }
 
@@ -78,6 +90,7 @@ export function ExerciseCard({ exercise, onResult, onNext, nextLabel }: Exercise
         almost: checked.almost,
         yourAnswer: sentence,
         displayYour: sentence,
+        lookalikes: checked.lookalikes,
       };
     }
 
@@ -88,6 +101,7 @@ export function ExerciseCard({ exercise, onResult, onNext, nextLabel }: Exercise
       almost: checked.almost,
       yourAnswer: text,
       displayYour: text,
+      lookalikes: checked.lookalikes,
     };
   }
 
@@ -266,6 +280,11 @@ export function ExerciseCard({ exercise, onResult, onNext, nextLabel }: Exercise
           ) : null}
           {!result.correct && normalizeAnswer(result.yourAnswer) ? (
             <div className="feedback-your">Твой ответ: {result.displayYour}</div>
+          ) : null}
+          {result.lookalikes && result.lookalikes.length > 0 ? (
+            <div className="feedback-note">
+              {lookalikeNote(result.lookalikes, result.correct)}
+            </div>
           ) : null}
           {exercise.explanation ? <div className="feedback-explain">{exercise.explanation}</div> : null}
           {onNext ? (

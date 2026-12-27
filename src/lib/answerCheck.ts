@@ -28,6 +28,54 @@ const CONTRACTIONS: [RegExp, string[]][] = [
   [/\b(i|you|we|they|he|she|it)'ll\b/g, ["$1 will"]],
 ];
 
+const CYRILLIC_LOOKALIKES: Record<string, string> = {
+  а: "a",
+  с: "c",
+  е: "e",
+  н: "h",
+  і: "i",
+  ј: "j",
+  к: "k",
+  м: "m",
+  о: "o",
+  р: "p",
+  ѕ: "s",
+  т: "t",
+  у: "y",
+  х: "x",
+  А: "A",
+  В: "B",
+  С: "C",
+  Е: "E",
+  Н: "H",
+  І: "I",
+  Ј: "J",
+  К: "K",
+  М: "M",
+  О: "O",
+  Р: "P",
+  Ѕ: "S",
+  Т: "T",
+  У: "Y",
+  Х: "X",
+};
+
+function replaceLookalikes(value: string): { text: string; lookalikes: string[] } {
+  const cleaned = value.replace(/[\u200B-\u200D\u2060\uFEFF]/g, "");
+  const lookalikes: string[] = [];
+  let text = "";
+  for (const char of cleaned) {
+    const replacement = CYRILLIC_LOOKALIKES[char];
+    if (replacement) {
+      if (!lookalikes.includes(char)) lookalikes.push(char);
+      text += replacement;
+    } else {
+      text += char;
+    }
+  }
+  return { text, lookalikes };
+}
+
 function normalizeVariants(value: string): string[] {
   const base = value
     .toLowerCase()
@@ -75,6 +123,7 @@ function levenshtein(a: string, b: string): number {
 export interface AnswerCheckResult {
   correct: boolean;
   almost: boolean;
+  lookalikes: string[];
 }
 
 function hasSmallWordTypos(input: string, target: string): boolean {
@@ -100,14 +149,15 @@ function hasSmallWordTypos(input: string, target: string): boolean {
 }
 
 export function checkTextAnswer(value: string, accepted: string[]): AnswerCheckResult {
-  const normalized = normalizeVariants(value);
-  if (!normalized.some(Boolean)) return { correct: false, almost: false };
+  const { text, lookalikes } = replaceLookalikes(value);
+  const normalized = normalizeVariants(text);
+  if (!normalized.some(Boolean)) return { correct: false, almost: false, lookalikes: [] };
 
   const acceptedVariants = accepted.flatMap(normalizeVariants);
   const acceptedSet = new Set(acceptedVariants);
 
   if (normalized.some((variant) => acceptedSet.has(variant))) {
-    return { correct: true, almost: false };
+    return { correct: true, almost: false, lookalikes };
   }
 
   let almost = false;
@@ -120,8 +170,8 @@ export function checkTextAnswer(value: string, accepted: string[]): AnswerCheckR
     }
   }
 
-  if (almost) return { correct: true, almost: true };
-  return { correct: false, almost: false };
+  if (almost) return { correct: true, almost: true, lookalikes };
+  return { correct: false, almost: false, lookalikes };
 }
 
 export function checkChoiceAnswer(value: number, answer: number): boolean {
